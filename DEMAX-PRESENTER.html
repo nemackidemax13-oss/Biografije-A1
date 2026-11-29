@@ -54,10 +54,16 @@ html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}
 
 /* V34: center the next slide artwork in its fixed preview frame. */
 .side .left-preview .preview img{object-position:50% 50%;margin:0;display:block}
+
+/* V37: countdown never alters slide dimensions. */
+#mediaCountdown{margin:12px 0 0;padding:15px 8px;text-align:center;border:1px solid #dbe3ee;border-radius:10px;background:#f5f8fc;color:#1659b1;font-variant-numeric:tabular-nums}
+#mediaCountdown[hidden]{display:none!important}
+#mediaCountdownDigits{font-size:clamp(28px,3.5vw,46px);font-weight:800;line-height:1.2;white-space:nowrap}
+#mediaCountdownState{font-size:13px;font-weight:650;color:#516782;margin-top:5px}
 </style></head><body>
 <div class="layout"><aside class="side"><div id="categories" class="category-list"></div><input id="file" type="file" accept=".html,.htm,text/html" multiple hidden><span class="status" id="status"></span><div class="slide-nav"><button id="slideBack" aria-label="Prethodni slajd" disabled>←</button><span class="count" id="count">— / —</span><button id="slideForward" aria-label="Sledeći slajd" disabled>→</button></div><section class="left-preview"><div class="preview" id="preview"><div class="msg" id="previewMsg">Izaberi prezentaciju.</div><img id="nextPicture" class="hidden" alt="Naredni slajd"><iframe id="peek" title="Tihi pregled narednog slajda" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe></div></section><div class="clockbox"><div class="clock" id="clock"></div><div class="date" id="date"></div></div></aside>
 <main class="stage" id="stage"><div class="empty" id="empty"><b>DE-MAX Tutin</b><p>Dodaj lekciju ili izaberi igru sa leve strane.</p></div><iframe id="main" title="Originalna prezentacija" class="hidden" allow="autoplay; fullscreen; microphone" allowfullscreen></iframe></main>
-<aside class="right" aria-hidden="true"></aside>
+<aside class="right"><section id="mediaCountdown" hidden aria-label="Preostalo vreme audio zapisa"><div id="mediaCountdownDigits">00:00</div><div id="mediaCountdownState">Preostalo slušanje</div></section></aside>
 </div>
 <dialog id="dialog"><form id="linkForm"><h2 id="dialogTitle">Dodaj link</h2><label for="label">Naziv lekcije / igre</label><input id="label" placeholder="Lektion 1 ili Spiel"><label for="url">GitHub Pages ili drugi HTTPS link</label><input id="url" type="url" placeholder="https://..." required><footer><button type="button" id="cancel">Otkaži</button><button class="blue" type="submit">Dodaj</button></footer></form></dialog>
 <dialog id="urlDialog"><form id="urlEditForm"><h2>URL link</h2><label for="visibleUrl">Adresa prezentacije (možeš je zameniti)</label><input id="visibleUrl" type="url" required spellcheck="false" autocomplete="off"><p id="urlEditError" class="note" role="alert" style="color:#b91c1c" hidden></p><footer><button type="button" id="closeUrl">Otkaži</button><button type="button" class="blue" id="copyUrl">Kopiraj URL</button><button type="submit" class="green" id="saveUrl">Sačuvaj link</button></footer></form></dialog>
@@ -413,4 +419,73 @@ function fitClockDate(){const el=$('date'),w=el.clientWidth;if(!w||!el.textConte
 function updateClock(){const now=new Date();$('clock').textContent=new Intl.DateTimeFormat('sr-Latn-RS',{hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).format(now);const date=new Intl.DateTimeFormat('sr-Latn-RS',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now);if($('date').textContent!==date){$('date').textContent=date;fitClockDate()}}
 window.addEventListener('resize',fitClockDate);if(typeof ResizeObserver!=='undefined'){const dateObserver=new ResizeObserver(fitClockDate);dateObserver.observe($('date').parentElement)}
 updateClock();setInterval(updateClock,1000);save();render();
+
+/* V37: live audio countdown, including detached new Audio(). */
+(()=>{
+ const box=document.getElementById('mediaCountdown'),digits=document.getElementById('mediaCountdownDigits'),state=document.getElementById('mediaCountdownState');
+ const installed=new WeakSet(),watched=new WeakSet();
+ let active=null,activeGeneration=-1,activeSlide='',trackedDocument=null;
+ const currentSlide=()=>{try{const n=slideCounter();return n?n.join('/'):''}catch{return ''}};
+ const reset=()=>{active=null;box.hidden=true};
+ function belongs(media){
+  try{let w=media.ownerDocument.defaultView;while(w&&w!==window){if(w===main.contentWindow)return true;if(w===w.parent)break;w=w.parent}}catch{}
+  return false;
+ }
+ function live(media){return current&&mainReady&&belongs(media)&&media.tagName==='AUDIO'}
+ function select(media){
+  if(!live(media))return;
+  active=media;activeGeneration=generation;activeSlide=currentSlide();renderTimer();
+ }
+ function watch(media){
+  if(!media||media.tagName!=='AUDIO'||watched.has(media))return;
+  watched.add(media);
+  for(const event of ['play','playing'])media.addEventListener(event,()=>select(media));
+  for(const event of ['loadedmetadata','durationchange','timeupdate','seeking','seeked','pause','ended','emptied','ratechange','error'])media.addEventListener(event,()=>{if(active===media)renderTimer()});
+ }
+ function install(w){
+  try{
+   const d=w.document;
+   if(!installed.has(d)){
+    installed.add(d);
+    const proto=w.HTMLMediaElement.prototype,original=proto.play;
+    proto.play=function(...args){
+     if(this.tagName==='AUDIO'&&belongs(this))watch(this);
+     return original.apply(this,args);
+    };
+    for(const event of ['play','playing'])d.addEventListener(event,e=>{if(e.target?.tagName==='AUDIO'){watch(e.target);select(e.target)}},true);
+   }
+   for(const media of d.querySelectorAll('audio')){
+    watch(media);
+    if(!media.paused&&!media.ended&&live(media)&&!active)select(media);
+   }
+   for(const frame of d.querySelectorAll('iframe'))if(frame.contentWindow)install(frame.contentWindow);
+  }catch{}
+ }
+ function renderTimer(){
+  if(!active)return;
+  if(activeGeneration!==generation||!live(active)){reset();return}
+  const slide=currentSlide();
+  if(activeSlide&&slide&&activeSlide!==slide){reset();return}
+  if(!activeSlide&&slide)activeSlide=slide;
+  if(active.error||!active.currentSrc&&!active.src){reset();return}
+  const duration=active.duration,pos=active.currentTime;
+  if(!Number.isFinite(duration)||duration<=0){digits.textContent='--:--';state.textContent='Učitavanje trajanja…';box.hidden=false;return}
+  const left=active.ended?0:Math.max(0,Math.ceil(duration-pos));
+  const format=n=>String(n).padStart(2,'0'),hours=Math.floor(left/3600);
+  digits.textContent=(hours?format(hours)+':':'')+format(Math.floor(left/60)%60)+':'+format(left%60);
+  state.textContent=active.ended?'Završeno':active.paused?'Pauza':'Preostalo slušanje';
+  box.hidden=false;
+ }
+ function scan(){
+  if(!current||!mainReady){reset();return}
+  try{
+   const d=main.contentDocument;
+   if(!d){reset();return}
+   if(d!==trackedDocument){reset();trackedDocument=d}
+   renderTimer();install(main.contentWindow);
+  }catch{reset()}
+ }
+ main.addEventListener('load',()=>{reset();trackedDocument=null;scan()});
+ setInterval(scan,200);
+})();
 </script></body></html>
