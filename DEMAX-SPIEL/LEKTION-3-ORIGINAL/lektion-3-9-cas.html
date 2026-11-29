@@ -63,4 +63,4 @@ settings.onclick=()=>{panel.hidden=!panel.hidden;sync()};panel.querySelector('.c
 panel.addEventListener('keydown',e=>e.stopPropagation());
 const originalDraw=draw;let prevIndex=-1;draw=function(){const changing=prevIndex!==index;if(changing){loadToken++;audio.pause();if(audio.readyState)audio.currentTime=0;panel.hidden=true}originalDraw();layer.hidden=index!==1;controls.hidden=index!==1;prevIndex=index;sync()};draw();
 })();
-</script></body></html>
+</script><script src="lektion-3-9-guide-v7.js"></script></body></html>
