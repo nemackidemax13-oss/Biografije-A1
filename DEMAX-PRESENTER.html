@@ -100,6 +100,7 @@ try{if(!localStorage.getItem(migrationKey)){if(!items.some(i=>i.id===presenterLi
 function isPresenterLink(item){try{const u=new URL(item.url);return u.origin===location.origin&&u.pathname===location.pathname}catch{return false}}
 let activeCategory=null, pendingCategory=null;
 let current=null, generation=0, previewReady=false, lastTarget='', busy=false, staticSlides=null, retryAt=0, directPreview=false;
+let mainReady=false, previewTimer=0, previewRequest=0, observedSlide='', directStarted=false;
 const nextPicture=$('nextPicture');
 const localFiles=new Map();
 const db=new Promise(resolve=>{try{const r=indexedDB.open('demax-presenter-files',1);r.onupgradeneeded=()=>r.result.createObjectStore('html');r.onsuccess=()=>resolve(r.result);r.onerror=()=>resolve(null)}catch{resolve(null)}});
@@ -135,7 +136,7 @@ function render(){
 }
 function move(i,d){const same=items.map((item,index)=>({item,index})).filter(x=>x.item.category===items[i].category);const p=same.findIndex(x=>x.index===i),j=same[p+d]?.index;if(j==null)return;[items[i],items[j]]=[items[j],items[i]];save();render()}
 function remove(i){const item=items[i];if(!confirm('Ukloniti '+item.name+' iz spiska?'))return;items.splice(i,1);if(current?.id===item.id){current=null;generation++;main.removeAttribute('srcdoc');main.src='about:blank';main.classList.add('hidden');$('empty').classList.remove('hidden');clearPreview('Izaberi prezentaciju.')}save();render()}
-function clearPreview(text){directPreview=false;peek.onload=null;retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
+function clearPreview(text){mainReady=false;directStarted=false;observedSlide='';previewRequest++;clearTimeout(previewTimer);previewTimer=0;directPreview=false;peek.onload=null;retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
 function message(t){nextPicture.classList.add('hidden');peek.classList.add('hidden');$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=t}
 function scaled(){
  const w=main.clientWidth||1000,h=main.clientHeight||650,b=$('preview'),bw=b.clientWidth,bh=b.clientHeight;
@@ -145,7 +146,7 @@ function scaled(){
  Object.assign(peek.style,{width:w+'px',height:h+'px',transform:'scale('+scale+')'});
  Object.assign(nextPicture.style,{width:'100%',height:'100%',left:'0px',top:'0px',right:'0px',bottom:'0px',objectFit:'contain',objectPosition:'50% 50%'});
  try{
-  const pd=doc(peek);
+  const pd=previewReady?doc(peek):null;
   if(pd){
    for(const el of [pd.documentElement,pd.body])if(el)el.style.setProperty('overflow','hidden','important');
    for(const dir of [-1,1]){const control=nav(pd,dir);if(control)control.style.opacity='0'}
@@ -167,7 +168,7 @@ function oldMakePreview(html,base){const p=new DOMParser().parseFromString(html,
 function extractStaticSlides(html,base){try{const m=html.match(/\bconst\s+slides\s*=\s*(\[[\s\S]*?\])\s*;/);if(!m)return null;const list=JSON.parse(m[1]);if(!Array.isArray(list)||!list.length||!list.every(s=>s&&typeof s.image==='string'))return null;return list.map(s=>{if(/^data:image\//i.test(s.image))return s.image;if(!base)return null;const u=new URL(s.image,base);return /^https?:$/.test(u.protocol)?u.href:null})}catch{return null}}
 async function openItem(item,automaticNavigation=false){const token=++generation;current=item;activeCategory=automaticNavigation?null:item.category;busy=false;render();$('status').textContent='Učitavanje…';$('empty').classList.add('hidden');main.classList.remove('hidden');clearPreview('Učitavanje pregleda…');main.removeAttribute('srcdoc');let html=null;
 if(item.kind==='file'){html=await read(item.id);if(token!==generation)return;if(html==null){$('status').textContent='Ponovo dodaj HTML fajl.';main.src='about:blank';message('Fajl nije dostupan.');return}main.srcdoc=html}
-else{if(isPresenterLink(item)&&window.self!==window.top){main.src='about:blank';$('status').textContent='Presenter je već otvoren u okviru drugog Presentera.';message('Povratak na prethodnu stavku.');updateNavigation(null);return}main.src=normalizeUrl(item.url);if(lessonAdapter(item)){openDirectPreview(item,token);$('status').textContent='';return}if(new URL(normalizeUrl(item.url)).origin===location.origin&&!isGame(item)&&!isPresenterLink(item)){try{const r=await fetch(normalizeUrl(item.url));if(r.ok)html=await r.text()}catch{}}}
+else{if(isPresenterLink(item)&&window.self!==window.top){main.src='about:blank';$('status').textContent='Presenter je već otvoren u okviru drugog Presentera.';message('Povratak na prethodnu stavku.');updateNavigation(null);return}main.src=normalizeUrl(item.url);if(lessonAdapter(item)){directPreview=true;return}if(new URL(normalizeUrl(item.url)).origin===location.origin&&!isGame(item)&&!isPresenterLink(item)){try{const r=await fetch(normalizeUrl(item.url));if(r.ok)html=await r.text()}catch{}}}
 if(token!==generation)return;$('status').textContent='';if(!html){sync();return}
 if(isGame(item)){sync();return}staticSlides=extractStaticSlides(html,item.kind==='link'?normalizeUrl(item.url):null);if(staticSlides&&staticSlides.every(Boolean)&&!/<iframe\b|gameFrame|gameSlide/i.test(html)){sync();return}staticSlides=null;
 scaled();peek.onload=()=>{if(token!==generation||!peek.hasAttribute('srcdoc'))return;previewReady=true;scaled();sync()};peek.srcdoc=makePreview(html,item.kind==='link'?normalizeUrl(item.url):null)}
@@ -281,8 +282,8 @@ function makePreview(html,base){
  const script=p.createElement('script');script.textContent=boot;p.head.prepend(script);
  return '<!doctype html>'+p.documentElement.outerHTML;
 }
-async function sync(){
- if(busy||!current)return;
+async function performPreviewSync(){
+ if(busy||!current||!mainReady)return;
  const c=slideCounter();updateNavigation(c);
  if(!c){if(isGame(current)||!previewReady&&!staticSlides)showNextItem();return}
  if(c[0]>=c[1]){showNextItem();return}
@@ -299,15 +300,15 @@ async function sync(){
  try{
   let steps=0,stalls=0;
   while(z[0]!==target&&steps++<180){
-   if(g!==generation)return;
+   if(g!==generation||slideCounter()?.[0]!==target-1)return;
    const direction=z[0]<target?1:-1,n=nav(b,direction);
    if(n)n.click();else{const w=b.defaultView;b.dispatchEvent(new w.KeyboardEvent('keydown',{key:direction>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}
    let v=null;
-   for(let i=0;i<5;i++){await wait(i===0?55:85);if(g!==generation)return;v=counter(doc(peek));if(v&&v[0]!==z[0])break}
+   for(let i=0;i<5;i++){await wait(i===0?55:85);if(g!==generation||slideCounter()?.[0]!==target-1)return;v=counter(doc(peek));if(v&&v[0]!==z[0])break}
    if(!v||v[0]===z[0]){if(++stalls>=4)break;continue}
    stalls=0;z=v;
   }
-  if(g!==generation)return;
+  if(g!==generation||slideCounter()?.[0]!==target-1)return;
   if(z[0]===target){nextPicture.classList.add('hidden');$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker}
   else{message('Pregled ovog slajda nije dostupan.');retryAt=Date.now()+1800}
  }catch{message('Pregled se ponovo učitava…');retryAt=Date.now()+1800}
@@ -359,14 +360,51 @@ function setDirectSlide(f,a,target){
  }
 }
 
-main.addEventListener('load',()=>{if(!current)return;retryAt=0;scaled();sync()});
+/* V37: the original slide always renders first. Defer preview work until
+   the main frame has loaded and the browser has painted the current slide.
+   Coalesce fast clicks; do not navigate a preview for an outdated slide. */
+function sync(){
+ if(!current||!mainReady)return;
+ const c=slideCounter(), keyNow=generation+':'+(c?c.join('/'):current.id);
+ updateNavigation(c);
+ if(keyNow!==observedSlide){
+  observedSlide=keyNow;previewRequest++;clearTimeout(previewTimer);previewTimer=0;retryAt=0;
+ }
+ const marker=c&&c[0]<c[1]?generation+':'+(c[0]+1):generation+':item:'+(adjacent(1)?.id||'end');
+ if(previewTimer||busy||lastTarget===marker||Date.now()<retryAt)return;
+ if(directPreview&&!c)return;
+ const g=generation, request=previewRequest;
+ previewTimer=setTimeout(()=>{
+  // Two animation frames give the original frame a rendering opportunity.
+  const run=()=>{
+   if(g!==generation||request!==previewRequest)return;
+   previewTimer=0;
+   if(!mainReady||!current)return;
+   const latest=slideCounter(), latestKey=generation+':'+(latest?latest.join('/'):current.id);
+   if(latestKey!==keyNow){sync();return}
+   if(directPreview&&!directStarted){directStarted=true;openDirectPreview(current,g);return}
+   performPreviewSync();
+  };
+  if(document.visibilityState==='visible')requestAnimationFrame(()=>requestAnimationFrame(run));
+  else run();
+ },100);
+}
+main.addEventListener('load',()=>{
+ if(!current)return;
+ try{
+  const actual=main.contentWindow.location.href;
+  if(actual==='about:blank')return;
+  if(current.kind==='link'&&new URL(normalizeUrl(current.url)).origin===location.origin&&new URL(actual).pathname!==new URL(normalizeUrl(current.url)).pathname)return;
+ }catch{/* Cross-origin presentations can still be displayed. */}
+ mainReady=true;retryAt=0;$('status').textContent='';sync();
+});
 
 nextPicture.onload=scaled;
 nextPicture.onerror=()=>{if(nextPicture.hasAttribute('src'))message('Naredni pregled nije moguće učitati.')};
-function stepSlide(dir){if(!current)return;const c=slideCounter();if(!c||dir<0&&c[0]<=1||dir>0&&c[0]>=c[1]){const item=adjacent(dir);if(item)openItem(item,true);return}const d=doc(main),adapter=lessonAdapter(current),b=adapter?d?.getElementById(adapter===8?(dir>0?'outerNext':'outerPrev'):(dir>0?'next':'prev')):nav(d,dir);if(b)b.click();else if(d){const w=main.contentWindow;d.dispatchEvent(new w.KeyboardEvent('keydown',{key:dir>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}sync()}
+function stepSlide(dir){if(!current||!mainReady)return;const c=slideCounter();if(!c||dir<0&&c[0]<=1||dir>0&&c[0]>=c[1]){const item=adjacent(dir);if(item)openItem(item,true);return}const d=doc(main),adapter=lessonAdapter(current),b=adapter?d?.getElementById(adapter===8?(dir>0?'outerNext':'outerPrev'):(dir>0?'next':'prev')):nav(d,dir);if(b)b.click();else if(d){const w=main.contentWindow;d.dispatchEvent(new w.KeyboardEvent('keydown',{key:dir>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}sync()}
 $('slideBack').onclick=e=>{if(e.shiftKey){const item=adjacent(-1);if(item)openItem(item,true)}else stepSlide(-1)};$('slideForward').onclick=e=>{if(e.shiftKey){const item=adjacent(1);if(item)openItem(item,true)}else stepSlide(1)};$('slideBack').title='Prethodni slajd ili stavka (Shift + klik: prethodni link)';$('slideForward').title='Sledeći slajd ili stavka (Shift + klik: sledeći link)';
 window.addEventListener('keydown',e=>{if(!current||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||$('dialog').open||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();const dir=e.key==='ArrowRight'?1:-1;if(e.shiftKey){const item=adjacent(dir);if(item)openItem(item,true)}else stepSlide(dir)});
-setInterval(sync,150);window.addEventListener('resize',scaled);if(typeof ResizeObserver!=='undefined'){const previewObserver=new ResizeObserver(scaled);previewObserver.observe($('preview'));previewObserver.observe(main)}
+setInterval(sync,150);window.addEventListener('resize',scaled);if(typeof ResizeObserver!=='undefined'){const previewObserver=new ResizeObserver(scaled);previewObserver.observe($('preview'))}
 $('cancel').onclick=()=>$('dialog').close();
 $('linkForm').onsubmit=e=>{e.preventDefault();let u;try{u=new URL($('url').value.trim());if(u.protocol!=='https:'&&u.protocol!=='http:')throw 0}catch{alert('Unesi ispravan HTTPS link.');return}const item={id:uid(),name:$('label').value.trim()||decodeURIComponent(u.pathname.split('/').filter(Boolean).pop()||u.hostname),kind:'link',url:normalizeUrl(u.href),category:pendingCategory||activeCategory||'a1-lessons'};items.push(item);save();$('dialog').close();openItem(item)};
 $('file').onchange=async e=>{let first=null;const category=pendingCategory||activeCategory||'a1-lessons';for(const f of e.target.files){const item={id:uid(),name:f.name.replace(/\.html?$/i,''),kind:'file',category};await store(item.id,await f.text());items.push(item);first??=item}save();render();if(first)openItem(first);e.target.value=''};
