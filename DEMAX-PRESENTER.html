@@ -99,7 +99,7 @@ const migrationKey=key+'-presenter-slide-2';
 try{if(!localStorage.getItem(migrationKey)){if(!items.some(i=>i.id===presenterLink.id)){const first=items.findIndex(i=>i.category==='a1-lessons');items.splice(first<0?items.length:first+1,0,presenterLink)}localStorage.setItem(migrationKey,'1')}}catch{if(!items.some(i=>i.id===presenterLink.id)){const first=items.findIndex(i=>i.category==='a1-lessons');items.splice(first<0?items.length:first+1,0,presenterLink)}}
 function isPresenterLink(item){try{const u=new URL(item.url);return u.origin===location.origin&&u.pathname===location.pathname}catch{return false}}
 let activeCategory=null, pendingCategory=null;
-let current=null, generation=0, previewReady=false, lastTarget='', busy=false, staticSlides=null, retryAt=0;
+let current=null, generation=0, previewReady=false, lastTarget='', busy=false, staticSlides=null, retryAt=0, directPreview=false;
 const nextPicture=$('nextPicture');
 const localFiles=new Map();
 const db=new Promise(resolve=>{try{const r=indexedDB.open('demax-presenter-files',1);r.onupgradeneeded=()=>r.result.createObjectStore('html');r.onsuccess=()=>resolve(r.result);r.onerror=()=>resolve(null)}catch{resolve(null)}});
@@ -135,7 +135,7 @@ function render(){
 }
 function move(i,d){const same=items.map((item,index)=>({item,index})).filter(x=>x.item.category===items[i].category);const p=same.findIndex(x=>x.index===i),j=same[p+d]?.index;if(j==null)return;[items[i],items[j]]=[items[j],items[i]];save();render()}
 function remove(i){const item=items[i];if(!confirm('Ukloniti '+item.name+' iz spiska?'))return;items.splice(i,1);if(current?.id===item.id){current=null;generation++;main.removeAttribute('srcdoc');main.src='about:blank';main.classList.add('hidden');$('empty').classList.remove('hidden');clearPreview('Izaberi prezentaciju.')}save();render()}
-function clearPreview(text){retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
+function clearPreview(text){directPreview=false;peek.onload=null;retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
 function message(t){nextPicture.classList.add('hidden');peek.classList.add('hidden');$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=t}
 function scaled(){
  const w=main.clientWidth||1000,h=main.clientHeight||650,b=$('preview'),bw=b.clientWidth,bh=b.clientHeight;
@@ -154,7 +154,7 @@ function scaled(){
     const style=pd.defaultView.getComputedStyle(img);
     return img.naturalWidth&&r.width>=w*.42&&r.height>=h*.30&&r.left>=-2&&r.top>=-2&&r.right<=w+2&&r.bottom<=h+2&&style.visibility!=='hidden'&&style.display!=='none'&&style.opacity!=='0';
    }).sort((a,b)=>b.r.width*b.r.height-a.r.width*a.r.height);
-   if(candidates.length){const r=candidates[0].r;cx=r.left+r.width/2;cy=r.top+r.height/2}
+   if(directPreview){const root=pd.getElementById('stage')||pd.getElementById('frame')||pd.getElementById('app');if(root){const r=root.getBoundingClientRect();if(r.width>0&&r.height>0){cx=r.left+r.width/2;cy=r.top+r.height/2}}}else if(candidates.length){const r=candidates[0].r;cx=r.left+r.width/2;cy=r.top+r.height/2}
   }
  }catch{}
  Object.assign(peek.style,{left:(bw/2-cx*scale)+'px',top:(bh/2-cy*scale)+'px'});
@@ -167,7 +167,7 @@ function oldMakePreview(html,base){const p=new DOMParser().parseFromString(html,
 function extractStaticSlides(html,base){try{const m=html.match(/\bconst\s+slides\s*=\s*(\[[\s\S]*?\])\s*;/);if(!m)return null;const list=JSON.parse(m[1]);if(!Array.isArray(list)||!list.length||!list.every(s=>s&&typeof s.image==='string'))return null;return list.map(s=>{if(/^data:image\//i.test(s.image))return s.image;if(!base)return null;const u=new URL(s.image,base);return /^https?:$/.test(u.protocol)?u.href:null})}catch{return null}}
 async function openItem(item,automaticNavigation=false){const token=++generation;current=item;activeCategory=automaticNavigation?null:item.category;busy=false;render();$('status').textContent='Učitavanje…';$('empty').classList.add('hidden');main.classList.remove('hidden');clearPreview('Učitavanje pregleda…');main.removeAttribute('srcdoc');let html=null;
 if(item.kind==='file'){html=await read(item.id);if(token!==generation)return;if(html==null){$('status').textContent='Ponovo dodaj HTML fajl.';main.src='about:blank';message('Fajl nije dostupan.');return}main.srcdoc=html}
-else{if(isPresenterLink(item)&&window.self!==window.top){main.src='about:blank';$('status').textContent='Presenter je već otvoren u okviru drugog Presentera.';message('Povratak na prethodnu stavku.');updateNavigation(null);return}main.src=normalizeUrl(item.url);if(new URL(normalizeUrl(item.url)).origin===location.origin&&!isGame(item)&&!isPresenterLink(item)){try{const r=await fetch(normalizeUrl(item.url));if(r.ok)html=await r.text()}catch{}}}
+else{if(isPresenterLink(item)&&window.self!==window.top){main.src='about:blank';$('status').textContent='Presenter je već otvoren u okviru drugog Presentera.';message('Povratak na prethodnu stavku.');updateNavigation(null);return}main.src=normalizeUrl(item.url);if(lessonAdapter(item)){openDirectPreview(item,token);$('status').textContent='';return}if(new URL(normalizeUrl(item.url)).origin===location.origin&&!isGame(item)&&!isPresenterLink(item)){try{const r=await fetch(normalizeUrl(item.url));if(r.ok)html=await r.text()}catch{}}}
 if(token!==generation)return;$('status').textContent='';if(!html){sync();return}
 if(isGame(item)){sync();return}staticSlides=extractStaticSlides(html,item.kind==='link'?normalizeUrl(item.url):null);if(staticSlides&&staticSlides.every(Boolean)&&!/<iframe\b|gameFrame|gameSlide/i.test(html)){sync();return}staticSlides=null;
 scaled();peek.onload=()=>{if(token!==generation||!peek.hasAttribute('srcdoc'))return;previewReady=true;scaled();sync()};peek.srcdoc=makePreview(html,item.kind==='link'?normalizeUrl(item.url):null)}
@@ -219,7 +219,7 @@ function alignSlideImage(){
  if(Math.abs(shift-prev)>0.5||!img.dataset.demaxShift){img.style.translate='0 '+shift+'px';img.dataset.demaxShift=String(shift)}
 }
 
-async function oldSync(){if(busy||!current)return;try{alignSlideImage()}catch{};const c=slideCounter();updateNavigation(c);if(!c){if(isGame(current)||!previewReady&&!staticSlides)showNextItem();return}if(c[0]>=c[1]){showNextItem();return}if(staticSlides){const target=c[0]+1, marker=generation+':'+target, src=staticSlides[c[0]];if(!src){message('Naredni slajd nije dostupan.');return}if(lastTarget===marker)return;lastTarget=marker;peek.classList.add('hidden');$('previewMsg').classList.add('hidden');nextPicture.alt='Naredni slajd '+target;nextPicture.src=src;nextPicture.classList.remove('hidden');return}if(!previewReady)return;const target=c[0]+1, marker=generation+':'+target;if(lastTarget===marker)return;busy=true;const g=generation;try{const b=doc(peek);let z=counter(b),steps=0;if(!z){message('Pregled nije kompatibilan sa ovom lekcijom.');return}while(z[0]!==target&&steps++<150){if(g!==generation)return;const n=nav(b,z[0]<target?1:-1);if(!n)break;n.click();await wait(55);if(g!==generation)return;const v=counter(b);if(!v||v[0]===z[0])break;z=v}if(g!==generation)return;if(z[0]===target){$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker}else{message('Naredni slajd nije moguće automatski prikazati.');lastTarget=marker}}catch{message('Pregled nije dostupan.')}finally{if(g===generation)busy=false}}
+async function oldSync(){if(busy||!current)return;try{alignSlideImage()}catch{};const c=slideCounter();updateNavigation(c);if(!c){if(directPreview)return;if(isGame(current)||!previewReady&&!staticSlides)showNextItem();return}if(c[0]>=c[1]){showNextItem();return}if(staticSlides){const target=c[0]+1, marker=generation+':'+target, src=staticSlides[c[0]];if(!src){message('Naredni slajd nije dostupan.');return}if(lastTarget===marker)return;lastTarget=marker;peek.classList.add('hidden');$('previewMsg').classList.add('hidden');nextPicture.alt='Naredni slajd '+target;nextPicture.src=src;nextPicture.classList.remove('hidden');return}if(!previewReady)return;const target=c[0]+1, marker=generation+':'+target;if(lastTarget===marker)return;busy=true;const g=generation;try{const b=doc(peek);let z=counter(b),steps=0;if(!z){message('Pregled nije kompatibilan sa ovom lekcijom.');return}while(z[0]!==target&&steps++<150){if(g!==generation)return;const n=nav(b,z[0]<target?1:-1);if(!n)break;n.click();await wait(55);if(g!==generation)return;const v=counter(b);if(!v||v[0]===z[0])break;z=v}if(g!==generation)return;if(z[0]===target){$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker}else{message('Naredni slajd nije moguće automatski prikazati.');lastTarget=marker}}catch{message('Pregled nije dostupan.')}finally{if(g===generation)busy=false}}
 
 /* V35: compatibility with lesson counters, asynchronously assembled HTML and mixed games. */
 function normalizeUrl(value){
@@ -235,6 +235,7 @@ function normalizeUrl(value){
 function counter(d){
  if(!d)return null;
  const parse=e=>{if(!e)return null;const m=(e.textContent||'').trim().match(/^(\d{1,3})\s*(?:\/|von\b|od\b|of\b)\s*(\d{1,3})(?=\s|$|[·•:–—-])/i);if(!m||+m[1]<1||+m[2]<+m[1])return null;return [+m[1],+m[2]]};
+ const selects=d.querySelectorAll('select#counter,select#slideCounter,select#slideSelect,select#pageSelect');for(const e of selects){const c=parse(e.selectedOptions[0]);if(c)return c}
  const preferred=d.querySelectorAll('#count,#counter,#slideCount,#slideCounter,#pageCount,#pageCounter,#slideNumber,#slideIndex,#pageInfo,#slideInfo,#progressText,[id*="counter" i],[class*="counter" i],[id*="count" i],[id*="progress" i]');
  for(const e of preferred){const c=parse(e);if(c)return c}
  for(const e of d.querySelectorAll('nav *,[class*="progress" i],[class*="page" i],[id*="page" i],span,small,div')){if(e.children.length||!e.getClientRects().length)continue;const c=parse(e);if(c&&c[1]>1)return c}
@@ -257,7 +258,7 @@ function slideCounter(){
  if(!current||isPresenterLink(current))return null;
  if(current.kind==='link'){try{if(new URL(normalizeUrl(current.url)).origin!==location.origin)return null}catch{return null}}
  const d=doc(main);if(!d)return null;
- return counter(d);
+ return adapterCounter(main,lessonAdapter(current))||counter(d);
 }
 function makePreview(html,base){
  const p=new DOMParser().parseFromString(html,'text/html');
@@ -291,6 +292,7 @@ async function sync(){
   lastTarget=marker;peek.classList.add('hidden');$('previewMsg').classList.add('hidden');nextPicture.alt='Naredni slajd '+target;nextPicture.src=staticSlides[c[0]];nextPicture.classList.remove('hidden');return;
  }
  if(Date.now()<retryAt)return;
+ if(directPreview){if(!previewReady){if(adapterCounter(peek,lessonAdapter(current))){muteDirectPreview(peek);previewReady=true}else{retryAt=Date.now()+250;return}}if(setDirectSlide(peek,lessonAdapter(current),target)){nextPicture.classList.add('hidden');$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker;return}retryAt=Date.now()+500;message('Učitavanje narednog slajda…');return}
  const b=doc(peek);let z=counter(b);
  if(!z){retryAt=Date.now()+650;message('Učitavanje narednog slajda…');return}
  previewReady=true;busy=true;const g=generation;
@@ -311,11 +313,57 @@ async function sync(){
  }catch{message('Pregled se ponovo učitava…');retryAt=Date.now()+1800}
  finally{if(g===generation)busy=false}
 }
+
+/* V36: native preview for the three original lessons, preserving their separate slide engines. */
+function lessonAdapter(item){
+ if(item?.kind!=='link')return 0;
+ try{const u=new URL(normalizeUrl(item.url));if(u.origin!==location.origin)return 0;const m=u.pathname.match(/\/lektion-[23]-([678])-cas\.html?$/i);return m?Number(m[1]):0}catch{return 0}
+}
+function adapterCounter(f,a){
+ if(!a)return null;const d=doc(f);if(!d)return null;
+ try{
+  if(a===8){const select=d.getElementById('counter');if(select?.tagName==='SELECT'&&select.options.length===12)return [Number(select.value),12]}
+  if(a===6){const w=f.contentWindow;const n=Number(w.eval('typeof slide !== "undefined" ? slide : 0'));if(Number.isInteger(n)&&n>=1&&n<=13)return [n,13]}
+  if(a===7){const c=counter(d);if(c)return c}
+ }catch{}
+ return null;
+}
+function muteDirectPreview(f){
+ try{const w=f.contentWindow,d=doc(f);if(!d||w.__demaxSilentPreview)return;w.__demaxSilentPreview=true;
+  try{Object.defineProperty(w,'speechSynthesis',{configurable:true,value:{speak(){},cancel(){},pause(){},resume(){},getVoices(){return []},addEventListener(){},removeEventListener(){},speaking:false}})}catch{}
+  try{w.HTMLMediaElement.prototype.play=function(){this.muted=true;return Promise.resolve()}}catch{}
+  for(const m of d.querySelectorAll('audio,video')){m.muted=true;m.pause()}
+  d.addEventListener('play',e=>{if(e.target?.pause){e.target.muted=true;e.target.pause()}},true);
+ }catch{}
+}
+function openDirectPreview(item,token){
+ directPreview=true;previewReady=false;scaled();
+ peek.removeAttribute('srcdoc');peek.onload=()=>{if(token!==generation||!directPreview)return;const a=lessonAdapter(item);if(!adapterCounter(peek,a))return;muteDirectPreview(peek);previewReady=true;retryAt=0;sync()};
+ peek.src=normalizeUrl(item.url);
+}
+function setDirectSlide(f,a,target){
+ const d=doc(f);if(!d||!a)return false;
+ try{
+  muteDirectPreview(f);const w=f.contentWindow;
+  if(a===6&&typeof w.go==='function')w.go(target);
+  else if(a===8&&typeof w.showSlide==='function')w.showSlide(target);
+  else if(a===7){w.eval('i='+Number(target-1)+';step=0;render()')}
+  else return false;
+  const c=adapterCounter(f,a);return !!c&&c[0]===target;
+ }catch{
+  // Native controls remain usable if script evaluation is unavailable.
+  try{if(a===8){const sel=d.getElementById('counter');sel.value=String(target);sel.dispatchEvent(new f.contentWindow.Event('change',{bubbles:true}))}
+  else if(a===7){for(let k=0;k<350;k++){const c=counter(d);if(!c||c[0]===target)break;const b=d.getElementById(c[0]<target?'next':'prev');if(!b||b.disabled)break;b.click()}}
+  else return false;
+  return adapterCounter(f,a)?.[0]===target}catch{return false}
+ }
+}
+
 main.addEventListener('load',()=>{if(!current)return;retryAt=0;scaled();sync()});
 
 nextPicture.onload=scaled;
 nextPicture.onerror=()=>{if(nextPicture.hasAttribute('src'))message('Naredni pregled nije moguće učitati.')};
-function stepSlide(dir){if(!current)return;const c=slideCounter();if(!c||dir<0&&c[0]<=1||dir>0&&c[0]>=c[1]){const item=adjacent(dir);if(item)openItem(item,true);return}const d=doc(main),b=nav(d,dir);if(b)b.click();else if(d){const w=main.contentWindow;d.dispatchEvent(new w.KeyboardEvent('keydown',{key:dir>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}sync()}
+function stepSlide(dir){if(!current)return;const c=slideCounter();if(!c||dir<0&&c[0]<=1||dir>0&&c[0]>=c[1]){const item=adjacent(dir);if(item)openItem(item,true);return}const d=doc(main),adapter=lessonAdapter(current),b=adapter?d?.getElementById(adapter===8?(dir>0?'outerNext':'outerPrev'):(dir>0?'next':'prev')):nav(d,dir);if(b)b.click();else if(d){const w=main.contentWindow;d.dispatchEvent(new w.KeyboardEvent('keydown',{key:dir>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}sync()}
 $('slideBack').onclick=e=>{if(e.shiftKey){const item=adjacent(-1);if(item)openItem(item,true)}else stepSlide(-1)};$('slideForward').onclick=e=>{if(e.shiftKey){const item=adjacent(1);if(item)openItem(item,true)}else stepSlide(1)};$('slideBack').title='Prethodni slajd ili stavka (Shift + klik: prethodni link)';$('slideForward').title='Sledeći slajd ili stavka (Shift + klik: sledeći link)';
 window.addEventListener('keydown',e=>{if(!current||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey||$('dialog').open||e.target?.closest?.('input,textarea,select,[contenteditable=true]'))return;if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();const dir=e.key==='ArrowRight'?1:-1;if(e.shiftKey){const item=adjacent(dir);if(item)openItem(item,true)}else stepSlide(dir)});
 setInterval(sync,150);window.addEventListener('resize',scaled);if(typeof ResizeObserver!=='undefined'){const previewObserver=new ResizeObserver(scaled);previewObserver.observe($('preview'));previewObserver.observe(main)}
