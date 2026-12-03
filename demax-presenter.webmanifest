@@ -1,0 +1,24 @@
+{
+  "id": "./DEMAX-PRESENTER.html",
+  "name": "DE-MAX Presenter",
+  "short_name": "DE-MAX Presenter",
+  "start_url": "./DEMAX-PRESENTER.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f7",
+  "theme_color": "#d01925",
+  "icons": [
+    {
+      "src": "./demax-presenter-red-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./demax-presenter-red-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
