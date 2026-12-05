@@ -64,14 +64,8 @@ html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}
 #mediaCountdown[hidden]{display:none!important}
 #mediaCountdownDigits{font-size:clamp(28px,3.5vw,46px);font-weight:800;line-height:1.2;white-space:nowrap}
 #mediaCountdownState{font-size:13px;font-weight:650;color:#516782;margin-top:5px}
-/* V38: show the current slide until it is finished. */
-.preview-heading{display:block;text-align:center;font-size:13px;font-weight:750;color:#1659b1;margin:1px 0 4px;line-height:1.25}
-#finishPreview{display:block;width:100%;padding:5px 4px;margin-top:4px;font-size:11px;line-height:1.2;background:#e8eef7;color:#1659b1}
-#finishPreview[hidden]{display:none!important}
-/* V39: silent live mirror, separate from the next-slide preview. */
-#liveMirror{position:absolute;top:0;left:0;transform-origin:top left;pointer-events:none;border:0;background:white}
 </style></head><body>
-<div class="layout"><aside class="side"><div id="categories" class="category-list"></div><input id="file" type="file" accept=".html,.htm,text/html" multiple hidden><span class="status" id="status"></span><div class="slide-nav"><button id="slideBack" aria-label="Prethodni slajd" disabled>←</button><span class="count" id="count">— / —</span><button id="slideForward" aria-label="Sledeći slajd" disabled>→</button></div><section class="left-preview"><div id="previewHeading" class="preview-heading">Trenutni slajd</div><div class="preview" id="preview"><div class="msg" id="previewMsg">Izaberi prezentaciju.</div><img id="nextPicture" class="hidden" alt="Pregled slajda"><iframe id="peek" title="Tihi pregled slajda" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe><iframe id="liveMirror" title="Trenutni slajd sa animacijama uživo" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-same-origin" src="about:blank"></iframe></div><button id="finishPreview" type="button" hidden>Završi slajd · prikaži sledeći</button></section><div class="clockbox"><div class="clock" id="clock"></div><div class="date" id="date"></div></div></aside>
+<div class="layout"><aside class="side"><div id="categories" class="category-list"></div><input id="file" type="file" accept=".html,.htm,text/html" multiple hidden><span class="status" id="status"></span><div class="slide-nav"><button id="slideBack" aria-label="Prethodni slajd" disabled>←</button><span class="count" id="count">— / —</span><button id="slideForward" aria-label="Sledeći slajd" disabled>→</button></div><section class="left-preview"><div class="preview" id="preview"><div class="msg" id="previewMsg">Izaberi prezentaciju.</div><img id="nextPicture" class="hidden" alt="Naredni slajd"><iframe id="peek" title="Tihi pregled narednog slajda" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe></div></section><div class="clockbox"><div class="clock" id="clock"></div><div class="date" id="date"></div></div></aside>
 <main class="stage" id="stage"><div class="empty" id="empty"><b>DE-MAX Tutin</b><p>Dodaj lekciju ili izaberi igru sa leve strane.</p></div><iframe id="main" title="Originalna prezentacija" class="hidden" allow="autoplay; fullscreen; microphone" allowfullscreen></iframe></main>
 <aside class="right"><section id="mediaCountdown" hidden aria-label="Preostalo vreme audio zapisa"><div id="mediaCountdownDigits">00:00</div><div id="mediaCountdownState">Preostalo slušanje</div></section></aside>
 </div>
@@ -117,11 +111,6 @@ function isPresenterLink(item){try{const u=new URL(item.url);return u.origin===l
 let activeCategory=null, pendingCategory=null;
 let current=null, generation=0, previewReady=false, lastTarget='', busy=false, staticSlides=null, retryAt=0, directPreview=false;
 let mainReady=false, previewTimer=0, previewRequest=0, observedSlide='', directStarted=false, pendingPreviewHtml=null;
-let finishedPreviewKey='';
-function previewKey(c=slideCounter()){return generation+':'+(c?c.join('/'):current?.id||'')}
-function previewIsFinished(){return !!current&&finishedPreviewKey===previewKey()}
-function setPreviewFinished(done){if(!current||!mainReady)return;const next=done?previewKey():'';if(next===finishedPreviewKey)return;finishedPreviewKey=next;previewRequest++;clearTimeout(previewTimer);previewTimer=0;lastTarget='';retryAt=0;message('Učitavanje pregleda…');sync()}
-$('finishPreview').onclick=()=>setPreviewFinished(!previewIsFinished());
 const nextPicture=$('nextPicture');
 const localFiles=new Map();
 const db=new Promise(resolve=>{try{const r=indexedDB.open('demax-presenter-files',1);r.onupgradeneeded=()=>r.result.createObjectStore('html');r.onsuccess=()=>resolve(r.result);r.onerror=()=>resolve(null)}catch{resolve(null)}});
@@ -158,13 +147,12 @@ function render(){
 }
 function move(i,d){const same=items.map((item,index)=>({item,index})).filter(x=>x.item.category===items[i].category);const p=same.findIndex(x=>x.index===i),j=same[p+d]?.index;if(j==null)return;[items[i],items[j]]=[items[j],items[i]];save();render()}
 function remove(i){const item=items[i];if(!confirm('Ukloniti '+item.name+' iz spiska?'))return;items.splice(i,1);if(current?.id===item.id){current=null;generation++;main.removeAttribute('srcdoc');main.src='about:blank';main.classList.add('hidden');$('empty').classList.remove('hidden');clearPreview('Izaberi prezentaciju.')}save();render()}
-function clearPreview(text){resetLiveMirror();finishedPreviewKey='';$('previewHeading').textContent='Trenutni slajd';$('finishPreview').hidden=true;mainReady=false;directStarted=false;pendingPreviewHtml=null;observedSlide='';previewRequest++;clearTimeout(previewTimer);previewTimer=0;directPreview=false;peek.onload=null;retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
-function message(t){$('liveMirror').classList.add('hidden');nextPicture.classList.add('hidden');peek.classList.add('hidden');$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=t}
+function clearPreview(text){mainReady=false;directStarted=false;pendingPreviewHtml=null;observedSlide='';previewRequest++;clearTimeout(previewTimer);previewTimer=0;directPreview=false;peek.onload=null;retryAt=0;staticSlides=null;nextPicture.classList.add('hidden');nextPicture.removeAttribute('src');previewReady=false;lastTarget='';peek.classList.add('hidden');peek.removeAttribute('srcdoc');peek.src='about:blank';$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=text;$('count').textContent='— / —';$('slideBack').disabled=true;$('slideForward').disabled=true}
+function message(t){nextPicture.classList.add('hidden');peek.classList.add('hidden');$('previewMsg').classList.remove('hidden');$('previewMsg').textContent=t}
 function scaled(){
  const w=main.clientWidth||1000,h=main.clientHeight||650,b=$('preview'),bw=b.clientWidth,bh=b.clientHeight;
  if(!bw||!bh)return;
  const scale=Math.min(bw/w,bh/h);
- Object.assign($('liveMirror').style,{width:w+'px',height:h+'px',transform:'scale('+scale+')',left:(bw-w*scale)/2+'px',top:(bh-h*scale)/2+'px'});
  let cx=w/2,cy=h/2;
  Object.assign(peek.style,{width:w+'px',height:h+'px',transform:'scale('+scale+')'});
  Object.assign(nextPicture.style,{width:'100%',height:'100%',left:'0px',top:'0px',right:'0px',bottom:'0px',objectFit:'contain',objectPosition:'50% 50%'});
@@ -306,33 +294,32 @@ function makePreview(html,base){
  return '<!doctype html>'+p.documentElement.outerHTML;
 }
 async function performPreviewSync(){
- if(busy||!current||!mainReady||!previewIsFinished())return;
- const c=slideCounter(),finished=true;updateNavigation(c);
- if(finished&&(!c||c[0]>=c[1])){showNextItem();return}
- if(!c){message('Trenutno: '+current.name+' · sadržaj je na glavnom slajdu.');lastTarget=generation+':current:item';return}
- const target=c[0]+(finished?1:0),marker=generation+':'+target;
- const request=previewRequest, stillValid=()=>request===previewRequest&&previewKey()===previewKey(c)&&previewIsFinished()===finished;
+ if(busy||!current||!mainReady)return;
+ const c=slideCounter();updateNavigation(c);
+ if(!c){if(isGame(current)||!previewReady&&!staticSlides)showNextItem();return}
+ if(c[0]>=c[1]){showNextItem();return}
+ const target=c[0]+1,marker=generation+':'+target;
  if(lastTarget===marker)return;
- if(staticSlides?.[target-1]){
-  lastTarget=marker;peek.classList.add('hidden');$('previewMsg').classList.add('hidden');nextPicture.alt=(finished?'Sledeći':'Trenutni')+' slajd '+target;nextPicture.src=staticSlides[target-1];nextPicture.classList.remove('hidden');return;
+ if(staticSlides?.[c[0]]){
+  lastTarget=marker;peek.classList.add('hidden');$('previewMsg').classList.add('hidden');nextPicture.alt='Naredni slajd '+target;nextPicture.src=staticSlides[c[0]];nextPicture.classList.remove('hidden');return;
  }
  if(Date.now()<retryAt)return;
- if(directPreview){if(!previewReady){if(adapterCounter(peek,lessonAdapter(current))){muteDirectPreview(peek);previewReady=true}else{retryAt=Date.now()+250;return}}if(setDirectSlide(peek,lessonAdapter(current),target)){nextPicture.classList.add('hidden');$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker;return}retryAt=Date.now()+500;message('Učitavanje pregleda slajda…');return}
+ if(directPreview){if(!previewReady){if(adapterCounter(peek,lessonAdapter(current))){muteDirectPreview(peek);previewReady=true}else{retryAt=Date.now()+250;return}}if(setDirectSlide(peek,lessonAdapter(current),target)){nextPicture.classList.add('hidden');$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker;return}retryAt=Date.now()+500;message('Učitavanje narednog slajda…');return}
  const b=doc(peek);let z=counter(b);
- if(!z){retryAt=Date.now()+650;message('Učitavanje pregleda slajda…');return}
+ if(!z){retryAt=Date.now()+650;message('Učitavanje narednog slajda…');return}
  previewReady=true;busy=true;const g=generation;
  try{
   let steps=0,stalls=0;
   while(z[0]!==target&&steps++<180){
-   if(g!==generation||!stillValid())return;
+   if(g!==generation||slideCounter()?.[0]!==target-1)return;
    const direction=z[0]<target?1:-1,n=nav(b,direction);
    if(n)n.click();else{const w=b.defaultView;b.dispatchEvent(new w.KeyboardEvent('keydown',{key:direction>0?'ArrowRight':'ArrowLeft',bubbles:true,cancelable:true}))}
    let v=null;
-   for(let i=0;i<5;i++){await wait(i===0?55:85);if(g!==generation||!stillValid())return;v=counter(doc(peek));if(v&&v[0]!==z[0])break}
+   for(let i=0;i<5;i++){await wait(i===0?55:85);if(g!==generation||slideCounter()?.[0]!==target-1)return;v=counter(doc(peek));if(v&&v[0]!==z[0])break}
    if(!v||v[0]===z[0]){if(++stalls>=4)break;continue}
    stalls=0;z=v;
   }
-  if(g!==generation||!stillValid())return;
+  if(g!==generation||slideCounter()?.[0]!==target-1)return;
   if(z[0]===target){nextPicture.classList.add('hidden');$('previewMsg').classList.add('hidden');peek.classList.remove('hidden');scaled();lastTarget=marker}
   else{message('Pregled ovog slajda nije dostupan.');retryAt=Date.now()+1800}
  }catch{message('Pregled se ponovo učitava…');retryAt=Date.now()+1800}
@@ -387,123 +374,14 @@ function setDirectSlide(f,a,target){
 /* V37: the original slide always renders first. Defer preview work until
    the main frame has loaded and the browser has painted the current slide.
    Coalesce fast clicks; do not navigate a preview for an outdated slide. */
-/* V39: mirror the source DOM without copying or running scripts.
-   The frame uses the original viewport size; the complete view is scaled down.
-   Incremental reconciliation retains images/fonts and mirrors live highlights,
-   inline SVG, text, classes, form state, canvas and current animation timing. */
-let mirrorSource=null,mirrorDoc=null,mirrorNodes=new WeakMap(),mirrorHeadNodes=new WeakMap(),mirrorLast=0,mirrorAnimated=new Map();
-function resetLiveMirror(){
- mirrorSource=null;mirrorDoc=null;mirrorNodes=new WeakMap();mirrorHeadNodes=new WeakMap();mirrorAnimated.clear();mirrorLast=0;
- $('liveMirror').classList.add('hidden');
-}
-function mirrorAllowed(n,head=false){
- if(n.nodeType===3)return !head;
- if(n.nodeType!==1)return false;
- const tag=n.localName.toLowerCase();
- if(head)return tag==='style'||(tag==='link'&&/^(stylesheet|preload)$/i.test(n.getAttribute('rel')||'')&&(!n.hasAttribute('as')||/^(style|font)$/i.test(n.getAttribute('as'))));
- return !['script','noscript','iframe','frame','object','embed','audio','video','source','track','base','meta','link'].includes(tag);
-}
-function mirrorAttrs(src,dst){
- for(const attr of [...dst.attributes])if(!src.hasAttributeNS(attr.namespaceURI,attr.localName)||/^on/i.test(attr.name)||/^(srcdoc|autofocus)$/i.test(attr.name))dst.removeAttributeNS(attr.namespaceURI,attr.localName);
- for(const attr of [...src.attributes]){
-  if(/^on/i.test(attr.name)||/^(srcdoc|autofocus)$/i.test(attr.name))continue;
-  if(dst.getAttributeNS(attr.namespaceURI,attr.localName)!==attr.value)dst.setAttributeNS(attr.namespaceURI,attr.name,attr.value);
- }
-}
-function mirrorChildren(src,dst,map,head=false){
- let cursor=head?dst.querySelector('base')?.nextSibling:dst.firstChild;
- for(const child of src.childNodes){
-  if(!mirrorAllowed(child,head))continue;
-  let copy=map.get(child);
-  if(!copy||copy.ownerDocument!==mirrorDoc){
-   copy=child.nodeType===3?mirrorDoc.createTextNode(child.data):mirrorDoc.createElementNS(child.namespaceURI,child.localName);
-   map.set(child,copy);
-  }
-  if(copy!==cursor)dst.insertBefore(copy,cursor);
-  cursor=copy.nextSibling;
-  if(child.nodeType===3){if(copy.data!==child.data)copy.data=child.data;continue}
-  mirrorAttrs(child,copy);
-  if(child.localName==='template')continue;
-  mirrorChildren(child,copy,map,false);
-  if(/^(input|textarea|select)$/.test(child.localName)){try{if(copy.value!==child.value)copy.value=child.value;if('checked' in child)copy.checked=child.checked}catch{}}
-  if(child.localName==='canvas'){try{copy.getContext('2d').drawImage(child,0,0)}catch{}}
-  if(child.scrollTop!==copy.scrollTop)copy.scrollTop=child.scrollTop;
-  if(child.scrollLeft!==copy.scrollLeft)copy.scrollLeft=child.scrollLeft;
- }
- while(cursor){const next=cursor.nextSibling;cursor.remove();cursor=next}
-}
-function startMirror(source){
- const target=doc($('liveMirror'));if(!target)return false;
- target.open();target.write('<!doctype html><html><head></head><body></body></html>');target.close();
- if(!target.head||!target.body)return false;
- mirrorSource=source;mirrorDoc=target;mirrorNodes=new WeakMap();mirrorHeadNodes=new WeakMap();mirrorAnimated.clear();
- return true;
-}
-function mirrorFrame(source){
- if(mirrorSource!==source||!mirrorDoc?.body){if(!startMirror(source))return false}
- // Restore temporary animation-property snapshots before reading current source styles.
- for(const [original,copy] of mirrorAnimated){if(original.isConnected&&copy.isConnected)mirrorAttrs(original,copy)}
- mirrorAnimated.clear();
- mirrorAttrs(source.documentElement,mirrorDoc.documentElement);mirrorAttrs(source.body,mirrorDoc.body);
- let base=mirrorDoc.head.querySelector('base');if(!base){base=mirrorDoc.createElement('base');mirrorDoc.head.prepend(base)}if(base.getAttribute('href')!==source.baseURI)base.setAttribute('href',source.baseURI);
- mirrorChildren(source.head,mirrorDoc.head,mirrorHeadNodes,true);
- // Retain the base and stylesheet nodes to avoid reloading relative assets.
- mirrorChildren(source.body,mirrorDoc.body,mirrorNodes);
- mirrorDoc.documentElement.style.setProperty('overflow','hidden','important');
- mirrorDoc.body.style.setProperty('overflow','hidden','important');
- try{
-  const w=source.defaultView;
-  for(const anim of source.getAnimations?.()||[]){
-   const target=anim.effect?.target,copy=mirrorNodes.get(target)||mirrorHeadNodes.get(target);
-   if(!copy||!copy.style)continue;
-   const matching=copy.getAnimations?.().find(a=>a.constructor.name===anim.constructor.name&&(a.animationName||a.transitionProperty||'')===(anim.animationName||anim.transitionProperty||''));
-   if(matching){try{matching.pause();matching.currentTime=anim.currentTime}catch{}}
-   // Also cover Web Animations created by JavaScript, which have no cloned timeline.
-   else{const computed=w.getComputedStyle(target);for(const frame of anim.effect.getKeyframes?.()||[])for(const prop of Object.keys(frame)){
-    if(['offset','computedOffset','easing','composite'].includes(prop))continue;
-    const css=prop.startsWith('--')?prop:prop.replace(/[A-Z]/g,c=>'-'+c.toLowerCase());
-    const value=computed.getPropertyValue(css);if(value)copy.style.setProperty(css,value,'important');
-   }mirrorAnimated.set(target,copy)}
-  }
-  mirrorDoc.defaultView.scrollTo(w.scrollX,w.scrollY);
- }catch{}
- return true;
-}
-function showLiveMirror(){
- const frame=$('liveMirror'),source=doc(main);
- if(!source?.body||!source.head||isPresenterLink(current)){
-  message('Trenutni sadržaj je na glavnom slajdu. Pregled uživo nije dostupan za ovaj link.');
-  return;
- }
- if(mirrorSource===source&&Date.now()-mirrorLast<70&&!frame.classList.contains('hidden'))return;
- try{
-  mirrorLast=Date.now();
-  if(!mirrorFrame(source))return;
-  nextPicture.classList.add('hidden');peek.classList.add('hidden');$('previewMsg').classList.add('hidden');frame.classList.remove('hidden');scaled();
- }catch{message('Trenutni sadržaj je na glavnom slajdu. Pregled uživo se ponovo učitava…');resetLiveMirror()}
-}
-setInterval(()=>{if(current&&mainReady&&!previewIsFinished())showLiveMirror()},80);
-
 function sync(){
  if(!current||!mainReady)return;
- const c=slideCounter(), keyNow=previewKey(c);
+ const c=slideCounter(), keyNow=generation+':'+(c?c.join('/'):current.id);
  updateNavigation(c);
  if(keyNow!==observedSlide){
-  observedSlide=keyNow;finishedPreviewKey='';previewRequest++;clearTimeout(previewTimer);previewTimer=0;retryAt=0;lastTarget='';
-  message('Učitavanje trenutnog slajda…');
+  observedSlide=keyNow;previewRequest++;clearTimeout(previewTimer);previewTimer=0;retryAt=0;
  }
- const finished=previewIsFinished();
- $('previewHeading').textContent=finished?(c&&c[0]<c[1]?'Sledeći slajd · '+(c[0]+1)+' / '+c[1]:'Sledeća stavka'):(c?'Trenutni slajd · '+c[0]+' / '+c[1]:'Trenutna stavka');
- $('finishPreview').hidden=false;
- $('finishPreview').textContent=finished?'Vrati pregled trenutnog slajda':'Završi slajd · prikaži sledeći';
- if(!finished){
-  // Only the live mirror is visible while the current slide is in progress.
-  // Do not load or navigate another lesson to render this state.
-  showLiveMirror();
-  return;
- }
- $('liveMirror').classList.add('hidden');
- const marker=(!c||c[0]>=c[1])?generation+':item:'+(adjacent(1)?.id||'end'):generation+':'+(c[0]+1);
+ const marker=c&&c[0]<c[1]?generation+':'+(c[0]+1):generation+':item:'+(adjacent(1)?.id||'end');
  if(previewTimer||busy||lastTarget===marker||Date.now()<retryAt)return;
  if(directPreview&&!c)return;
  const g=generation, request=previewRequest;
@@ -551,9 +429,9 @@ updateClock();setInterval(updateClock,1000);save();render();
 (()=>{
  const box=document.getElementById('mediaCountdown'),digits=document.getElementById('mediaCountdownDigits'),state=document.getElementById('mediaCountdownState');
  const installed=new WeakSet(),watched=new WeakSet();
- let active=null,activeGeneration=-1,activeSlide='',trackedDocument=null,completionTimer=0;
+ let active=null,activeGeneration=-1,activeSlide='',trackedDocument=null;
  const currentSlide=()=>{try{const n=slideCounter();return n?n.join('/'):''}catch{return ''}};
- const reset=()=>{clearTimeout(completionTimer);completionTimer=0;active=null;box.hidden=true};
+ const reset=()=>{active=null;box.hidden=true};
  function belongs(media){
   try{let w=media.ownerDocument.defaultView;while(w&&w!==window){if(w===main.contentWindow)return true;if(w===w.parent)break;w=w.parent}}catch{}
   return false;
@@ -561,20 +439,13 @@ updateClock();setInterval(updateClock,1000);save();render();
  function live(media){return current&&mainReady&&belongs(media)&&media.tagName==='AUDIO'}
  function select(media){
   if(!live(media))return;
-  clearTimeout(completionTimer);completionTimer=0;active=media;activeGeneration=generation;activeSlide=currentSlide();setPreviewFinished(false);renderTimer();
+  active=media;activeGeneration=generation;activeSlide=currentSlide();renderTimer();
  }
  function watch(media){
   if(!media||media.tagName!=='AUDIO'||watched.has(media))return;
   watched.add(media);
   for(const event of ['play','playing'])media.addEventListener(event,()=>select(media));
-  for(const event of ['loadedmetadata','durationchange','timeupdate','seeking','seeked','pause','ended','emptied','ratechange','error'])media.addEventListener(event,()=>{if(active===media){renderTimer();if(event==='ended'&&active===media&&activeGeneration===generation&&activeSlide===currentSlide()&&media.ended){
-   clearTimeout(completionTimer);const token=activeGeneration,slide=activeSlide,started=Date.now();
-   const complete=()=>{if(active!==media||generation!==token||currentSlide()!==slide||!media.ended)return;
-    let animating=false;try{animating=!!doc(main)?.getAnimations?.().some(a=>a.playState==='running'&&Number.isFinite(a.effect?.getComputedTiming().endTime))}catch{}
-    if(animating&&Date.now()-started<3000){completionTimer=setTimeout(complete,100);return}
-    setPreviewFinished(true);
-   };completionTimer=setTimeout(complete,600);
-  }}});
+  for(const event of ['loadedmetadata','durationchange','timeupdate','seeking','seeked','pause','ended','emptied','ratechange','error'])media.addEventListener(event,()=>{if(active===media)renderTimer()});
  }
  function install(w){
   try{
