@@ -411,7 +411,7 @@ function mirrorAttrs(src,dst){
  }
 }
 function mirrorChildren(src,dst,map,head=false){
- let cursor=dst.firstChild;
+ let cursor=head?dst.querySelector('base')?.nextSibling:dst.firstChild;
  for(const child of src.childNodes){
   if(!mirrorAllowed(child,head))continue;
   let copy=map.get(child);
@@ -445,9 +445,9 @@ function mirrorFrame(source){
  for(const [original,copy] of mirrorAnimated){if(original.isConnected&&copy.isConnected)mirrorAttrs(original,copy)}
  mirrorAnimated.clear();
  mirrorAttrs(source.documentElement,mirrorDoc.documentElement);mirrorAttrs(source.body,mirrorDoc.body);
+ let base=mirrorDoc.head.querySelector('base');if(!base){base=mirrorDoc.createElement('base');mirrorDoc.head.prepend(base)}if(base.getAttribute('href')!==source.baseURI)base.setAttribute('href',source.baseURI);
  mirrorChildren(source.head,mirrorDoc.head,mirrorHeadNodes,true);
- let base=mirrorDoc.createElement('base');base.href=source.baseURI;mirrorDoc.head.prepend(base);
- // Mirror style/link nodes retain identity; only the small base node is replaced.
+ // Retain the base and stylesheet nodes to avoid reloading relative assets.
  mirrorChildren(source.body,mirrorDoc.body,mirrorNodes);
  mirrorDoc.documentElement.style.setProperty('overflow','hidden','important');
  mirrorDoc.body.style.setProperty('overflow','hidden','important');
