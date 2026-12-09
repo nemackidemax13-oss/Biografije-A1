@@ -670,7 +670,7 @@ function setPartThreeView(tasks,animate=true){
 }
 function toggleTasks(){
  let m=$('main'),b=$('taskToggle');if(!m||!b)return;sound();let active=!m.classList.contains('tasks-only');m.classList.toggle('tasks-only',active);m.classList.toggle('text-only',!active);
- b.textContent=active?(m.classList.contains('part-four')?'Leserbriefe':'Tekst'):'Zadatak';b.setAttribute('aria-pressed',String(active));m.scrollTop=0;let layout=m.querySelector('.layout');if(layout){layout.scrollTop=0;layout.classList.remove('sheet-reveal');void layout.offsetWidth;layout.classList.add('sheet-reveal')}
+ b.textContent=m.classList.contains('part-five')?(active?'Zadatak':'Tekst'):active?(m.classList.contains('part-four')?'Leserbriefe':'Tekst'):'Zadatak';b.setAttribute('aria-pressed',String(active));m.scrollTop=0;let layout=m.querySelector('.layout');if(layout){layout.scrollTop=0;layout.classList.remove('sheet-reveal');void layout.offsetWidth;layout.classList.add('sheet-reveal')}
  refreshSheetSize();
 }
 function example(a){return a.example?'<div class="example"><b>Beispiel 0</b>'+esc(a.example)+'</div>':''}
@@ -696,7 +696,7 @@ m.innerHTML=heading+'<div class="layout"><section class="card source" lang="de">
 m.className='main exam-sheet enter'+(i===0?' part-one':' stack-sheet')+(i===1?' part-two':'')+(i===2?' part-three':'')+(i===4?' part-five':'');let source=(i===4?'<div class="sub">'+esc(a.sub||'')+'</div><h2>'+esc(a.title)+'</h2>':'<h2>'+esc(a.title)+'</h2><div class="sub">'+esc(a.sub||'')+'</div>')+(a.body?'<div class="reading">'+esc(a.body)+'</div>':'')+(a.ads?'<div class="adgrid">'+a.ads.map(ad=>'<article role="button" tabindex="0" aria-label="Uvećaj oglas '+ad[0]+'" onclick="openAdZoom(this.dataset.ad)" onkeydown="adZoomKey(event,this)" data-ad="'+ad[0]+'" class="ad '+(ad[0]==='i'?'example-ad':'')+' '+(Object.values(S.answers).includes(ad[0])?'used':'')+'"><span class="num">'+ad[0]+'</span><span class="zoom-hint" aria-hidden="true">↗</span><h3>'+esc(ad[1])+'</h3><div class="reading">'+esc(ad[2])+'</div></article>').join('')+'</div>':'');
 m.innerHTML=heading+'<div class="layout"><section class="card source" lang="de">'+source+'</section><section class="questions" lang="de">'+('<h2>'+(i===4?'Hausordnung · ':'')+'Aufgaben '+a.qs[0][0]+'–'+a.qs[a.qs.length-1][0]+'</h2>')+example(a)+a.qs.map(q=>question(q,i)).join('')+'</section></div>'}
 f.classList.add('exam-footer');f.innerHTML='<div class="left-controls"><button class="btn back" onclick="backStep()">‹ Nazad</button><button class="translate-key" aria-pressed="false" onclick="openTranslation()">Prevod</button></div><button class="font-key" onclick="setFont(-1)" aria-label="Smanji slova">A−</button><button class="font-key" onclick="setFont(1)" aria-label="Povećaj slova">A+</button><button class="btn next" onclick="nextStep()">Dalje ›</button>';
-if(i===2)setPartThreeView(S.tab!=='ads',false);if(i===3||i===4){let tasks=i===3||S.tab==='questions';m.classList.toggle('tasks-only',tasks);m.classList.toggle('text-only',!tasks);let b=$('taskToggle');b.textContent=tasks?(i===3?'Leserbriefe':'Tekst'):'Zadatak';b.setAttribute('aria-pressed',String(tasks))}update();clock();applyTranslation();refreshSheetSize()}
+if(i===2)setPartThreeView(S.tab!=='ads',false);if(i===3||i===4){let tasks=i===3||i===4||S.tab==='questions';m.classList.toggle('tasks-only',tasks);m.classList.toggle('text-only',!tasks);let b=$('taskToggle');b.textContent=i===4?(tasks?'Zadatak':'Tekst'):tasks?'Leserbriefe':'Zadatak';b.setAttribute('aria-pressed',String(tasks))}update();clock();applyTranslation();refreshSheetSize()}
 
 
 
