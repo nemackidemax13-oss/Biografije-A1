@@ -3704,11 +3704,11 @@ body.b1-main .a1-intro-content h1{font-size:clamp(23px,4vw,34px)!important}
       <div class="a1-intro-rule"><span>★</span><b>AI procena za vežbanje prema četiri B1 kriterijuma.</b></div>
     </div>
     <button id="b1ExampleOpen" type="button" class="b1-example-open">KORISNE REČENICE</button><button id="goMailList" class="a1-intro-go" type="button">IZABERI MEJL <span class="a1-go-arrow" aria-hidden="true">➜</span></button>
-    <a id="b1Back" class="a1-intro-go" href="?v=40">← NAZAD</a>
+    <a id="b1Back" class="a1-intro-go" href="?v=42">← NAZAD</a>
   </div>
 </section>
 <section id="mailHome" aria-label="Izbor mejla">
- <div class="mail-home-hero"><button id="homeBackInstructions" type="button" aria-label="Vrati se na uputstvo">← UPUTSTVO</button><a id="b1GridHome" href="?v=40">⌂ B1 mejlovi</a><div class="mail-home-logo" aria-label="De-Max Tutin"><b>DE-MAX</b><small>TUTIN</small></div></div>
+ <div class="mail-home-hero"><button id="homeBackInstructions" type="button" aria-label="Vrati se na uputstvo">← UPUTSTVO</button><a id="b1GridHome" href="?v=42">⌂ B1 mejlovi</a><div class="mail-home-logo" aria-label="De-Max Tutin"><b>DE-MAX</b><small>TUTIN</small></div></div>
  <div class="a1-envelope-legend">⚪ Neodrađeno · 🔵 Radi se · 🟢 Provereno</div>
  <div class="mail-home-summary"><span class="b1-grid-heading">Mejlovi za vežbanje</span><span id="homeProgress">0 / 1 provereno</span></div>
  <div class="b1-grid-scroll-shell"><div id="mailHomeGrid" class="mail-home-grid" aria-label="B1 mejlovi"></div><div id="b1GridRail" role="scrollbar" tabindex="0" aria-label="Listanje mejlova" aria-controls="mailHomeGrid" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="b1GridThumb"></div></div></div>
@@ -3797,6 +3797,7 @@ const B1_SELECTED=Number(new URLSearchParams(location.search).get('aufgabe'));
 const B1_TYPE=[1,2,3].includes(B1_SELECTED)?B1_SELECTED:1;
 document.body.classList.add('b1-task-'+B1_TYPE);
 const B1_WORDS=B1_TYPE===3?40:80;
+const B1_MIN_WORDS=B1_TYPE===3?20:40;
 const B1_SECONDS=[1200,1500,900][B1_TYPE-1];
 const B1_POINTS=B1_TYPE===3?20:40;
 const B1_NAMES=['Informelle E-Mail','Meinung schreiben','Formelle E-Mail'];
@@ -4194,14 +4195,14 @@ $('result').addEventListener('click',event=>{
 });
 
 function updateCount(){
- const c=words($('answer').value),ready=c>=B1_WORDS,remaining=Math.max(0,B1_WORDS-c),pct=Math.min(100,c/B1_WORDS*100);
- $('count').textContent=c+' / '+B1_WORDS+' reči';$('count').title='Cilj za vežbanje: oko '+B1_WORDS+' reči.';
- $('count').classList.toggle('valid',ready);
- $('a1WordBadge').textContent=c+' / '+B1_WORDS+' reči';$('a1WordBadge').classList.toggle('ready',ready);
+ const c=words($('answer').value),ready=c>=B1_WORDS,eligible=c>=B1_MIN_WORDS,remaining=Math.max(0,B1_WORDS-c),pct=Math.min(100,c/B1_WORDS*100);
+ $('count').textContent=c+' / '+B1_WORDS+' reči';$('count').title='Cilj: '+B1_WORDS+' reči. Minimum za bodovanje: '+B1_MIN_WORDS+' reči.';
+ $('count').classList.toggle('valid',eligible);
+ $('a1WordBadge').textContent=c+' / '+B1_WORDS+' reči';$('a1WordBadge').classList.toggle('ready',eligible);
  $('progress').style.width=pct+'%';$('progress').classList.toggle('ready',ready);
  $('a1WordTracker').classList.toggle('ready',ready);$('a1WordTracker').setAttribute('aria-valuenow',String(Math.min(c,B1_WORDS)));
  $('a1WordTracker').setAttribute('aria-valuetext','Napisano '+c+' reči.');
- $('a1WordsNow').textContent='NAPISANO: '+c+' / '+B1_WORDS+' REČI';$('a1WordsLeft').textContent=ready?'✓ CILJ DOSTIGNUT':'DO CILJA JOŠ '+remaining;
+ $('a1WordsNow').textContent='NAPISANO: '+c+' / '+B1_WORDS+' REČI';$('a1WordsLeft').textContent=ready?'✓ CILJ DOSTIGNUT':eligible?'✓ MOŽEŠ NA PROVERU':'DO MINIMUMA JOŠ '+Math.max(0,B1_MIN_WORDS-c);
  $('a1WordsFill').style.width=pct+'%';
  $('check').disabled=b1Checking||!c;
  $('check').textContent=b1Checking?'PROVERA U TOKU…':'PROVERI MEJL';
@@ -4258,9 +4259,9 @@ if(B1_TYPE===3){
  current=Math.max(0,Math.min(MAILS.length-1,Number(saved.current)||0));
 }
 const b1Rules=[
- ['Za ovaj zadatak imate 20 minuta.','Obradite sve tri zadate tačke.','Napišite oko 80 reči.','Koristite neformalni ton: du, dir, dich.','Povežite rečenice: weil, deshalb, außerdem.','Započnite sa Liebe / Lieber / Hallo.','Na kraju napišite Liebe Grüße ili Viele Grüße i svoje ime.','Maksimalno 40 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.'],
- ['Za ovaj zadatak imate 25 minuta.','Pročitajte temu i komentar sa foruma.','Napišite oko 80 reči.','Jasno iznesite svoje mišljenje.','Obrazložite mišljenje i navedite primer.','Koristite meiner Meinung nach, weil, allerdings, deshalb.','Zaključite tekst; ne pišite pozdrav ni potpis.','Maksimalno 40 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.'],
- ['Za ovaj zadatak imate 15 minuta.','Odgovorite na sve zahteve postavke.','Napišite oko 40 reči.','Pišite formalno: Sie, Ihnen, Ihr.','Započnite sa Sehr geehrte Frau / Sehr geehrter Herr.','Budite ljubazni i jasni: Könnten Sie bitte …?','Završite sa Mit freundlichen Grüßen i svojim imenom.','Maksimalno 20 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.']
+ ['Za ovaj zadatak imate 20 minuta.','Obradite sve tri zadate tačke.','Cilj: oko 80 reči; bodovanje od 40 reči.','Koristite neformalni ton: du, dir, dich.','Povežite rečenice: weil, deshalb, außerdem.','Započnite sa Liebe / Lieber / Hallo.','Na kraju napišite Liebe Grüße ili Viele Grüße i svoje ime.','Maksimalno 40 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.'],
+ ['Za ovaj zadatak imate 25 minuta.','Pročitajte temu i komentar sa foruma.','Cilj: oko 80 reči; bodovanje od 40 reči.','Jasno iznesite svoje mišljenje.','Obrazložite mišljenje i navedite primer.','Koristite meiner Meinung nach, weil, allerdings, deshalb.','Zaključite tekst; ne pišite pozdrav ni potpis.','Maksimalno 40 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.'],
+ ['Za ovaj zadatak imate 15 minuta.','Odgovorite na sve zahteve postavke.','Cilj: oko 40 reči; bodovanje od 20 reči.','Pišite formalno: Sie, Ihnen, Ihr.','Započnite sa Sehr geehrte Frau / Sehr geehrter Herr.','Budite ljubazni i jasni: Könnten Sie bitte …?','Završite sa Mit freundlichen Grüßen i svojim imenom.','Maksimalno 20 bodova. AI procena dostupna je u vežbanju nakon podešavanja B1 Workera.']
 ];
 document.getElementById('b1Eyebrow').textContent=document.body.classList.contains('b1-main')?'':'B1 · AUFGABE '+B1_TYPE;
 document.getElementById('b1IntroTitle').textContent=document.body.classList.contains('b1-main')?'B1 mejlovi':'';
