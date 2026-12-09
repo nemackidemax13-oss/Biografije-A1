@@ -3704,11 +3704,11 @@ body.b1-main .a1-intro-content h1{font-size:clamp(23px,4vw,34px)!important}
       <div class="a1-intro-rule"><span>★</span><b>AI procena za vežbanje prema četiri B1 kriterijuma.</b></div>
     </div>
     <button id="b1ExampleOpen" type="button" class="b1-example-open">KORISNE REČENICE</button><button id="goMailList" class="a1-intro-go" type="button">IZABERI MEJL <span class="a1-go-arrow" aria-hidden="true">➜</span></button>
-    <a id="b1Back" class="a1-intro-go" href="?v=42">← NAZAD</a>
+    <a id="b1Back" class="a1-intro-go" href="?v=43">← NAZAD</a>
   </div>
 </section>
 <section id="mailHome" aria-label="Izbor mejla">
- <div class="mail-home-hero"><button id="homeBackInstructions" type="button" aria-label="Vrati se na uputstvo">← UPUTSTVO</button><a id="b1GridHome" href="?v=42">⌂ B1 mejlovi</a><div class="mail-home-logo" aria-label="De-Max Tutin"><b>DE-MAX</b><small>TUTIN</small></div></div>
+ <div class="mail-home-hero"><button id="homeBackInstructions" type="button" aria-label="Vrati se na uputstvo">← UPUTSTVO</button><a id="b1GridHome" href="?v=43">⌂ B1 mejlovi</a><div class="mail-home-logo" aria-label="De-Max Tutin"><b>DE-MAX</b><small>TUTIN</small></div></div>
  <div class="a1-envelope-legend">⚪ Neodrađeno · 🔵 Radi se · 🟢 Provereno</div>
  <div class="mail-home-summary"><span class="b1-grid-heading">Mejlovi za vežbanje</span><span id="homeProgress">0 / 1 provereno</span></div>
  <div class="b1-grid-scroll-shell"><div id="mailHomeGrid" class="mail-home-grid" aria-label="B1 mejlovi"></div><div id="b1GridRail" role="scrollbar" tabindex="0" aria-label="Listanje mejlova" aria-controls="mailHomeGrid" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="b1GridThumb"></div></div></div>
@@ -4158,7 +4158,7 @@ function renderResult(r,animateResult=false){
  if(!notes.length)errors.append(a1ReviewNode('p','Nema izdvojenih rečeničnih ispravki.'));
  notes.forEach((note,i)=>{const card=a1ReviewNode('article',null,'a1-issue-card');card.append(a1ReviewNode('h5','ISPRAVKA '+(i+1)));const wrong=a1ReviewNode('div',null,'a1-issue-wrong');wrong.append(a1ReviewNode('b','Napisao:'),a1ReviewNode('div',note.original));const right=a1ReviewNode('div',null,'a1-issue-right');right.append(a1ReviewNode('b','Ispravljeno:'),a1ReviewNode('div',note.corrected));card.append(wrong,right);if(note.explanationSr)card.append(a1ReviewNode('p',note.explanationSr));errors.append(card)});
  const content=a1ReviewSection(root,'4. ISPUNJENOST ZADATKA','a1-questions-review');content.append(a1ReviewNode('p',r.contentFeedback||''));
- const tips=a1ReviewSection(root,'5. SAVET ZA VEŽBANJE','a1-feedback-tips');tips.append(a1ReviewNode('div',r.feedback||'','a1-learning-note'),a1ReviewNode('p','AI procena služi za vežbanje; nije zvaničan rezultat ispita.'));
+ const tips=a1ReviewSection(root,'5. SAVET ZA VEŽBANJE','a1-feedback-tips');tips.append(a1ReviewNode('div',r.feedback||'','a1-learning-note'));
  const actions=a1ReviewNode('div',null,'retry-actions');const retry=a1ReviewNode('button','↻ UVEŽBAJ PONOVO','retry-mail-btn');retry.type='button';retry.id='retryMail';actions.append(retry);root.append(actions);holder.append(root);
  $('answerPanel').classList.add('has-result');
  if(!document.body.classList.contains('view-mail'))return;
