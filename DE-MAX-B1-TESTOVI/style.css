@@ -1012,3 +1012,40 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 @media(max-width:350px){.writing-focus .write-quick-controls{gap:2px}.writing-focus .write-mail-tab,.writing-focus .write-quick-button{padding:3px;font-size:9px}.writing-focus #writeEditorTitle{font-size:10px}}
 
 @media print{html,body,#shell{height:auto;overflow:visible;background:white;border:0;padding:0;box-shadow:none}#main{overflow:visible}.tools,.footer{display:none!important}.card{break-inside:avoid}}
+/* Engine V3 — full-page B1 writing assessment, adapted from the mail-training interface */
+.main.writing-review-page{display:flex;flex-direction:column;min-height:0;overflow:auto;gap:6px;padding:6px 8px;background:#f4f7fc}
+.write-review-top{display:flex;align-items:center;justify-content:space-between;flex:none;gap:5px;color:#205caf;font-size:13px;font-weight:850}
+.write-review-body{width:100%;max-width:760px;margin:0 auto}
+.wr-root{display:flex;flex-direction:column;gap:7px;width:100%;max-width:760px;margin:0 auto 10px;color:#18334e;font-size:13px;line-height:1.45}
+.wr-head{background:#eaf2ff;border:1px solid #cadcf6;border-radius:10px;padding:10px 12px;color:#153d79;animation:wrArrive .24s ease-out}
+.wr-head h3{margin:0 0 4px;font-size:14px;color:#153d79}
+.wr-task{margin:0 0 6px;color:#4e678b;font-size:11px}
+.wr-score{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px}
+.wr-score strong{font-size:16px;color:#0f458e}.wr-score strong span{font-size:33px;line-height:1.05;color:#0b4e9c}
+.wr-score>span{font-size:12px;font-weight:750;color:#4f6481}
+.wr-earned{font-size:12px;color:#087447;font-weight:850;margin-top:4px}
+.wr-section{background:#fff;border:1px solid #d5e1f2;border-radius:9px;padding:9px 10px}
+.wr-section h4{margin:0 0 7px;font-size:12px;font-weight:900;color:#1b508e}
+.wr-section p{margin:4px 0;font-size:12px;overflow-wrap:anywhere}
+.wr-criterion{padding:7px;margin:5px 0;background:#f3f7fe;border:1px solid #e2ebf8;border-radius:7px}
+.wr-criterion-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:12px}
+.wr-criterion-head span{flex:none;background:#d9e8fe;color:#19569d;border-radius:5px;padding:2px 6px;font-weight:900}
+.wr-guide{margin:1px 3px;font-size:11px;color:#526881}
+.wr-email{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;line-height:1.55;background:#fff;padding:7px 9px;border-radius:7px;color:#1a334b}
+.wr-original{background:#fff7f7;border-color:#f6d6d9}.wr-corrected{background:#f3fcf6;border-color:#cdebd8}
+.wr-error{background:#ffe0e3;color:#a61427;font-weight:900;border-radius:3px;padding:0 1px}
+.wr-fixed{background:#d4f9de;color:#08743d;font-weight:900;border-radius:3px;padding:0 1px}
+.wr-translation summary{display:inline-block;cursor:pointer;background:#f7d75b;color:#4c3c0e;border:1px solid #dfb62c;border-radius:7px;padding:7px 9px;margin:7px 0 0;font-size:11px;font-weight:900}
+.wr-translation div{margin-top:6px;padding:7px;background:#fff7d9;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.wr-issue{border:1px solid #dce6f4;border-radius:7px;margin:6px 0;padding:7px}
+.wr-issue h5{font-size:11px;color:#1b508e;margin:0 0 4px}
+.wr-issue-wrong,.wr-issue-right{white-space:pre-wrap;overflow-wrap:anywhere;border-radius:6px;padding:7px;margin:4px 0;font-size:12px}
+.wr-issue-wrong{background:#fff0f0;color:#a9182f;border:1px solid #ffcbd2}
+.wr-issue-right{background:#eaf9ee;color:#096e3f;border:1px solid #bce7cb}
+.wr-content-feedback{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}
+.wr-tip{background:#fffaf0;border-left:3px solid #dba041;padding:7px 9px;border-radius:5px}
+.wr-pending{display:flex;align-items:center;gap:8px;color:#205caf;padding:10px 0;font-size:15px}
+.wr-spinner{width:18px;height:18px;border:2px solid #c6d9f6;border-top-color:#205caf;border-radius:50%;animation:wrSpin .75s linear infinite}
+@keyframes wrSpin{to{transform:rotate(360deg)}}@keyframes wrArrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.footer.review-page-footer .btn{font-size:11px;white-space:normal}
+@media(prefers-reduced-motion:reduce){.wr-head{animation:none}.wr-spinner{animation:none}}
