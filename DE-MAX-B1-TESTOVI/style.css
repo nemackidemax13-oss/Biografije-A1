@@ -1301,3 +1301,25 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 #shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{min-height:110px}
 @media(max-height:480px){#shell .v17-translation-switch{padding:2px 6px}#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{min-height:80px}}
 @media(prefers-reduced-motion:reduce){.v17-next-track span,.v17-switch-track i{transition:none}}
+
+/* V18 — reclaim space on mobile without hiding ordinary conversation text */
+#shell .oral-live{gap:5px;padding-top:5px;padding-bottom:4px}
+#shell .oral-live .sp-subhead{min-height:0;padding:0;line-height:1.15}
+#shell .oral-live .v13-task-open{padding:6px 8px}
+#shell .oral-live .v13-flow{gap:6px;overflow:auto}
+#shell .v13-flow>.v12-prof{flex:0 0 auto;min-height:0;gap:4px;padding:8px 9px}
+#shell .v13-flow>.v12-student{flex:1 0 auto;min-height:65px;gap:4px;padding:8px 9px}
+#shell .oral-live .v12-prof-text,#shell .oral-live .v12-student-text{font-size:clamp(13px,3.8vw,17px);line-height:1.3}
+#shell .v13-flow .v12-student-text{flex:0 0 auto;padding:2px 0}
+#shell .oral-live .v12-trans{font-size:clamp(11px,3.15vw,14px);line-height:1.3;padding:5px 7px}
+#shell .oral-live .v12-inline{margin-top:1px;gap:5px}
+#shell .oral-live .v12-listen,#shell .oral-live .v12-translate{min-height:25px;padding:4px 8px;font-size:10.5px}
+#shell .oral-live .v12-control{padding:5px 7px;gap:7px;grid-template-columns:minmax(0,1fr) 52px minmax(0,1fr);border-radius:12px}
+#shell .oral-live .v12-control>button{min-height:33px;padding:4px 5px;font-size:11px;border-radius:9px}
+#shell .oral-live .v12-mic{width:45px;height:45px}
+#shell .oral-live .v12-mic svg{width:24px;height:24px}
+#shell .oral-live .v12-mic-wrap{gap:2px}
+#shell .oral-live .v12-mic-wrap small{font-size:9px;line-height:1.1}
+#shell .oral-live .v17-next-progress{margin:0 2px;gap:2px}
+.v18-slide-meta{display:flex;align-items:center;justify-content:space-between;gap:4px;flex:none}
+@media(max-height:480px){#shell .oral-live .v12-control{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);padding:4px;gap:4px}#shell .oral-live .v12-mic{width:38px;height:38px}#shell .oral-live .v12-control>button{min-height:28px}#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{padding:5px 7px;min-height:0}}
