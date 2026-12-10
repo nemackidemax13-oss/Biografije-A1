@@ -1266,3 +1266,21 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 
 /* V15: green finish-dialogue button, retain yellow slide navigation */
 #shell .oral-live:not(.voice-presentation) .v12-control>.v12-right{background:linear-gradient(135deg,#24bd79,#098354);color:#fff;font-weight:850}
+
+/* V16 — speaking: lilac replay, soft shimmer and microphone glow */
+#shell .footer .btn.v16-repeat-question{background:linear-gradient(135deg,#f4edff,#e6d7ff)!important;color:#6040a0!important;border:1px solid #bba3ed!important;box-shadow:0 2px 7px #7956b41a;font-weight:850}
+#shell .oral-live .v12-control>.v14-dialog-btn,#shell .oral-live:not(.voice-presentation) .v12-control>.v12-right{position:relative;isolation:isolate;overflow:hidden;box-shadow:0 4px 12px #205caf25}
+#shell .oral-live .v12-control>.v14-dialog-btn::after,#shell .oral-live:not(.voice-presentation) .v12-control>.v12-right::after{content:"";position:absolute;pointer-events:none;top:-40%;bottom:-40%;width:38%;left:-55%;transform:skewX(-24deg);background:linear-gradient(90deg,transparent,#ffffff4d,transparent);animation:v16Shine 4s ease-in-out infinite}
+#shell .oral-live:not(.voice-presentation) .v12-control>.v12-right::after{animation-delay:1.8s}
+#shell .oral-live .v12-control>button:disabled::after{animation:none}
+#shell .v12-mic:not(.recording):not(:disabled){animation:v16MicGlow 2.3s ease-in-out infinite}
+#shell .v12-mic.recording:not(:disabled){animation:v16MicRecording 1.25s ease-in-out infinite}
+#shell .v12-mic:disabled{animation:none}
+#shell .v16-new-question{animation:v16QuestionIn .36s cubic-bezier(.2,.75,.25,1) both}
+#shell .v16-new-answer{animation:v16AnswerIn .42s ease-out both}
+@keyframes v16Shine{0%,48%{left:-55%;opacity:0}52%{opacity:1}74%{left:125%;opacity:1}75%,100%{left:125%;opacity:0}}
+@keyframes v16MicGlow{0%,100%{box-shadow:0 0 0 5px #d9f0fe,0 0 14px #309df069}50%{box-shadow:0 0 0 8px #c9eaff9c,0 0 24px #2399ee9c}}
+@keyframes v16MicRecording{0%,100%{box-shadow:0 0 0 5px #fbdce2,0 0 10px #df345956}50%{box-shadow:0 0 0 9px #f8b9c78c,0 0 20px #e52d6190}}
+@keyframes v16QuestionIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes v16AnswerIn{from{opacity:.55;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#shell .v12-mic,#shell .v16-new-question,#shell .v16-new-answer,#shell .oral-live .v12-control>button::after{animation:none!important}}
