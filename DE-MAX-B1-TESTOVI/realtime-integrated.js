@@ -58,7 +58,7 @@ async function start(){
   if(v.type==='response.done'){
    const r=v.response||{},key=r.metadata?.demaxTranslation;
    if(key!==undefined){const item=oralState().history[s.part][Number(key)];const t=(r.output||[]).flatMap(x=>x.content||[]).map(x=>x.text||'').join('').trim();if(item&&t&&r.status==='completed'){item.translationSr=t;refresh()}return}
-   if(r.status==='failed'||r.status==='cancelled'||r.status==='incomplete'){notice='Glasovni odgovor nije završen. Pokušaj ponovo.';if(!s.ready){fail(s,notice);return}}
+   if(r.status==='failed'||r.status==='cancelled'||r.status==='incomplete'){notice='Glasovni odgovor nije završen. Pokušaj ponovo.';if(!s.ready||r.status==='failed'){fail(s,notice);return}}
    if(r.status==='failed'){notice='Glasovni odgovor nije uspeo. Proveri API nalog.';refresh()}
   }
   if(v.type==='error'){notice='API: '+(v.error?.message||'Greška');refresh()}
@@ -73,7 +73,7 @@ async function start(){
 }
 function toggle(){if(!live)return start();const s=live;if(!s.ready)return;s.muted=!s.muted;s.stream.getAudioTracks().forEach(t=>t.enabled=!s.muted&&!s.teacherTalking);notice=s.muted?'Mikrofon pauziran.':'Razgovor uživo · govori prirodno.';refresh()}
 async function finish(){
- if(closing)return;closing=true;const s=live;
+ if(closing||live?.teacherTalking)return;closing=true;const s=live;
  if(s){s.stream?.getAudioTracks().forEach(t=>t.enabled=false);notice='Čuvanje poslednjeg govora…';refresh();await new Promise(r=>setTimeout(r,1400));const until=Date.now()+6500;while(live===s&&(s.pending.size||s.speaking)&&Date.now()<until)await new Promise(r=>setTimeout(r,200));if(live===s&&(s.pending.size||s.speaking)){closing=false;notice='Poslednji govor još nije prepoznat. Sačekaj ili ponovi.';s.stream?.getAudioTracks().forEach(t=>t.enabled=!s.muted&&!s.teacherTalking);refresh();return}}
  stop('Glasovni razgovor završen.');await legacy.review();
 }
@@ -87,7 +87,7 @@ oralChatHTML=function(){const h=oralState().history[P.part];if(!h.some(x=>x.role
 oralComposer=function(){
  if(!active())return legacy.composer();
  const o=oralState(),s=live,last=[...o.history[P.part]].reverse().find(x=>x.role==='student'&&(P.part!==1||x.slide===P.slide+1)),on=!!(s?.ready&&!s.muted&&!s.teacherTalking),locked=closing||!!(s&&(!s.ready||s.teacherTalking));
- return '<section class="v12-student '+(on?'voice-active':'')+'"><div class="voice-top"><b>Tvoj odgovor</b><span class="voice-state">'+(s?.teacherTalking?'Profesorka govori…':s?.speaking?'● Slušam te':s&&!s.ready?'Povezivanje…':'')+'</span></div><div class="v12-student-text" lang="de">'+esc(last?.text||'Pritisni mikrofon i odgovori na nemačkom…')+'</div>'+(notice.startsWith('Greška')||notice.startsWith('API:')||notice.startsWith('Povezivanje traje')||notice.startsWith('Poslednji govor')||notice.startsWith('WebRTC')?'<small class="voice-hint">'+esc(notice)+'</small>':'')+'</section><div class="v12-control"><button class="v14-dialog-btn" onclick="sound();oralOpenHistory()">Ceo dijalog</button><div class="v12-mic-wrap"><button class="v12-mic '+(on?'recording':'')+'" onclick="sound();demaxRTToggle()" '+(locked?'disabled':'')+' aria-label="'+(on?'Zaustavi mikrofon':'Pokreni mikrofon')+'">'+(on?'<span class="v12-stop"></span>':'<svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>')+'</button><small>'+(on?'Prestani':'Govori')+'</small></div><button class="v12-right" onclick="sound();demaxRTFinish()" '+(closing?'disabled':'')+'>'+(P.part===1?'Završi prezentaciju':'Završi dijalog')+'</button></div>';
+ return '<section class="v12-student '+(on?'voice-active':'')+'"><div class="voice-top"><b>Tvoj odgovor</b><span class="voice-state">'+(s?.teacherTalking?'Profesorka govori…':s?.speaking?'● Slušam te':s&&!s.ready?'Povezivanje…':'')+'</span></div><div class="v12-student-text" lang="de">'+esc(last?.text||'Pritisni mikrofon i odgovori na nemačkom…')+'</div>'+(notice.startsWith('Greška')||notice.startsWith('API:')||notice.startsWith('Povezivanje traje')||notice.startsWith('Poslednji govor')||notice.startsWith('WebRTC')?'<small class="voice-hint">'+esc(notice)+'</small>':'')+'</section><div class="v12-control"><button class="v14-dialog-btn" onclick="sound();oralOpenHistory()">Ceo dijalog</button><div class="v12-mic-wrap"><button class="v12-mic '+(on?'recording':'')+'" onclick="sound();demaxRTToggle()" '+(locked?'disabled':'')+' aria-label="'+(on?'Zaustavi mikrofon':'Pokreni mikrofon')+'">'+(on?'<span class="v12-stop"></span>':'<svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>')+'</button><small>'+(on?'Prestani':'Govori')+'</small></div><button class="v12-right" onclick="sound();demaxRTFinish()" '+(closing||s?.teacherTalking?'disabled':'')+'>'+(P.part===1?'Završi prezentaciju':'Završi dijalog')+'</button></div>';
 };
 renderSpeaking=function(){if(live&&(!active()||live.owner!==P||live.part!==P.part))stop();return legacy.render()};
 window.addEventListener('pagehide',()=>{stop();secret=''});
