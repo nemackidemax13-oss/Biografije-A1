@@ -32,27 +32,27 @@ function history(part,omitLast=false){
 }
 function aliveSpeech(){return talking}
 oralStopVoice=function(){speechId++;talking=false;audioAbort?.abort();audioAbort=null;if(audio){audio.pause();audio.removeAttribute('src');audio=null}try{window.speechSynthesis?.cancel()}catch{}};
-function browserVoice(text,id){
- if(!window.speechSynthesis||id!==speechId){talking=false;return}
+function browserVoice(text,id,onDone){
+ if(id!==speechId)return;if(!window.speechSynthesis){talking=false;onDone?.(false);return}
  const u=new SpeechSynthesisUtterance(text);
  u.lang='de-DE';u.rate=.95;u.pitch=1;u.volume=1;
  updateVoices();const voices=voiceCache.filter(v=>/^de(-|_|$)/i.test(v.lang));
  const score=v=>(/natural|neural|premium|enhanced/i.test(v.name)?100:0)+(/katja|hedda|anna|petra|marlene|vicki|female|siri/i.test(v.name)?30:0)+(/google/i.test(v.name)?20:0)+(v.lang==='de-DE'?10:0);
  const v=voices.sort((a,b)=>score(b)-score(a))[0];if(v){u.voice=v;u.lang=v.lang}
  talking=true;
- const done=()=>{if(id!==speechId)return;talking=false;if(P.active&&P.phase==='talk')renderSpeaking()};
- u.onend=done;u.onerror=done;
- try{speechSynthesis.speak(u)}catch{done()}
+ const done=ok=>{if(id!==speechId)return;talking=false;if(P.active&&P.phase==='talk')renderSpeaking();onDone?.(ok)};
+ u.onend=()=>done(true);u.onerror=()=>done(false);
+ try{speechSynthesis.speak(u)}catch{done(false)}
 }
-oralSpeak=async function(text){
- text=clean(text);if(!text)return;
+oralSpeak=async function(text,onDone){
+ text=clean(text);if(!text){onDone?.(false);return}
  oralStopVoice();const id=++speechId,p=P,part=P.part;talking=true;
  if(P.active&&P.phase==='talk')renderSpeaking();
- const done=()=>{if(id!==speechId)return;talking=false;if(P.active&&P.phase==='talk')renderSpeaking()};
+ const done=ok=>{if(id!==speechId)return;talking=false;if(P.active&&P.phase==='talk')renderSpeaking();onDone?.(ok)};
  try{
   let src=clips.get(text);
   if(!src){
-   if(ttsUnavailable||text.length>500){browserVoice(text,id);return}
+   if(ttsUnavailable||text.length>500){browserVoice(text,id,onDone);return}
    const controller=new AbortController();audioAbort=controller;
    const timeout=setTimeout(()=>controller.abort(),25000);
    let r;
@@ -65,9 +65,9 @@ oralSpeak=async function(text){
    if(clips.size>50){const key=clips.keys().next().value;URL.revokeObjectURL(clips.get(key));clips.delete(key)}
   }
   if(id!==speechId||!valid(p,part))return;
-  audio=new Audio(src);audio.volume=.9;audio.preload='auto';audio.onended=done;audio.onerror=()=>{if(id===speechId){browserVoice(text,id)}};
-  try{await audio.play()}catch{if(id===speechId){oralState().voiceHint='Pritisni ikonu zvuka ako pregledač blokira automatsku reprodukciju.';done()}}
- }catch(e){if(id===speechId){browserVoice(text,id)}}
+  audio=new Audio(src);audio.volume=.9;audio.preload='auto';audio.onended=()=>done(true);audio.onerror=()=>{if(id===speechId){browserVoice(text,id,onDone)}};
+  try{await audio.play()}catch{if(id===speechId){oralState().voiceHint='Pritisni ikonu zvuka ako pregledač blokira automatsku reprodukciju.';done(false)}}
+ }catch(e){if(id===speechId){browserVoice(text,id,onDone)}}
 };
 window.addEventListener('pagehide',()=>{for(const u of clips.values())URL.revokeObjectURL(u);clips.clear()});
 function stopRec(discard=false){
@@ -153,8 +153,8 @@ oralMic=async function(){
     const t=clean(r.text);if(!t)throw Error('Govor nije prepoznat. Pokušaj ponovo.');
     o.draft=t;o.normalized=t;o.assessment=t;
     if(o.reviewing){o.normalizing=false;await oralPracticeSubmit();return}
-    if(part===1){oralSavePresentation();o.normalizing=false;await oralTeacher()}
-    else{ o.history[part].push({role:'student',text:t,rawText:t,normalized:t});o.draft='';o.normalized='';o.assessment='';o.normalizing=false;await oralTeacher() }
+    if(part===1){oralSavePresentation();const item=o.history[part].at(-1);if(item?.role==='student')item.recordedAudio=blob;o.normalizing=false;await oralTeacher()}
+    else{ o.history[part].push({role:'student',text:t,rawText:t,normalized:t,recordedAudio:blob});o.draft='';o.normalized='';o.assessment='';o.normalizing=false;await oralTeacher() }
    }catch(e){if(valid(p,part))o.voiceHint=e.message||'Prepoznavanje govora nije uspelo.'}
    finally{if(valid(p,part)){o.normalizing=false;o.listening=false;o.voiceStopping=false;renderSpeaking()}}
   };
@@ -176,6 +176,77 @@ oralRequest=async function(action,part,extra={}){
  }
  return {};
 };
+
+/* V39 — play the student's original recording and replay all dialogue turns. */
+let dialogueSession=null,dialogueSerial=0,studentAudioUrl=null;
+function historyRelease(){
+ if(studentAudioUrl){URL.revokeObjectURL(studentAudioUrl);studentAudioUrl=null}
+}
+function historyStop(d){
+ dialogueSerial++;
+ oralStopVoice();historyRelease();
+ if(!d)return;
+ d.auto=false;d.index=-1;
+ d.dialog.querySelectorAll('.luna-history-playing').forEach(x=>x.classList.remove('luna-history-playing'));
+ d.dialog.querySelectorAll('.luna-history-play').forEach(b=>{b.textContent='🔊 Slušaj';b.removeAttribute('aria-current')});
+ d.autoButton.textContent='▶ AUTO';d.autoButton.setAttribute('aria-pressed','false');
+}
+function historyStatus(d,t){if(dialogueSession===d)d.status.textContent=t}
+function historyTurn(d,i,auto){
+ if(dialogueSession!==d||!d.dialog.open||!valid(d.owner,d.part))return;
+ historyStop(d);d.auto=auto;d.index=i;const serial=++dialogueSerial;
+ d.autoButton.textContent=auto?'■ STOP':'▶ AUTO';d.autoButton.setAttribute('aria-pressed',String(auto));
+ const item=d.items[i],row=d.rows[i];
+ if(!item||!row){historyStop(d);return}
+ row.classList.add('luna-history-playing');
+ const button=row.querySelector('.luna-history-play');
+ button.textContent='♫ Slušanje…';button.setAttribute('aria-current','true');
+ row.scrollIntoView({block:'nearest',inline:'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ historyStatus(d,(i+1)+' / '+d.items.length+' · '+(item.role==='teacher'?'Profesorka':item.recordedAudio?'Tvoj snimak':'Tvoj odgovor · AI čitanje'));
+ let ended=false;
+ const done=ok=>{
+  if(ended||serial!==dialogueSerial||dialogueSession!==d||!d.dialog.open)return;
+  ended=true;historyRelease();
+  if(!ok){historyStop(d);historyStatus(d,'Reprodukcija nije uspela. Pritisni Slušaj za ponovni pokušaj.');return}
+  if(auto&&i+1<d.items.length){setTimeout(()=>{if(serial===dialogueSerial&&dialogueSession===d&&d.dialog.open)historyTurn(d,i+1,true)},350)}
+  else{historyStop(d);historyStatus(d,auto?'Ceo dijalog je preslušan.':'Reprodukcija završena.')}
+ };
+ if(item.role==='student'&&item.recordedAudio instanceof Blob&&item.recordedAudio.size){
+  const id=++speechId;talking=true;
+  studentAudioUrl=URL.createObjectURL(item.recordedAudio);audio=new Audio(studentAudioUrl);audio.preload='auto';audio.volume=1;
+  audio.onended=()=>{if(id===speechId){talking=false;done(true)}};audio.onerror=()=>{if(id===speechId){talking=false;done(false)}};
+  audio.play().catch(()=>{if(id===speechId){talking=false;done(false)}});
+ }else if(item.role==='student'){
+  const id=++speechId;talking=true;browserVoice(item.rawText||item.text,id,done);
+ }else oralSpeak(item.text,done);
+}
+const legacyHistory=oralOpenHistory;
+oralOpenHistory=function(){
+ const dialog=$('dialog'),o=oralState(),part=P.part;
+ if(!dialog||dialog.open)return;
+ if(o.listening||o.voiceStopping||o.normalizing||o.busy){o.voiceHint='Završi snimanje i obradu odgovora pre preslušavanja dijaloga.';renderSpeaking();return}
+ oralStopVoice();
+ legacyHistory();
+ if(!dialog.open)return;
+ const items=o.history[part].slice(),rows=[...dialog.querySelectorAll('.v14-history-card')];
+ const head=dialog.querySelector('.v13-task-title');
+ const autoButton=document.createElement('button');autoButton.type='button';autoButton.className='luna-history-auto';autoButton.textContent='▶ AUTO';autoButton.setAttribute('aria-pressed','false');autoButton.disabled=!items.length;autoButton.setAttribute('aria-label','Automatski preslušaj ceo dijalog');
+ const status=document.createElement('div');status.className='luna-history-status';status.setAttribute('role','status');status.textContent=items.length?'Preslušaj pojedinačne replike ili izaberi AUTO.':'Razgovor još nije započet.';
+ head.insertBefore(autoButton,head.querySelector('.v13-task-close'));head.after(status);
+ const d={owner:P,part,dialog,items,rows,autoButton,status,index:-1,auto:false};dialogueSession=d;
+ rows.forEach((row,i)=>{
+  const item=items[i],line=row.querySelector('.v12-inline');if(!item||!line)return;
+  let b=line.querySelector('.v12-listen');if(!b){b=document.createElement('button');b.type='button';b.className='v12-listen';line.prepend(b)}
+  b.removeAttribute('onclick');b.classList.add('luna-history-play');b.textContent='🔊 Slušaj';b.disabled=false;
+  b.setAttribute('aria-label',item.role==='student'?(item.recordedAudio?'Poslušaj svoj originalni snimak':'Poslušaj pročitani odgovor'):'Poslušaj profesorku');
+  b.onclick=()=>historyTurn(d,i,false);
+  if(item.role==='student'){const label=row.querySelector('b');if(label){const badge=document.createElement('small');badge.className='luna-history-source';badge.textContent=item.recordedAudio?'Moj snimak':'Čitanje teksta';label.append(' ',badge)}}
+ });
+ autoButton.onclick=()=>{if(d.auto){historyStop(d);historyStatus(d,'Automatsko slušanje zaustavljeno.')}else historyTurn(d,0,true)};
+ dialog.addEventListener('close',()=>{if(dialogueSession===d){historyStop(d);dialogueSession=null}}, {once:true});
+};
+window.addEventListener('pagehide',()=>{if(dialogueSession)historyStop(dialogueSession);dialogueSession=null});
+
 const style=document.createElement('style');style.textContent=
 '#shell .v20-task-title span{background:#c42139!important;color:#fff!important;padding:4px 8px!important;border-radius:7px!important}'+
 '#shell .oral-live .v12-prof,#shell .oral-live .v12-student{border:1px solid #dbe5f1;border-radius:16px;box-shadow:0 4px 15px #2447690b;padding:9px 12px;min-height:0}'+
@@ -240,6 +311,14 @@ function markRepeat(el,turn){
 }
 
 style.textContent += '#shell .oral-live .luna-prof-controls{display:inline-flex;gap:5px;align-items:center;margin-left:auto;flex:none}#shell .oral-live .luna-prof-controls .v12-listen{margin-left:0;min-height:25px;min-width:30px}#shell .oral-live .luna-prof-controls .luna-translate-all{min-height:25px;font-size:10px;padding:3px 7px}#shell .oral-live .luna-prof-controls .v12-listen:disabled{opacity:.65}';
+style.textContent +=
+'#dialog .luna-history-auto{flex:none;margin-left:auto;background:#176cae;color:white;border:0;border-radius:8px;padding:6px 9px;font-size:11px;font-weight:900;white-space:nowrap}'+
+'#dialog .luna-history-auto[aria-pressed="true"]{background:#b92540}#dialog .luna-history-auto:disabled{opacity:.45}'+
+'#dialog .luna-history-status{flex:none;font-size:11px;color:#52708d;background:#edf4fc;border-radius:7px;padding:5px 8px;margin:0 0 4px}'+
+'#dialog .v14-history-card{transition:background .2s,box-shadow .2s;scroll-margin:10px}'+
+'#dialog .v14-history-card.luna-history-playing{outline:2px solid #3a9a7b;outline-offset:-2px;background:#effbf4;box-shadow:0 2px 10px #2a8e6920}'+
+'#dialog .luna-history-source{font-size:10px;font-weight:500;color:#627d97}'+
+'#dialog .luna-history-playing .luna-history-play{background:#13875e;color:white}';
 document.head.append(style);
 const originalSound=sound;sound=function(...args){if(P.active&&P.phase==='talk')return;return originalSound(...args)};
 oralComposer=function(){
