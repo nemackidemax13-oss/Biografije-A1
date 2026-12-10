@@ -1,0 +1,377 @@
+const TEST=window.DEMAX_TEST;
+
+const DATA=TEST.DATA;
+const TRANSLATIONS=TEST.TRANSLATIONS;
+const pages=DATA.flatMap((p,i)=>p.articles.map((a,j)=>({p,a,i,j})));
+const questions=pages.flatMap(x=>x.a.qs.map(q=>({q,part:x.i})));
+const $=id=>document.getElementById(id);
+const key='demax-b1-engine-'+TEST.id;
+function freshState(){return {screen:-2,answers:{},name:'',end:0,finished:false,font:12,readFont:null,tab:'questions',translation:false}}
+let S=freshState();
+// A reload or a newly opened link always starts an independent attempt.
+try{localStorage.removeItem(key)}catch(e){}
+function save(){} // state remains in this open page only
+window.addEventListener('pageshow',e=>{if(e.persisted){resetHearing();W=newWriting();if($('dialog').open)$('dialog').close();S=freshState();render()}});
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function count(){return Object.keys(S.answers).length}
+function info(q,part){return part===2?{n:q[0],text:q[1],opts:[],correct:q[2],why:q[3]}:{n:q[0],text:q[1],opts:q.slice(2,-2),correct:String(q[q.length-2]),why:q[q.length-1]}}
+function right(q,part){let x=info(q,part);return S.answers[x.n]===x.correct}
+function clock(){if(W.active){if(!W.done)writingClock();return}if(H.active){if(!H.done)hearingClock();return}let t=S.end?Math.max(0,Math.ceil((S.end-Date.now())/1000)):3900;if(S.finished&&S.remaining!=null)t=S.remaining;let tm=$('timer');if(tm){tm.textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');tm.classList.toggle('urgent',t<300&&!S.finished);}if(S.end&&!S.finished&&t===0)finish(true)}
+setInterval(clock,500);
+let audioCtx;
+function sound(type='nav'){try{let C=window.AudioContext||window.webkitAudioContext;if(!C)return;let c=audioCtx||(audioCtx=new C());if(c.state==='suspended')c.resume().catch(()=>{});let t=c.currentTime;let tones=type==='answer'?[740,990]:[520,670];tones.forEach((hz,k)=>{let o=c.createOscillator(),g=c.createGain(),at=t+k*.048;o.type='sine';o.frequency.setValueAtTime(hz,at);g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(.07,at+.012);g.gain.exponentialRampToValueAtTime(.0001,at+.08);o.connect(g);g.connect(c.destination);o.start(at);o.stop(at+.085)})}catch(e){}}
+function setAnswer(n,v){if(S.finished)return; if(v!==''&&S.answers[n]===String(v))v='';if(v==='')delete S.answers[n];else S.answers[n]=String(v);save();sound('answer');let el=document.getElementById('q'+n);if(el)el.querySelectorAll('.choice').forEach(b=>{let selected=b.dataset.value===String(v);b.classList.toggle('selected',selected);b.setAttribute('aria-pressed',String(selected))});update();if(pages[S.screen]?.i===2){document.querySelectorAll('select.match').forEach(sel=>Array.from(sel.options).forEach(op=>{op.disabled=op.value!==''&&op.value!=='0'&&Object.entries(S.answers).some(([k,x])=>Number(k)>=13&&Number(k)<=19&&Number(k)!==Number(sel.dataset.n)&&x===op.value)}));document.querySelectorAll('.ad').forEach(ad=>ad.classList.toggle('used',Object.values(S.answers).includes(ad.dataset.ad)))}}
+function update(){updateOverallProgress();document.querySelectorAll('[data-part]').forEach(b=>{let qs=questions.filter(x=>x.part===Number(b.dataset.part));b.classList.toggle('partdone',qs.every(x=>S.answers[x.q[0]]!=null))});document.querySelectorAll('[data-jump]').forEach(b=>b.classList.toggle('done',S.answers[b.dataset.jump]!=null))}
+function go(n,tab='questions'){sound();S.screen=n;S.tab=tab;save();render()}
+function start(){S.font=12;S.name=$('name')?.value.trim()||S.name||'';if(S.end&&!S.finished){go(Number.isInteger(S.resumeScreen)?S.resumeScreen:0);return}S.end=Date.now()+3900000;S.finished=false;S.answers={};go(0)}
+function backStep(){let m=$('main');if(m.classList.contains('tasks-only')){setExamView(false);return}if(m.scrollTop>25){sound();m.scrollTop=0;return}if(S.screen>0){go(S.screen-1);return}S.resumeScreen=0;go(-1)}
+function nextStep(){if(S.screen<pages.length-1){go(S.screen+1);return}sound();let d=$('dialog');d.innerHTML='<h2>Lesen → Hören</h2><p>Odgovoreno: <b>'+count()+' / 30</b>.</p><p>Završi Lesen i pogledaj rezultat. Zatim možeš preći na Hören.</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Nazad</button><button class="dialogbtn next" onclick="finish(false)">Rezultat Lesen</button></div>';d.showModal()}
+function setFont(d){
+ sound();let m=$('main');
+ if(m.classList.contains('part-one')&&m.classList.contains('text-only')){
+  let source=m.querySelector('.layout>.source'),current=S.readFont??parseFloat(source?.style.getPropertyValue('--fit-font'));
+  if(!Number.isFinite(current))current=S.font;
+  S.readFont=Math.min(28,Math.max(7,current+d));
+ }else{S.font=Math.min(25,Math.max(12,S.font+d));document.documentElement.style.setProperty('--font',S.font+'px')}
+ save();refreshSheetSize()
+}
+function setExamView(tasks,animate=true){
+ let m=$('main');if(!m.classList.contains('exam-sheet'))return;
+ if(animate)sound();
+ m.classList.toggle('tasks-only',tasks);m.classList.toggle('text-only',!tasks);
+ $('viewTasks')?.setAttribute('aria-pressed',String(tasks));$('viewText')?.setAttribute('aria-pressed',String(!tasks));
+ S.tab=tasks?'questions':m.classList.contains('part-three')?'ads':'text';save();m.scrollTop=0;
+ let l=m.querySelector('.layout');if(l){l.scrollTop=0;if(animate){l.classList.remove('sheet-reveal');void l.offsetWidth;l.classList.add('sheet-reveal')}}
+ let s=m.querySelector('.source');if(s)s.scrollTop=0;
+ refreshSheetSize();
+}
+function toggleTasks(){setExamView(!$('main').classList.contains('tasks-only'))}
+function example(a){return a.example?'<div class="example"><b>Beispiel 0</b>'+esc(a.example.split(/\s*—\s*/)[0])+'</div>':''}
+function question(q,part){let x=info(q,part),html='<div class="question" id="q'+x.n+'"><div class="qhead"><span class="num">'+x.n+'</span><span>'+esc(x.text)+'</span></div>';if(part===2){let val=S.answers[x.n];html+='<button class="ad-picker '+(val!=null?'chosen':'')+'" data-picker="'+x.n+'" onclick="openAdPicker('+x.n+')" aria-label="Izaberi oglas za zadatak '+x.n+'"><span class="ad-value">'+(val==null?'Oglas':esc(val))+'</span><span class="ad-arrow">▼</span></button>'}else{html+='<div class="options '+(x.opts.length===2?'two':'')+'">'+x.opts.map((v,i)=>'<button class="choice '+(S.answers[x.n]===String(i)?'selected':'')+'" aria-pressed="'+(S.answers[x.n]===String(i))+'" data-value="'+i+'" onclick="setAnswer('+x.n+',\''+i+'\')">'+(x.opts.length===3?'<span class="letter">'+String.fromCharCode(97+i)+'</span>':'')+'<span>'+esc(v)+'</span></button>').join('')+'</div>'}return html+'</div>'}
+
+
+const HEARING_DATA=TEST.HEARING_DATA;
+const HEARING_PARTS=TEST.HEARING_PARTS;
+function newHearing(){return {active:false,done:false,part:0,answers:{},end:0,font:12,translation:false,clip:0,source:'',files:{},positions:{},audio:null,autoTimer:null,autoAllowed:false}}
+let H=newHearing();
+function hearTime(t){t=Math.max(0,Math.floor(Number(t)||0));return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
+function cancelHearingAutoplay(){clearTimeout(H.autoTimer);H.autoTimer=null;H.autoAllowed=false}
+function stopHearing(){cancelHearingAutoplay();if(H.audio){let a=H.audio;a.pause();H.positions[H.part+':'+H.clip]=a.currentTime||0;a.onloadedmetadata=null;a.onerror=null;H.audio=null;a.removeAttribute('src');a.load()}}
+function resetHearing(){stopHearing();Object.values(H.files).forEach(v=>URL.revokeObjectURL(v));H=newHearing()}
+function startHearing(){
+ sound();if(H.done){H.active=true;renderHearingResult();return}
+ H.active=true;if(!H.end)H.end=Date.now()+2400000;
+ renderHearing(true)
+}
+function hearingClock(){let tm=$('timer');if(!tm)return;let rem=Math.max(0,Math.ceil((H.end-Date.now())/1000));tm.textContent=hearTime(rem);tm.classList.toggle('urgent',rem<300&&!H.done);if(!H.done&&H.end&&rem===0)finishHearing()}
+function hearingQuestion(q){
+ const [n,txt,opts,key,sr,trs]=q;let two=opts.length===2,speaker=n>=23;
+ return '<div class="question" id="hq'+n+'"><div class="qhead"><span class="num">'+n+'</span><span>'+esc(txt)+(H.translation?'<small class="hear-sr">'+esc(sr)+'</small>':'')+'</span></div><div class="options '+(two?'two':speaker?'speaker-options':'')+'">'+opts.map((v,k)=>'<button class="choice '+(H.answers[n]===k?'selected':'')+'" aria-pressed="'+(H.answers[n]===k)+'" data-hvalue="'+k+'" onclick="hearAnswer('+n+','+k+')">'+(!two?'<span class="letter">'+String.fromCharCode(97+k)+'</span>':'')+'<span>'+esc(v)+(H.translation&&!speaker?'<small class="hear-sr">'+esc(two?(k===0?'Tačno':'Netačno'):(trs?.[k]||''))+'</small>':'')+'</span></button>').join('')+'</div></div>'
+}
+function hearingQuestions(){
+ let p=HEARING_PARTS[H.part],qs=HEARING_DATA.filter(q=>q[0]>=p.from&&q[0]<=p.to);
+ let ex=TEST.hearingExamples[H.part]||'';
+ let instruction=esc(p.instruction).replace(/\b(zweimal|einmal)\b/g,'<strong class="hear-frequency">$1</strong>');
+ let groups=H.part===0?Array.from({length:5},(_,i)=>'<section class="hear-text-group" aria-label="Text '+(i+1)+'"><h3 class="text-heading"><span>Text '+(i+1)+'</span><span class="hear-frequency">Text zweimal · 1. / 2. Hören</span></h3>'+qs.slice(i*2,i*2+2).map(hearingQuestion).join('')+'</section>').join(''):qs.map(hearingQuestion).join('');
+ return '<div class="hear-instruction" lang="de">'+instruction+(p.context?'<br><i>'+esc(p.context)+'</i>':'')+(H.translation?'<small class="hear-sr">'+esc(p.sr)+'</small>':'')+'</div>'+ex+groups
+}
+function hearAnswer(n,k){
+ if(H.done)return;sound('answer');if(H.answers[n]===k)delete H.answers[n];else H.answers[n]=k;
+ $('hq'+n)?.querySelectorAll('.choice').forEach(b=>{let on=H.answers[n]===Number(b.dataset.hvalue);b.classList.toggle('selected',on);b.setAttribute('aria-pressed',String(on))});updateOverallProgress()
+}
+function hearTranslate(){sound();H.translation=!H.translation;let el=$('hearContent'),y=el.scrollTop;el.innerHTML=hearingQuestions();el.scrollTop=y;$('hearTranslate').setAttribute('aria-pressed',String(H.translation));requestAnimationFrame(fitHearingFour)}
+function fitHearingFour(){
+ const m=$('main'),el=$('hearContent');if(!el||!m.classList.contains('hear-part-4'))return;
+ let size=H.font;el.style.setProperty('--hear-fit',size+'px');
+ while(el.scrollHeight>el.clientHeight+1&&size>8.5){size-=.25;el.style.setProperty('--hear-fit',size+'px')}
+ if(el.scrollHeight<=el.clientHeight+1)el.scrollTop=0;
+}
+function hearFont(delta){sound();H.font=Math.max(10,Math.min(25,H.font+delta));document.documentElement.style.setProperty('--font',H.font+'px');requestAnimationFrame(fitHearingFour)}
+window.addEventListener('resize',()=>requestAnimationFrame(fitHearingFour),{passive:true});
+window.visualViewport?.addEventListener('resize',()=>requestAnimationFrame(fitHearingFour),{passive:true});
+function renderHearing(auto=false){
+ stopHearing();let m=$('main'),f=$('footer'),tools=$('tools');tools.classList.add('hidden');f.classList.remove('focus-footer');f.classList.add('exam-footer');m.className='main hearing-sheet hear-part-'+(H.part+1)+' enter';
+ document.documentElement.style.setProperty('--font',H.font+'px');let p=HEARING_PARTS[H.part];
+ m.innerHTML='<div class="hearing-nav">'+HEARING_PARTS.map((x,i)=>'<button class="'+(H.part===i?'active':'')+'" onclick="goHearing('+i+')">Teil '+(i+1)+'</button>').join('')+'</div><div class="hearing-heading"><h1>Hören · Teil '+(H.part+1)+'</h1><span class="hear-repeat">'+(p.repeat==='2×'?'Text zweimal':'Text einmal')+'</span><span id="timer" class="timer">40:00</span></div><div class="hearing-player"><div class="hear-line"><button id="hearPlay" class="hear-play" onclick="toggleHearingAudio()">▶ Slušaj</button><button class="hear-skip" onclick="seekHearing(-10)">−10 s</button><input type="range" min="0" max="1000" value="0" id="hearSeek" class="hear-seek" aria-label="Pozicija snimka" oninput="scrubHearing(this.value)"><button class="hear-skip" onclick="seekHearing(10)">+10 s</button><span id="hearPosition" class="hear-clock">00:00 / 00:00</span></div><div class="hear-line"><span id="hearClip" class="hear-small"></span><button class="hear-source-button" onclick="document.getElementById(\'hearFile\').click()">Učitaj snimak</button><input id="hearFile" class="hear-audio-file" type="file" accept="audio/*,.mp3" multiple onchange="useHearingFiles(this.files)"></div><div id="hearStatus" class="hear-status">Učitavanje snimka…</div><audio id="hearAudio" preload="metadata" playsinline></audio></div><div class="hearing-content" id="hearContent">'+hearingQuestions()+'</div>';
+ f.innerHTML='<div class="left-controls"><button class="btn back" onclick="backHearing()">‹ Nazad</button><button id="hearTranslate" class="translate-key" aria-pressed="'+H.translation+'" onclick="hearTranslate()">Prevod</button></div><button class="font-key" onclick="hearFont(-1)">A−</button><button class="font-key" onclick="hearFont(1)">A+</button><button class="btn next" onclick="nextHearing()">Dalje ›</button>';
+ H.audio=$('hearAudio');let a=H.audio;
+ a.addEventListener('timeupdate',syncHearingAudio);a.addEventListener('durationchange',syncHearingAudio);a.addEventListener('play',syncHearingAudio);a.addEventListener('pause',syncHearingAudio);a.addEventListener('ended',hearingEnded);
+ loadHearingAudio(auto,false,auto?Date.now()+5000:0);hearingClock();updateOverallProgress();requestAnimationFrame(fitHearingFour)
+}
+function loadHearingAudio(auto,official=false,startAt=0){
+ cancelHearingAutoplay();H.autoAllowed=auto;
+ let a=H.audio,part=H.part,clip=H.clip,p=HEARING_PARTS[part],status=$('hearStatus');if(!a)return;
+ let local=H.files[part];a.closest('.hearing-player')?.classList.remove('audio-error');
+ H.source=local?'file':official?'official':'repo';
+ let src=local||(!official?TEST.audioFiles[part]:(TEST.audioFallbackBase?TEST.audioFallbackBase+p.clips[clip]+(TEST.audioFallbackExtension||'.mp4'):''));
+ $('hearClip').textContent=official&&p.clips.length>1?(clip===0?'Beispiel':'Text '+clip)+' · '+p.repeat:'Teil '+(part+1)+' · '+p.repeat;
+ status.textContent=local?'Tvoj MP3 snimak':official?'Audio-sekvenca model-testa':'Učitavanje originalnog snimka…';
+ a.onloadedmetadata=()=>{if(H.audio!==a)return;let pos=H.positions[part+':'+clip]||0;if(pos>0&&pos<a.duration)a.currentTime=pos;syncHearingAudio()};
+ a.onerror=()=>{if(H.audio!==a)return;if(H.source==='repo'&&!H.files[part]&&TEST.audioFallbackBase){delete H.positions[part+':'+clip];loadHearingAudio(H.autoAllowed,true,startAt);return}a.closest('.hearing-player')?.classList.add('audio-error');status.textContent='Snimak nije dostupan.';syncHearingAudio()};
+ a.src=src;a.load();
+ if(auto){const play=()=>{H.autoTimer=null;if(H.audio!==a||!H.autoAllowed)return;a.play().catch(()=>{if(H.audio===a&&$('hearStatus'))$('hearStatus').textContent='Pritisni Slušaj za pokretanje.'})};if(startAt>Date.now())H.autoTimer=setTimeout(play,startAt-Date.now());else play()};
+}
+function syncHearingAudio(){let a=H.audio;if(!a||!$('hearPlay'))return;let d=Number.isFinite(a.duration)?a.duration:0;$('hearPlay').textContent=a.paused?'▶ Slušaj':'Ⅱ Pauza';$('hearPosition').textContent=hearTime(a.currentTime)+' / '+hearTime(d);$('hearSeek').value=d?Math.round(a.currentTime/d*1000):0;if(d)a.closest('.hearing-player')?.classList.remove('audio-error')}
+function toggleHearingAudio(){let a=H.audio;if(!a)return;cancelHearingAutoplay();if(a.paused){a.play().catch(()=>{if(a.error){a.closest('.hearing-player')?.classList.add('audio-error');$('hearStatus').textContent='Snimak nije dostupan.'}})}else a.pause()}
+function seekHearing(s){let a=H.audio;if(a&&Number.isFinite(a.duration))a.currentTime=Math.max(0,Math.min(a.duration,a.currentTime+s))}
+function scrubHearing(v){let a=H.audio;if(a&&Number.isFinite(a.duration))a.currentTime=a.duration*Number(v)/1000}
+function useHearingFiles(files){
+ if(!files?.length)return;let a=H.audio;if(a)a.pause();
+ let chosen=Array.from(files),changed=false;
+ chosen.forEach((file,i)=>{let match=file.name.match(/(?:HV|Teil)[\s_-]*([1-4])/i);let part=match?Number(match[1])-1:chosen.length===1?H.part:i;if(part<0||part>3)return;if(H.files[part])URL.revokeObjectURL(H.files[part]);H.files[part]=URL.createObjectURL(file);Object.keys(H.positions).filter(k=>k.startsWith(part+':')).forEach(k=>delete H.positions[k]);if(part===H.part)changed=true});
+ if(changed){H.clip=0;loadHearingAudio(true)}else if($('hearStatus'))$('hearStatus').textContent='MP3 snimci su učitani za naredne delove.'
+}
+function hearingEnded(){
+ let p=HEARING_PARTS[H.part];
+ if(H.source==='official'&&H.clip<p.clips.length-1){delete H.positions[H.part+':'+H.clip];H.clip++;loadHearingAudio(true,true);return}
+ if(H.part<3){goHearing(H.part+1);return}
+ if($('hearStatus'))$('hearStatus').textContent='Slušanje završeno. Proveri odgovore i pritisni Dalje.'
+}
+function goHearing(i){if(i<0||i>3||H.done)return;stopHearing();H.part=i;H.clip=0;renderHearing(true)}
+function backHearing(){if(H.part>0){goHearing(H.part-1);return}stopHearing();H.active=false;if(S.finished){render();return}S.screen=-2;render()}
+function nextHearing(){if(H.part<3){goHearing(H.part+1);return}sound();let d=$('dialog');d.innerHTML='<h2>Završi Hören?</h2><p>Odgovoreno: '+Object.keys(H.answers).length+' / 30</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Nazad</button><button class="dialogbtn next" onclick="finishHearing()">Rezultat</button></div>';d.showModal()}
+function finishHearing(){if(H.done)return;stopHearing();H.done=true;if($('dialog').open)$('dialog').close();renderHearingResult()}
+function renderHearingResult(){let score=HEARING_DATA.filter(q=>H.answers[q[0]]===q[3]).length,percent=Math.round(score*100/30),m=$('main');m.className='main enter';$('tools').classList.add('hidden');$('footer').classList.remove('exam-footer');m.innerHTML='<div class="full"><div class="card"><div class="eyebrow" style="text-align:center;color:#315787">DE-MAX TUTIN · HÖREN</div><div class="resultscore">'+score+'<small>/30</small></div><div class="status '+(score>=18?'':'fail')+'">'+(score>=18?'Bestanden':'Nicht bestanden')+' · '+percent+'%</div></div><div class="card"><h2>Rezultat po delovima</h2>'+HEARING_PARTS.map((p,i)=>'<div class="row"><span>Teil '+(i+1)+'</span><span>'+HEARING_DATA.filter(q=>q[0]>=p.from&&q[0]<=p.to&&H.answers[q[0]]===q[3]).length+'/'+(p.to-p.from+1)+'</span></div>').join('')+'</div><h2>Rešenja</h2>'+HEARING_DATA.map(q=>'<div class="card review '+(H.answers[q[0]]===q[3]?'':'wrong')+'"><h3>'+q[0]+'. '+esc(q[1])+'</h3><p>Tvoj odgovor: '+esc(q[2][H.answers[q[0]]]||'Nije odgovoreno')+'</p><p class="right">Tačan odgovor: '+esc(q[2][q[3]])+'</p></div>').join('')+'</div>';$('footer').innerHTML='<button class="btn back" onclick="returnFromHearing()">‹ Nazad</button><button class="btn next" onclick="repeatHearing()">Ponovi Hören</button><button class="btn next" onclick="startWriting()">Schreiben ›</button>';$('footer').classList.add('write-result-footer');updateOverallProgress()}
+function returnFromHearing(){$('footer').classList.remove('write-result-footer');stopHearing();H.active=false;S.screen=-2;if(S.finished)result();else render()}
+function repeatHearing(){$('footer').classList.remove('write-result-footer');const files=H.files;H.files={};resetHearing();H.files=files;startHearing()}
+
+const COVER_LOGO='data:image/webp;base64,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';
+function updateOverallProgress(){
+ let pct=(S.finished?25:Math.min(24.9,count()/30*25))+(H.done?25:Math.min(24.9,Object.keys(H.answers).length/30*25))+(W.done?25:W.answers.filter(x=>x.trim()).length/3*24.9);
+ let bar=$('overallBar'),strip=$('overallStrip');if(bar)bar.style.width=pct+'%';if(strip){strip.setAttribute('aria-valuenow',String(Math.round(pct)));strip.title='Ukupan napredak testa: '+Math.round(pct)+'%'}
+}
+function showCover(m,f){
+ m.className='main test-cover enter';
+ const mods=[['Lesen','65 min','30 zadataka',''],['Hören','40 min','30 zadataka',''],['Schreiben','60 min','3 zadatka',''],['Sprechen','15 min','3 zadatka','']];
+ m.innerHTML='<div class="test-cover-wrap"><div class="test-cover-hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>'+esc(TEST.title)+'</h1></div><div class="test-module-list">'+mods.map(x=>'<div class="test-module"><strong>'+x[0]+'</strong><span>'+x[1]+' · '+x[2]+'</span></div>').join('')+'</div></div>';
+ f.innerHTML='<button class="btn next" onclick="go(-1)">Dalje ›</button>';update();clock();
+}
+function render(){if(W.active){W.done?renderWritingResult():renderWriting();return}if(H.active){H.done?renderHearingResult():renderHearing(false);return}document.documentElement.style.setProperty('--font',S.font+'px');let m=$('main'),f=$('footer'),tools=$('tools');m.className='main enter';f.classList.remove('focus-footer','exam-footer');m.scrollTop=0;tools.classList.toggle('hidden',S.screen<0||S.finished);
+if(S.finished){result();return}if(S.screen===-2){showCover(m,f);return}if(S.screen<0){m.classList.add('lesen-intro');m.innerHTML='<div class="intro"><div class="hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>Priprema Ispita</h1><p class="level">B1 nivo</p></div><div class="tiles"><div class="tile"><strong>5</strong><small>delova</small></div><div class="tile"><strong>30</strong><small>zadataka</small></div><div class="tile"><strong>65</strong><small>minuta</small></div></div><div class="card overview">'+DATA.map(p=>'<div><b>'+p.title+' · '+p.kind+'</b><span>'+p.time+' min</span></div>').join('')+'</div></div>';f.innerHTML='<button class="btn back" onclick="go(-2)">‹ Nazad</button><button class="btn next" onclick="start()">Počni test ›</button>';update();clock();return}
+let {p,a,i,j}=pages[S.screen];tools.innerHTML=DATA.map((d,k)=>'<button data-part="'+k+'" class="'+(k===i?'active':'')+'" onclick="go('+pages.findIndex(z=>z.i===k)+')">'+d.title+'</button>').join('');
+let heading='<div class="parthead"><h1>'+p.title+(p.articles.length>1?' · '+(j+1)+'/'+p.articles.length:'')+'</h1>'+'<div class="part-three-switch" role="group" aria-label="Izaberi prikaz"><button id="viewTasks" aria-pressed="false" onclick="setExamView(true)">Zadatak</button><button id="viewText" aria-pressed="false" onclick="setExamView(false)">Tekst</button></div>'+'<div id="timer" class="timer" title="Preostalo vreme">65:00</div><span class="chip">'+p.time+' Min. · '+p.kind+'</span></div>'+(i===1?'<div class="part-two-nav" aria-label="Teil 2 – Textauswahl">'+p.articles.map((article,k)=>'<button class="'+(k===j?'active':'')+'" aria-pressed="'+String(k===j)+'" onclick="go('+pages.findIndex(z=>z.i===1&&z.j===k)+')">'+(k+1)+'/2 · Aufgaben '+article.qs[0][0]+'–'+article.qs[article.qs.length-1][0]+'</button>').join('')+'</div>':'')+'<p class="instruction">'+esc(i===1?'Lesen Sie den Text aus der Presse und die Aufgaben '+a.qs[0][0]+' bis '+a.qs[a.qs.length-1][0]+' dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.':p.instruction)+'</p>';
+if(i===3){m.className='main exam-sheet stack-sheet part-four enter';let letters='<div class="letters-list"><article class="card comment" data-comment="0"><h3>Beispiel 0 · '+esc(TEST.commentExampleName)+'</h3><div class="reading">'+esc(a.example.replace(/^[^:]+:\s*/,'').replace(/\s*—\s*(Ja|Nein)$/,''))+'</div></article>'+a.comments.map(c=>'<article class="card comment" data-comment="'+c[0]+'"><h3>'+c[0]+' · '+esc(c[1])+'</h3><div class="reading">'+esc(c[2])+'</div></article>').join('')+'</div>';
+m.innerHTML=heading+'<div class="layout"><section class="card source" lang="de"><p class="sub">'+esc(a.sub)+'</p><h2>'+esc(a.title)+'</h2>'+letters+'</section><section class="questions" lang="de"><h2>Aufgaben 20–26</h2><div class="example"><b>Beispiel</b><div class="ex-row"><span>0 · '+esc(TEST.commentExampleName)+'</span><div class="ex-options"><span class="ex-answer">Ja</span><span class="ex-answer">Nein</span></div></div></div>'+a.qs.map(q=>question(q,i)).join('')+'</section></div>'}else{
+m.className='main exam-sheet enter'+(i===0?' part-one':' stack-sheet')+(i===1?' part-two':'')+(i===2?' part-three':'')+(i===4?' part-five':'');let source=(i===0?'<button class="read-zoom" onclick="openReadingZoom()">↗ Uvećaj tekst</button>':'')+(i===4?'<div class="sub">'+esc(a.sub||'')+'</div><h2>'+esc(a.title)+'</h2>':'<h2>'+esc(a.title)+'</h2><div class="sub">'+esc(a.sub||'')+'</div>')+(a.body?'<div class="reading">'+esc(a.body)+'</div>':'')+(a.ads?'<div class="adgrid">'+a.ads.map(ad=>'<article role="button" tabindex="0" aria-label="Uvećaj oglas '+ad[0]+'" onclick="openAdZoom(this.dataset.ad)" onkeydown="adZoomKey(event,this)" data-ad="'+ad[0]+'" class="ad '+(ad[0]===TEST.adExample?'example-ad':'')+' '+(Object.values(S.answers).includes(ad[0])?'used':'')+'"><span class="num">'+ad[0]+'</span><span class="zoom-hint" aria-hidden="true">↗</span><h3>'+esc(ad[1])+'</h3><div class="reading">'+esc(ad[2])+'</div></article>').join('')+'</div>':'');
+m.innerHTML=heading+'<div class="layout"><section class="card source" lang="de">'+source+'</section><section class="questions" lang="de">'+('<h2>'+(i===4?esc(TEST.partFiveLabel||'')+' · ':'')+'Aufgaben '+a.qs[0][0]+'–'+a.qs[a.qs.length-1][0]+'</h2>')+example(a)+a.qs.map(q=>question(q,i)).join('')+'</section></div>'}
+f.classList.add('exam-footer');f.innerHTML='<div class="left-controls"><button class="btn back" onclick="backStep()">‹ Nazad</button><button class="translate-key" aria-pressed="false" onclick="openTranslation()">Prevod</button></div><button class="font-key" onclick="setFont(-1)" aria-label="Smanji slova">A−</button><button class="font-key" onclick="setFont(1)" aria-label="Povećaj slova">A+</button><button class="btn next" onclick="nextStep()">Dalje ›</button>';
+setExamView(S.tab!=='text'&&S.tab!=='ads',false);update();clock();applyTranslation();refreshSheetSize()}
+
+
+
+function fitTextView(m){
+ const source=m.querySelector('.layout>.source');if(!source)return;
+ source.classList.remove('fits-screen','text-filled','preview-ads');source.style.removeProperty('--fit-font');source.querySelector('.ad-preview-note')?.remove();
+ if(!m.classList.contains('text-only'))return;
+ if(m.classList.contains('part-five')||m.classList.contains('part-four'))return;
+ if(m.classList.contains('part-three')){
+  let note=document.createElement('p');note.className='ad-preview-note';note.textContent='Skroluj za sve oglase · Pritisni oglas za uvećanje.';source.querySelector('.adgrid')?.before(note);
+  return;
+ }
+ if(m.classList.contains('part-one')&&S.readFont!=null){
+  source.style.setProperty('--fit-font',S.readFont+'px');
+  if(source.scrollHeight<=source.clientHeight+1)source.classList.add('fits-screen');
+  return;
+ }
+ source.scrollTop=0;
+ // Respect larger manual font settings. At the default size, find the largest
+ // font that fits the actual viewport without changing the content or width.
+ let ads=m.classList.contains('part-three'),one=m.classList.contains('part-one'),size=ads?Math.min(S.font,11):S.font,minimum=one?7:ads?7:(S.font>12?S.font:8.5);
+ source.style.setProperty('--fit-font',size+'px');
+ for(let k=0;k<80&&source.scrollHeight>source.clientHeight+1&&size>minimum;k++){
+  size=Math.max(minimum,size-.25);source.style.setProperty('--fit-font',size+'px');
+ }
+ if(source.scrollHeight<=source.clientHeight+1){source.classList.add('fits-screen','text-filled');if(source.scrollHeight>source.clientHeight+1)source.classList.remove('fits-screen','text-filled')}
+ if(ads){let note=document.createElement('p');note.className='ad-preview-note';note.textContent='Pritisni oglas za uvećanje.';source.querySelector('.adgrid')?.before(note);if(source.scrollHeight>source.clientHeight+1){source.classList.remove('fits-screen','text-filled');source.classList.add('preview-ads')}}
+}
+function refreshSheetSize(){
+ let m=$('main');if(!m)return;let p=m.querySelector('.parthead'),q=m.querySelector('.layout>.questions'),l=m.querySelector('.layout');
+ m.style.setProperty('--sheet-height',m.clientHeight+'px');m.style.setProperty('--heading-height',(p?p.offsetHeight:34)+'px');
+ if(!q||!l)return;
+ fitTextView(m);
+ if(m.classList.contains('text-only'))return;
+ q.style.removeProperty('zoom');q.style.removeProperty('width');q.style.removeProperty('max-width');q.style.setProperty('--answer-fit','0px');q.style.removeProperty('--qfit');
+ let only=m.classList.contains('tasks-only'),style=getComputedStyle(m),pad=(parseFloat(style.paddingTop)||0)+(parseFloat(style.paddingBottom)||0),ph=p?p.offsetHeight+(parseFloat(getComputedStyle(p).marginBottom)||0):0;
+ let subnav=m.querySelector('.part-two-nav'),navHeight=subnav?subnav.offsetHeight+(parseFloat(getComputedStyle(subnav).marginBottom)||0):0;
+ let available=Math.max(0,only?l.clientHeight-2:m.clientHeight-pad-ph-navHeight-3);
+ if((only||m.classList.contains('part-five')||m.classList.contains('part-two'))&&(m.classList.contains('part-three')||m.classList.contains('part-five')||m.classList.contains('part-two'))&&available){
+  let size=S.font===12?((m.classList.contains('part-five')||m.classList.contains('part-two'))?10.5:11):S.font,min=S.font===12?8.5:S.font;
+  q.style.setProperty('--qfit',size+'px');
+  for(let k=0;k<16&&q.getBoundingClientRect().height>available+1&&size>min;k++){size=Math.max(min,size-.25);q.style.setProperty('--qfit',size+'px')}
+  if(only)l.scrollTop=0;
+ }
+ if(available&&(only||innerWidth<800||m.classList.contains('stack-sheet')))q.style.setProperty('--answer-fit',Math.floor(available)+'px');
+}
+window.addEventListener('resize',refreshSheetSize,{passive:true});window.visualViewport?.addEventListener('resize',refreshSheetSize,{passive:true});
+function srNode(t){let n=document.createElement('span');n.className='inline-sr';n.lang='sr-Latn';n.textContent=t;return n}
+function afterSr(el,t){if(el&&t)el.after(srNode(t))}
+function insideSr(el,t){if(el&&t)el.append(srNode(t))}
+function openTranslation(){if(S.screen<0||S.finished)return;sound();S.translation=!S.translation;applyTranslation();refreshSheetSize()}
+function applyTranslation(){
+ let m=$('main'),cur=pages[S.screen],tr=TRANSLATIONS[S.screen];if(!m||!cur||!tr)return;
+ let btn=document.querySelector('.translate-key');if(btn){btn.setAttribute('aria-pressed',String(!!S.translation));btn.textContent='Prevod'}
+ m.querySelectorAll('.inline-sr').forEach(n=>n.remove());
+ let bodyEl=cur.a.body?m.querySelector('.layout>.source>.reading'):null;
+ if(bodyEl)bodyEl.textContent=cur.a.body;
+ if(!S.translation)return;
+ const instructions=TEST.readingInstructions;
+ insideSr(m.querySelector('.instruction'),cur.i===1?'Pročitajte tekst iz štampe i zadatke '+cur.a.qs[0][0]+'–'+cur.a.qs[cur.a.qs.length-1][0]+'. Izaberite tačan odgovor a, b ili c.':instructions[cur.i]);
+ const source=m.querySelector('.layout>.source')||m.querySelector('.full>.source');
+ if(source){afterSr(source.querySelector('h2'),tr.title);afterSr(source.querySelector('.sub'),tr.sub)}
+ if(bodyEl&&tr.body){
+  const de=cur.a.body.split(/\n\n/),sr=tr.body.split(/\n\n/);
+  if(de.length===sr.length){bodyEl.replaceChildren();de.forEach((v,k)=>{let wrap=document.createElement('div');wrap.className='bilingual-paragraph';let p=document.createElement('p');p.className='de-paragraph';p.textContent=v;wrap.append(p,srNode(sr[k]));bodyEl.append(wrap)})}
+  else afterSr(bodyEl,tr.body);
+ }
+ if(tr.ads)tr.ads.forEach(ad=>{let el=m.querySelector('[data-ad="'+ad[0]+'"]');if(el){afterSr(el.querySelector('h3'),ad[1]);afterSr(el.querySelector('.reading'),ad[2])}});
+ if(tr.comments)tr.comments.forEach(c=>{let el=m.querySelector('[data-comment="'+c[0]+'"]');if(el)afterSr(el.querySelector('.reading'),c[2])});
+ for(const q of tr.qs){let el=$('q'+q[0]);if(!el)continue;insideSr(el.querySelector('.qhead>span:last-child'),q[1]);if(q.length>2)el.querySelectorAll('.choice').forEach((b,k)=>insideSr(b.querySelector('span:last-child'),q[k+2]));}
+ if(cur.i===0||cur.i===3){m.querySelectorAll('.choice').forEach(b=>{let span=b.querySelector('span:last-child');if(span)insideSr(span,cur.i===0?(b.dataset.value==='0'?'Tačno':'Netačno'):(b.dataset.value==='0'?'Da':'Ne'))})}
+ const examples=TEST.readingExamples;
+ if(cur.i===3){insideSr(m.querySelector('.example'),'Primer: '+TEST.commentExampleName);afterSr(m.querySelector('[data-comment="0"] .reading'),examples[S.screen]?.replace(/ — (Da|Ne)\.$/,''))}else if(examples[S.screen])insideSr(m.querySelector('.example'),examples[S.screen].split(/\s*—\s*/)[0]);
+}
+
+
+function changeReadingZoom(delta){sound();let d=$('dialog'),size=parseFloat(d.style.getPropertyValue('--zoom-font'))||16;d.style.setProperty('--zoom-font',Math.max(10,Math.min(32,size+delta))+'px')}
+function openReadingZoom(){
+ const a=pages[S.screen]?.a,tr=TRANSLATIONS[S.screen],d=$('dialog');if(!a?.body||d.open)return;sound();d.classList.add('ad-zoom-dialog','reading-zoom-dialog');
+ d.style.setProperty('--zoom-font',Math.max(16,S.readFont||S.font)+'px');
+ d.innerHTML='<div class="ad-zoom-head"><h2>Tekst</h2><div class="reading-controls"><button onclick="changeReadingZoom(-1)" aria-label="Smanji tekst">A−</button><button onclick="changeReadingZoom(1)" aria-label="Uvećaj tekst">A+</button><button class="zoom-close" onclick="closeAdZoom()">Zatvori ✕</button></div></div><h3 class="ad-zoom-title" lang="de">'+esc(a.title)+'</h3><div class="ad-zoom-body" lang="de">'+esc(a.body)+'</div>'+(S.translation&&tr?.body?'<div class="reading-translation" lang="sr-Latn">'+esc(tr.body)+'</div>':'');
+ d.addEventListener('close',()=>{d.classList.remove('ad-zoom-dialog','reading-zoom-dialog');d.style.removeProperty('--zoom-font')},{once:true});d.showModal()
+}
+function adZoomKey(e,el){if(e.key==='Enter'||e.key===' '){e.preventDefault();openAdZoom(el.dataset.ad)}}
+function openAdZoom(letter){
+ const a=pages[S.screen]?.a,ad=a?.ads?.find(x=>x[0]===letter);if(!ad)return;
+ sound();const d=$('dialog');if(d.open)return;const tr=TRANSLATIONS[S.screen]?.ads?.find(x=>x[0]===letter);
+ d.classList.add('ad-zoom-dialog');
+ d.innerHTML='<div class="ad-zoom-head"><h2>Oglas '+esc(letter)+'</h2><button onclick="closeAdZoom()">Zatvori ✕</button></div><h3 class="ad-zoom-title">'+esc(ad[1])+'</h3><div class="ad-zoom-body">'+esc(ad[2])+'</div>'+(S.translation&&tr?'<div class="inline-sr"><b>'+esc(tr[1])+'</b>\n'+esc(tr[2])+'</div>':'');
+ d.addEventListener('close',()=>d.classList.remove('ad-zoom-dialog'),{once:true});d.showModal();
+}
+function closeAdZoom(){sound();$('dialog').close()}
+
+document.addEventListener('click',e=>{
+ const el=e.target.closest?.('button:not(:disabled),.ad[role="button"]');
+ if(!el||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ el.classList.remove('ui-tap');void el.offsetWidth;el.classList.add('ui-tap');
+ // An independent overlay survives navigation even when the clicked DOM button is replaced.
+ const r=el.getBoundingClientRect();if(!r.width||!r.height)return;
+ const g=document.createElement('div');g.className='ui-press-glow';g.setAttribute('aria-hidden','true');
+ Object.assign(g.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',borderRadius:getComputedStyle(el).borderRadius});
+ g.style.setProperty('--rx',(e.detail?Math.max(0,Math.min(100,(e.clientX-r.left)/r.width*100)):50)+'%');
+ g.style.setProperty('--ry',(e.detail?Math.max(0,Math.min(100,(e.clientY-r.top)/r.height*100)):50)+'%');
+ document.body.append(g);setTimeout(()=>g.remove(),520);
+},{capture:true});
+document.addEventListener('animationend',e=>{if(e.animationName==='v22Press')e.target.classList.remove('ui-tap')});
+function refreshAdPickers(){document.querySelectorAll('[data-picker]').forEach(b=>{let v=S.answers[b.dataset.picker];b.classList.toggle('chosen',v!=null);b.querySelector('.ad-value').textContent=v==null?'Oglas':v})}
+function openAdPicker(n){
+ if(S.finished)return;sound();let item=questions.find(x=>x.q[0]===n);if(!item||item.part!==2)return;
+ let d=$('dialog'),chosen=S.answers[n],letters=DATA[2].articles.flatMap(a=>(a.ads||[]).map(ad=>ad[0]));
+ let used=v=>v===TEST.adExample||Object.entries(S.answers).some(([k,a])=>Number(k)>=13&&Number(k)<=19&&Number(k)!==n&&a===v);
+ d.innerHTML='<h2 class="ad-dialog-title">Zadatak '+n+' · Izaberi oglas</h2><p class="ad-dialog-question">'+esc(item.q[1])+'</p><div class="ad-dialog-grid">'+letters.map(v=>'<button type="button" class="'+(chosen===v?'selected':'')+'" '+(used(v)?'disabled':'')+' onclick="chooseAd('+n+',\''+v+'\')">'+v+'</button>').join('')+'<button class="zero '+(chosen==='0'?'selected':'')+'" onclick="chooseAd('+n+',\'0\')">0 – nema odgovarajućeg oglasa</button></div><p class="ad-dialog-note">Oglas '+esc(TEST.adExample)+' je upotrebljen u primeru. Svaki oglas možeš izabrati samo jednom.</p><div class="actions"><button class="dialogbtn ad-back" onclick="document.getElementById(\'dialog\').close()">Nazad</button><button class="dialogbtn ad-clear" onclick="chooseAd('+n+',\'\')">Obriši izbor</button></div>';d.showModal()
+}
+function chooseAd(n,v){if(v===TEST.adExample)return;if((v!==''&&v!=='0'&&Object.entries(S.answers).some(([k,a])=>Number(k)>=13&&Number(k)<=19&&Number(k)!==n&&a===v)))return;setAnswer(n,v);refreshAdPickers();$('dialog').close()}
+function overview(){if(S.screen<0||S.finished)return;sound();let d=$('dialog');d.innerHTML='<h2>Pregled zadataka</h2><p class="note">Zeleno = odgovoreno. Izaberi broj da se vratiš na zadatak.</p><div class="jump">'+questions.map(x=>'<button data-jump="'+x.q[0]+'" onclick="jump('+x.q[0]+')">'+x.q[0]+'</button>').join('')+'</div><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Zatvori</button><button class="dialogbtn next" onclick="document.getElementById(\'dialog\').close();confirmFinish()">Završi test</button></div>';d.showModal();update()}
+function jump(n){$('dialog').close();let idx=pages.findIndex(x=>x.a.qs.some(q=>q[0]===n));go(idx,'questions');if(!$('main').classList.contains('tasks-only'))setExamView(true,false);document.getElementById('q'+n)?.scrollIntoView({block:'nearest'})}
+function confirmFinish(){sound();let d=$('dialog');d.innerHTML='<h2>Završiti test?</h2><p>Odgovoreno: <b>'+count()+' / 30</b>. '+(count()<30?'Neodgovoreni zadaci računaju se kao netačni.':'Svi zadaci su odgovoreni.')+'</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Nastavi</button><button class="dialogbtn next" onclick="finish(false)">Završi</button></div>';d.showModal()}
+function finish(auto){if(S.finished)return;S.remaining=Math.max(0,Math.ceil((S.end-Date.now())/1000));S.finished=true;S.auto=auto;if($('dialog').open)$('dialog').close();save();render()}
+function result(){let total=questions.filter(x=>right(x.q,x.part)).length,percent=Math.round(total/30*100),pass=total>=18;let m=$('main');m.innerHTML='<div class="full"><div class="card"><div class="eyebrow" style="color:#315787;text-align:center">DE-MAX TUTIN · ERGEBNIS</div><div class="resultscore">'+total+'<small>/30</small></div><div class="status '+(pass?'':'fail')+'">'+(pass?'Bestanden · Položen modul':'Nicht bestanden · Modul nije položen')+' · '+percent+'%</div><p style="text-align:center" class="note">'+esc(S.name)+(S.name?' · ':'')+'Prag: 18/30 (60%)'+(S.auto?' · Vreme isteklo':'')+'</p><div class="progress" style="background:#e1e8f2"><div style="width:'+percent+'%;background:#148866"></div></div></div><div class="card"><h2>Rezultat po delovima</h2>'+DATA.map((p,i)=>{let arr=questions.filter(x=>x.part===i);return '<div class="row"><span>'+p.title+' · '+p.kind+'</span><span>'+arr.filter(x=>right(x.q,i)).length+'/'+arr.length+'</span></div>'}).join('')+'</div><h2>Rešenja i objašnjenja</h2>'+questions.map(({q,part})=>{let x=info(q,part),ok=right(q,part),v=S.answers[x.n];let label=v==null?'Nije odgovoreno':part===2?v:x.opts[Number(v)];let correct=part===2?x.correct:x.opts[Number(x.correct)];return '<div class="card review '+(ok?'':'wrong')+'"><h3>'+x.n+'. '+esc(x.text)+'</h3><p class="'+(ok?'right':'wrongtext')+'">Tvoj odgovor: '+esc(label)+'</p><p class="right">Tačan odgovor: '+esc(correct)+'</p><p>'+esc(x.why)+'</p></div>'}).join('')+'</div>';$('footer').innerHTML='<button class="btn neutral" onclick="restart()">Ponovi test</button><button class="btn next" onclick="startHearing()">Hören ›</button>';update();clock()}
+function restart(){let d=$('dialog');d.innerHTML='<h2>Novi pokušaj?</h2><p>Prethodni rezultat biće obrisan.</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Odustani</button><button class="dialogbtn next" onclick="reset()">Ponovi</button></div>';d.showModal()}
+function reset(){$('dialog').close();resetHearing();W=newWriting();S=freshState();save();render()}
+
+const WRITING_TASKS=TEST.WRITING_TASKS;
+const WRITING_SR=TEST.WRITING_SR;
+function newWriting(){return {active:false,done:false,part:0,end:0,answers:['','',''],results:[null,null,null],errors:['','',''],pending:[null,null,null],busy:false,font:12,editorFont:16,translation:false}}
+let W=newWriting();
+let writeFocusBase=0,writeKeyboardSeen=false,writeFocus=false;
+function fitWritingPrompt(){
+ const m=$('main'),p=$('writePrompt');if(!p||!m.classList.contains('writing-sheet')||m.classList.contains('writing-focus'))return;
+ p.style.removeProperty('--write-prompt-fit');
+ if(!matchMedia('(max-width:799px)').matches)return;
+ let size=W.font;
+ p.style.setProperty('--write-prompt-fit',size+'px');
+ while(p.scrollHeight>p.clientHeight+1&&size>9){size-=.25;p.style.setProperty('--write-prompt-fit',size+'px')}
+ p.scrollTop=0;
+}
+function closeQuickWritingPrompt(){const p=$('writeQuickPrompt'),b=$('writeQuickButton');if(p)p.hidden=true;if(b){b.setAttribute('aria-expanded','false');b.textContent='Postavka ▾'}}
+function toggleQuickWritingPrompt(){if(!writeFocus||W.done)return;sound();const p=$('writeQuickPrompt'),b=$('writeQuickButton');if(!p||!b)return;if(!p.hidden){closeQuickWritingPrompt();return}p.innerHTML=writingPrompt();p.hidden=false;p.scrollTop=0;b.setAttribute('aria-expanded','true');b.textContent='Postavka ▴'}
+function writeViewportHeight(){return Math.round(window.visualViewport?.height||window.innerHeight)}
+function openWritingFocus(){
+ if(!W.active||W.done||writeFocus)return;
+ writeFocus=true;writeKeyboardSeen=false;writeFocusBase=writeViewportHeight();
+ $('main').classList.add('writing-focus');
+ refreshWritingViewport();
+}
+function closeWritingFocus(blur=true){
+ if(!writeFocus)return;closeQuickWritingPrompt();writeFocus=false;writeKeyboardSeen=false;
+ if(blur)$('writeAnswer')?.blur();
+ $('main')?.classList.remove('writing-focus');$('shell')?.style.removeProperty('--write-visible-height');
+ requestAnimationFrame(fitWritingPrompt);
+}
+function refreshWritingViewport(){
+ if(!writeFocus||!W.active||W.done||!$('main')?.classList.contains('writing-focus'))return;
+ const h=writeViewportHeight();
+ if(matchMedia('(max-width:799px)').matches){
+  if(writeFocusBase-h>105)writeKeyboardSeen=true;
+  if(writeKeyboardSeen&&writeFocusBase-h<60){closeWritingFocus();return}
+  $('shell').style.setProperty('--write-visible-height',h+'px');
+ }
+}
+window.addEventListener('resize',()=>{if(writeFocus)refreshWritingViewport();else if(W.active&&!W.done)requestAnimationFrame(fitWritingPrompt)},{passive:true});
+window.visualViewport?.addEventListener('resize',()=>{if(writeFocus)refreshWritingViewport();else if(W.active&&!W.done)requestAnimationFrame(fitWritingPrompt)},{passive:true});
+
+function writingWords(value){return (String(value).match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu)||[]).length}
+function startWriting(){if(!H.done)return;stopHearing();H.active=false;W.active=true;if(!W.end)W.end=Date.now()+3600000;if(W.done)renderWritingResult();else renderWriting();sound()}
+function writingClock(){const rem=Math.max(0,Math.ceil((W.end-Date.now())/1000));const timer=$('timer');if(timer){timer.textContent=hearTime(rem);timer.classList.toggle('urgent',rem<300)}if(W.end&&rem===0&&!W.done)finishWriting()}
+function writingPrompt(){const i=W.part,t=WRITING_TASKS[i];let situation=t.displaySituation||t.s;
+return '<h2>'+esc(t.title)+'</h2><p>'+esc(situation)+'</p>'+(i===1?'<div class="write-guest"><strong>Gästebuch · '+esc(TEST.writingGuestLabel||t.to||'')+'</strong>'+esc(t.email)+'</div><p>'+esc(t.q[0])+'</p>':i===0?'<ul>'+t.q.map(q=>'<li>'+esc(q)+'</li>').join('')+'</ul><p>Schreiben Sie eine E-Mail (circa 80 Wörter).<br>Schreiben Sie etwas zu allen drei Punkten.<br>Achten Sie auf den Textaufbau (Anrede, Einleitung, Reihenfolge der Inhaltspunkte, Schluss).</p>':'<p>'+esc(t.q[0])+'</p><p>Schreiben Sie eine E-Mail (circa 40 Wörter).<br>Vergessen Sie nicht die Anrede und den Gruß am Schluss.</p>')+(W.translation?'<div class="write-translation">'+esc(WRITING_SR[i])+'</div>':'')}
+function updateWritingCount(){let i=W.part,t=WRITING_TASKS[i],n=writingWords(W.answers[i]),c=$('writeCount');if(c){c.textContent=n+' / '+t.words+' reči';c.classList.toggle('valid',n>=t.words/2)}document.querySelectorAll('[data-write-part]').forEach(b=>b.classList.toggle('filled',!!W.answers[Number(b.dataset.writePart)].trim()));document.querySelectorAll('[data-write-mail]').forEach(b=>b.classList.toggle('filled',!!W.answers[Number(b.dataset.writeMail)].trim()));updateOverallProgress()}
+function saveWritingInput(){if(!W.done&&$('writeAnswer')){const i=W.part,value=$('writeAnswer').value;if(W.answers[i]!==value){W.answers[i]=value;W.results[i]=null;W.errors[i]=''}updateWritingCount();updateWritingCheckButton()}}
+function writingFont(delta){sound();W.editorFont=Math.max(12,Math.min(28,W.editorFont+delta));document.documentElement.style.setProperty('--write-font',W.editorFont+'px')}
+function toggleWritingTranslation(){if(W.done)return;sound();saveWritingInput();closeWritingFocus();W.translation=!W.translation;const p=$('writePrompt'),b=$('writeTranslate');if(p)p.innerHTML=writingPrompt();if(b)b.setAttribute('aria-pressed',String(W.translation));requestAnimationFrame(fitWritingPrompt)}
+function updateWritingCheckButton(){const b=$('writeCheck');if(!b)return;b.disabled=!W.answers[W.part].trim()||!!W.pending[W.part];b.textContent=W.pending[W.part]?'Provera…':'Provera'}
+function showWritingCheck(i){const d=$('dialog');d.classList.add('write-check-dialog');d.addEventListener('close',()=>d.classList.remove('write-check-dialog'),{once:true});d.innerHTML=writingReview(i)+'<div class="actions"><button class="dialogbtn next" onclick="document.getElementById(\'dialog\').close()">Nazad na pisanje</button></div>';if(!d.open)d.showModal()}
+async function checkWritingTask(){if(W.done)return;saveWritingInput();const attempt=W,i=W.part;if(!W.answers[i].trim()||W.pending[i])return;sound();closeWritingFocus();$('writeAnswer')?.blur();if(!W.results[i]){const job=requestWritingGrade(i);updateWritingCheckButton();await job}if(W!==attempt)return;updateWritingCheckButton();if(W.active&&!W.done&&W.part===i)showWritingCheck(i)}
+
+function quickWritingMail(i){
+ if(!W.active||W.done||i<0||i>2||i===W.part)return;
+ if(!writeFocus){goWriting(i);return}
+ saveWritingInput();sound();W.part=i;const t=WRITING_TASKS[i],area=$('writeAnswer');
+ area.value=W.answers[i];area.scrollTop=0;
+ $('writeHeading').textContent='Schreiben · Aufgabe '+(i+1);
+ $('writeChip').textContent=t.minutes+' min · '+t.words+' Wörter';
+ $('writeEditorTitle').textContent=i===1?'Meine Meinung':'Meine E-Mail';
+ $('writePrompt').innerHTML=writingPrompt();
+ const quick=$('writeQuickPrompt');if(quick&&!quick.hidden){quick.innerHTML=writingPrompt();quick.scrollTop=0}
+ $('writeNext').textContent=i===2?'Završi':'Dalje ›';
+ document.querySelectorAll('[data-write-mail]').forEach(b=>{const active=Number(b.dataset.writeMail)===i;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+ document.querySelectorAll('[data-write-part]').forEach(b=>b.classList.toggle('active',Number(b.dataset.writePart)===i));
+ updateWritingCount();updateWritingCheckButton();writingClock();
+}
+function goWriting(i){if(W.done||i<0||i>2)return;saveWritingInput();closeWritingFocus();W.part=i;sound();renderWriting()}
+function renderWriting(){closeWritingFocus();const m=$('main'),f=$('footer'),t=WRITING_TASKS[W.part];$('tools').classList.add('hidden');m.className='main writing-sheet enter';m.scrollTop=0;f.classList.remove('focus-footer','write-result-footer');f.classList.add('exam-footer');document.documentElement.style.setProperty('--font',W.font+'px');document.documentElement.style.setProperty('--write-font',W.editorFont+'px');
+m.innerHTML='<div class="write-nav">'+WRITING_TASKS.map((x,i)=>'<button data-write-part="'+i+'" class="'+(W.part===i?'active':'')+'" onclick="goWriting('+i+')">Aufgabe '+(i+1)+'</button>').join('')+'</div><div class="write-heading"><h1 id="writeHeading">Schreiben · Aufgabe '+(W.part+1)+'</h1><span id="writeChip" class="write-chip">'+t.minutes+' min · '+t.words+' Wörter</span><span id="timer" class="timer">60:00</span></div><div class="write-work"><section class="write-panel"><div class="write-panel-title">SITUATION / POSTAVKA</div><div id="writePrompt" class="write-prompt" lang="de">'+writingPrompt()+'</div></section><section class="write-panel"><div class="write-panel-title"><span id="writeEditorTitle">'+(W.part===1?'Meine Meinung':'Meine E-Mail')+'</span><div class="write-quick-controls">'+WRITING_TASKS.map((_,i)=>'<button type="button" class="write-mail-tab '+(W.part===i?'active':'')+'" data-write-mail="'+i+'" aria-pressed="'+(W.part===i)+'" onpointerdown="event.preventDefault()" onclick="quickWritingMail('+i+')">Mail '+(i+1)+'</button>').join('')+'<button type="button" id="writeQuickButton" class="write-quick-button" aria-expanded="false" aria-controls="writeQuickPrompt" onpointerdown="event.preventDefault()" onclick="toggleQuickWritingPrompt()">Postavka ▾</button></div></div><div id="writeQuickPrompt" class="write-quick-prompt" lang="de" hidden></div><div class="write-edit"><textarea id="writeAnswer" lang="de" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Schreiben Sie hier …" aria-label="Napiši odgovor na nemačkom" onfocus="openWritingFocus()" oninput="saveWritingInput()"></textarea><div id="writeCount" class="write-count"></div></div></section></div>';
+$('writeAnswer').value=W.answers[W.part];f.innerHTML='<button class="btn back" onclick="backWriting()">‹ Nazad</button><button id="writeTranslate" class="translate-key" aria-pressed="'+W.translation+'" onclick="toggleWritingTranslation()">Prevod</button><button class="font-key" onclick="writingFont(1)">A+</button><button class="font-key" onclick="writingFont(-1)">A−</button><button id="writeCheck" class="btn write-check-key" onclick="checkWritingTask()">Provera</button><button id="writeNext" class="btn next" onclick="nextWriting()">'+(W.part===2?'Završi':'Dalje ›')+'</button>';updateWritingCount();updateWritingCheckButton();writingClock();requestAnimationFrame(fitWritingPrompt)}
+function backWriting(){if(writeFocus){saveWritingInput();closeWritingFocus();sound();return}if(W.part>0){goWriting(W.part-1);return}saveWritingInput();W.active=false;H.active=true;renderHearingResult()}
+function nextWriting(){if(writeFocus){saveWritingInput();closeWritingFocus();sound();return}if(W.part<2){goWriting(W.part+1);return}confirmWriting()}
+function confirmWriting(){saveWritingInput();const d=$('dialog');d.innerHTML='<h2>Završi Schreiben?</h2><p>Napisano: '+W.answers.filter(x=>x.trim()).length+' / 3 zadatka. Nakon predaje sva tri teksta biće ocenjena.</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Nastavi</button><button class="dialogbtn next" onclick="finishWriting()">Predaj test</button></div>';d.showModal()}
+function finishWriting(){if(W.done)return;saveWritingInput();closeWritingFocus();W.done=true;if($('dialog').open)$('dialog').close();$('writeAnswer')?.blur();renderWritingResult();gradeWriting()}
+function requestWritingGrade(i){
+ const attempt=W,t=WRITING_TASKS[i],answer=W.answers[i];
+ if(attempt.pending[i])return attempt.pending[i];
+ if(!answer.trim()){attempt.results[i]={score:0,maxScore:t.max,empty:true};return Promise.resolve()}
+ attempt.errors[i]='';
+ const job=(async()=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),85000);
+ try{const r=await fetch('https://b1osdgoethemejl.nemackidemax13.workers.dev/api/check-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({aufgabe:i+1,taskNumber:t.number,title:t.title,situation:t.s,sourceComment:t.email,recipient:t.to,questions:t.q,answer}),signal:controller.signal});const data=await r.json();if(!r.ok)throw Error(data.error||'HTTP '+r.status);if(data.mode!=='ai'||data.verificationVersion!=='demax-b1-writing-v1'||data.aufgabe!==i+1||data.maxScore!==t.max||!Number.isFinite(data.score)||!Array.isArray(data.rubric)||data.rubric.length!==4)throw Error('Worker nije vratio očekivani B1 rezultat.');if(W===attempt&&attempt.answers[i]===answer)attempt.results[i]=data}
+ catch(e){if(W===attempt&&attempt.answers[i]===answer)attempt.errors[i]=e.name==='AbortError'?'Provera nije odgovorila na vreme.':String(e.message||e)}
+ finally{clearTimeout(timer)}
+ })();attempt.pending[i]=job;job.finally(()=>{if(attempt.pending[i]===job)attempt.pending[i]=null;if(W===attempt&&W.active&&!W.done)updateWritingCheckButton()});return job
+}
+async function gradeWriting(){if(W.busy)return;const attempt=W;W.busy=true;renderWritingResult();
+for(let i=0;i<3;i++){if(W!==attempt)return;const pending=W.pending[i];if(pending)await pending;if(W!==attempt)return;if(!W.results[i])await requestWritingGrade(i);if(W!==attempt)return;if(W.active)renderWritingResult()}
+if(W!==attempt)return;W.busy=false;if(W.active)renderWritingResult()}
+function writingReview(i){const r=W.results[i],t=WRITING_TASKS[i],answer=W.answers[i];let html='<div class="card"><h3>Aufgabe '+(i+1)+' · '+esc(t.title)+'</h3><p class="note">Napisano: '+writingWords(answer)+' / '+t.words+' reči</p>';if(!r){html+='<p class="note">'+esc(W.errors[i]||'Provera u toku…')+'</p><div class="write-review">'+esc(answer)+'</div>';return html+'</div>'}html+='<div class="status">'+r.score+' / '+t.max+' bodova</div>';if(r.empty)return html+'<p>Nema odgovora.</p></div>';const labels=['Ispunjenost zadatka','Povezanost teksta','Vokabular','Gramatičke strukture'];html+='<div class="write-rubric">'+r.rubric.map((x,j)=>'<div><b>'+labels[j]+' · '+esc(String(x.score))+'/'+esc(String(x.max))+'</b><br>'+esc(x.commentSr||'')+'</div>').join('')+'</div><h4>Tvoj tekst</h4><div class="write-review">'+esc(answer)+'</div><h4>Ispravljena verzija</h4><div class="write-review write-review-fixed">'+esc(r.correctedText||answer)+'</div>'+ (r.translationSr?'<details><summary>Prevod</summary><div class="write-review">'+esc(r.translationSr)+'</div></details>':'')+'<h4>Najvažnije greške</h4>'+ (r.sentenceFeedback||[]).map(x=>'<div class="write-rubric"><div><span class="write-review-wrong">'+esc(x.original)+'</span> → <span class="write-review-fixed">'+esc(x.corrected)+'</span><br>'+esc(x.explanationSr||'')+'</div></div>').join('')+'<div class="write-review">'+esc(r.contentFeedback||'')+'</div><p>'+esc(r.feedback||'')+'</p></div>';return html}
+function renderWritingResult(){const m=$('main'),f=$('footer'),old=m.classList.contains('writing-result')?m.scrollTop:0;const complete=W.results.every(Boolean),score=Math.round(W.results.reduce((n,r)=>n+(r?.score||0),0));m.className='main writing-result enter';$('tools').classList.add('hidden');f.classList.remove('exam-footer','focus-footer');f.classList.add('write-result-footer');m.innerHTML='<div class="full"><div class="card"><div class="eyebrow" style="text-align:center;color:#205caf">DE-MAX TUTIN · SCHREIBEN</div>'+(complete?'<div class="resultscore">'+score+'<small>/100</small></div><div class="status '+(score>=60?'':'fail')+'">'+(score>=60?'Bestanden':'Nicht bestanden')+'</div>':'<h2 style="text-align:center">'+(W.busy?'Provera u toku…':'Provera nije kompletna')+'</h2><p class="note" style="text-align:center">Ocenjeno: '+W.results.filter(Boolean).length+' / 3</p>')+'</div>'+WRITING_TASKS.map((_,i)=>writingReview(i)).join('')+'</div>';m.scrollTop=old;f.innerHTML='<button class="btn back" onclick="leaveWriting()">‹ Nazad</button>'+(!complete&&!W.busy?'<button class="btn next" onclick="gradeWriting()">Ponovi proveru</button>':complete?'<button class="btn neutral" onclick="restartWriting()">Ponovi Schreiben</button>':'<button class="btn neutral" disabled>Provera u toku</button>');updateOverallProgress()}
+function leaveWriting(){W.active=false;H.active=true;renderHearingResult()}
+function restartWriting(){if(W.busy)return;W=newWriting();startWriting()}
+
+render();
