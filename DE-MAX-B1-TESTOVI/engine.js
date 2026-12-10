@@ -621,15 +621,15 @@ function oralToggleAllTranslations(){
  if(o.listening&&visible&&$('oralLiveText'))$('oralLiveText').textContent=visible;
 }
 function oralNextProgressHTML(o){
- const remaining=Math.max(0,o.nextQuestionAt-Date.now()),pct=Math.max(0,Math.min(100,100*(1-remaining/5000)));
+ const remaining=Math.max(0,o.nextQuestionAt-Date.now()),pct=Math.max(0,Math.min(100,100*(1-remaining/15000)));
  return '<div class="v17-next-progress" id="v17NextProgress"><div class="v17-next-caption"><span>Sledeće pitanje</span><strong id="v17NextSeconds">'+Math.ceil(remaining/1000)+' s</strong></div><div class="v17-next-track" role="progressbar" aria-label="Vreme do sledećeg pitanja" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+Math.round(pct)+'"><span id="v17NextFill" style="width:'+pct+'%"></span></div></div>'
 }
 function oralNextProgressUpdate(o){
- const remaining=Math.max(0,o.nextQuestionAt-Date.now()),pct=Math.max(0,Math.min(100,100*(1-remaining/5000)));
+ const remaining=Math.max(0,o.nextQuestionAt-Date.now()),pct=Math.max(0,Math.min(100,100*(1-remaining/15000)));
  const seconds=$('v17NextSeconds'),fill=$('v17NextFill');if(seconds)seconds.textContent=Math.ceil(remaining/1000)+' s';if(fill){fill.style.width=pct+'%';fill.parentElement.setAttribute('aria-valuenow',Math.round(pct))}
 }
 async function oralWaitNext(attempt,part,o){
- o.nextQuestionAt=Date.now()+5000;renderSpeaking();
+ o.nextQuestionAt=Date.now()+15000;renderSpeaking();
  while(P===attempt&&P.active&&P.part===part&&P.phase==='talk'&&!o.reviewing){
   oralNextProgressUpdate(o);
   if(Date.now()>=o.nextQuestionAt){o.nextQuestionAt=0;return true}
