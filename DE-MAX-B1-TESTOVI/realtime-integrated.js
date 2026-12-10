@@ -17,7 +17,7 @@ function instructions(part){
  const d=TEST.SPEAKING,theme=oralTheme()?.title||'';
  const task=part===0?JSON.stringify(d.part1):part===1?JSON.stringify({theme,slides:d.part2.slides}):JSON.stringify({theme,task:d.part3,actualPresentation:oralState().slides});
  const resume=oralState().history[part].slice(-12).map(x=>({role:x.role,text:x.text}));
- return oralExamRules+" STRIKTE ANTWORTREGEL: Pro gesprochenem Beitrag maximal zwei kurze Sätze, höchstens 16 Wörter. Nur ein Thema pro Antwort. Einfache Hauptsätze mit A1-A2-Wortschatz. Nur eine konkrete Frage. Keine langen Erklärungen, Wiederholungen oder Aufzählungen. Sprich langsam, klar und natürlich, mit kurzen Pausen und deutlicher Aussprache auf B1-Niveau. Warte danach auf den Lernenden. Bei einer Korrektur: ein kurzes korrektes Beispiel und höchstens eine kurze Frage oder Aufforderung. Diese Regel gilt auch für Begrüßung und Abschluss."+' Sprich nur Deutsch. Sei freundlich und kurz. Akzeptiere korrigierte Sätze auch mit Zusatz sofort. Stelle höchstens eine Frage pro Antwort. '+(part===0?'Beginne selbst, plane gemeinsam, schließe nach allen Punkten freundlich ab.':part===1?'Begrüße kurz, bitte den Lernenden um seine Präsentation; danach höre zu und unterbrich nicht.': 'Stelle eine Frage zur tatsächlichen Präsentation, warte auf die Antwort und frage passend nach. Lobe am Ende.')+' Aufgabe: '+task+' Bisheriger Verlauf (nur als Kontext): '+JSON.stringify(resume);
+ return oralExamRules+" STRIKTE ANTWORTREGEL: Pro gesprochenem Beitrag maximal zwei kurze Sätze, höchstens 16 Wörter. Nur ein Thema pro Antwort. Einfache Hauptsätze mit A1-B1-Wortschatz. Nur eine konkrete Frage. Keine langen Erklärungen, Wiederholungen oder Aufzählungen. Sprich langsam, klar und natürlich, mit kurzen Pausen und deutlicher Aussprache auf B1-Niveau. Warte danach auf den Lernenden. Bei einer Korrektur: ein kurzes korrektes Beispiel und höchstens eine kurze Frage oder Aufforderung. Diese Regel gilt auch für Begrüßung und Abschluss."+' Sprich nur Deutsch. Sei freundlich und kurz. Akzeptiere korrigierte Sätze auch mit Zusatz sofort. Stelle höchstens eine Frage pro Antwort. '+(part===0?'Beginne selbst, plane gemeinsam, schließe nach allen Punkten freundlich ab.':part===1?'Begrüße kurz, bitte den Lernenden um seine Präsentation; danach höre zu und unterbrich nicht.': 'Stelle eine Frage zur tatsächlichen Präsentation, warte auf die Antwort und frage passend nach. Lobe am Ende.')+' Aufgabe: '+task+' Bisheriger Verlauf (nur als Kontext): '+JSON.stringify(resume);
 }
 
 function shortEnough(t){
@@ -38,12 +38,12 @@ function speakShort(s,t){
  if(live!==s)return;
  if(!shortEnough(t))t=simpleFallback(s);
  s.planned=t;s.planning=false;lockTeacher(s);
- send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxSpeech:'1'},output_modalities:['audio'],input:[],instructions:'Lies ausschließlich den folgenden deutschen Text genau und vollständig vor. Wort für Wort, nichts hinzufügen, nichts beantworten, danach sofort schweigen. Sprich langsam und deutlich. TEXT: '+JSON.stringify(t)}});
+ send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxSpeech:'1'},output_modalities:['audio'],input:[],instructions:'Lies ausschließlich den folgenden deutschen Text genau und vollständig vor. Wort für Wort, nichts hinzufügen, nichts beantworten, danach sofort schweigen. Sprich mit klarer, kräftiger und gut hörbarer Stimme, langsam und deutlich. TEXT: '+JSON.stringify(t)}});
 }
 function planShort(s,retry=false){
  if(live!==s||closing||(!retry&&s.planning))return;
  s.planning=true;lockTeacher(s);
- send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxPlan:retry?'retry':'first'},output_modalities:['text'],input:[],instructions:instructions(s.part)+'\nSCHREIBE NUR die nächste gesprochene Antwort auf Deutsch, keine Übersetzung, keine Regieanweisung, keine Absätze. MAXIMAL 16 WÖRTER, MAXIMAL ZWEI KURZE SÄTZE, genau EINE Frage oder kurze abschließende Aussage. Nur EINEN Punkt der Aufgabe pro Beitrag behandeln. A1-A2-Wortschatz, einfache Hauptsätze. Keine langen Nebensätze. Reagiere konkret auf den letzten Schülerbeitrag. Beispiel: Samstag passt mir gut. Um wie viel Uhr treffen wir uns? '+(retry?'Der vorige Entwurf war zu lang. Formuliere ihn neu mit höchstens 12 Wörtern.':'')}});
+ send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxPlan:retry?'retry':'first'},output_modalities:['text'],input:[],instructions:instructions(s.part)+'\nSCHREIBE NUR die nächste gesprochene Antwort auf Deutsch, keine Übersetzung, keine Regieanweisung, keine Absätze. MAXIMAL 16 WÖRTER, MAXIMAL ZWEI KURZE SÄTZE, genau EINE Frage oder kurze abschließende Aussage. Nur EINEN Punkt der Aufgabe pro Beitrag behandeln. A1-B1-Wortschatz, einfache Hauptsätze. Keine langen Nebensätze. Reagiere konkret auf den letzten Schülerbeitrag. Beispiel: Samstag passt mir gut. Um wie viel Uhr treffen wir uns? '+(retry?'Der vorige Entwurf war zu lang. Formuliere ihn neu mit höchstens 12 Wörtern.':'')}});
 }
 
 function append(s,role,txt,slide){
@@ -65,7 +65,7 @@ async function start(){
  if(!navigator.mediaDevices?.getUserMedia||!window.RTCPeerConnection)throw Error('Pregledač ne podržava mikrofon ili WebRTC.');
  s.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
  if(live!==s){s.stream.getTracks().forEach(t=>t.stop());return}
- s.pc=new RTCPeerConnection();s.audio=document.createElement('audio');s.audio.autoplay=true;s.audio.playsInline=true;s.audio.style.display='none';document.body.append(s.audio);
+ s.pc=new RTCPeerConnection();s.audio=document.createElement('audio');s.audio.autoplay=true;s.audio.volume=1;s.audio.muted=false;s.audio.playsInline=true;s.audio.style.display='none';document.body.append(s.audio);
  s.pc.ontrack=e=>{if(live===s){s.audio.srcObject=e.streams[0]||new MediaStream([e.track]);s.audio.play().catch(()=>{notice='Pritisni Slušaj za reprodukciju.';refresh()})}};
  s.stream.getAudioTracks().forEach(t=>{t.enabled=false;s.pc.addTrack(t,s.stream)});
  s.dc=s.pc.createDataChannel('oai-events');
