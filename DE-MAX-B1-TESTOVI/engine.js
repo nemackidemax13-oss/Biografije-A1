@@ -146,7 +146,7 @@ function showCover(m,f){
  m.innerHTML='<div class="test-cover-wrap"><div class="test-cover-hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>'+esc(TEST.title)+'</h1></div><div class="test-module-list">'+mods.map(x=>'<div class="test-module"><strong>'+x[0]+'</strong><span>'+x[1]+' · '+x[2]+'</span></div>').join('')+'</div></div>';
  f.innerHTML='<button class="btn next" onclick="go(-1)">Dalje ›</button>';update();clock();
 }
-function render(){if(W.active){W.done?renderWritingResult():renderWriting();return}if(H.active){H.done?renderHearingResult():renderHearing(false);return}document.documentElement.style.setProperty('--font',S.font+'px');let m=$('main'),f=$('footer'),tools=$('tools');m.className='main enter';f.classList.remove('focus-footer','exam-footer');m.scrollTop=0;tools.classList.toggle('hidden',S.screen<0||S.finished);
+function render(){if(W.active){W.done?renderWritingResult():W.reviewIndex!==null?showWritingCheck(W.reviewIndex):renderWriting();return}if(H.active){H.done?renderHearingResult():renderHearing(false);return}document.documentElement.style.setProperty('--font',S.font+'px');let m=$('main'),f=$('footer'),tools=$('tools');m.className='main enter';f.classList.remove('focus-footer','exam-footer');m.scrollTop=0;tools.classList.toggle('hidden',S.screen<0||S.finished);
 if(S.finished){result();return}if(S.screen===-2){showCover(m,f);return}if(S.screen<0){m.classList.add('lesen-intro');m.innerHTML='<div class="intro"><div class="hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>Priprema Ispita</h1><p class="level">B1 nivo</p></div><div class="tiles"><div class="tile"><strong>5</strong><small>delova</small></div><div class="tile"><strong>30</strong><small>zadataka</small></div><div class="tile"><strong>65</strong><small>minuta</small></div></div><div class="card overview">'+DATA.map(p=>'<div><b>'+p.title+' · '+p.kind+'</b><span>'+p.time+' min</span></div>').join('')+'</div></div>';f.innerHTML='<button class="btn back" onclick="go(-2)">‹ Nazad</button><button class="btn next" onclick="start()">Počni test ›</button>';update();clock();return}
 let {p,a,i,j}=pages[S.screen];tools.innerHTML=DATA.map((d,k)=>'<button data-part="'+k+'" class="'+(k===i?'active':'')+'" onclick="go('+pages.findIndex(z=>z.i===k)+')">'+d.title+'</button>').join('');
 let heading='<div class="parthead"><h1>'+p.title+(p.articles.length>1?' · '+(j+1)+'/'+p.articles.length:'')+'</h1>'+'<div class="part-three-switch" role="group" aria-label="Izaberi prikaz"><button id="viewTasks" aria-pressed="false" onclick="setExamView(true)">Zadatak</button><button id="viewText" aria-pressed="false" onclick="setExamView(false)">Tekst</button></div>'+'<div id="timer" class="timer" title="Preostalo vreme">65:00</div><span class="chip">'+p.time+' Min. · '+p.kind+'</span></div>'+(i===1?'<div class="part-two-nav" aria-label="Teil 2 – Textauswahl">'+p.articles.map((article,k)=>'<button class="'+(k===j?'active':'')+'" aria-pressed="'+String(k===j)+'" onclick="go('+pages.findIndex(z=>z.i===1&&z.j===k)+')">'+(k+1)+'/2 · Aufgaben '+article.qs[0][0]+'–'+article.qs[article.qs.length-1][0]+'</button>').join('')+'</div>':'')+'<p class="instruction">'+esc(i===1?'Lesen Sie den Text aus der Presse und die Aufgaben '+a.qs[0][0]+' bis '+a.qs[a.qs.length-1][0]+' dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.':p.instruction)+'</p>';
@@ -280,7 +280,7 @@ function reset(){$('dialog').close();resetHearing();W=newWriting();S=freshState(
 
 const WRITING_TASKS=TEST.WRITING_TASKS;
 const WRITING_SR=TEST.WRITING_SR;
-function newWriting(){return {active:false,done:false,part:0,end:0,answers:['','',''],results:[null,null,null],errors:['','',''],pending:[null,null,null],busy:false,font:12,editorFont:16,translation:false}}
+function newWriting(){return {active:false,done:false,part:0,end:0,answers:['','',''],results:[null,null,null],errors:['','',''],pending:[null,null,null],reviewIndex:null,busy:false,font:12,editorFont:16,translation:false}}
 let W=newWriting();
 let writeFocusBase=0,writeKeyboardSeen=false,writeFocus=false;
 function fitWritingPrompt(){
@@ -329,22 +329,37 @@ function saveWritingInput(){if(!W.done&&$('writeAnswer')){const i=W.part,value=$
 function writingFont(delta){sound();W.editorFont=Math.max(12,Math.min(28,W.editorFont+delta));document.documentElement.style.setProperty('--write-font',W.editorFont+'px')}
 function toggleWritingTranslation(){if(W.done)return;sound();saveWritingInput();closeWritingFocus();W.translation=!W.translation;const p=$('writePrompt'),b=$('writeTranslate');if(p)p.innerHTML=writingPrompt();if(b)b.setAttribute('aria-pressed',String(W.translation));requestAnimationFrame(fitWritingPrompt)}
 function updateWritingCheckButton(){const b=$('writeCheck');if(!b)return;b.disabled=!W.answers[W.part].trim()||!!W.pending[W.part];b.textContent=W.pending[W.part]?'Provera…':'Provera'}
-function showWritingCheck(i){const d=$('dialog');d.classList.add('write-check-dialog');d.addEventListener('close',()=>d.classList.remove('write-check-dialog'),{once:true});d.innerHTML=writingReview(i)+'<div class="actions"><button class="dialogbtn next" onclick="document.getElementById(\'dialog\').close()">Nazad na pisanje</button></div>';if(!d.open)d.showModal()}
-async function checkWritingTask(){if(W.done)return;saveWritingInput();const attempt=W,i=W.part;if(!W.answers[i].trim()||W.pending[i])return;sound();closeWritingFocus();$('writeAnswer')?.blur();if(!W.results[i]){const job=requestWritingGrade(i);updateWritingCheckButton();await job}if(W!==attempt)return;updateWritingCheckButton();if(W.active&&!W.done&&W.part===i)showWritingCheck(i)}
-
+function showWritingCheck(i){
+ if(!W.active||W.done)return;
+ W.reviewIndex=i;
+ const m=$('main'),f=$('footer'),t=WRITING_TASKS[i];
+ $('tools').classList.add('hidden');m.className='main writing-review-page enter';
+ f.classList.remove('exam-footer','focus-footer');f.classList.add('write-result-footer','review-page-footer');
+ m.innerHTML='<div class="write-review-top"><span>Schreiben · Aufgabe '+(i+1)+'</span><span id="timer" class="timer">60:00</span></div><div class="write-review-body">'+writingReview(i)+'</div>';
+ m.scrollTop=0;
+ f.innerHTML='<button class="btn back" onclick="returnToWritingReview()">‹ Nazad</button>'+(!W.results[i]&&!W.pending[i]?'<button class="btn next" onclick="retryWritingReview()">Ponovi proveru</button>':'')+'<button class="btn next" onclick="returnToWritingReview()">Nastavi pisanje ›</button>';
+ writingClock();
+}
+function returnToWritingReview(){if(W.done)return;sound();W.reviewIndex=null;$('footer').classList.remove('review-page-footer');renderWriting()}
+async function checkWritingTask(){
+ if(W.done)return;saveWritingInput();const attempt=W,i=W.part;if(!W.answers[i].trim())return;sound();closeWritingFocus();$('writeAnswer')?.blur();
+ const job=W.results[i]?null:requestWritingGrade(i);showWritingCheck(i);
+ if(job)await job;if(W===attempt&&W.active&&!W.done&&W.reviewIndex===i)showWritingCheck(i);
+}
+async function retryWritingReview(){const attempt=W,i=W.reviewIndex;if(i===null||W.done)return;const job=requestWritingGrade(i);showWritingCheck(i);await job;if(W===attempt&&W.active&&!W.done&&W.reviewIndex===i)showWritingCheck(i)}
 function quickWritingMail(i){
  if(!W.active||W.done||i<0||i>2)return;
  // Always open the full task overview, including when the current mail is tapped.
  goWriting(i);
 }
 function goWriting(i){if(W.done||i<0||i>2)return;saveWritingInput();closeWritingFocus();W.part=i;sound();renderWriting()}
-function renderWriting(){closeWritingFocus();const m=$('main'),f=$('footer'),t=WRITING_TASKS[W.part];$('tools').classList.add('hidden');m.className='main writing-sheet enter';m.scrollTop=0;f.classList.remove('focus-footer','write-result-footer');f.classList.add('exam-footer');document.documentElement.style.setProperty('--font',W.font+'px');document.documentElement.style.setProperty('--write-font',W.editorFont+'px');
+function renderWriting(){W.reviewIndex=null;closeWritingFocus();const m=$('main'),f=$('footer'),t=WRITING_TASKS[W.part];$('tools').classList.add('hidden');m.className='main writing-sheet enter';m.scrollTop=0;f.classList.remove('focus-footer','write-result-footer');f.classList.add('exam-footer');document.documentElement.style.setProperty('--font',W.font+'px');document.documentElement.style.setProperty('--write-font',W.editorFont+'px');
 m.innerHTML='<div class="write-nav">'+WRITING_TASKS.map((x,i)=>'<button data-write-part="'+i+'" class="'+(W.part===i?'active':'')+'" onclick="goWriting('+i+')">Aufgabe '+(i+1)+'</button>').join('')+'</div><div class="write-heading"><h1 id="writeHeading">Schreiben · Aufgabe '+(W.part+1)+'</h1><span id="writeChip" class="write-chip">'+t.minutes+' min · '+t.words+' Wörter</span><span id="timer" class="timer">60:00</span></div><div class="write-work"><section class="write-panel"><div class="write-panel-title">SITUATION / POSTAVKA</div><div id="writePrompt" class="write-prompt" lang="de">'+writingPrompt()+'</div></section><section class="write-panel"><div class="write-panel-title"><span id="writeEditorTitle">'+(W.part===1?'Meine Meinung':'Meine E-Mail')+'</span><div class="write-quick-controls">'+WRITING_TASKS.map((_,i)=>'<button type="button" class="write-mail-tab '+(W.part===i?'active':'')+'" data-write-mail="'+i+'" aria-pressed="'+(W.part===i)+'" onpointerdown="event.preventDefault()" onclick="quickWritingMail('+i+')">Mail '+(i+1)+'</button>').join('')+'<button type="button" id="writeQuickButton" class="write-quick-button" aria-expanded="false" aria-controls="writeQuickPrompt" onpointerdown="event.preventDefault()" onclick="toggleQuickWritingPrompt()">Postavka ▾</button></div></div><div id="writeQuickPrompt" class="write-quick-prompt" lang="de" hidden></div><div class="write-edit"><textarea id="writeAnswer" lang="de" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Schreiben Sie hier …" aria-label="Napiši odgovor na nemačkom" onfocus="openWritingFocus()" oninput="saveWritingInput()"></textarea><div id="writeCount" class="write-count"></div></div></section></div>';
 $('writeAnswer').value=W.answers[W.part];f.innerHTML='<button class="btn back" onclick="backWriting()">‹ Nazad</button><button id="writeTranslate" class="translate-key" aria-pressed="'+W.translation+'" onclick="toggleWritingTranslation()">Prevod</button><button class="font-key" onclick="writingFont(1)">A+</button><button class="font-key" onclick="writingFont(-1)">A−</button><button id="writeCheck" class="btn write-check-key" onclick="checkWritingTask()">Provera</button><button id="writeNext" class="btn next" onclick="nextWriting()">'+(W.part===2?'Završi':'Dalje ›')+'</button>';updateWritingCount();updateWritingCheckButton();writingClock();requestAnimationFrame(fitWritingPrompt)}
 function backWriting(){if(writeFocus){saveWritingInput();closeWritingFocus();sound();return}if(W.part>0){goWriting(W.part-1);return}saveWritingInput();W.active=false;H.active=true;renderHearingResult()}
 function nextWriting(){if(writeFocus){saveWritingInput();closeWritingFocus();sound();return}if(W.part<2){goWriting(W.part+1);return}confirmWriting()}
 function confirmWriting(){saveWritingInput();const d=$('dialog');d.innerHTML='<h2>Završi Schreiben?</h2><p>Napisano: '+W.answers.filter(x=>x.trim()).length+' / 3 zadatka. Nakon predaje sva tri teksta biće ocenjena.</p><div class="actions"><button class="dialogbtn neutral" onclick="document.getElementById(\'dialog\').close()">Nastavi</button><button class="dialogbtn next" onclick="finishWriting()">Predaj test</button></div>';d.showModal()}
-function finishWriting(){if(W.done)return;saveWritingInput();closeWritingFocus();W.done=true;if($('dialog').open)$('dialog').close();$('writeAnswer')?.blur();renderWritingResult();gradeWriting()}
+function finishWriting(){if(W.done)return;saveWritingInput();closeWritingFocus();W.reviewIndex=null;W.done=true;if($('dialog').open)$('dialog').close();$('writeAnswer')?.blur();renderWritingResult();gradeWriting()}
 function requestWritingGrade(i){
  const attempt=W,t=WRITING_TASKS[i],answer=W.answers[i];
  if(attempt.pending[i])return attempt.pending[i];
@@ -359,8 +374,52 @@ function requestWritingGrade(i){
 async function gradeWriting(){if(W.busy)return;const attempt=W;W.busy=true;renderWritingResult();
 for(let i=0;i<3;i++){if(W!==attempt)return;const pending=W.pending[i];if(pending)await pending;if(W!==attempt)return;if(!W.results[i])await requestWritingGrade(i);if(W!==attempt)return;if(W.active)renderWritingResult()}
 if(W!==attempt)return;W.busy=false;if(W.active)renderWritingResult()}
-function writingReview(i){const r=W.results[i],t=WRITING_TASKS[i],answer=W.answers[i];let html='<div class="card"><h3>Aufgabe '+(i+1)+' · '+esc(t.title)+'</h3><p class="note">Napisano: '+writingWords(answer)+' / '+t.words+' reči</p>';if(!r){html+='<p class="note">'+esc(W.errors[i]||'Provera u toku…')+'</p><div class="write-review">'+esc(answer)+'</div>';return html+'</div>'}html+='<div class="status">'+r.score+' / '+t.max+' bodova</div>';if(r.empty)return html+'<p>Nema odgovora.</p></div>';const labels=['Ispunjenost zadatka','Povezanost teksta','Vokabular','Gramatičke strukture'];html+='<div class="write-rubric">'+r.rubric.map((x,j)=>'<div><b>'+labels[j]+' · '+esc(String(x.score))+'/'+esc(String(x.max))+'</b><br>'+esc(x.commentSr||'')+'</div>').join('')+'</div><h4>Tvoj tekst</h4><div class="write-review">'+esc(answer)+'</div><h4>Ispravljena verzija</h4><div class="write-review write-review-fixed">'+esc(r.correctedText||answer)+'</div>'+ (r.translationSr?'<details><summary>Prevod</summary><div class="write-review">'+esc(r.translationSr)+'</div></details>':'')+'<h4>Najvažnije greške</h4>'+ (r.sentenceFeedback||[]).map(x=>'<div class="write-rubric"><div><span class="write-review-wrong">'+esc(x.original)+'</span> → <span class="write-review-fixed">'+esc(x.corrected)+'</span><br>'+esc(x.explanationSr||'')+'</div></div>').join('')+'<div class="write-review">'+esc(r.contentFeedback||'')+'</div><p>'+esc(r.feedback||'')+'</p></div>';return html}
-function renderWritingResult(){const m=$('main'),f=$('footer'),old=m.classList.contains('writing-result')?m.scrollTop:0;const complete=W.results.every(Boolean),score=Math.round(W.results.reduce((n,r)=>n+(r?.score||0),0));m.className='main writing-result enter';$('tools').classList.add('hidden');f.classList.remove('exam-footer','focus-footer');f.classList.add('write-result-footer');m.innerHTML='<div class="full"><div class="card"><div class="eyebrow" style="text-align:center;color:#205caf">DE-MAX TUTIN · SCHREIBEN</div>'+(complete?'<div class="resultscore">'+score+'<small>/100</small></div><div class="status '+(score>=60?'':'fail')+'">'+(score>=60?'Bestanden':'Nicht bestanden')+'</div>':'<h2 style="text-align:center">'+(W.busy?'Provera u toku…':'Provera nije kompletna')+'</h2><p class="note" style="text-align:center">Ocenjeno: '+W.results.filter(Boolean).length+' / 3</p>')+'</div>'+WRITING_TASKS.map((_,i)=>writingReview(i)).join('')+'</div>';m.scrollTop=old;f.innerHTML='<button class="btn back" onclick="leaveWriting()">‹ Nazad</button>'+(!complete&&!W.busy?'<button class="btn next" onclick="gradeWriting()">Ponovi proveru</button>':complete?'<button class="btn neutral" onclick="restartWriting()">Ponovi Schreiben</button>':'<button class="btn neutral" disabled>Provera u toku</button>');updateOverallProgress()}
+function writingComparisonTokens(a,b){
+ const x=String(a||'').match(/\s+|[^\s]+/gu)||[];
+ const y=String(b||'').match(/\s+|[^\s]+/gu)||[];
+ if(x.length*y.length>85000)return {old:[{text:String(a),changed:false}],fixed:[{text:String(b),changed:false}]};
+ const dp=Array.from({length:x.length+1},()=>new Uint16Array(y.length+1));
+ for(let i=x.length-1;i>=0;i--)for(let j=y.length-1;j>=0;j--)
+  dp[i][j]=x[i]===y[j]?1+dp[i+1][j+1]:Math.max(dp[i+1][j],dp[i][j+1]);
+ const old=[],fixed=[];
+ function add(arr,txt,changed){
+  if(!txt)return;
+  const last=arr[arr.length-1];
+  if(last&&last.changed===changed)last.text+=txt;
+  else arr.push({text:txt,changed});
+ }
+ let i=0,j=0;
+ while(i<x.length||j<y.length){
+  if(i<x.length&&j<y.length&&x[i]===y[j]){
+   add(old,x[i],false);add(fixed,y[j],false);i++;j++;
+  }else if(i<x.length&&(j>=y.length||dp[i+1][j]>=dp[i][j+1])){
+   add(old,x[i],!/^\s+$/u.test(x[i]));i++;
+  }else{
+   add(fixed,y[j],!/^\s+$/u.test(y[j]));j++;
+  }
+ }
+ return {old,fixed};
+}
+
+function writingMarkedText(parts,cls){return parts.map(p=>p.changed?'<mark class="'+cls+'">'+esc(p.text)+'</mark>':esc(p.text)).join('')}
+function writingReview(i){
+ const r=W.results[i],t=WRITING_TASKS[i],answer=W.answers[i],n=writingWords(answer);
+ let head='<section class="wr-head"><h3>REZULTAT PROVERE · B1</h3><p class="wr-task">Aufgabe '+(i+1)+' · '+esc(t.title)+'</p>';
+ if(!r){return '<article class="wr-root">'+head+'<div class="wr-pending">'+(W.pending[i]?'<span class="wr-spinner" aria-hidden="true"></span><strong>Provera u toku…</strong>':'<strong>'+esc(W.errors[i]||'Čeka na proveru')+'</strong>')+'</div><p>Napisano: '+n+' reči</p></section><section class="wr-section"><h4>TVOJ TEKST</h4><div class="wr-email">'+esc(answer)+'</div></section></article>'}
+ const score=Math.max(0,Math.min(t.max,Number(r.score)||0));
+ head+='<div class="wr-score"><strong><span>'+score+'</span>/'+t.max+' bodova</strong><span>Napisano: '+n+' reči</span></div><div class="wr-earned">Ostvario si '+score+' / '+t.max+' bodova.</div></section>';
+ if(r.empty)return '<article class="wr-root">'+head+'<section class="wr-section"><p>Nema odgovora.</p></section></article>';
+ const names=['Ispunjenost zadatka','Povezanost teksta','Vokabular','Gramatičke strukture'];
+ const corrected=String(r.correctedText??answer),compare=writingComparisonTokens(answer,corrected);
+ let html='<article class="wr-root">'+head+'<section class="wr-section"><h4>KRITERIJUMI OCENJIVANJA</h4>'+ (r.rubric||[]).map((item,j)=>'<div class="wr-criterion"><div class="wr-criterion-head"><b>'+esc(names[j]||item.name)+'</b><span>'+esc(String(item.score))+'/'+esc(String(item.max))+'</span></div><p>'+esc(item.commentSr||'')+'</p></div>').join('')+'</section>';
+ html+='<p class="wr-guide">Crveno označava greške, zeleno ispravke.</p><section class="wr-section wr-original"><h4>1. '+(i===1?'TVOJE MIŠLJENJE':'TVOJ MEJL')+'</h4><div class="wr-email" lang="de">'+writingMarkedText(compare.old,'wr-error')+'</div></section>';
+ html+='<section class="wr-section wr-corrected"><h4>2. ISPRAVLJENA VERZIJA</h4><div class="wr-email" lang="de">'+writingMarkedText(compare.fixed,'wr-fixed')+'</div><details class="wr-translation"><summary>🇷🇸 PREVOD NA SRPSKOM</summary><div>'+esc(r.translationSr||'Prevod nije dostupan.')+'</div></details></section>';
+ const notes=Array.isArray(r.sentenceFeedback)?r.sentenceFeedback.filter(x=>x&&typeof x.original==='string'&&typeof x.corrected==='string'&&x.original!==x.corrected):[];
+ html+='<section class="wr-section"><h4>3. NAJVAŽNIJE GREŠKE</h4>'+(notes.length?notes.slice(0,5).map((x,j)=>'<div class="wr-issue"><h5>ISPRAVKA '+(j+1)+'</h5><div class="wr-issue-wrong"><b>Napisao:</b><div>'+esc(x.original)+'</div></div><div class="wr-issue-right"><b>Ispravljeno:</b><div>'+esc(x.corrected)+'</div></div><p>'+esc(x.explanationSr||'')+'</p></div>').join(''):'<p>Nema izdvojenih rečeničnih ispravki.</p>')+'</section>';
+ html+='<section class="wr-section"><h4>4. ISPUNJENOST ZADATKA</h4><div class="wr-content-feedback">'+esc(r.contentFeedback||'')+'</div></section><section class="wr-section"><h4>5. SAVET ZA VEŽBANJE</h4><p class="wr-tip">'+esc(r.feedback||'')+'</p></section></article>';
+ return html
+}
+function renderWritingResult(){$('footer').classList.remove('review-page-footer');const m=$('main'),f=$('footer'),old=m.classList.contains('writing-result')?m.scrollTop:0;const complete=W.results.every(Boolean),score=Math.round(W.results.reduce((n,r)=>n+(r?.score||0),0));m.className='main writing-result enter';$('tools').classList.add('hidden');f.classList.remove('exam-footer','focus-footer');f.classList.add('write-result-footer');m.innerHTML='<div class="full"><div class="card"><div class="eyebrow" style="text-align:center;color:#205caf">DE-MAX TUTIN · SCHREIBEN</div>'+(complete?'<div class="resultscore">'+score+'<small>/100</small></div><div class="status '+(score>=60?'':'fail')+'">'+(score>=60?'Bestanden':'Nicht bestanden')+'</div>':'<h2 style="text-align:center">'+(W.busy?'Provera u toku…':'Provera nije kompletna')+'</h2><p class="note" style="text-align:center">Ocenjeno: '+W.results.filter(Boolean).length+' / 3</p>')+'</div>'+WRITING_TASKS.map((_,i)=>writingReview(i)).join('')+'</div>';m.scrollTop=old;f.innerHTML='<button class="btn back" onclick="leaveWriting()">‹ Nazad</button>'+(!complete&&!W.busy?'<button class="btn next" onclick="gradeWriting()">Ponovi proveru</button>':complete?'<button class="btn neutral" onclick="restartWriting()">Ponovi Schreiben</button>':'<button class="btn neutral" disabled>Provera u toku</button>');updateOverallProgress()}
 function leaveWriting(){W.active=false;H.active=true;renderHearingResult()}
 function restartWriting(){if(W.busy)return;W=newWriting();startWriting()}
 
