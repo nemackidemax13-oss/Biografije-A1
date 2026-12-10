@@ -333,19 +333,9 @@ function showWritingCheck(i){const d=$('dialog');d.classList.add('write-check-di
 async function checkWritingTask(){if(W.done)return;saveWritingInput();const attempt=W,i=W.part;if(!W.answers[i].trim()||W.pending[i])return;sound();closeWritingFocus();$('writeAnswer')?.blur();if(!W.results[i]){const job=requestWritingGrade(i);updateWritingCheckButton();await job}if(W!==attempt)return;updateWritingCheckButton();if(W.active&&!W.done&&W.part===i)showWritingCheck(i)}
 
 function quickWritingMail(i){
- if(!W.active||W.done||i<0||i>2||i===W.part)return;
- if(!writeFocus){goWriting(i);return}
- saveWritingInput();sound();W.part=i;const t=WRITING_TASKS[i],area=$('writeAnswer');
- area.value=W.answers[i];area.scrollTop=0;
- $('writeHeading').textContent='Schreiben · Aufgabe '+(i+1);
- $('writeChip').textContent=t.minutes+' min · '+t.words+' Wörter';
- $('writeEditorTitle').textContent=i===1?'Meine Meinung':'Meine E-Mail';
- $('writePrompt').innerHTML=writingPrompt();
- const quick=$('writeQuickPrompt');if(quick&&!quick.hidden){quick.innerHTML=writingPrompt();quick.scrollTop=0}
- $('writeNext').textContent=i===2?'Završi':'Dalje ›';
- document.querySelectorAll('[data-write-mail]').forEach(b=>{const active=Number(b.dataset.writeMail)===i;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
- document.querySelectorAll('[data-write-part]').forEach(b=>b.classList.toggle('active',Number(b.dataset.writePart)===i));
- updateWritingCount();updateWritingCheckButton();writingClock();
+ if(!W.active||W.done||i<0||i>2)return;
+ // Always open the full task overview, including when the current mail is tapped.
+ goWriting(i);
 }
 function goWriting(i){if(W.done||i<0||i>2)return;saveWritingInput();closeWritingFocus();W.part=i;sound();renderWriting()}
 function renderWriting(){closeWritingFocus();const m=$('main'),f=$('footer'),t=WRITING_TASKS[W.part];$('tools').classList.add('hidden');m.className='main writing-sheet enter';m.scrollTop=0;f.classList.remove('focus-footer','write-result-footer');f.classList.add('exam-footer');document.documentElement.style.setProperty('--font',W.font+'px');document.documentElement.style.setProperty('--write-font',W.editorFont+'px');
