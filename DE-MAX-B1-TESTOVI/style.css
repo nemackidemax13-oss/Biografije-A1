@@ -1141,3 +1141,59 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 #shell .main.oral-intro .sp-part-card{padding:7px 9px;align-content:center;grid-template-columns:50px minmax(0,1fr) auto}
 #shell .main.oral-intro .sp-note{align-self:center;margin:0 2px;line-height:1.3}
 @media(max-height:500px){#shell .main.writing-result,#shell .main.oral-intro{padding:4px;gap:0}#shell .main.writing-result>.full,#shell .main.oral-intro>.sp-intro{gap:4px}#shell .main.writing-result>.full>.card,#shell .main.oral-intro .sp-info,#shell .main.oral-intro .sp-part-card{padding:4px 7px}#shell .main.oral-intro .sp-hero{padding:4px 6px}#shell .main.oral-intro .sp-hero h1{font-size:22px}}
+
+/* V11: writing assessment and voice-first speaking */
+#shell:has(.writing-sheet,.writing-result,.writing-review-page,.speaking-sheet) .footer .btn.back{background:linear-gradient(135deg,#ef5264,#c92540)!important;color:#fff!important;box-shadow:0 2px 5px #c9254025}
+#shell .footer .btn.slide-key{background:linear-gradient(135deg,#ffe77b,#f5bf38)!important;color:#654700!important;font-weight:900}
+#shell .footer .btn.slide-key:disabled{opacity:.42}
+.mail-check-screen{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:24px;background:radial-gradient(ellipse at 50% 32%,#2d65ad,#15366a 58%,#101e3a);color:#fff;text-align:center;animation:mailCheckIn .3s ease-out}
+.mail-check-screen h1{font-size:clamp(25px,6vw,40px);margin:0;letter-spacing:-.6px;line-height:1.2;color:white}
+.mail-check-screen p{max-width:350px;font-size:14px;line-height:1.5;margin:0;color:#dce9ff}
+.mail-check-brand{font-size:11px;font-weight:850;letter-spacing:2px;color:#b7d6ff}
+.mail-check-orbit{width:124px;height:124px;position:relative;display:grid;place-items:center;margin-bottom:10px}
+.mail-check-orbit:before,.mail-check-orbit:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #9bc5ff35;border-top-color:#8ee7ff;animation:mailCheckSpin 1.65s linear infinite}
+.mail-check-orbit:after{inset:11px;border-top-color:#fbd477;animation:mailCheckSpin 2.4s linear infinite reverse}
+.mail-check-icon{font-size:45px;color:#fff;text-shadow:0 0 25px #90c6ff;animation:mailCheckPulse 1.6s ease-in-out infinite}
+.mail-check-orbit i{position:absolute;width:6px;height:6px;background:#ffdf8c;border-radius:50%;top:12px;right:11px;box-shadow:0 0 10px #ffdf8c}
+.mail-check-orbit i:nth-child(2){top:auto;bottom:7px;right:auto;left:23px;background:#86dfff}
+.mail-check-orbit i:nth-child(3){top:49%;left:-3px;background:white}
+.mail-check-progress{height:5px;border-radius:20px;overflow:hidden;width:min(78%,280px);background:#ffffff26;margin-top:10px}
+.mail-check-progress span{display:block;height:100%;width:42%;border-radius:20px;background:linear-gradient(90deg,#8ee7ff,#fbd477);animation:mailCheckSweep 1.6s ease-in-out infinite}
+.mail-check-label{font-size:12px;color:#e2ebff;font-weight:750}
+.mail-check-chips{display:flex;flex-wrap:wrap;gap:5px;justify-content:center}.mail-check-chips span{border:1px solid #ffffff30;background:#ffffff12;color:#e2ebff;border-radius:20px;padding:5px 8px;font-size:10px}
+.wr-head:has(.wr-score-celebration){background:linear-gradient(135deg,#123a73,#2967b3);color:white;padding:13px;box-shadow:0 6px 16px #173f7225}.wr-head:has(.wr-score-celebration) h3,.wr-head:has(.wr-score-celebration) .wr-task{color:#ecf5ff}
+.wr-score-celebration{display:flex;align-items:center;gap:13px;margin:12px 0}
+.wr-score-ring{flex:none;width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--ring-color) var(--score),#ffffff26 0);animation:mailScoreReveal .65s cubic-bezier(.2,.8,.2,1) both}
+.wr-score-ring>div{width:83px;height:83px;background:#19467f;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.wr-score-ring strong{font-size:33px;line-height:1.1;color:white}.wr-score-ring small{color:#c9e2ff;font-size:13px;font-weight:800}
+.wr-score-caption{display:flex;flex-direction:column;gap:4px;color:#e7f2ff}.wr-score-caption b{font-size:15px;color:white}.wr-score-caption span{font-size:12px}
+.wr-head:has(.wr-score-celebration) .wr-earned{background:#ffffff15;color:white;border-radius:6px;padding:5px 7px}
+.wr-root:has(.wr-score-celebration)>.wr-section{animation:mailResultRise .42s ease-out both}.wr-root:has(.wr-score-celebration)>.wr-section:nth-child(3){animation-delay:.06s}.wr-root:has(.wr-score-celebration)>.wr-section:nth-child(4){animation-delay:.12s}
+.voice-console{background:linear-gradient(180deg,#fff,#f0f6ff);border:1px solid #c2d7ed;box-shadow:0 3px 10px #17467c12;border-radius:13px;padding:8px;gap:6px}
+.voice-top{display:flex;justify-content:space-between;align-items:center;gap:5px;color:#1f4f89;font-size:12px}.voice-state{font-size:10px;color:#617a95;font-weight:800;text-align:right}
+.voice-active .voice-state{color:#c92540;animation:mailCheckPulse 1s ease-in-out infinite}
+.voice-transcript{min-height:47px;max-height:clamp(52px,16dvh,110px);overflow:auto;padding:9px;background:#f8fbff;border:1px solid #d4e2f3;border-radius:8px;color:#205caf;font-size:var(--speak-font,13px);line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere}
+.voice-active .voice-transcript{border-color:#e98596}
+.voice-corrected{max-height:100px;overflow:auto;padding:7px;background:#eaf9ef;color:#137046;border:1px solid #c8ebd2;border-radius:7px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.35;font-size:var(--speak-font,13px)}
+.voice-corrected small{display:block;font-size:10px;font-weight:850;margin-bottom:3px;color:#137046}
+.oral-bubble.student .voice-corrected{margin-top:6px}
+.voice-hint{font-size:10px;color:#9a3c36;line-height:1.3}
+.voice-actions{display:grid;grid-template-columns:1fr 1fr 36px;gap:5px}
+.voice-actions button{border:0;border-radius:9px;min-height:39px;font-weight:850;font-size:12px}
+.voice-mic{color:white;background:linear-gradient(135deg,#eb4c65,#c9223d);display:flex;align-items:center;justify-content:center;gap:7px}
+.voice-mic.recording{background:linear-gradient(135deg,#9f1630,#d71b3e);box-shadow:0 0 0 3px #ef486b30;animation:mailCheckPulse 1.6s ease-in-out infinite}
+.voice-mic span{font-size:15px}.voice-clear{color:#205caf;background:#e0edfb;font-size:21px!important}
+#shell .voice-presentation .oral-presentation{flex:1;justify-content: flex-start}
+#shell .voice-presentation .oral-presentation .sp-task{flex:1;display:flex;flex-direction:column;min-height:0}
+#shell .voice-presentation .sp-slide{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;padding:8px}
+#shell .voice-presentation .sp-slides button{font-size:clamp(9px,2.7vw,12px)}
+#shell .voice-presentation .oral-count{flex:none}
+#shell .voice-presentation .voice-console{max-height:43%;overflow:auto}
+@keyframes mailCheckSpin{to{transform:rotate(360deg)}}
+@keyframes mailCheckPulse{50%{opacity:.72}}
+@keyframes mailCheckSweep{0%{transform:translateX(-105%)}100%{transform:translateX(245%)}}
+@keyframes mailCheckIn{from{opacity:0}to{opacity:1}}
+@keyframes mailScoreReveal{from{opacity:0;transform:scale(.65) rotate(-18deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes mailResultRise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-height:500px){.voice-transcript{max-height:55px;min-height:35px}.voice-actions button{min-height:32px}.voice-console{padding:5px;gap:3px}.voice-corrected{max-height:55px}}
+@media(prefers-reduced-motion:reduce){.mail-check-screen,.mail-check-orbit:before,.mail-check-orbit:after,.mail-check-icon,.mail-check-progress span,.wr-score-ring,.wr-root>.wr-section,.voice-active .voice-state,.voice-mic.recording{animation:none!important}}
