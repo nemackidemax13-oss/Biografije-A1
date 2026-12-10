@@ -1263,3 +1263,6 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 .v14-history-card b{font-size:12px}
 .v14-history-card p{margin:0;font-size:16px;line-height:1.45;white-space:pre-wrap}
 .v14-history-card .v12-inline{margin-top:2px}
+
+/* V15: green finish-dialogue button, retain yellow slide navigation */
+#shell .oral-live:not(.voice-presentation) .v12-control>.v12-right{background:linear-gradient(135deg,#24bd79,#098354);color:#fff;font-weight:850}
