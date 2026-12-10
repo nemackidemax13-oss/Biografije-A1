@@ -1197,3 +1197,36 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 @keyframes mailResultRise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
 @media(max-height:500px){.voice-transcript{max-height:55px;min-height:35px}.voice-actions button{min-height:32px}.voice-console{padding:5px;gap:3px}.voice-corrected{max-height:55px}}
 @media(prefers-reduced-motion:reduce){.mail-check-screen,.mail-check-orbit:before,.mail-check-orbit:after,.mail-check-icon,.mail-check-progress span,.wr-score-ring,.wr-root>.wr-section,.voice-active .voice-state,.voice-mic.recording{animation:none!important}}
+
+/* V12 — compact A1-professor-inspired speaking layout */
+#shell .footer .btn.mail-repeat{background:linear-gradient(135deg,#3388eb,#215cb4)!important;color:#fff!important;font-weight:850}
+#shell .oral-live{gap:7px}
+.v12-prof,.v12-student{border:1px solid;border-radius:13px;padding:10px;display:flex;flex-direction:column;gap:6px;min-height:0;overflow:auto;overscroll-behavior:contain}
+.v12-prof{background:#fff0f1;border-color:#f0cdd3;color:#9b2942;flex:1 1 0}
+.v12-student{background:#eaf3ff;border-color:#cddff4;color:#205caf;flex:1 1 0}
+.v12-role,.v12-student .voice-top b{font-size:12px;font-weight:900;flex:none}
+.v12-prof-text,.v12-student-text{font-size:clamp(14px,4.1vw,19px);line-height:1.36;white-space:pre-wrap;overflow-wrap:anywhere;min-height:0}
+.v12-student-text{flex:1;overflow:auto;padding:5px 0}
+.v12-inline{display:flex;gap:5px;flex-wrap:wrap;align-items:center;flex:none}
+.v12-listen,.v12-translate{flex:none;border:0;min-height:27px;border-radius:8px;padding:5px 10px;font-size:11px;font-weight:850;align-self:flex-start}
+.v12-listen{background:linear-gradient(135deg,#22b963,#078548);color:#fff}
+.v12-translate{background:linear-gradient(135deg,#ffe983,#ffd044);color:#664800}
+.v12-trans{background:#fff9db;border:1px solid #eadba7;border-radius:8px;padding:7px 8px;color:#51451f;font-size:13px;line-height:1.35;white-space:pre-wrap;flex:none}
+.v12-trans[hidden]{display:none!important}
+.v12-control{flex:none;display:grid;grid-template-columns:1fr 65px 1fr;align-items:center;gap:8px;background:#ffffffd9;border:1px solid #d9e7f6;border-radius:15px;padding:7px 9px}
+.v12-control>button{border:0;border-radius:12px;min-height:39px;color:#fff;font-size:12px;font-weight:900;padding:5px}
+.v12-send{background:linear-gradient(135deg,#35ce76,#13a656)}
+.v12-right{background:linear-gradient(135deg,#8577ed,#6551d5)}
+.v12-mic-wrap{display:flex;flex-direction:column;align-items:center;gap:3px}
+.v12-mic{border:0;border-radius:50%;width:55px;height:55px;display:grid;place-items:center;background:linear-gradient(135deg,#57c9fa,#2484e9);color:#fff;box-shadow:0 0 0 5px #d9f0fe,0 4px 13px #257ace45}
+.v12-mic.recording{background:linear-gradient(135deg,#ff677d,#cc2545);box-shadow:0 0 0 5px #fbdce2;animation:mailCheckPulse 1.4s infinite}
+.v12-stop{width:17px;height:17px;background:white;border-radius:3px}
+.v12-mic-wrap small{font-size:10px;color:#567399;font-weight:750}
+#shell .voice-presentation .oral-presentation{flex:1.25 1 0;min-height:0}
+#shell .voice-presentation .v12-student{flex:.75 1 0}
+#shell .voice-presentation .v12-right{background:linear-gradient(135deg,#ffe77b,#f5bf38);color:#654700}
+#shell .oral-live .sp-nav button.active{opacity:1;background:#205caf;color:#fff}
+#shell .oral-live .oral-task-toggle[open]{max-height:35%;overflow:auto}
+@media(min-width:800px){#shell .oral-live>.v12-prof,#shell .oral-live>.v12-student,#shell .oral-live>.v12-control{width:100%;max-width:850px;margin:0 auto}}
+@media(max-height:480px){.v12-prof,.v12-student{padding:5px 7px;gap:3px}.v12-control{padding:4px 6px;grid-template-columns:1fr 48px 1fr;gap:5px}.v12-mic{height:42px;width:42px}.v12-control>button{min-height:30px}.v12-prof-text,.v12-student-text{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.v12-mic.recording{animation:none}}
