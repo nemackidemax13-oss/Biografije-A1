@@ -431,9 +431,9 @@ function restartWriting(){if(!W.done||W.busy||!W.results.every(Boolean))return;r
 /* Shared oral exam module; each test supplies its own SPEAKING data. */
 function newSpeaking(){return {active:false,phase:'intro',part:0,theme:null,slide:0,translation:false,font:13,notes:{},completed:[false,false,false],end:0,recordings:[null,null,null],recorder:null,stream:null,recording:false,requesting:false,stopping:false,error:'',recordStart:0,recordPromise:null}}
 let P=newSpeaking();
-function resetSpeaking(){const old=P;P=newSpeaking();if(old.recorder&&old.recorder.state!=='inactive'){try{old.recorder.stop()}catch(e){}}old.stream?.getTracks().forEach(t=>t.stop());old.recordings.forEach(r=>{if(r?.url)URL.revokeObjectURL(r.url)})}
+function resetSpeaking(){const old=P;P=newSpeaking();$('footer')?.classList.remove('speaking-footer');if(old.recorder&&old.recorder.state!=='inactive'){try{old.recorder.stop()}catch(e){}}old.stream?.getTracks().forEach(t=>t.stop());old.recordings.forEach(r=>{if(r?.url)URL.revokeObjectURL(r.url)})}
 function startSpeaking(){if(!TEST.SPEAKING||!W.done||!W.results.every(Boolean))return;W.active=false;W.reviewIndex=null;H.active=false;P.active=true;sound();renderSpeaking()}
-function leaveSpeaking(){if(P.recording||P.requesting||P.stopping)return;P.active=false;W.active=true;renderWritingResult()}
+function leaveSpeaking(){if(P.recording||P.requesting||P.stopping)return;P.active=false;$('footer').classList.remove('speaking-footer');W.active=true;renderWritingResult()}
 function speakingClock(){if(!P.active)return;const t=$('speakTimer');if(t){const remaining=P.end?Math.max(0,Math.ceil((P.end-Date.now())/1000)):P.phase==='intro'?900:0;t.textContent=hearTime(remaining);t.classList.toggle('urgent',!!P.end&&remaining<30)}const r=$('speakRecordTime');if(r&&P.recording)r.textContent=hearTime((Date.now()-P.recordStart)/1000);if(P.phase==='prep'&&P.end&&Date.now()>=P.end){P.phase='ready';P.end=0;renderSpeaking()}}
 function speakingNotesKey(){return P.part===1?'theme-'+P.theme+'-slide-'+P.slide:'teil-'+P.part}
 function saveSpeakingNotes(value){if(P.phase==='prep')P.notes[speakingNotesKey()]=value}
