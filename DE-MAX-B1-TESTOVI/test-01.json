@@ -1165,5 +1165,80 @@
     "Pročitajte situacije 13–19 i oglase a–j. Svaki oglas se može koristiti samo jednom. Oglas i je već upotrebljen u primeru. Za situaciju bez odgovarajućeg oglasa upišite 0.",
     "Pročitajte tekstove 20–26. Izaberite da li je osoba za zabranu: da ili ne.",
     "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
-  ]
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Besuch im Krankenhaus und Hilfe planen",
+      "situation": "Ein Teilnehmer aus dem Deutschkurs hatte einen Unfall und liegt im Krankenhaus. Diese Woche möchten Sie ihn besuchen und ein Geschenk von der ganzen Gruppe mitbringen. Nächste Woche kann er das Krankenhaus verlassen. Da er allein lebt, wird er Hilfe brauchen. Überlegen Sie, wie Sie ihn unterstützen können.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wann besuchen? (Tag, Uhrzeit?)",
+        "Wie hinkommen?",
+        "Was mitnehmen?",
+        "Wie kann man helfen? (vom Krankenhaus abholen, einkaufen …)",
+        "…"
+      ],
+      "sr": "Polaznik kursa nemačkog imao je nezgodu i nalazi se u bolnici. Ove nedelje želite da ga posetite i odnesete poklon od cele grupe. Sledeće nedelje izlazi iz bolnice. Živi sam i trebaće mu pomoć. Dogovorite kada ćete ga posetiti, kako ćete stići, šta ćete poneti i kako ćete mu pomoći."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Brauchen Kinder Mobiltelefone?",
+          "quote": "„Papa, ich will ein Handy!“",
+          "sr": "Da li su deci potrebni mobilni telefoni?",
+          "home": "Die Rolle von Handys in meinem Heimatland"
+        },
+        {
+          "title": "Sehen Kinder zu viel fern?",
+          "quote": "„Mama, es ist gerade so lustig … nur noch 5 Minuten!“",
+          "sr": "Da li deca previše gledaju televiziju?",
+          "home": "Die Situation in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  }
 }
