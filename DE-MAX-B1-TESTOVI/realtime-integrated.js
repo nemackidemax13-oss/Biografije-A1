@@ -9,7 +9,7 @@ const refresh=()=>{if(active())renderSpeaking()};
 function send(s,e){if(live===s&&s.dc?.readyState==='open')s.dc.send(JSON.stringify(e))}
 function stop(message='Veza zaustavljena. Možeš ponovo uključiti mikrofon.'){
  const s=live;live=null;closing=false;
- if(s){clearTimeout(s.deadline);clearTimeout(s.connectTimer);clearTimeout(s.unlock);s.abort.abort();s.stream?.getTracks().forEach(t=>t.stop());try{s.dc?.close();s.pc?.close()}catch{}s.audio?.pause();s.audio?.remove();}
+ if(s){clearTimeout(s.deadline);clearTimeout(s.connectTimer);clearTimeout(s.unlock);s.abort.abort();s.stream?.getTracks().forEach(t=>t.stop());try{s.dc?.close();s.pc?.close()}catch{}s.audio?.pause();s.audio?.remove();s.audioContext?.close().catch(()=>{});}
  notice=message;
 }
 function fail(s,m){if(live===s){stop(m);refresh()}}
@@ -59,14 +59,14 @@ function unlock(s){if(live!==s)return;s.teacherTalking=false;s.ready=true;s.stre
 async function start(){
  if(!active()||live||closing)return;
  if(P.part===1&&P.theme===null)return;
- const s={owner:P,part:P.part,abort:new AbortController(),pending:new Set(),slides:new Map(),ready:false,muted:false,planning:false,planned:'',teacherTalking:true,translations:[],speaking:false,configured:false,seen:new Set()};live=s;notice='Povezivanje sa profesorkom…';oralStopVoice();oralStopRecognition();refresh();
+ const s={owner:P,part:P.part,abort:new AbortController(),pending:new Set(),slides:new Map(),ready:false,muted:false,planning:false,planned:'',teacherTalking:true,translations:[],speaking:false,configured:false,seen:new Set()};live=s;try{const C=window.AudioContext||window.webkitAudioContext;if(C){s.audioContext=new C();s.audioContext.resume().catch(()=>{})}}catch{}notice='Povezivanje sa profesorkom…';oralStopVoice();oralStopRecognition();refresh();
  s.connectTimer=setTimeout(()=>fail(s,'Povezivanje traje predugo. Pokušaj ponovo.'),35000);
  try{
  if(!navigator.mediaDevices?.getUserMedia||!window.RTCPeerConnection)throw Error('Pregledač ne podržava mikrofon ili WebRTC.');
  s.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
  if(live!==s){s.stream.getTracks().forEach(t=>t.stop());return}
  s.pc=new RTCPeerConnection();s.audio=document.createElement('audio');s.audio.autoplay=true;s.audio.volume=1;s.audio.muted=false;s.audio.playsInline=true;s.audio.style.display='none';document.body.append(s.audio);
- s.pc.ontrack=e=>{if(live===s){s.audio.srcObject=e.streams[0]||new MediaStream([e.track]);s.audio.play().catch(()=>{notice='Pritisni Slušaj za reprodukciju.';refresh()})}};
+ s.pc.ontrack=e=>{if(live===s){const stream=e.streams[0]||new MediaStream([e.track]);s.audio.srcObject=stream;try{const ctx=s.audioContext;if(ctx?.state==='running'){const source=ctx.createMediaStreamSource(stream),gain=ctx.createGain(),limiter=ctx.createDynamicsCompressor(),output=ctx.createMediaStreamDestination();gain.gain.value=1.5;limiter.threshold.value=-6;limiter.ratio.value=4;source.connect(gain).connect(limiter).connect(output);s.audio.srcObject=output.stream;s.audioNodes=[source,gain,limiter,output]}}catch{}s.audio.play().catch(()=>{notice='Pritisni Slušaj za reprodukciju.';refresh()})}};
  s.stream.getAudioTracks().forEach(t=>{t.enabled=false;s.pc.addTrack(t,s.stream)});
  s.dc=s.pc.createDataChannel('oai-events');
  s.dc.onopen=()=>{if(live!==s)return;send(s,{type:'session.update',session:{type:'realtime',instructions:instructions(s.part)+' Beende jeden Satz vollständig, sprich das letzte Wort vollständig aus.',max_output_tokens:1200,audio:{output:{speed:0.85},input:{turn_detection:{type:'semantic_vad',eagerness:'low',create_response:false,interrupt_response:false}}}}})};
