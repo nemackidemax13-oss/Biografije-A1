@@ -17,8 +17,35 @@ function instructions(part){
  const d=TEST.SPEAKING,theme=oralTheme()?.title||'';
  const task=part===0?JSON.stringify(d.part1):part===1?JSON.stringify({theme,slides:d.part2.slides}):JSON.stringify({theme,task:d.part3,actualPresentation:oralState().slides});
  const resume=oralState().history[part].slice(-12).map(x=>({role:x.role,text:x.text}));
- return oralExamRules+" STRIKTE ANTWORTREGEL: Pro gesprochenem Beitrag maximal zwei kurze Sätze, möglichst insgesamt 8–22 Wörter. Nur eine konkrete Frage. Keine langen Erklärungen, Wiederholungen oder Aufzählungen. Sprich langsam, klar und natürlich, mit kurzen Pausen und deutlicher Aussprache auf B1-Niveau. Warte danach auf den Lernenden. Bei einer Korrektur: ein kurzes korrektes Beispiel und höchstens eine kurze Frage oder Aufforderung. Diese Regel gilt auch für Begrüßung und Abschluss."+' Sprich nur Deutsch. Sei freundlich und kurz. Akzeptiere korrigierte Sätze auch mit Zusatz sofort. Stelle höchstens eine Frage pro Antwort. '+(part===0?'Beginne selbst, plane gemeinsam, schließe nach allen Punkten freundlich ab.':part===1?'Begrüße kurz, bitte den Lernenden um seine Präsentation; danach höre zu und unterbrich nicht.': 'Stelle eine Frage zur tatsächlichen Präsentation, warte auf die Antwort und frage passend nach. Lobe am Ende.')+' Aufgabe: '+task+' Bisheriger Verlauf (nur als Kontext): '+JSON.stringify(resume);
+ return oralExamRules+" STRIKTE ANTWORTREGEL: Pro gesprochenem Beitrag maximal zwei kurze Sätze, höchstens 16 Wörter. Nur ein Thema pro Antwort. Einfache Hauptsätze mit A1-A2-Wortschatz. Nur eine konkrete Frage. Keine langen Erklärungen, Wiederholungen oder Aufzählungen. Sprich langsam, klar und natürlich, mit kurzen Pausen und deutlicher Aussprache auf B1-Niveau. Warte danach auf den Lernenden. Bei einer Korrektur: ein kurzes korrektes Beispiel und höchstens eine kurze Frage oder Aufforderung. Diese Regel gilt auch für Begrüßung und Abschluss."+' Sprich nur Deutsch. Sei freundlich und kurz. Akzeptiere korrigierte Sätze auch mit Zusatz sofort. Stelle höchstens eine Frage pro Antwort. '+(part===0?'Beginne selbst, plane gemeinsam, schließe nach allen Punkten freundlich ab.':part===1?'Begrüße kurz, bitte den Lernenden um seine Präsentation; danach höre zu und unterbrich nicht.': 'Stelle eine Frage zur tatsächlichen Präsentation, warte auf die Antwort und frage passend nach. Lobe am Ende.')+' Aufgabe: '+task+' Bisheriger Verlauf (nur als Kontext): '+JSON.stringify(resume);
 }
+
+function shortEnough(t){
+ const words=String(t||'').match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)||[];
+ const sentences=String(t||'').trim().match(/[^.!?]+[.!?]+/g)||[];
+ return words.length>=2&&words.length<=16&&sentences.length>=1&&sentences.length<=2&&((t.match(/\?/g)||[]).length<=1)&&/[.!?]$/.test(t.trim())&&!/\n/.test(t.trim())&&!/[:;{}]/.test(t);
+}
+function simpleFallback(s){
+ if(s.part===1)return 'Bitte beginne mit deiner Präsentation.';
+ const h=oralState().history[s.part],last=h.filter(x=>x.role==='teacher').at(-1)?.text||'';
+ if(s.part===0&&TEST.id==='01'&&!last)return 'Wir wollen ihn im Krankenhaus besuchen. Wann hast du Zeit?';
+ return last==='Was meinst du dazu?'?'Hast du einen anderen Vorschlag?':'Was meinst du dazu?';
+}
+function lockTeacher(s){
+ if(live!==s)return;s.teacherTalking=true;s.stream?.getAudioTracks().forEach(t=>t.enabled=false);clearTimeout(s.unlock);s.unlock=setTimeout(()=>fail(s,'Glasovni odgovor nije stigao. Pokušaj ponovo.'),45000);refresh();
+}
+function speakShort(s,t){
+ if(live!==s)return;
+ if(!shortEnough(t))t=simpleFallback(s);
+ s.planned=t;s.planning=false;lockTeacher(s);
+ send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxSpeech:'1'},output_modalities:['audio'],input:[],instructions:'Lies ausschließlich den folgenden deutschen Text genau und vollständig vor. Wort für Wort, nichts hinzufügen, nichts beantworten, danach sofort schweigen. Sprich langsam und deutlich. TEXT: '+JSON.stringify(t)}});
+}
+function planShort(s,retry=false){
+ if(live!==s||closing||(!retry&&s.planning))return;
+ s.planning=true;lockTeacher(s);
+ send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxPlan:retry?'retry':'first'},output_modalities:['text'],input:[],instructions:instructions(s.part)+'\nSCHREIBE NUR die nächste gesprochene Antwort auf Deutsch, keine Übersetzung, keine Regieanweisung, keine Absätze. MAXIMAL 16 WÖRTER, MAXIMAL ZWEI KURZE SÄTZE, genau EINE Frage oder kurze abschließende Aussage. Nur EINEN Punkt der Aufgabe pro Beitrag behandeln. A1-A2-Wortschatz, einfache Hauptsätze. Keine langen Nebensätze. Reagiere konkret auf den letzten Schülerbeitrag. Beispiel: Samstag passt mir gut. Um wie viel Uhr treffen wir uns? '+(retry?'Der vorige Entwurf war zu lang. Formuliere ihn neu mit höchstens 12 Wörtern.':'')}});
+}
+
 function append(s,role,txt,slide){
  const t=String(txt||'').trim();if(!t||P!==s.owner||P.part!==s.part)return;
  const o=oralState(),h=o.history[s.part];
@@ -32,7 +59,7 @@ function unlock(s){if(live!==s)return;s.teacherTalking=false;s.ready=true;s.stre
 async function start(){
  if(!active()||live||closing)return;
  if(P.part===1&&P.theme===null)return;
- const s={owner:P,part:P.part,abort:new AbortController(),pending:new Set(),slides:new Map(),ready:false,muted:false,teacherTalking:true,translations:[],speaking:false,configured:false,seen:new Set()};live=s;notice='Povezivanje sa profesorkom…';oralStopVoice();oralStopRecognition();refresh();
+ const s={owner:P,part:P.part,abort:new AbortController(),pending:new Set(),slides:new Map(),ready:false,muted:false,planning:false,planned:'',teacherTalking:true,translations:[],speaking:false,configured:false,seen:new Set()};live=s;notice='Povezivanje sa profesorkom…';oralStopVoice();oralStopRecognition();refresh();
  s.connectTimer=setTimeout(()=>fail(s,'Povezivanje traje predugo. Pokušaj ponovo.'),35000);
  try{
  if(!navigator.mediaDevices?.getUserMedia||!window.RTCPeerConnection)throw Error('Pregledač ne podržava mikrofon ili WebRTC.');
@@ -42,21 +69,22 @@ async function start(){
  s.pc.ontrack=e=>{if(live===s){s.audio.srcObject=e.streams[0]||new MediaStream([e.track]);s.audio.play().catch(()=>{notice='Pritisni Slušaj za reprodukciju.';refresh()})}};
  s.stream.getAudioTracks().forEach(t=>{t.enabled=false;s.pc.addTrack(t,s.stream)});
  s.dc=s.pc.createDataChannel('oai-events');
- s.dc.onopen=()=>{if(live!==s)return;send(s,{type:'session.update',session:{type:'realtime',instructions:instructions(s.part)+' Beende jeden Satz vollständig, sprich das letzte Wort vollständig aus.',max_output_tokens:1200,audio:{output:{speed:0.85},input:{turn_detection:{type:'semantic_vad',eagerness:'low',create_response:s.part!==1,interrupt_response:false}}}}})};
+ s.dc.onopen=()=>{if(live!==s)return;send(s,{type:'session.update',session:{type:'realtime',instructions:instructions(s.part)+' Beende jeden Satz vollständig, sprich das letzte Wort vollständig aus.',max_output_tokens:1200,audio:{output:{speed:0.85},input:{turn_detection:{type:'semantic_vad',eagerness:'low',create_response:false,interrupt_response:false}}}}})};
  s.dc.onmessage=e=>{
   if(live!==s)return;let v;try{v=JSON.parse(e.data)}catch{return}
-  if(v.type==='session.updated'&&!s.configured){s.configured=true;clearTimeout(s.connectTimer);s.deadline=setTimeout(()=>{if(live===s){stop('Probno vreme je isteklo. Sačuvan je primljeni transkript.');refresh()}},Math.min(300,TEST.SPEAKING.durations[s.part]+60)*1000);send(s,{type:'response.create',response:{instructions:instructions(s.part)+' '+(s.part===0?(oralState().history[0].length?'Setze das Gespräch konkret anhand des bisherigen Verlaufs fort.':'Beginne direkt mit der konkreten Situation aus der Aufgabe. '+(TEST.id==='01'?'Sage: Hallo, wir wollen unseren Kursteilnehmer diese Woche im Krankenhaus besuchen. Wann hast du Zeit?':'Nenne den konkreten Anlass und frage nach dem ersten Stichpunkt.')+' Frage niemals, was geplant werden soll; die Aufgabe ist bereits bekannt.'):s.part===1?'Bitte den Lernenden kurz um seine Präsentation und höre danach zu.':'Stelle genau eine konkrete Frage zur tatsächlichen Präsentation.')}});s.unlock=setTimeout(()=>{if(live===s&&!s.ready)fail(s,'Glasovni odgovor nije stigao. Pokušaj ponovo.')},45000)}
+  if(v.type==='session.updated'&&!s.configured){s.configured=true;clearTimeout(s.connectTimer);s.deadline=setTimeout(()=>{if(live===s){stop('Probno vreme je isteklo. Sačuvan je primljeni transkript.');refresh()}},Math.min(300,TEST.SPEAKING.durations[s.part]+60)*1000);if(s.part===1)speakShort(s,'Bitte beginne mit deiner Präsentation.');else if(s.part===0&&TEST.id==='01'&&!oralState().history[0].length)speakShort(s,'Wir wollen ihn im Krankenhaus besuchen. Wann hast du Zeit?');else planShort(s);}
   if(v.type==='input_audio_buffer.speech_started'){s.speaking=true;if(v.item_id)s.slides.set(v.item_id,P.slide+1);refresh()}
   if(v.type==='input_audio_buffer.speech_stopped'){s.speaking=false;refresh()}
   if(v.type==='input_audio_buffer.committed'){if(v.item_id){s.pending.add(v.item_id);if(!s.slides.has(v.item_id))s.slides.set(v.item_id,P.slide+1)}refresh()}
-  if(v.type==='conversation.item.input_audio_transcription.completed'){s.pending.delete(v.item_id);if(!s.seen.has(v.item_id)){s.seen.add(v.item_id);append(s,'student',v.transcript,s.slides.get(v.item_id))}refresh()}
+  if(v.type==='conversation.item.input_audio_transcription.completed'){s.pending.delete(v.item_id);if(!s.seen.has(v.item_id)){s.seen.add(v.item_id);append(s,'student',v.transcript,s.slides.get(v.item_id));if(s.part!==1&&!closing&&String(v.transcript||'').trim())planShort(s)}refresh()}
   if(v.type==='conversation.item.input_audio_transcription.failed'){s.pending.delete(v.item_id);notice='Deo govora nije prepoznat. Ponovi ga.';refresh()}
-  if(v.type==='response.output_audio_transcript.done'){append(s,'teacher',v.transcript)}
-  if(v.type==='response.created'&&v.response?.metadata?.demaxTranslation===undefined){clearTimeout(s.unlock);s.teacherTalking=true;s.stream.getAudioTracks().forEach(t=>t.enabled=false);refresh()}
+  if(v.type==='response.output_audio_transcript.done'){const actual=String(v.transcript||'').trim();if(actual){append(s,'teacher',shortEnough(actual)?actual:(s.planned||simpleFallback(s)));const h=oralState().history[s.part];if(h.at(-1)?.role==='teacher')h.at(-1).rawText=actual;}}
+  if(v.type==='response.created'&&v.response?.metadata?.demaxTranslation===undefined&&v.response?.metadata?.demaxPlan===undefined){clearTimeout(s.unlock);s.teacherTalking=true;s.stream.getAudioTracks().forEach(t=>t.enabled=false);refresh()}
   if(v.type==='output_audio_buffer.started'){clearTimeout(s.unlock);s.teacherTalking=true;s.stream.getAudioTracks().forEach(t=>t.enabled=false);refresh()}
-  if(v.type==='output_audio_buffer.stopped'){clearTimeout(s.unlock);s.unlock=setTimeout(()=>unlock(s),400)}
+  if(v.type==='output_audio_buffer.stopped'&&!s.planning){clearTimeout(s.unlock);s.unlock=setTimeout(()=>unlock(s),400)}
   if(v.type==='response.done'){
-   const r=v.response||{},key=r.metadata?.demaxTranslation;
+   const r=v.response||{},key=r.metadata?.demaxTranslation,plan=r.metadata?.demaxPlan;
+   if(plan!==undefined){const draft=(r.output||[]).flatMap(x=>x.content||[]).map(x=>x.text||'').join('').trim();if(r.status==='completed'&&shortEnough(draft)){speakShort(s,draft)}else if(plan==='first'){planShort(s,true)}else{speakShort(s,simpleFallback(s))}return;}
    if(key!==undefined){const item=oralState().history[s.part][Number(key)];const t=(r.output||[]).flatMap(x=>x.content||[]).map(x=>x.text||'').join('').trim();if(item&&t&&r.status==='completed'){item.translationSr=t;refresh()}return}
    if(r.status==='failed'||r.status==='cancelled'||r.status==='incomplete'){notice='Glasovni odgovor nije završen. Pokušaj ponovo.';if(!s.ready||r.status==='failed'){fail(s,notice);return}}
    if(r.status==='failed'){notice='Glasovni odgovor nije uspeo. Proveri API nalog.';refresh()}
