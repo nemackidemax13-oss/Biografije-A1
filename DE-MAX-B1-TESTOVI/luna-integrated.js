@@ -208,6 +208,37 @@ style.textContent +=
 '#shell .luna-student-sr{background:#eef5ff;border-color:#cbdff7;color:#3a587a}#shell .luna-has-answer{border-left-color:#397bd4!important}'+
 '#shell .voice-presentation .v12-student{max-height:40%;flex:0 0 auto}#shell .voice-presentation .oral-presentation{overflow:auto}'+
 '#shell .sp-theme{padding:9px!important}#shell .sp-slide{padding:9px!important}#shell .sp-slide h2,#shell .sp-slide h3{margin:4px 0}#shell .sp-slide p{margin:4px 0}';
+
+style.textContent +=
+'#shell .oral-live .v20-task-title span{font-size:9px!important;line-height:1.1!important;padding:3px 5px!important;border-radius:5px!important;box-shadow:none!important;min-height:0!important}'+
+'#shell .oral-live .oral-topic .v12-translate{font-size:9px!important;min-height:19px!important;padding:3px 5px!important;border-radius:5px!important;background:#c42139;color:white}'+
+'#shell .oral-live .v21-speaking-head{column-gap:5px;min-height:23px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}'+
+'#shell .oral-live .v21-speaking-head .v21-prep-label{justify-self:end;display:flex;align-items:center}'+
+'#shell .oral-live .v21-speaking-head .timer{font-size:16px!important;line-height:1.05;color:#c51f39}'+
+'#shell .oral-live .luna-translate-all{font-size:9px;padding:3px 6px;border-radius:6px;white-space:nowrap}'+
+'#shell .oral-live .v12-prof-text{color:#b3223c!important}'+
+'#shell .oral-live .luna-repeat-mark{display:inline;color:#a32b17;background:#ffedaa;border-radius:5px;padding:1px 3px;box-decoration-break:clone;-webkit-box-decoration-break:clone;font-weight:800;box-shadow:inset 0 -1px #e8bf4e}'+
+'@media(max-height:480px){#shell .oral-live .v21-speaking-head .timer{font-size:14px!important}}';
+function markRepeat(el,turn){
+ if(!el||!turn)return;
+ const t=el.textContent||'';
+ if(!t)return;
+ const correction=typeof turn.correction==='string'?turn.correction.trim():String(turn.correction?.corrected||'').trim();
+ const quotes=[...t.matchAll(/„[^“”\n]+[“”]|“[^”\n]+”|«[^»\n]+»|»[^«\n]+«|"[^"\n]+"/g)];
+ const cue=oralRepeatRequest(t)||/korrektur|korrekt heißt|sagen sie|sag bitte|richtig heißt|besser wäre|sprich nach|formulieren sie/i.test(t);
+ let start=-1,end=-1;
+ if(correction){
+  const norm=correction.replace(/^[„“«»"]+|[“”«»"]+$/g,'').trim();
+  const q=quotes.find(m=>m[0].slice(1,-1).trim()===norm||m[0].slice(1,-1).trim().replace(/[.!?]$/,'')===norm.replace(/[.!?]$/,''));
+  if(q){start=q.index;end=start+q[0].length}
+  else if(norm.length>2&&cue){start=t.indexOf(norm);if(start>=0)end=start+norm.length}
+ }
+ if(start<0&&cue&&quotes.length){const q=quotes.find(m=>/korrektur|sagen sie|sag bitte|wiederhol|richtig|sprich|besser/i.test(t.slice(Math.max(0,m.index-90),m.index)))||quotes[0];start=q.index;end=start+q[0].length}
+ if(start<0||end<=start)return;
+ const mark=document.createElement('mark');mark.className='luna-repeat-mark';mark.textContent=t.slice(start,end);mark.setAttribute('aria-label','Ponovi: '+mark.textContent);
+ el.replaceChildren(document.createTextNode(t.slice(0,start)),mark,document.createTextNode(t.slice(end)));
+}
+
 document.head.append(style);
 const originalSound=sound;sound=function(...args){if(P.active&&P.phase==='talk')return;return originalSound(...args)};
 oralComposer=function(){
@@ -242,6 +273,7 @@ renderSpeaking=function(){
   const student=m.querySelector('.v12-student');if(student&&o.lunaShown&&!o.listening)student.classList.add('luna-has-answer');
   const task=m.querySelector('.oral-topic');if(task&&!task.querySelector('button')){const b=document.createElement('button');b.className='v12-translate';b.textContent='Postavka ›';b.onclick=oralOpenTask;task.append(' ',b)}
   const prof=m.querySelector('.v12-prof');
+  if(prof){const turn=[...o.history[P.part]].reverse().find(x=>x.role==='teacher');const el=prof.querySelector('.v12-prof-text');if(turn&&el&&el.textContent.trim()===turn.text.trim())markRepeat(el,turn)}
   if(prof){prof.classList.toggle('luna-speaking',aliveSpeech());const b=prof.querySelector('.v12-listen');if(b&&aliveSpeech()){b.textContent='⏸';b.setAttribute('aria-label','Pauziraj zvuk');b.removeAttribute('onclick');b.onclick=()=>{oralStopVoice();renderSpeaking()}}}
   if(o.nextQuestionAt&&P.part===1&&!m.querySelector('#v17NextProgress'))m.insertAdjacentHTML('beforeend',oralNextProgressHTML(o));
   if(P.part===1&&P.theme!==null){const slide=m.querySelector('.sp-slide');if(slide){const bar=document.createElement('div');bar.className='luna-card-progress';bar.setAttribute('aria-label','Kartica '+(P.slide+1)+' od 5');bar.innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(i<=P.slide?'on':'')+'"></i>').join('');slide.prepend(bar)}}
