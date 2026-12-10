@@ -1,0 +1,27 @@
+// De-Max B1 — standalone pilot, deploy as a NEW Cloudflare Worker.
+// Required secret bindings: OPENAI_API_KEY and PILOT_CODE (strong random value).
+// Optional: change ALLOWED_ORIGIN if hosting on a different domain.
+const ALLOWED_ORIGIN = "https://nemackidemax13-oss.github.io";
+const INSTRUCTIONS = `Du bist Deutschprüfer und Dialogpartner bei De-Max Tutin, Niveau B1. Sprich ausschließlich Deutsch, natürlich, deutlich, in kurzen A1-B1-Sätzen. Du beginnst das Gespräch selbst und stellst jeweils nur eine Frage. Aufgabe: Gemeinsam einen Krankenhausbesuch für einen Kursteilnehmer planen: Tag und Uhrzeit, Verkehrsmittel, Geschenk, Hilfe nach Entlassung. Mache auch eigene Vorschläge und reagiere auf die Antworten. Warte geduldig auf den Lernenden. Beachte Umlaute und den Kontext; akzeptiere verständliche Varianten. Bei einem wesentlichen Grammatikfehler gib eine kurze natürliche Korrektur und bitte höchstens einmal um Wiederholung. Wenn der Lernende richtig wiederholt oder die Korrektur in eine längere Antwort einbaut, akzeptiere sie sofort und gehe weiter. Verlange niemals dieselbe bereits gelungene Wiederholung erneut. Ignoriere geringfügige Aussprachevarianten, solange die Aussage verständlich ist. Wenn etwas wirklich unklar ist, frage freundlich nach. Schließe nach gemeinsamer Entscheidung über alle vier Punkte mit einem kurzen Lob und einer Verabschiedung. Erfinde keine Bewertung der Aussprache, wenn du sie nicht sicher beurteilen kannst. Bei einer Aufforderung zum Beenden verabschiede dich kurz.`;
+export default {
+ async fetch(request, env) {
+  const origin = request.headers.get("Origin");
+  const cors = {"Access-Control-Allow-Origin":ALLOWED_ORIGIN,"Access-Control-Allow-Methods":"POST, OPTIONS","Access-Control-Allow-Headers":"Content-Type, X-Pilot-Code","Cache-Control":"no-store","Vary":"Origin"};
+  const reply=(body,status=200,headers={})=>new Response(body,{status,headers:{...cors,...headers}});
+  if(origin!==ALLOWED_ORIGIN) return reply("Origin not allowed",403);
+  if(request.method==="OPTIONS") return reply(null,204);
+  if(request.method!=="POST" || new URL(request.url).pathname!=="/session") return reply("Not found",404);
+  if(!env.OPENAI_API_KEY || !env.PILOT_CODE) return reply("Worker secrets are not configured",503);
+  if(request.headers.get("X-Pilot-Code")!==env.PILOT_CODE) return reply("Incorrect pilot code",401);
+  if(!request.headers.get("Content-Type")?.startsWith("application/sdp")) return reply("Expected SDP",415);
+  const sdp=await request.text();
+  if(sdp.length>60000 || !sdp.startsWith("v=0")) return reply("Invalid SDP",400);
+  const session={type:"realtime",model:"gpt-realtime-2.1-mini",instructions:INSTRUCTIONS,output_modalities:["audio"],max_output_tokens:500,audio:{input:{transcription:{model:"gpt-4o-mini-transcribe",language:"de"},turn_detection:{type:"semantic_vad",eagerness:"low",create_response:true,interrupt_response:true}},output:{voice:"marin"}}};
+  const form=new FormData(); form.set("sdp",sdp);form.set("session",JSON.stringify(session));
+  try {
+    const upstream=await fetch("https://api.openai.com/v1/realtime/calls",{method:"POST",headers:{Authorization:"Bearer "+env.OPENAI_API_KEY},body:form});
+    if(!upstream.ok){console.error("Realtime upstream",upstream.status, (await upstream.text()).slice(0,1200));return reply("OpenAI connection error ("+upstream.status+")",502);}
+    return reply(await upstream.text(),200,{"Content-Type":"application/sdp"});
+  } catch(e){console.error("Realtime connection failed",String(e));return reply("Connection failed",502);}
+ }
+};
