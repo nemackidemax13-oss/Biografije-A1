@@ -30,8 +30,9 @@ function taskPoints(){
 }
 function currentPoint(){return Math.min(taskPoints().length,Math.max(0,Number(oralState().rtPoint)||0))}
 function simpleFallback(s){
+ const correction=correctionState(s);if(correction){const msg=correction+' Bitte wiederhole das.';return shortEnough(msg)?msg:'Bitte wiederhole den korrigierten Satz.';}
  if(s.part===1)return cardOpening(P.slide);
- if(s.part===2)return 'Kannst du ein Beispiel aus deiner Präsentation nennen?';
+ if(s.part===2){const p=stage3();return p===2?'Wie findest du meinen Beitrag?':p===3?'Welche Frage hast du zu meinem Thema?':'Kannst du ein Beispiel aus deiner Präsentation nennen?';}
  const h=oralState().history[0],last=h.filter(x=>x.role==='teacher').at(-1)?.text||'',i=currentPoint(),points=taskPoints();
  if(i>=points.length)return 'Vielen Dank, wir haben alles besprochen. Gute Arbeit!';
  if(TEST.id==='01'&&/Krankenhaus/i.test(TEST.SPEAKING.part1.title)){
@@ -95,7 +96,7 @@ function append(s,role,txt,slide){
  if(role==='teacher'){item.hideTranslation=!P.translation;s.translations.push({id:String(h.length-1),text:t})}
  refresh();
 }
-function unlock(s){if(live!==s)return;s.teacherTalking=false;s.ready=true;s.replay=false;s.stream.getAudioTracks().forEach(t=>t.enabled=!s.muted&&!closing);notice='Razgovor uživo · govori prirodno.';refresh();if(s.part===2&&stage3()===4&&!correctionState(s)&&!s.replay){oralState().rtStage3=5;speakShort(s,'Vielen Dank für das Gespräch. Gut gemacht!');return}if(s.part===1&&s.afterCard==='next'){s.afterCard='';if(P.slide<4){P.slide++;refresh();speakShort(s,cardOpening(P.slide));return}}else if(s.part===1&&s.afterCard==='done'){s.afterCard='';void finish();return}for(const t of s.translations.splice(0)){send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxTranslation:t.id},output_modalities:['text'],input:[],instructions:'Translate this German text into Serbian Latin script. Return only the translation: '+JSON.stringify(t.text)}})}}
+function unlock(s){if(live!==s)return;const wasReplay=s.replay;s.teacherTalking=false;s.ready=true;s.replay=false;s.stream.getAudioTracks().forEach(t=>t.enabled=!s.muted&&!closing);notice='Razgovor uživo · govori prirodno.';refresh();if(s.part===2&&stage3()===4&&!correctionState(s)&&!wasReplay){oralState().rtStage3=5;speakShort(s,'Vielen Dank für das Gespräch. Übe weiter!');return}if(s.part===1&&s.afterCard==='next'){s.afterCard='';if(P.slide<4){P.slide++;refresh();speakShort(s,cardOpening(P.slide));return}}else if(s.part===1&&s.afterCard==='done'){s.afterCard='';void finish();return}for(const t of s.translations.splice(0)){send(s,{type:'response.create',response:{conversation:'none',metadata:{demaxTranslation:t.id},output_modalities:['text'],input:[],instructions:'Translate this German text into Serbian Latin script. Return only the translation: '+JSON.stringify(t.text)}})}}
 async function start(){
  if(!active()||live||closing)return;
  if(P.part===1&&P.theme===null)return;
