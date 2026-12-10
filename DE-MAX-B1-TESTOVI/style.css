@@ -1253,3 +1253,13 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 #shell .voice-presentation .v12-student{flex:0 1 auto;min-height:65px;max-height:30%;overflow:auto}
 #shell .voice-presentation .v12-student-text{min-height:1.4em;max-height:15dvh;overflow:auto}
 @media(max-height:480px){#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{min-height:85px}#shell .v12-control{grid-template-columns:1fr 48px 1fr}}
+
+/* V14: dialogue history stays separate from the active question */
+#shell .v12-control>.v14-dialog-btn{background:linear-gradient(135deg,#3388e9,#205caf);color:white;font-weight:850}
+#dialog.v14-history-dialog .v14-history-list{display:flex;flex-direction:column;gap:9px}
+.v14-history-card{flex:none;border-radius:12px;padding:10px;border:1px solid;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:6px}
+.v14-history-card.teacher{background:#fff0f1;color:#a52843;border-color:#f0cdd3}
+.v14-history-card.student{background:#eaf3ff;color:#205caf;border-color:#cddff4}
+.v14-history-card b{font-size:12px}
+.v14-history-card p{margin:0;font-size:16px;line-height:1.45;white-space:pre-wrap}
+.v14-history-card .v12-inline{margin-top:2px}
