@@ -1049,3 +1049,11 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 @keyframes wrSpin{to{transform:rotate(360deg)}}@keyframes wrArrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 .footer.review-page-footer .btn{font-size:11px;white-space:normal}
 @media(prefers-reduced-motion:reduce){.wr-head{animation:none}.wr-spinner{animation:none}}
+
+/* Engine V4 — submitted writing tasks cannot be edited until a new complete attempt */
+.write-locked-answer{background:#f3f7fa!important;border-color:#b8cadc!important;color:#415a76!important;cursor:default}
+.write-locked-label{margin-left:auto;color:#087c59;font-size:10px;font-weight:850;white-space:nowrap}
+.write-nav button.submitted:not(.active),.writing-focus .write-mail-tab.submitted:not(.active){background:#e0f5e8;color:#087c59;border-color:#9ed2b2}
+.wr-summary-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wr-summary-row h3{margin:0 0 2px}.wr-summary-row p{margin:0 0 4px}
+.wr-summary-row>.btn{flex:none;min-width:80px;padding:7px 9px;background:#205caf;color:white;border:0;border-radius:7px;font-size:11px;font-weight:800}
