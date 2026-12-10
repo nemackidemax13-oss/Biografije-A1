@@ -411,7 +411,7 @@ function writingReview(i){
  let head='<section class="wr-head"><h3>REZULTAT PROVERE · B1</h3><p class="wr-task">Aufgabe '+(i+1)+' · '+esc(t.title)+'</p>';
  if(!r){return '<article class="wr-root">'+head+'<div class="wr-pending">'+(W.pending[i]?'<span class="wr-spinner" aria-hidden="true"></span><strong>Provera u toku…</strong>':'<strong>'+esc(W.errors[i]||'Čeka na proveru')+'</strong>')+'</div><p>Napisano: '+n+' reči</p></section><section class="wr-section"><h4>TVOJ TEKST</h4><div class="wr-email">'+esc(answer)+'</div></section></article>'}
  const score=Math.max(0,Math.min(t.max,Number(r.score)||0));
- head+='<div class="wr-score"><strong><span>'+score+'</span>/'+t.max+' bodova</strong><span>Napisano: '+n+' reči</span></div><div class="wr-earned">Ostvario si '+score+' / '+t.max+' bodova.</div></section>';
+ head+='<div class="wr-score-celebration"><div class="wr-score-ring" style="--score:'+Math.round(score/t.max*100)+'%;--ring-color:'+(score/t.max>=.6?'#38d9a9':'#f5ba64')+'"><div><strong>'+score+'</strong><small>/ '+t.max+'</small></div></div><div class="wr-score-caption"><b>Ostvareni bodovi</b><span>Napisano: '+n+' reči</span><span>'+Math.round(score/t.max*100)+'% zadatka</span></div></div><div class="wr-earned">Ostvario si '+score+' / '+t.max+' bodova.</div></section>';
  if(r.empty)return '<article class="wr-root">'+head+'<section class="wr-section"><p>Nema odgovora.</p></section></article>';
  const names=['Ispunjenost zadatka','Povezanost teksta','Vokabular','Gramatičke strukture'];
  const corrected=String(r.correctedText??answer),compare=writingComparisonTokens(answer,corrected);
@@ -561,5 +561,13 @@ function oralPracticeListen(){const o=oralState();oralSpeak(o.reviews[P.part]?.c
 function oralPracticeClose(){const o=oralState();if(o.busy||o.listening)return;oralStopVoice();o.practiceIndex=null;o.practiceMessage='';o.draft='';renderSpeaking()}
 async function oralPracticeSubmit(){const attempt=P,o=oralState(),i=o.practiceIndex,part=P.part,c=o.reviews[part]?.corrections?.[i];if(!c||o.busy||o.listening||!o.draft.trim())return;const text=o.draft.trim();o.busy=true;o.practiceMessage='Provera ponavljanja…';renderSpeaking();try{const result=await oralRequest('practice',part,{practice:{target:c.corrected,attempt:text}});if(P!==attempt)return;if(typeof result?.accepted!=='boolean'||!result.reply)throw Error('Neispravan odgovor');o.practiceMessage=result.reply;if(result.accepted){o.practiced[part+':'+i]=true;o.draft=''}oralSpeak(result.reply)}catch(e){if(P===attempt)o.practiceMessage='Provera nije dostupna. Pokušaj ponovo.'}finally{if(P===attempt){o.busy=false;renderSpeaking()}}}
 function oralPracticeHTML(){const o=oralState(),c=o.reviews[P.part]?.corrections?.[o.practiceIndex];if(!c)return '';return '<div class="oral-compose"><div class="wr-issue-right">'+esc(c.corrected)+'</div><p class="oral-notice">'+esc(o.practiceMessage)+'</p><div class="oral-compose-row"><button class="oral-listen" onclick="oralPracticeListen()" '+(o.busy||o.listening?'disabled':'')+'>🔊 Slušaj rečenicu</button><button class="oral-listen" onclick="oralPracticeClose()" '+(o.busy||o.listening?'disabled':'')+'>Zatvori vežbu</button></div></div>'+oralComposer()}
+
+/* V11 full-screen writing assessment — follows real pending state, not an artificial timer. */
+function writingLoadingScreen(count,total){
+ return '<div class="mail-check-screen" role="status" aria-live="polite"><div class="mail-check-orbit"><span class="mail-check-icon">✉</span><i></i><i></i><i></i></div><div class="mail-check-brand">DE-MAX TUTIN · B1</div><h1>Provera tvog mejla</h1><p>Analiza sadržaja, gramatike, vokabulara i bodovanja.</p><div class="mail-check-progress"><span></span></div><div class="mail-check-label">'+(total>1?'Ocenjeno '+count+' / '+total+' zadatka':'Provera u toku…')+'</div><div class="mail-check-chips"><span>Sadržaj</span><span>Gramatika</span><span>Bodovi</span></div></div>'
+}
+const oldShowWritingCheckV11=showWritingCheck,oldRenderWritingResultV11=renderWritingResult;
+showWritingCheck=function(i){oldShowWritingCheckV11(i);if(W.active&&W.reviewIndex===i&&W.pending[i]&&!W.results[i])$('main').insertAdjacentHTML('beforeend',writingLoadingScreen(0,1))};
+renderWritingResult=function(){oldRenderWritingResultV11();if(W.active&&W.busy&&!W.results.every(Boolean))$('main').insertAdjacentHTML('beforeend',writingLoadingScreen(W.results.filter(Boolean).length,3))};
 
 render();
