@@ -484,7 +484,46 @@ const spOldTask=speakingTask,spOldRender=renderSpeaking,spOldReset=resetSpeaking
 function oralState(){return P.oral||(P.oral={history:[[],[],[]],slides:[],reviews:[null,null,null],draft:'',busy:false,listening:false,recognizer:null,status:'',reviewing:false,translation:false,practiceIndex:null,practiced:{},practiceMessage:'',topicMessage:'',normalized:'',normalizing:false,voiceHint:'',voiceToken:0,voiceTimer:null,voiceStopping:false,answerSr:'',assessment:'',elapsed:[0,0,0],over:[false,false,false]})}
 function oralEndpoint(){return String(window.DEMAX_SPEAKING_WORKER||TEST.speakingWorker||'').trim()}
 function oralTheme(){return TEST.SPEAKING.part2.themes[P.theme]||null}
-const oralExamRules="Führe eine realistische B1-Prüfung auf Deutsch mit verständlichem A1–B1-Wortschatz. Teil 1: Beginne immer selbst mit einem konkreten, natürlichen Satz zur gegebenen Situation und einer Frage. Spiele danach den Gesprächspartner: reagiere auf den Inhalt, mache eigene Vorschläge, frage nach und arbeite alle vier Stichpunkte ab, ohne sie mechanisch abzufragen oder bereits geklärte Punkte zu wiederholen. Lass den Lernenden selbst sprechen und Fragen stellen. Teil 2: Lass die Präsentation selbstständig vortragen. Teil 3: Stelle passende Rückfragen zur tatsächlichen Präsentation, jeweils nur eine. Keine erfundenen Fakten, keine Lösungen vorsagen, keine laufenden Grammatiklektionen. Schließe nach vollständiger Bearbeitung freundlich und ermutigend ab. Bei der Spracherkennung: Beachte ä, ö, ü, ß, deutsche Großschreibung, A1–B1-Wörter und mögliche Erkennungsfehler. Nutze Alternativen nur bei plausibler Übereinstimmung; erfinde keine Wörter und ändere keine Aussage. assessmentText bewahrt die tatsächliche Grammatik des Lernenden, correctedText enthält nur die getrennte Korrektur. Beurteile keine Aussprache allein anhand des Transkripts.";
+const oralExamRules="Führe eine realistische B1-Prüfung auf Deutsch mit verständlichem A1–B1-Wortschatz. Teil 1: Beginne immer selbst mit einem konkreten, natürlichen Satz zur gegebenen Situation und einer Frage. Spiele danach den Gesprächspartner: reagiere auf den Inhalt, mache eigene Vorschläge, frage nach und arbeite alle vier Stichpunkte ab, ohne sie mechanisch abzufragen oder bereits geklärte Punkte zu wiederholen. Lass den Lernenden selbst sprechen und Fragen stellen. Teil 2: Lass die Präsentation selbstständig vortragen. Teil 3: Stelle passende Rückfragen zur tatsächlichen Präsentation, jeweils nur eine. Keine erfundenen Fakten, keine Lösungen vorsagen, keine laufenden Grammatiklektionen. Schließe nach vollständiger Bearbeitung freundlich und ermutigend ab. Bei der Spracherkennung: Beachte ä, ö, ü, ß, deutsche Großschreibung, A1–B1-Wörter und mögliche Erkennungsfehler. Nutze Alternativen nur bei plausibler Übereinstimmung; erfinde keine Wörter und ändere keine Aussage. assessmentText bewahrt die tatsächliche Grammatik des Lernenden, correctedText enthält nur die getrennte Korrektur. Beurteile keine Aussprache allein anhand des Transkripts. Wenn der Lernende einen korrigierten Satz richtig wiederholt und danach weitere Sätze oder Antworten hinzufügt, ist die Wiederholung erfolgreich. Akzeptiere auch grammatisch richtige sinngleiche Varianten, ignoriere harmlose Füllwörter und Zeichensetzung. Reagiere inhaltlich auf den gesamten Beitrag, korrigiere nur tatsächliche neue Fehler. Verlange niemals erneut die bereits richtig gesprochene Wiederholung. Nach einem Wiederholungsversuch höchstens einmal kurz korrigieren, dann das Gespräch fortsetzen; keine Wiederholungsschleifen. In practice darf die Zielphrase mitten im längeren Beitrag vorkommen; bewerte den Zusatz getrennt und erhalte ihn vollständig.";
+/* V25 — accept a successful correction even with additional speech. */
+function oralRepeatWords(text){return String(text||'').normalize('NFC').toLocaleLowerCase('de-DE').match(/[\p{L}\p{N}]+/gu)||[]}
+function oralContainsRepeat(target,spoken){
+ const a=oralRepeatWords(target),b=oralRepeatWords(spoken);
+ if(!a.length||b.length<a.length)return false;
+ return b.some((_,i)=>a.every((w,j)=>b[i+j]===w))
+}
+function oralRepeatRequest(reply){return /(?:wiederhol\w*|wiederhole\w*|sprich\s+(?:mir\s+)?nach|sag\w*\s+(?:das|den Satz|bitte)\s+(?:bitte\s+)?(?:noch einmal|noch mal)|versuch\w*\s+(?:es\s+)?(?:bitte\s+)?(?:noch einmal|noch mal|erneut)|(?:noch einmal|noch mal)\s+(?:sagen|sprechen))/iu.test(String(reply||''))}
+function oralRepeatTarget(turn){
+ if(!turn)return '';
+ const c=turn.correction;
+ const target=typeof c==='object'&&c?(c.corrected||c.correctedText||c.correctedSentence||c.target||c.sentence||c.replacement):typeof c==='string'?c:'';
+ if(typeof target==='string'&&target.trim())return target.trim();
+ const quoted=[...String(turn.text||'').matchAll(/[„“"»«]([^„“"»«]+)[„“"»«]/gu)].map(m=>m[1].trim());
+ return oralRepeatRequest(turn.text)&&quoted.length?quoted.at(-1):''
+}
+function oralRepeatPending(turn){
+ if(!turn||turn.repeatResolved)return false;
+ const status=String(turn.repeatStatus||'');
+ return oralRepeatRequest(turn.text)||/^(pending|retry|required|repeat|needs_repeat|awaiting_repeat|incorrect|failed)$/i.test(status)
+}
+function oralRepeatFallback(part,history,accepted){
+ const head=accepted?'Sehr gut, das war richtig! ':'Danke für deine Antwort. ';
+ const sr=accepted?'Odlično, to je bilo tačno! ':'Hvala na odgovoru. ';
+ const full=history.map(x=>x.text||'').join(' ');
+ if(part===0&&TEST.id==='01'&&/Krankenhaus/i.test(TEST.SPEAKING.part1.title)){
+  const qs=[
+   [/wann|uhrzeit|samstag|sonntag|montag|dienstag|mittwoch|donnerstag|freitag|nachmittag/i,'Wann wollen wir ihn besuchen?','Kada želimo da ga posetimo?'],
+   [/hinkommen|hinfahren|bus|bahn|auto|taxi|zu fuß|fahren wir/i,'Wie wollen wir zum Krankenhaus kommen?','Kako želimo da stignemo do bolnice?'],
+   [/mitnehmen|mitbringen|geschenk|blumen|schokolade|obst/i,'Was könnten wir ihm mitbringen?','Šta bismo mogli da mu ponesemo?'],
+   [/helfen|abholen|einkaufen|unterstützen/i,'Wie können wir ihm nach dem Krankenhausaufenthalt helfen?','Kako mu možemo pomoći nakon boravka u bolnici?']
+  ];
+  const q=qs.find(x=>!x[0].test(full));
+  if(q)return {reply:head+q[1],replySr:sr+q[2]};
+  return {reply:head+'Hast du noch einen Vorschlag, oder können wir unseren Plan zusammenfassen?',replySr:sr+'Imaš li još neki predlog ili možemo da sumiramo naš plan?'};
+ }
+ return part===0?{reply:head+'Was schlägst du noch für unseren gemeinsamen Plan vor?',replySr:sr+'Šta još predlažeš za naš zajednički plan?'}:{reply:head+'Kannst du noch ein Beispiel dazu nennen?',replySr:sr+'Možeš li navesti još jedan primer?'}
+}
+
 function oralPrompt(part){const d=TEST.SPEAKING;return part===0?{...d.part1,instruction:d.part1.instruction+"\n"+oralExamRules,examinerRules:oralExamRules}:part===1?{theme:oralTheme(),slides:d.part2.slides,examinerRules:oralExamRules}:{theme:oralTheme(),task:d.part3,examinerRules:oralExamRules}}
 function oralLocalOpening(part){const t=TEST.SPEAKING.part1;if(part===0&&TEST.id==='01'&&/Krankenhaus/i.test(t.title))return {reply:"Hallo! Du hast bestimmt gehört, dass unser Kursteilnehmer einen Unfall hatte und im Krankenhaus liegt. Wir möchten ihn diese Woche besuchen. Wann hast du Zeit?",replySr:"Zdravo! Sigurno si čuo da je naš polaznik kursa imao nezgodu i da je u bolnici. Želimo da ga posetimo ove nedelje. Kada imaš vremena?"};return null}
 function oralRecognitionHints(rec){
@@ -504,7 +543,59 @@ resetSpeaking=function(){oralStopVoice();oralStopRecognition();spOldReset()};
 function oralDemo(part,n){const d=TEST.SPEAKING,theme=oralTheme()?.title||'das Thema';if(part===0){let points=d.part1.points.filter(x=>x.trim()!=='…');return n===0?'Hallo! Wir sollen gemeinsam etwas planen. '+(points[0]||'Was schlägst du vor?'):n<points.length?'Und was meinst du dazu: '+points[n]:n===points.length?'Hast du noch einen Vorschlag?':'Vielen Dank. Lass uns zusammenfassen, was wir vereinbart haben.'}
 return ['Vielen Dank für deine Präsentation über „'+theme+'“. Was ist deine persönliche Meinung dazu?','Kannst du ein konkretes Beispiel aus deinem Alltag nennen?','Welche Vor- oder Nachteile sind für dich besonders wichtig?','Was würdest du anderen empfehlen?'][Math.min(n,3)]}
 async function oralRequest(action,part,extra={}){const url=oralEndpoint();if(!url)return null;let o=oralState();let res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,level:'B1',testId:TEST.id,part:part+1,task:oralPrompt(part),theme:oralTheme(),history:o.history[part],presentation:o.slides,historyByPart:o.history,language:'de',feedbackLanguage:'sr',examinerRules:oralExamRules,speechRecognition:{locale:'de-DE',preserveLearnerGrammar:true,alternatives:(action==='turn'||action==='normalize'||action==='practice')?(o.voiceAlternatives||[]):[]},...extra}),signal:AbortSignal.timeout?AbortSignal.timeout(45000):undefined});if(!res.ok)throw Error('Worker: '+res.status);return await res.json()}
-async function oralTeacher(){const attempt=P,o=oralState(),part=P.part;if(o.busy||o.listening||o.normalizing||part===1)return;o.busy=true;o.status='';renderSpeaking();try{let n=o.history[part].filter(x=>x.role==='student').length;let reply,result;const localOpening=!o.history[part].length?oralLocalOpening(part):null;if(localOpening){result=localOpening;reply=result.reply}else if(oralEndpoint()){const last=o.history[part].at(-1);result=await oralRequest('turn',part,last?.role==='student'&&last.pendingVoice?{text:last.rawText||last.text}:!o.history[part].length?{opening:true}:{});reply=result?.reply;if(typeof reply!=='string'||!reply.trim())throw Error('Nedostaje odgovor profesora.')}else reply=oralDemo(part,n);if(P!==attempt||!P.active||P.part!==part)return;const student=o.history[part].at(-1);if(student?.role==='student'&&student.pendingVoice){if(typeof result?.assessmentText==='string'&&result.assessmentText.trim())student.text=result.assessmentText;if(typeof result?.correctedText==='string'&&result.correctedText.trim())student.normalized=result.correctedText;if(typeof result?.correctedTextSr==='string')student.translationSr=result.correctedTextSr;delete student.pendingVoice}if(student?.role==='student'){if(!await oralWaitNext(attempt,part,o))return}o.animateNewQuestion=true;o.history[part].push({role:'teacher',text:reply,translationSr:result?.replySr||'',...(result?.correction?{correction:result.correction}:{}),...(result?.repeatStatus?{repeatStatus:result.repeatStatus}:{})});oralSpeak(reply)}catch(e){if(P===attempt)o.status='Profesor nije dostupan. Pokušaj ponovo.'}finally{if(P===attempt){o.nextQuestionAt=0;o.busy=false;if(P.active)renderSpeaking()}}}
+async function oralTeacher(){
+ const attempt=P,o=oralState(),part=P.part;
+ if(o.busy||o.listening||o.normalizing||part===1)return;
+ o.busy=true;o.status='';renderSpeaking();
+ try{
+  const history=o.history[part],last=history.at(-1),prev=last?.role==='student'?history.slice(0,-1).reverse().find(x=>x.role==='teacher'):null;
+  const repeating=oralRepeatPending(prev),target=repeating?oralRepeatTarget(prev):'',raw=last?.rawText||last?.text||'';
+  const accepted=!!(repeating&&target&&oralContainsRepeat(target,raw));
+  const n=history.filter(x=>x.role==='student').length;
+  let reply,result;const localOpening=!history.length?oralLocalOpening(part):null;
+  if(localOpening){result=localOpening;reply=result.reply}
+  else if(oralEndpoint()){
+   const payload=last?.role==='student'&&last.pendingVoice?{text:raw}:!history.length?{opening:true}:{};
+   if(repeating){
+    payload.repetition={target,acceptedLocally:accepted,completeAnswer:raw,allowAdditionalAnswer:true,continueDialogue:true,noFurtherRepeat:true};
+    payload.task={...oralPrompt(part),instruction:(oralPrompt(part).instruction||'')+'\\nDer letzte Beitrag ist ein Wiederholungsversuch mit möglicherweise zusätzlicher Antwort. Anerkennen, gesamte Antwort berücksichtigen und zum nächsten natürlichen Gesprächsschritt übergehen. KEINE erneute Wiederholungsaufforderung.'};
+   }
+   result=await oralRequest('turn',part,payload);
+   if(P!==attempt||!P.active||P.part!==part)return;
+   if(repeating&&oralRepeatRequest(result?.reply)){
+    try{
+     const next=await oralRequest('turn',part,{...payload,history:history.map(x=>x===prev?{role:'teacher',text:target||'Danke. Bitte antworte auf die Gesprächsfrage.',repeatResolved:true}:x),repetition:{...payload.repetition,forceContinue:true},task:{...payload.task,instruction:payload.task.instruction+'\\nDie Korrekturphase ist beendet. Antworte auf den Inhalt des vollständigen letzten Beitrags, ohne eine Wiederholung zu verlangen. Stelle eine passende nächste Frage.'}});
+     if(P!==attempt||!P.active||P.part!==part)return;
+     if(typeof next?.reply==='string'&&next.reply.trim()&&!oralRepeatRequest(next.reply))result={...result,...next,correction:next.correction||result.correction};
+    }catch(e){}
+   }
+   if(repeating&&oralRepeatRequest(result?.reply)){const fallback=oralRepeatFallback(part,history,accepted);result={...result,...fallback,repeatStatus:accepted?'accepted':'resolved'}}
+   reply=result?.reply;
+   if(typeof reply!=='string'||!reply.trim())throw Error('Nedostaje odgovor profesora.');
+  }else reply=repeating?oralRepeatFallback(part,history,accepted).reply:oralDemo(part,n);
+  if(P!==attempt||!P.active||P.part!==part)return;
+  if(repeating&&prev){
+   prev.repeatResolved=true;
+   if(last?.role==='student')last.repetition={target,acceptedLocally:accepted,completeAnswer:raw};
+  }
+  if(last?.role==='student'&&last.pendingVoice){
+   if(typeof result?.assessmentText==='string'&&result.assessmentText.trim())last.text=result.assessmentText;
+   if(typeof result?.correctedText==='string'&&result.correctedText.trim())last.normalized=result.correctedText;
+   if(typeof result?.correctedTextSr==='string')last.translationSr=result.correctedTextSr;
+   if(repeating&&oralRepeatWords(raw).length>oralRepeatWords(target).length&&target){
+    const rawCount=oralRepeatWords(raw).length;
+    if(oralRepeatWords(last.text).length<rawCount-1)last.text=raw;
+    if(oralRepeatWords(last.normalized).length<rawCount-1){last.normalized=last.text;last.translationSr=''}
+   }
+   delete last.pendingVoice;
+  }
+  if(last?.role==='student'){if(!await oralWaitNext(attempt,part,o))return}
+  o.animateNewQuestion=true;
+  history.push({role:'teacher',text:reply,translationSr:result?.replySr||'',...(result?.correction?{correction:result.correction}:{}),...(result?.repeatStatus?{repeatStatus:result.repeatStatus}:{}),...(repeating?{repeatResolved:true}:{})});
+  oralSpeak(reply);
+ }catch(e){if(P===attempt)o.status='Profesor nije dostupan. Pokušaj ponovo.'}
+ finally{if(P===attempt){o.nextQuestionAt=0;o.busy=false;if(P.active)renderSpeaking()}}
+}
 function oralEnterPart(){let o=oralState();o.draft='';o.normalized='';o.answerSr='';o.assessment='';o.voiceHint='';o.status='';o.reviewing=false;o.practiceIndex=null;o.practiceMessage='';o.topicMessage='';P.slide=0;renderSpeaking();if(P.part!==1&&!o.history[P.part].length)oralTeacher()}
 beginSpeaking=function(){if($('dialog').open)$('dialog').close();P.error='';P.phase='talk';P.part=0;P.end=Date.now()+TEST.SPEAKING.durations[0]*1000;sound();oralEnterPart()};
 confirmSpeakingStart=function(){beginSpeaking()};
@@ -615,8 +706,33 @@ function oralPracticeStart(i){const o=oralState(),c=o.reviews[P.part]?.correctio
 function oralPracticeTranslate(i){const el=$('oralCorrectionSr'+i);if(el)el.hidden=!el.hidden}
 function oralPracticeListen(){const o=oralState();oralSpeak(o.reviews[P.part]?.corrections?.[o.practiceIndex]?.corrected)}
 function oralPracticeClose(){const o=oralState();if(o.busy||o.listening)return;oralStopVoice();o.practiceIndex=null;o.practiceMessage='';o.draft='';renderSpeaking()}
-async function oralPracticeSubmit(){const attempt=P,o=oralState(),i=o.practiceIndex,part=P.part,c=o.reviews[part]?.corrections?.[i];if(!c||o.busy||o.listening||!o.draft.trim())return;const text=o.draft.trim();o.busy=true;o.practiceMessage='Provera ponavljanja…';renderSpeaking();try{const result=await oralRequest('practice',part,{practice:{target:c.corrected,attempt:text}});if(P!==attempt)return;if(typeof result?.accepted!=='boolean'||!result.reply)throw Error('Neispravan odgovor');o.practiceMessage=result.reply;if(result.accepted){o.practiced[part+':'+i]=true;o.draft=''}oralSpeak(result.reply)}catch(e){if(P===attempt)o.practiceMessage='Provera nije dostupna. Pokušaj ponovo.'}finally{if(P===attempt){o.busy=false;renderSpeaking()}}}
-function oralPracticeHTML(){const o=oralState(),c=o.reviews[P.part]?.corrections?.[o.practiceIndex];if(!c)return '';return '<div class="oral-compose"><div class="wr-issue-right">'+esc(c.corrected)+'</div><p class="oral-notice">'+esc(o.practiceMessage)+'</p><div class="oral-compose-row"><button class="oral-listen" onclick="oralPracticeListen()" '+(o.busy||o.listening?'disabled':'')+'>🔊 Slušaj rečenicu</button><button class="oral-listen" onclick="oralPracticeClose()" '+(o.busy||o.listening?'disabled':'')+'>Zatvori vežbu</button></div></div>'+oralComposer()}
+async function oralPracticeSubmit(){
+ const attempt=P,o=oralState(),i=o.practiceIndex,part=P.part,c=o.reviews[part]?.corrections?.[i];
+ if(!c||o.busy||o.listening||!o.draft.trim())return;
+ const text=o.draft.trim(),localAccepted=oralContainsRepeat(c.corrected,text);
+ o.busy=true;o.practiceMessage='Provera ponavljanja…';renderSpeaking();
+ try{
+  const result=await oralRequest('practice',part,{practice:{target:c.corrected,attempt:text,allowAdditionalAnswer:true,acceptContainedTarget:true,acceptedLocally:localAccepted,correctAdditionalAnswer:true},task:{...oralPrompt(part),instruction:(oralPrompt(part).instruction||'')+'\\nAkzeptiere den korrekten Zielsatz auch als Teil einer längeren Antwort. Bewerte zusätzliche Sätze getrennt und korrigiere nur echte neue Fehler.'}});
+  if(P!==attempt)return;
+  if(typeof result?.accepted!=='boolean'&&!localAccepted)throw Error('Neispravan odgovor');
+  const ok=localAccepted||result?.accepted===true;
+  o.practiceMessage=ok?'Bravo! Rečenica je prihvaćena.':(result?.reply||'Pokušaj ponovo.');
+  if(ok){
+   o.practiced[part+':'+i]=true;
+   const corrected=typeof result?.correctedText==='string'?result.correctedText:'';
+   o.practiceAttempts??={};o.practiceAttempts[part+':'+i]={text,corrected,accepted:true};
+   if(corrected&&oralRepeatWords(corrected).length>=oralRepeatWords(text).length-1)o.practiceMessage+=' '+corrected;
+   o.draft='';o.normalized='';o.practiceIndex=null;
+   oralSpeak('Sehr gut! Das war richtig. Weiter so!');
+  }else oralSpeak(result?.reply);
+ }catch(e){
+  if(P===attempt){
+   if(localAccepted){o.practiced[part+':'+i]=true;o.practiceAttempts??={};o.practiceAttempts[part+':'+i]={text,accepted:true};o.practiceMessage='Bravo! Rečenica je prihvaćena. Dodatna jezička obrada nije dostupna.';o.draft='';o.practiceIndex=null;oralSpeak('Sehr gut!')}
+   else o.practiceMessage='Provera nije dostupna. Pokušaj ponovo.';
+  }
+ }finally{if(P===attempt){o.busy=false;renderSpeaking()}}
+}
+function oralPracticeHTML(){const o=oralState(),c=o.reviews[P.part]?.corrections?.[o.practiceIndex];if(!c)return o.practiceMessage?'<p class="oral-notice" role="status">'+esc(o.practiceMessage)+'</p>':'';return '<div class="oral-compose"><div class="wr-issue-right">'+esc(c.corrected)+'</div><p class="oral-notice">'+esc(o.practiceMessage)+'</p><div class="oral-compose-row"><button class="oral-listen" onclick="oralPracticeListen()" '+(o.busy||o.listening?'disabled':'')+'>🔊 Slušaj rečenicu</button><button class="oral-listen" onclick="oralPracticeClose()" '+(o.busy||o.listening?'disabled':'')+'>Zatvori vežbu</button></div></div>'+oralComposer()}
 
 /* V11 full-screen writing assessment — follows real pending state, not an artificial timer. */
 function writingLoadingScreen(count,total){
