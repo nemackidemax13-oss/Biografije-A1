@@ -1230,3 +1230,26 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 @media(min-width:800px){#shell .oral-live>.v12-prof,#shell .oral-live>.v12-student,#shell .oral-live>.v12-control{width:100%;max-width:850px;margin:0 auto}}
 @media(max-height:480px){.v12-prof,.v12-student{padding:5px 7px;gap:3px}.v12-control{padding:4px 6px;grid-template-columns:1fr 48px 1fr;gap:5px}.v12-mic{height:42px;width:42px}.v12-control>button{min-height:30px}.v12-prof-text,.v12-student-text{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.v12-mic.recording{animation:none}}
+
+/* V13: task is a separate modal, cards never overlap their controls. */
+#shell .v13-task-open{flex:none;width:100%;display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border:1px solid #cbdcf1;border-radius:10px;background:#fff;color:#205caf;font-size:12px;font-weight:850;text-align:left}
+#shell .v13-task-open span{font-size:20px;line-height:1}
+#dialog.v13-task-dialog{width:min(94vw,660px);max-width:660px;max-height:86dvh;box-sizing:border-box;padding:12px;overflow:hidden;background:#f4f8ff;border:1px solid #d4e3f7;border-radius:16px}
+#dialog.v13-task-dialog[open]{display:flex;flex-direction:column;gap:8px}
+.v13-task-title{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#205caf;font-size:15px;flex:none}
+.v13-task-close{border:0;background:#fbe6eb;color:#b92540;border-radius:8px;font-size:23px;line-height:1;width:32px;height:32px}
+.v13-task-scroll{min-height:0;overflow:auto;overscroll-behavior:contain}
+.v13-task-scroll .sp-task{font-size:14px;line-height:1.4;min-height:0}
+.v13-task-close-bottom{flex:none;border:0;border-radius:9px;background:#cc2943;color:white;font-weight:850;padding:10px}
+#shell .v13-flow{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:8px;overscroll-behavior:contain}
+#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{flex:1 0 auto;min-height:115px;overflow:visible;display:flex;flex-direction:column;gap:6px}
+#shell .v12-prof-text,#shell .v12-student-text{flex:0 0 auto;min-height:1.4em;max-height:none;overflow:visible}
+#shell .v12-inline,#shell .v12-listen,#shell .v12-translate{position:static!important;flex:none;z-index:auto!important}
+#shell .v12-inline{margin-top:4px}
+#shell .v13-flow .v12-student-text{flex:1 0 auto}
+#shell .v13-flow .voice-active .v12-student-text{max-height:27dvh;overflow:auto;flex:0 0 auto}
+#shell .v12-control{grid-template-columns:minmax(0,1fr) 65px minmax(0,1fr)}
+.v13-mic-hint{color:#536e91;font-size:11px;line-height:1.25;text-align:center;font-weight:800}
+#shell .voice-presentation .v12-student{flex:0 1 auto;min-height:65px;max-height:30%;overflow:auto}
+#shell .voice-presentation .v12-student-text{min-height:1.4em;max-height:15dvh;overflow:auto}
+@media(max-height:480px){#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{min-height:85px}#shell .v12-control{grid-template-columns:1fr 48px 1fr}}
