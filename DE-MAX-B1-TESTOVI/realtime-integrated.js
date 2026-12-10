@@ -1,8 +1,8 @@
 /* Optional B1 live voice mode. Existing engine and review Worker stay intact. */
 (()=>{
-if(new URLSearchParams(location.search).get('voice')!=='realtime')return;
+if(new URLSearchParams(location.search).get('voice')==='legacy')return;
 const url='https://demax-b1-realtime.nemackidemax13.workers.dev/session';
-let live=null, secret='', notice='Pritisni mikrofon za razgovor uživo.', closing=false;
+let live=null, secret='', notice='Pritisni mikrofon i odgovori na nemačkom…', closing=false;
 const legacy={composer:oralComposer,chat:oralChatHTML,teacher:oralTeacher,enter:oralEnterPart,review:oralReview,reset:resetSpeaking,slide:goSpeakingSlide,render:renderSpeaking};
 const active=()=>P.active&&P.phase==='talk'&&!oralState().reviewing;
 const refresh=()=>{if(active())renderSpeaking()};
@@ -32,7 +32,6 @@ function unlock(s){if(live!==s||s.ready)return;s.ready=true;s.stream.getAudioTra
 async function start(){
  if(!active()||live||closing)return;
  if(P.part===1&&P.theme===null)return;
- if(!secret){let v=window.prompt('Unesi privatnu PILOT_CODE šifru za Audio Voice.');if(!v?.trim())return;secret=v.trim()}
  const s={owner:P,part:P.part,abort:new AbortController(),pending:new Set(),slides:new Map(),ready:false,muted:false,speaking:false,configured:false,seen:new Set()};live=s;notice='Povezivanje sa profesorkom…';oralStopVoice();oralStopRecognition();refresh();
  s.connectTimer=setTimeout(()=>fail(s,'Povezivanje traje predugo. Pokušaj ponovo.'),35000);
  try{
@@ -40,13 +39,13 @@ async function start(){
  s.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
  if(live!==s){s.stream.getTracks().forEach(t=>t.stop());return}
  s.pc=new RTCPeerConnection();s.audio=document.createElement('audio');s.audio.autoplay=true;s.audio.playsInline=true;s.audio.style.display='none';document.body.append(s.audio);
- s.pc.ontrack=e=>{if(live===s){s.audio.srcObject=e.streams[0]||new MediaStream([e.track]);s.audio.play().catch(()=>{notice='Dodirni dugme Zvuk da uključiš reprodukciju.';refresh()})}};
+ s.pc.ontrack=e=>{if(live===s){s.audio.srcObject=e.streams[0]||new MediaStream([e.track]);s.audio.play().catch(()=>{notice='Pritisni Slušaj za reprodukciju.';refresh()})}};
  s.stream.getAudioTracks().forEach(t=>{t.enabled=false;s.pc.addTrack(t,s.stream)});
  s.dc=s.pc.createDataChannel('oai-events');
  s.dc.onopen=()=>{if(live!==s)return;send(s,{type:'session.update',session:{type:'realtime',instructions:instructions(s.part),audio:{input:{turn_detection:{type:'semantic_vad',eagerness:'low',create_response:s.part!==1,interrupt_response:s.part!==1}}}}})};
  s.dc.onmessage=e=>{
   if(live!==s)return;let v;try{v=JSON.parse(e.data)}catch{return}
-  if(v.type==='session.updated'&&!s.configured){s.configured=true;clearTimeout(s.connectTimer);s.deadline=setTimeout(()=>{if(live===s){stop('Probno vreme je isteklo. Sačuvan je primljeni transkript.');refresh()}},Math.min(300,TEST.SPEAKING.durations[s.part]+60)*1000);send(s,{type:'response.create',response:{instructions:s.part===0?'Begin or resume the German planning dialogue.':s.part===1?'Greet briefly and invite the learner to give their presentation. Then listen.':'Ask one relevant German question about the actual presentation or resume the questions.'}});s.unlock=setTimeout(()=>unlock(s),15000)}
+  if(v.type==='session.updated'&&!s.configured){s.configured=true;clearTimeout(s.connectTimer);s.deadline=setTimeout(()=>{if(live===s){stop('Probno vreme je isteklo. Sačuvan je primljeni transkript.');refresh()}},Math.min(300,TEST.SPEAKING.durations[s.part]+60)*1000);send(s,{type:'response.create',response:{instructions:instructions(s.part)+' '+(s.part===0?(oralState().history[0].length?'Setze das Gespräch konkret anhand des bisherigen Verlaufs fort.':'Beginne direkt mit der konkreten Situation aus der Aufgabe. '+(TEST.id==='01'?'Sage: Hallo! Unser Kursteilnehmer liegt im Krankenhaus. Wir wollen ihn diese Woche besuchen. Wann hast du Zeit?':'Nenne den konkreten Anlass und frage nach dem ersten Stichpunkt.')+' Frage niemals, was geplant werden soll; die Aufgabe ist bereits bekannt.'):s.part===1?'Bitte den Lernenden kurz um seine Präsentation und höre danach zu.':'Stelle genau eine konkrete Frage zur tatsächlichen Präsentation.')}});s.unlock=setTimeout(()=>unlock(s),15000)}
   if(v.type==='input_audio_buffer.speech_started'){s.speaking=true;if(v.item_id)s.slides.set(v.item_id,P.slide+1);refresh()}
   if(v.type==='input_audio_buffer.speech_stopped'){s.speaking=false;refresh()}
   if(v.type==='input_audio_buffer.committed'){if(v.item_id){s.pending.add(v.item_id);if(!s.slides.has(v.item_id))s.slides.set(v.item_id,P.slide+1)}refresh()}
@@ -65,8 +64,8 @@ async function start(){
  s.dc.onclose=()=>fail(s,'Veza je prekinuta.');
  s.pc.onconnectionstatechange=()=>{if(['failed','closed'].includes(s.pc.connectionState))fail(s,'WebRTC veza je prekinuta.')};
  const offer=await s.pc.createOffer();await s.pc.setLocalDescription(offer);
- const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/sdp','X-Pilot-Code':secret},body:offer.sdp,signal:s.abort.signal});
- if(!res.ok){if(res.status===401)secret='';throw Error((await res.text()).slice(0,200))}
+ const res=await fetch(url,{method:'POST',headers:{'Content-Type':'application/sdp'},body:offer.sdp,signal:s.abort.signal});
+ if(!res.ok){throw Error((await res.text()).slice(0,200))}
  const answer=await res.text();if(live!==s)return;await s.pc.setRemoteDescription({type:'answer',sdp:answer});
  }catch(e){fail(s,'Greška: '+(e.message||'Veza nije uspela.'))}
 }
@@ -78,15 +77,15 @@ async function finish(){
 }
 window.demaxRTStart=start;window.demaxRTToggle=toggle;window.demaxRTStop=()=>{stop();refresh()};window.demaxRTFinish=finish;window.demaxRTPlay=()=>{live?.audio?.play().catch(()=>{})};
 oralTeacher=function(){if(active())return start();return legacy.teacher()};
-oralEnterPart=function(){stop('Pritisni mikrofon za razgovor uživo.');const o=oralState();o.draft='';o.normalized='';o.answerSr='';o.assessment='';o.voiceHint='';o.status='';o.reviewing=false;o.practiceIndex=null;o.practiceMessage='';o.topicMessage='';P.slide=0;renderSpeaking()};
+oralEnterPart=function(){stop('Pritisni mikrofon za razgovor uživo.');const o=oralState();o.draft='';o.normalized='';o.answerSr='';o.assessment='';o.voiceHint='';o.status='';o.reviewing=false;o.practiceIndex=null;o.practiceMessage='';o.topicMessage='';P.slide=0;renderSpeaking();if(P.part!==1)void start()};
 resetSpeaking=function(){stop();secret='';legacy.reset()};
 oralReview=function(){return active()?finish():legacy.review()};
 goSpeakingSlide=function(i){if(live&&(live.speaking||live.pending.size||closing)){notice='Sačekaj da se govor sačuva pre promene slajda.';refresh();return}return legacy.slide(i)};
 oralChatHTML=function(){const h=oralState().history[P.part];if(!h.some(x=>x.role==='teacher'))return '<section class="v12-prof"><div class="v12-role">Profesorka · Audio Voice</div><div class="v12-prof-text">Profesorka započinje razgovor čim uključiš mikrofon.</div></section>';return legacy.chat()};
 oralComposer=function(){
  if(!active())return legacy.composer();
- const o=oralState(),s=live,last=[...o.history[P.part]].reverse().find(x=>x.role==='student'&&(P.part!==1||x.slide===P.slide+1)),label=!s?'Pokreni Audio Voice':!s.ready?'Povezivanje…':s.muted?'Uključi mikrofon':'Pauziraj mikrofon';
- return '<section class="v12-student"><div class="voice-top"><b>Tvoj odgovor</b><span class="voice-state">'+(s?.speaking?'● Slušam te':'Audio Voice')+'</span></div><div class="v12-student-text" lang="de">'+esc(last?.text||'Govori prirodno na nemačkom.')+'</div><small class="voice-hint">'+esc(notice)+'</small></section><div class="v12-control" style="flex-wrap:wrap"><button class="v14-dialog-btn" onclick="sound();oralOpenHistory()">Ceo dijalog</button><button class="v12-listen" onclick="sound();demaxRTToggle()" '+(closing||s&&!s.ready?'disabled':'')+'>'+esc(label)+'</button><button class="v12-right" onclick="sound();demaxRTFinish()" '+(closing?'disabled':'')+'>'+(P.part===1?'Završi prezentaciju':'Završi dijalog')+'</button>'+(s?'<button class="v12-listen" onclick="demaxRTPlay()">Zvuk</button><button class="v12-listen" onclick="demaxRTStop()">Prekini vezu</button>':'')+'</div>';
+ const o=oralState(),s=live,last=[...o.history[P.part]].reverse().find(x=>x.role==='student'&&(P.part!==1||x.slide===P.slide+1)),on=!!(s?.ready&&!s.muted),locked=closing||!!(s&&!s.ready);
+ return '<section class="v12-student '+(on?'voice-active':'')+'"><div class="voice-top"><b>Tvoj odgovor</b><span class="voice-state">'+(s?.speaking?'● Slušam te':s&&!s.ready?'Povezivanje…':'')+'</span></div><div class="v12-student-text" lang="de">'+esc(last?.text||'Pritisni mikrofon i odgovori na nemačkom…')+'</div>'+(notice.startsWith('Greška')||notice.startsWith('API:')||notice.startsWith('Povezivanje traje')||notice.startsWith('Poslednji govor')||notice.startsWith('WebRTC')?'<small class="voice-hint">'+esc(notice)+'</small>':'')+'</section><div class="v12-control"><button class="v14-dialog-btn" onclick="sound();oralOpenHistory()">Ceo dijalog</button><div class="v12-mic-wrap"><button class="v12-mic '+(on?'recording':'')+'" onclick="sound();demaxRTToggle()" '+(locked?'disabled':'')+' aria-label="'+(on?'Zaustavi mikrofon':'Pokreni mikrofon')+'">'+(on?'<span class="v12-stop"></span>':'<svg width="29" height="29" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>')+'</button><small>'+(on?'Prestani':'Govori')+'</small></div><button class="v12-right" onclick="sound();demaxRTFinish()" '+(closing?'disabled':'')+'>'+(P.part===1?'Završi prezentaciju':'Završi dijalog')+'</button></div>';
 };
 renderSpeaking=function(){if(live&&(!active()||live.owner!==P||live.part!==P.part))stop();return legacy.render()};
 window.addEventListener('pagehide',()=>{stop();secret=''});
