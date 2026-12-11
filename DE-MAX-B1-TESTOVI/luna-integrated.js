@@ -36,25 +36,30 @@ oralStopVoice=function(){
  if(audio){audio.pause();audio.removeAttribute('src');audio=null}
  try{window.speechSynthesis?.cancel()}catch{}
 };
+const failedGermanVoices=new Set();
 function germanVoiceScore(v){
  const name=String(v.name||'')+' '+String(v.voiceURI||'');
  const quality=/natural|neural|premium|enhanced|online/i.test(name);
- if(/katja/i.test(name)&&quality)return 1000;
+ if(/seraphina/i.test(name)&&quality)return 1200;
+ if(/katja/i.test(name)&&quality)return 1100;
+ if(/amala/i.test(name)&&quality)return 1000;
  if(/google/i.test(name))return 900;
- if(/anna/i.test(name))return 800+(quality?20:0);
+ if(/anna/i.test(name)&&quality)return 850;
+ if(/anna/i.test(name))return 800;
  if(/katja/i.test(name))return 780;
- if(quality&&/female|hedda|petra|marlene|vicki|siri|ingrid|amala|seraphina|elke|sabine/i.test(name))return 750;
- if(/female|hedda|petra|marlene|vicki|siri|ingrid|amala|seraphina|elke|sabine/i.test(name))return 650;
+ if(quality&&/female|hedda|petra|marlene|vicki|siri|ingrid|amala|seraphina|elke|sabine|helena|sandy|marie/i.test(name))return 750;
+ if(/female|hedda|petra|marlene|vicki|siri|ingrid|amala|seraphina|elke|sabine|helena|sandy|marie/i.test(name))return 650;
  return (quality?400:200)+(v.lang==='de-DE'?10:0)+(v.default?2:0);
 }
+function germanVoiceKey(v){return v?(v.voiceURI||v.name)+'|'+v.lang:'de-DE-default'}
 oralSpeak=function(text,onDone){
  text=clean(text);if(!text){onDone?.(false);return}
  oralStopVoice();const id=++speechId,p=P,part=P.part;talking=true;
  if(P.active&&P.phase==='talk')renderSpeaking();
  const synth=window.speechSynthesis;
- let settled=false;
+ let settled=false,attempt=0;
  const done=(ok,hint='')=>{
-  if(id!==speechId||settled)return;settled=true;
+  if(id!==speechId||settled)return;settled=true;attempt++;
   clearTimeout(voiceTimer);voiceTimer=null;activeUtterance=null;talking=false;
   if(valid(p,part)){if(hint)oralState().voiceHint=hint;renderSpeaking()}
   onDone?.(ok);
@@ -63,19 +68,40 @@ oralSpeak=function(text,onDone){
  const say=()=>{
   if(id!==speechId||settled)return;
   updateVoices();
-  const voices=voiceCache.filter(v=>/^de(?:[-_]|$)/i.test(v.lang)).sort((a,b)=>germanVoiceScore(b)-germanVoiceScore(a));
-  if(voiceCache.length&&!voices.length){done(false,'Nemački glas nije dostupan. Dodaj nemački glas u podešavanjima uređaja.');return}
-  const u=new SpeechSynthesisUtterance(text),v=voices[0];
-  activeUtterance=u;u.lang=v?.lang||'de-DE';if(v)u.voice=v;
-  u.rate=.95;u.pitch=1;u.volume=1;
-  window.DEMAX_TTS_ENGINE='Browser: '+(v?.name||'de-DE');
-  console.info('DE-MAX TTS:',window.DEMAX_TTS_ENGINE);
-  const startTimeout=setTimeout(()=>{if(id!==speechId||settled)return;done(false,'Pritisni ikonu zvuka ako pregledač blokira automatski govor.');try{synth.cancel()}catch{}},6000);
-  voiceTimer=startTimeout;
-  u.onstart=()=>{if(id!==speechId||settled)return;clearTimeout(voiceTimer);voiceTimer=setTimeout(()=>{if(id!==speechId||settled)return;done(false,'Govor je prekinut. Pritisni ikonu zvuka za ponovno slušanje.');try{synth.cancel()}catch{}},Math.max(30000,text.length*140+10000))};
-  u.onend=()=>done(true);
-  u.onerror=()=>done(false,'Zvuk nije pokrenut. Pritisni ikonu zvuka ponovo.');
-  try{synth.resume();synth.speak(u)}catch{done(false,'Glas nije dostupan.')}
+  const all=voiceCache.filter(v=>/^de(?:[-_]|$)/i.test(v.lang)).sort((a,b)=>germanVoiceScore(b)-germanVoiceScore(a));
+  if(voiceCache.length&&!all.length){done(false,'Nemački glas nije dostupan. Dodaj nemački glas u podešavanjima uređaja.');return}
+  const unique=all.filter((v,i)=>all.findIndex(w=>germanVoiceKey(w)===germanVoiceKey(v))===i);
+  const good=unique.filter(v=>!failedGermanVoices.has(germanVoiceKey(v)));
+  const candidates=unique.length?(good.length?good:unique):[null];
+  const next=(index)=>{
+   if(id!==speechId||settled)return;
+   if(index>=candidates.length){done(false,'Glas nije dostupan. Pritisni ikonu zvuka za ponovno slušanje.');return}
+   const v=candidates[index],u=new SpeechSynthesisUtterance(text),current=++attempt;
+   let started=false;
+   const live=()=>id===speechId&&!settled&&attempt===current;
+   activeUtterance=u;u.lang=v?.lang||'de-DE';if(v)u.voice=v;
+   u.rate=.95;u.pitch=1;u.volume=1;
+   const stop=()=>{attempt++;clearTimeout(voiceTimer);voiceTimer=null;try{synth.cancel()}catch{}};
+   const fallback=(error)=>{
+    if(!live())return;
+    if(error==='not-allowed'){stop();done(false,'Pritisni ikonu zvuka da pokreneš govor.');return}
+    if(started){stop();done(false,'Govor je prekinut. Pritisni ikonu zvuka za ponovno slušanje.');return}
+    if(v){failedGermanVoices.add(germanVoiceKey(v));if(failedGermanVoices.size>100)failedGermanVoices.clear()}
+    stop();next(index+1);
+   };
+   voiceTimer=setTimeout(()=>fallback('timeout'),2500);
+   u.onstart=()=>{
+    if(!live())return;started=true;
+    window.DEMAX_TTS_ENGINE='Browser: '+(v?.name||'de-DE');
+    console.info('DE-MAX TTS:',window.DEMAX_TTS_ENGINE);
+    clearTimeout(voiceTimer);
+    voiceTimer=setTimeout(()=>fallback('timeout'),Math.max(30000,text.length*140+10000));
+   };
+   u.onend=()=>{if(live())done(true)};
+   u.onerror=e=>fallback(e.error);
+   try{synth.resume();synth.speak(u)}catch{fallback('synthesis-failed')}
+  };
+  next(0);
  };
  updateVoices();
  if(voiceCache.length)say();else voiceTimer=setTimeout(say,250);
