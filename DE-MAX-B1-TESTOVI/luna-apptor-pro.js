@@ -214,7 +214,7 @@ window.addEventListener('pagehide',()=>{stopRec(true);oralStopVoice()});
 function appendTeacher(o,part,d){
  const h=o.history[part],last=h.at(-1);
  const parsed=dmParse(d.reply),dm=dmState();let reply=parsed.value,tr=latin(dmParse(d.translation).value);
-  if(parsed.meta&&part!==1){const m=parsed.meta;dm.confirmed=true;if(part===0&&Array.isArray(m.points))dm.points=[...new Set([...dm.points,...m.points.filter(n=>Number.isInteger(n)&&n>=1&&n<=4)])];if(part===2&&Number.isInteger(m.stage))dm.stage=Math.max(dm.stage,Math.min(4,Math.max(0,m.stage)));dm.role=m.role==='examiner'?'examiner':'partner';dm.done=m.done===true&&(part===0?dm.points.length===4:dm.stage===4);}
+  if(parsed.meta&&part!==1){const m=parsed.meta;dm.confirmed=true;if(part===0&&last?.role==='student'&&Array.isArray(m.points))dm.points=[...new Set([...dm.points,...m.points.filter(n=>Number.isInteger(n)&&n>=1&&n<=4)])];if(part===2&&Number.isInteger(m.stage))dm.stage=Math.max(dm.stage,Math.min(4,Math.max(0,m.stage)));dm.role=m.role==='examiner'?'examiner':'partner';dm.done=m.done===true&&(part===0?dm.points.length===4:dm.stage===4);}
   if(exam()&&oralRepeatRequest(reply)){const f=dmQuestionFallback(o,part);reply=f.reply;tr=f.translation;}
  if(!reply)throw Error('AI nije vratio odgovor.');
  const prev=last?.role==='student'?h.slice(0,-1).reverse().find(x=>x.role==='teacher'):null;
@@ -303,12 +303,14 @@ oralRequest=async function(action,part,extra={}){
  if(action==='review'){
   const rubric=['Aufgabenerfüllung 8, Interaktion 4, Wortschatz/Register 8, Strukturen 8','Aufgabenerfüllung 12, Kohärenz 4, Wortschatz/Register 12, Strukturen 12','Aufgabenerfüllung 16 (Rückmeldung, Fragen und Antworten)'][part];
    const fullTask=part===1?JSON.stringify({theme:oralTheme(),slides:TEST.SPEAKING.part2.slides,presentation:oralState().slides}):context(part);
-   const d=await request('/chat',{action:'finish',mode:modes[part],task:fullTask+'\nBewerte ausschließlich den Schülerbeitrag im gesamten Teil. Feedback auf Serbisch in lateinischer Schrift: Inhalt, Stärken, tatsächliche Fehler mit richtigen Beispielen und Tipps. Keine Aussprache aus Transkript bewerten. Rubrik: '+rubric+'. Maximal '+limits[part]+' Punkte. Gib am Ende des Feldes feedback genau einen Marker [[DM_SCORE:NN]] mit der begründeten Punktzahl an; wenn keine ausreichende Grundlage, keinen Marker. Nicht in reply aussprechen.',history:history(part)});
+   const d=await request('/chat',{action:'finish',mode:modes[part],task:fullTask+'\nBewerte ausschließlich den Schülerbeitrag im gesamten Teil. Feedback auf Serbisch in lateinischer Schrift: Inhalt, Stärken, tatsächliche Fehler mit richtigen Beispielen und Tipps. Keine Aussprache aus Transkript bewerten. Rubrik: '+rubric+'. Wenn Aufgabenerfüllung null ist, ist der gesamte Teil null. Maximal '+limits[part]+' Punkte. Gib am Ende des Feldes feedback genau einen Marker [[DM_SCORE:NN]] mit der begründeten Punktzahl an; wenn keine ausreichende Grundlage, keinen Marker. Nicht in reply aussprechen. Optional füge bis zu fünf echte, im Transkript belegte Korrekturen als [[DM_CORRECTIONS:[{"original":"...","corrected":"...","explanation":"..."}]]] im feedback an; Erklärung auf Serbisch lateinisch.',history:history(part)});
   const corrections=[];
   const h=oralState().history[part];
   for(let i=1;i<h.length;i++){const c=clean(h[i].correction);if(h[i].role==='teacher'&&h[i-1].role==='student'&&c)corrections.push({original:h[i-1].text,corrected:c,explanation:'Ispravka iz razgovora.'})}
   const scored=dmScore(latin(d.feedback)||latin(d.translation)||clean(d.reply),limits[part]);
-   return {review:{summary:scored.value,score:scored.score,corrections}};
+   const transcript=h.filter(x=>x.role==='student').map(x=>x.text).join(' ');
+   const summary=scored.value.replace(/\[\[DM_CORRECTIONS:(\[[\s\S]*?\])\]\]/g,(_,raw)=>{try{const list=JSON.parse(raw);if(Array.isArray(list))for(const x of list.slice(0,5)){if(typeof x.original==='string'&&typeof x.corrected==='string'&&x.original.trim()&&x.corrected.trim()&&transcript.toLocaleLowerCase('de-DE').includes(x.original.toLocaleLowerCase('de-DE'))&&!corrections.some(y=>y.original===x.original&&y.corrected===x.corrected))corrections.push({original:x.original,corrected:x.corrected,explanation:latin(x.explanation)})}}catch{}return ''}).trim();
+   return {review:{summary,score:scored.score,corrections}};
  }
  if(action==='practice'){
   const t=extra.practice||{},accepted=oralContainsRepeat(t.target,t.attempt);
@@ -463,7 +465,8 @@ style.textContent +=
 '#dialog .luna-history-playing .luna-history-play{background:#13875e;color:white}';
 style.textContent+='#shell .dm-mode{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:none}#shell .dm-mode button{border:1px solid #cbdcf1;border-radius:10px;background:#fff;color:#194b86;padding:8px 5px;text-align:left;cursor:pointer}#shell .dm-mode button.selected{background:#e5f0ff;border:2px solid #2766b8}#shell .dm-mode small{display:block;font-size:10px;margin-top:3px}#shell .main.oral-intro>.sp-intro{grid-template-rows:repeat(7,minmax(min-content,auto));overflow:auto}#shell .v20-points-grid>div.dm-point-done{background:#e4f8eb;color:#167044;border-color:#95d5aa}#shell .v20-points-grid>div.dm-point-active{background:#fff4cd;color:#845b10;border-color:#e8cf75}#shell .dm-steps{background:#eef5ff;color:#24558d;border-radius:7px;padding:5px 8px;font-size:11px;line-height:1.3;flex:none}#shell .dm-help{border:1px solid #b8d2ed;background:#f0f6ff;color:#225a94;border-radius:8px;padding:5px;font-size:11px;cursor:pointer}#shell .dm-result{border:1px solid #d0e0f0;background:#fff;border-radius:14px;padding:12px;color:#193c63}#shell .dm-result h2{font-size:17px;margin:0 0 8px}#shell .dm-result-row{display:flex;justify-content:space-between;border-bottom:1px solid #e2eaf3;padding:5px 0;font-size:13px}#shell .dm-total{font-weight:800;font-size:17px;color:#175b41;margin:8px 0}#shell .dm-result label{display:block;font-size:12px;margin-top:8px}#shell .dm-result input{width:65px;padding:5px;border:1px solid #cbdcf1;border-radius:6px}#shell .dm-score-small{font-weight:800;color:#177249;padding:6px;background:#e7f8ed;border-radius:8px}#shell [hidden]{display:none!important}';
 document.head.append(style);
-const oldReview=oralReview,oldAdvance=oralAdvance,oldReviewHTML=oralReviewHTML;
+const oldReview=oralReview,oldAdvance=oralAdvance,oldReviewHTML=oralReviewHTML,oldToggleTranslation=toggleSpeakingTranslation;
+toggleSpeakingTranslation=function(){if(exam())return;return oldToggleTranslation()};
 oralReview=async function(){const p=P,part=P.part;await oldReview();if(P===p&&exam()&&P.part===part&&oralState().reviewing)oralAdvance()};
 oralAdvance=function(){const o=oralState();o.dm=null;o.dmRepeatAttempts=0;return oldAdvance()};
 oralReviewHTML=function(part){const o=oralState(),r=o.reviews[part];let html=oldReviewHTML(part);if(Number.isFinite(r?.score))html=html.replace('<h2>','<div class="dm-score-small">AI procena: '+r.score+' / '+limits[part]+' bodova</div><h2>');return html};
@@ -484,6 +487,7 @@ oralComposer=function(){
 renderSpeaking=function(){
  if(rec&&!valid(rec.p,rec.part))stopRec(true);
  const out=oldRender();
+ if(P.active&&exam()&&['prep','ready','talk'].includes(P.phase)){$('footer').querySelectorAll('.sp-translate').forEach(b=>b.hidden=true);P.translation=false;}
  if(P.active&&P.phase==='intro'){
    const intro=$('main').querySelector('.sp-intro')||$('main'),choice=document.createElement('div');choice.className='dm-mode';choice.setAttribute('role','group');choice.setAttribute('aria-label','Režim usmenog');
    for(const [id,title,sub] of [['training','Vežbaj usmeni','Pomoć i ispravke'],['exam','Simulacija ispita','Bez pomoći i prekidanja']]){const b=document.createElement('button');b.type='button';b.className=(exam()===(id==='exam')?'selected':'');b.setAttribute('aria-pressed',String(exam()===(id==='exam')));b.innerHTML='<b>'+title+'</b><small>'+sub+'</small>';b.onclick=()=>{oralState().dmMode=id;P.translation=id!=='exam';renderSpeaking()};choice.append(b)}
@@ -494,6 +498,7 @@ renderSpeaking=function(){
    panel.innerHTML='<h2>Rezultat usmenog · '+(exam()?'Simulacija':'Vežbanje')+'</h2>'+scores.map((v,i)=>'<div class="dm-result-row"><b>Teil '+(i+1)+'</b><span>'+(Number.isFinite(v)?v:'—')+' / '+limits[i]+'</span></div>').join('')+'<div class="dm-result-row"><b>Izgovor (Aussprache)</b><span>— / 16</span></div><p class="dm-total">'+(all?'AI procena: '+sum+' / 84':'Bodovanje nije u potpunosti dostupno')+'</p><small>Izgovor mora posebno oceniti nastavnik na osnovu audio-snimka. AI procena nije zvanični rezultat.</small>';
    if(all){const label=document.createElement('label');label.textContent='Nastavnik: unesi ocenu izgovora (0–16) ';const input=document.createElement('input');input.type='number';input.min='0';input.max='16';input.step='1';input.placeholder='—';label.append(input);const total=document.createElement('p');total.className='dm-total';input.oninput=()=>{const n=Number(input.value);total.textContent=input.value!==''&&Number.isInteger(n)&&n>=0&&n<=16?'Ukupno: '+(sum+n)+' / 100 · '+(sum+n>=60?'BESTANDEN (probni)':'NICHT BESTANDEN (probni)'):''};panel.append(label,total)}
    m.querySelector('.sp-hero')?.after(panel);
+   m.querySelectorAll('.oral-final-card').forEach((card,i)=>{const items=o.history[i].filter(x=>x.role==='student'&&x.recordedAudio);if(!items.length)return;const section=document.createElement('section');section.className='dm-steps';section.textContent='Originalni audio · '+items.length+' snimaka';items.forEach((x,j)=>{const b=document.createElement('button');b.className='oral-listen';b.textContent='🔊 Snimak '+(j+1);b.onclick=()=>{oralStopVoice();const u=URL.createObjectURL(x.recordedAudio);const a=new Audio(u);a.onended=a.onerror=()=>URL.revokeObjectURL(u);a.play().catch(()=>URL.revokeObjectURL(u))};section.append(b)});card.append(section)});
  }
 
  if(P.active&&['intro','prep','ready','talk'].includes(P.phase)){apptorWarm();const m=document.getElementById('main');if(m&&!document.getElementById('demaxApptorStatus')){const status=document.createElement('div');status.id='demaxApptorStatus';status.setAttribute('role','status');status.style.cssText='font-size:10px;color:#48617c;text-align:center;padding:2px;';m.append(status)}apptorBadge();}
@@ -522,7 +527,7 @@ renderSpeaking=function(){
   if(prof){const turn=[...o.history[P.part]].reverse().find(x=>x.role==='teacher');const el=prof.querySelector('.v12-prof-text');if(turn&&el&&el.textContent.trim()===turn.text.trim())markRepeat(el,turn)}
   if(prof){prof.classList.toggle('luna-speaking',aliveSpeech());const b=prof.querySelector('.luna-prof-controls .v12-listen');if(b&&aliveSpeech())b.disabled=true;}
   if(o.nextQuestionAt&&P.part===1&&!m.querySelector('#v17NextProgress'))m.insertAdjacentHTML('beforeend',oralNextProgressHTML(o));
-  if(exam()){m.querySelectorAll('.v12-trans,.luna-translate-all,.v12-translate,.sp-translation').forEach(el=>el.hidden=true);}
+  if(exam()){m.querySelectorAll('.v12-trans,.luna-translate-all,.sp-translation,.v18-slide-meta .v12-translate').forEach(el=>el.hidden=true);}
   if(P.part===2&&!exam()){const steps=document.createElement('div');steps.className='dm-steps';steps.textContent=stageNames[dmState().stage];m.querySelector('.oral-topic')?.after(steps)}
   if(P.part===1&&P.theme!==null){
    if(exam()){const footer=$('footer');footer.querySelectorAll('.slide-key').forEach((b,i)=>b.disabled=!!o.busy||!!o.normalizing||(i===0?P.slide===0:P.slide===4));const info=document.createElement('div');info.className='dm-steps';info.textContent=o.listening?'Snimanje u toku · slobodno menjaj kartice':'Samostalno izlaganje · do 3 min bez prekidanja';m.querySelector('.oral-presentation')?.prepend(info);m.querySelector('.v12-right')?.remove();const btn=footer.querySelector('.btn.next');if(btn)btn.textContent='Završi prezentaciju';}
