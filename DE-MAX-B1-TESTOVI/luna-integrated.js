@@ -1,4 +1,4 @@
-/* DE-MAX B1 — Luna + Transcribe + local Piper TTS (Kerstin); browser fallback. */
+/* DE-MAX B1 — Luna + Transcribe + local Supertonic 3 F1; Piper Kerstin and browser fallback. */
 (()=>{
 'use strict';
 const base='https://demax-b1-luna.nemackidemax13.workers.dev';
@@ -43,6 +43,35 @@ function piperVoice(text){
 }
 window.addEventListener('pagehide',()=>piperReset('Stranica zatvorena'));
 
+
+let superWorker=null,superJob=null,superReady=false,superDisabled=false;
+function superReset(reason){
+ const job=superJob;superJob=null;
+ if(job){clearTimeout(job.timer);job.reject(Error(reason))}
+ superWorker?.terminate();superWorker=null;superReady=false;
+}
+function superVoice(text,progress){
+ if(superDisabled||!window.Worker||navigator.connection?.saveData||((navigator.deviceMemory||8)<=2))return Promise.reject(Error('Supertonic preskočen zbog uređaja ili uštede podataka'));
+ if(!superWorker){
+  superWorker=new Worker(new URL('supertonic-voice-worker.js?v=1',location.href),{type:'module',name:'demax-supertonic-f1'});
+  superWorker.onmessage=({data})=>{
+   const job=superJob;if(!job)return;
+   if(data.progress){job.progress?.(data.progress);return}
+   clearTimeout(job.timer);superJob=null;
+   if(data.ok&&data.wav instanceof Blob&&data.wav.size){superReady=true;job.resolve(data.wav)}
+   else{superDisabled=true;superReset('Supertonic nije dostupan');job.reject(Error(data.error||'Supertonic nije dostupan'))}
+  };
+  superWorker.onerror=()=>{superDisabled=true;superReset('Supertonic nije dostupan')};
+  superWorker.onmessageerror=()=>{superDisabled=true;superReset('Supertonic odgovor nije ispravan')};
+ }
+ return new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>{superDisabled=true;superReset('Supertonic učitavanje je isteklo')},superReady?20000:120000);
+  superJob={resolve,reject,timer,progress};
+  try{superWorker.postMessage({text})}catch(e){superDisabled=true;superReset('Supertonic nije dostupan')}
+ });
+}
+window.addEventListener('pagehide',()=>superReset('Stranica zatvorena'));
+
 const valid=(p,part)=>P===p&&P.active&&P.phase==='talk'&&P.part===part;
 const modes=['plan','presentation','questions'];
 function clean(x){return String(x||'').trim()}
@@ -70,7 +99,7 @@ function history(part,omitLast=false){
  return h.map(x=>({role:x.role==='student'?'user':'assistant',content:x.rawText||x.text}));
 }
 function aliveSpeech(){return talking}
-oralStopVoice=function(){speechId++;talking=false;if(piperJob)piperReset('Govor prekinut');if(audio){audio.pause();audio.removeAttribute('src');audio=null}try{window.speechSynthesis?.cancel()}catch{}};
+oralStopVoice=function(){speechId++;talking=false;if(superJob)superReset('Govor prekinut');if(piperJob)piperReset('Govor prekinut');if(audio){audio.pause();audio.removeAttribute('src');audio=null}try{window.speechSynthesis?.cancel()}catch{}};
 function browserVoice(text,id,onDone){
  if(id!==speechId)return;if(!window.speechSynthesis){talking=false;onDone?.(false);return}
  const u=new SpeechSynthesisUtterance(text);
@@ -91,14 +120,26 @@ oralSpeak=async function(text,onDone){
  try{
   let src=clips.get(text);
   if(!src){
-   if(piperDisabled||text.length>1500){browserVoice(text,id,onDone);return}
-   const initial=!piperReady, hint='Učitavanje nemačkog glasa…';
-   if(initial&&valid(p,part)){oralState().voiceHint=hint;renderSpeaking()}
-   let blob;
-   try{blob=await piperVoice(text)}
-   finally{if(id===speechId&&valid(p,part)&&oralState().voiceHint===hint){oralState().voiceHint='';renderSpeaking()}}
+   if(text.length>1500){window.DEMAX_TTS_ENGINE='Browser';browserVoice(text,id,onDone);return}
+   const showHint=msg=>{if(id===speechId&&valid(p,part)){oralState().voiceHint=msg;renderSpeaking()}};
+   let blob,source;
+   try{
+    if(!superReady&&!superDisabled)showHint('Učitavanje Supertonic glasa… prvi put oko 398 MB');
+    blob=await superVoice(text,step=>showHint('Učitavanje Supertonic glasa… '+step));
+    source='Supertonic 3 F1';
+   }catch(e){
+    if(id!==speechId)return;
+    console.warn('Supertonic:',e.message);
+    if(piperDisabled){showHint('');window.DEMAX_TTS_ENGINE='Browser';browserVoice(text,id,onDone);return}
+    if(!piperReady)showHint('Učitavanje rezervnog nemačkog glasa…');
+    try{blob=await piperVoice(text);source='Piper Kerstin'}
+    catch(err){if(id===speechId){showHint('');window.DEMAX_TTS_ENGINE='Browser';browserVoice(text,id,onDone)}return}
+   }
    if(id!==speechId)return;
-   if(!blob.size||!blob.type.startsWith('audio/'))throw Error('Piper nije audio');
+   showHint('');
+   if(!blob.size||!blob.type.startsWith('audio/'))throw Error('TTS nije audio');
+   window.DEMAX_TTS_ENGINE=source;
+   console.info('DE-MAX TTS:',source);
    src=URL.createObjectURL(blob);clips.set(text,src);
    if(clips.size>50){const key=clips.keys().next().value;URL.revokeObjectURL(clips.get(key));clips.delete(key)}
   }
