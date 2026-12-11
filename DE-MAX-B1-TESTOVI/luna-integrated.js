@@ -1,9 +1,48 @@
-/* DE-MAX B1 — Luna + Transcribe + browser TTS. No Realtime/WebRTC. */
+/* DE-MAX B1 — Luna + Transcribe + local Piper TTS (Kerstin); browser fallback. */
 (()=>{
 'use strict';
 const base='https://demax-b1-luna.nemackidemax13.workers.dev';
 const oldRender=renderSpeaking,oldReset=resetSpeaking,oldLeave=leaveSpeaking,oldTheme=chooseSpeakingTheme,oldSlide=goSpeakingSlide,oldComposer=oralComposer;
-let rec=null, speechId=0, talking=false, audio=null, audioAbort=null;const clips=new Map();let ttsUnavailable=false;
+let rec=null, speechId=0, talking=false, audio=null;const clips=new Map();
+// Piper Kerstin (de-DE, CC0 dataset). Local synthesis in a dedicated browser worker.
+let piperWorker=null,piperJob=null,piperReady=false,piperDisabled=false;
+const piperWorkerCode=`
+let modulePromise=null;
+self.onmessage=async ({data})=>{
+ try{
+  modulePromise ||= import('https://esm.sh/@mintplex-labs/piper-tts-web@1.0.3?deps=onnxruntime-web@1.18.0');
+  const tts=await modulePromise;
+  const wav=await tts.predict({text:data.text,voiceId:'de_DE-kerstin-low'});
+  self.postMessage({ok:true,wav});
+ }catch(e){self.postMessage({ok:false,error:String(e?.message||e)})}
+};`;
+function piperReset(reason){
+ const job=piperJob;piperJob=null;
+ if(job){clearTimeout(job.timer);job.reject(Error(reason))}
+ piperWorker?.terminate();piperWorker=null;piperReady=false;
+}
+function piperVoice(text){
+ if(piperDisabled||!window.Worker||!navigator.storage?.getDirectory)return Promise.reject(Error('Piper nije podržan'));
+ if(!piperWorker){
+  const url=URL.createObjectURL(new Blob([piperWorkerCode],{type:'text/javascript'}));
+  try{piperWorker=new Worker(url,{type:'module',name:'demax-piper-kerstin'})}finally{URL.revokeObjectURL(url)}
+  piperWorker.onmessage=({data})=>{
+   const job=piperJob;if(!job)return;
+   clearTimeout(job.timer);piperJob=null;
+   if(data.ok&&data.wav instanceof Blob&&data.wav.size){piperReady=true;job.resolve(data.wav)}
+   else{piperDisabled=true;piperReset('Piper nije dostupan');job.reject(Error(data.error||'Piper nije dostupan'))}
+  };
+  piperWorker.onerror=()=>{piperDisabled=true;piperReset('Piper nije dostupan')};
+  piperWorker.onmessageerror=()=>{piperDisabled=true;piperReset('Piper odgovor nije ispravan')};
+ }
+ return new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>{piperDisabled=true;piperReset('Piper učitavanje je isteklo')},piperReady?20000:60000);
+  piperJob={resolve,reject,timer};
+  try{piperWorker.postMessage({text})}catch(e){piperDisabled=true;piperReset('Piper nije dostupan')}
+ });
+}
+window.addEventListener('pagehide',()=>piperReset('Stranica zatvorena'));
+
 const valid=(p,part)=>P===p&&P.active&&P.phase==='talk'&&P.part===part;
 const modes=['plan','presentation','questions'];
 function clean(x){return String(x||'').trim()}
@@ -31,7 +70,7 @@ function history(part,omitLast=false){
  return h.map(x=>({role:x.role==='student'?'user':'assistant',content:x.rawText||x.text}));
 }
 function aliveSpeech(){return talking}
-oralStopVoice=function(){speechId++;talking=false;audioAbort?.abort();audioAbort=null;if(audio){audio.pause();audio.removeAttribute('src');audio=null}try{window.speechSynthesis?.cancel()}catch{}};
+oralStopVoice=function(){speechId++;talking=false;if(piperJob)piperReset('Govor prekinut');if(audio){audio.pause();audio.removeAttribute('src');audio=null}try{window.speechSynthesis?.cancel()}catch{}};
 function browserVoice(text,id,onDone){
  if(id!==speechId)return;if(!window.speechSynthesis){talking=false;onDone?.(false);return}
  const u=new SpeechSynthesisUtterance(text);
@@ -52,15 +91,14 @@ oralSpeak=async function(text,onDone){
  try{
   let src=clips.get(text);
   if(!src){
-   if(ttsUnavailable||text.length>500){browserVoice(text,id,onDone);return}
-   const controller=new AbortController();audioAbort=controller;
-   const timeout=setTimeout(()=>controller.abort(),25000);
-   let r;
-   try{r=await fetch(base+'/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text}),signal:controller.signal})}finally{clearTimeout(timeout)}
+   if(piperDisabled||text.length>1500){browserVoice(text,id,onDone);return}
+   const initial=!piperReady, hint='Učitavanje nemačkog glasa…';
+   if(initial&&valid(p,part)){oralState().voiceHint=hint;renderSpeaking()}
+   let blob;
+   try{blob=await piperVoice(text)}
+   finally{if(id===speechId&&valid(p,part)&&oralState().voiceHint===hint){oralState().voiceHint='';renderSpeaking()}}
    if(id!==speechId)return;
-   if(!r.ok){if(r.status===404)ttsUnavailable=true;throw Error('TTS '+r.status)}
-   const blob=await r.blob();if(id!==speechId)return;
-   if(!blob.size||!blob.type.startsWith('audio/'))throw Error('TTS nije audio');
+   if(!blob.size||!blob.type.startsWith('audio/'))throw Error('Piper nije audio');
    src=URL.createObjectURL(blob);clips.set(text,src);
    if(clips.size>50){const key=clips.keys().next().value;URL.revokeObjectURL(clips.get(key));clips.delete(key)}
   }
