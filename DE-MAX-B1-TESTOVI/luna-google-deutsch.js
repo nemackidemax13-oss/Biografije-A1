@@ -40,7 +40,7 @@ const failedGermanVoices=new Set();
 function germanVoiceScore(v){
  const name=String(v.name||'')+' '+String(v.voiceURI||'');
  const quality=/natural|neural|premium|enhanced|online/i.test(name);
- if(/google/i.test(name))return 2000+(v.lang==='de-DE'?10:0);
+ if(/google/i.test(name))return 4000+(v.lang==='de-DE'?10:0);
  if(/seraphina/i.test(name)&&quality)return 3000+(v.lang==='de-DE'?10:0);
  if(/katja/i.test(name)&&quality)return 1100;
  if(/amala/i.test(name)&&quality)return 1000;
@@ -86,15 +86,15 @@ oralSpeak=function(text,onDone){
     if(!live())return;
     if(error==='not-allowed'){stop();done(false,'Pritisni ikonu zvuka da pokreneš govor.');return}
     if(started){stop();done(false,'Govor je prekinut. Pritisni ikonu zvuka za ponovno slušanje.');return}
-    if(v){failedGermanVoices.add(germanVoiceKey(v));if(failedGermanVoices.size>100)failedGermanVoices.clear()}
+    if(v){console.warn('DE-MAX TTS fallback:',v.name,error);failedGermanVoices.add(germanVoiceKey(v));if(failedGermanVoices.size>100)failedGermanVoices.clear()}
     stop();next(index+1);
    };
-   voiceTimer=setTimeout(()=>fallback('timeout'),2500);
+   voiceTimer=setTimeout(()=>fallback('timeout'),v&&germanVoiceScore(v)>=4000?4000:2500);
    u.onstart=()=>{
     if(!live())return;started=true;
     window.DEMAX_TTS_ENGINE='Browser: '+(v?.name||'de-DE');
     console.info('DE-MAX TTS:',window.DEMAX_TTS_ENGINE);
-    const indicator=document.getElementById('googleVoiceStatus');if(indicator)indicator.textContent='Glas: '+(v?.name||'de-DE (podrazumevani)')+(!v||germanVoiceScore(v)<3000?' · rezervni':'');
+    const indicator=document.getElementById('googleVoiceStatus');if(indicator)indicator.textContent='Glas: '+(v?.name||'de-DE (podrazumevani)')+(!v||germanVoiceScore(v)<4000?' · rezervni':'');
     clearTimeout(voiceTimer);
     voiceTimer=setTimeout(()=>fallback('timeout'),Math.max(30000,text.length*140+10000));
    };
@@ -381,7 +381,7 @@ renderSpeaking=function(){
    if(el){const div=document.createElement('div');div.className='v12-prof';div.innerHTML='<div class="v12-role">Profesorka</div><div class="v12-prof-text" lang="de">'+esc(c.text)+'</div><button class="v12-listen" type="button">🔊 Slušaj</button>'+(P.translation&&c.translation?'<div class="v12-trans">'+esc(c.translation)+'</div>':'');div.querySelector('button').onclick=()=>oralSpeak(c.text);el.append(div)}
   }
   const role=m.querySelector('.v12-role');if(role)role.textContent='Profesorka · AI';
-  if(role){const voiceLabel=document.createElement('small');voiceLabel.id='googleVoiceStatus';voiceLabel.style.cssText='display:block;font-size:10px;line-height:1.15;font-weight:500;color:inherit';voiceLabel.textContent=window.DEMAX_TTS_ENGINE?'Glas: '+window.DEMAX_TTS_ENGINE.replace(/^Browser: /,''):'Glas: Microsoft Seraphina Natural (ako je dostupan)';role.after(voiceLabel);}
+  if(role){const voiceLabel=document.createElement('small');voiceLabel.id='googleVoiceStatus';voiceLabel.style.cssText='display:block;font-size:10px;line-height:1.15;font-weight:500;color:inherit';voiceLabel.textContent=window.DEMAX_TTS_ENGINE?'Glas: '+window.DEMAX_TTS_ENGINE.replace(/^Browser: /,''):'Glas: Google Deutsch (ako je dostupan)';role.after(voiceLabel);}
   const header=m.querySelector('.v21-prep-label');if(header)header.replaceChildren();
   m.querySelectorAll('#v18TeacherTranslation,#v18StudentTranslation,.v18-slide-meta .v12-translate').forEach(b=>b.remove());
   m.querySelectorAll('.v12-trans').forEach(el=>{el.hidden=!P.translation});
