@@ -147,7 +147,7 @@ function libraryMark(status){
 function libraryUpdate(){
  if(!libraryFullTest)return;
  const writingChecked=W.done&&W.results.every(Boolean);
- const oralChecked=!TEST.SPEAKING||(P.phase==='done'&&P.oral?.reviews?.length===3&&P.oral.reviews.every(r=>r&&typeof r.score==='number'&&Number.isFinite(r.score)));
+ const oralChecked=!TEST.SPEAKING||(P.phase==='done'&&P.oral?.reviews?.length===3&&P.oral.reviews.every(r=>r&&('score' in r?typeof r.score==='number'&&Number.isFinite(r.score):typeof r.summary==='string'&&!!r.summary.trim()&&!/nije dostupna|nije povezana/i.test(r.summary))));
  if(S.finished&&H.done&&writingChecked&&oralChecked)libraryMark('complete');
 }
 function libraryReturn(){location.href='index.html?v=12'}
