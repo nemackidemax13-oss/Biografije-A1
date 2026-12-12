@@ -879,6 +879,41 @@ updateOverallProgress=function(){
 };
 const v6Render=renderSpeaking;
 renderSpeaking=function(){const out=v6Render();updateOverallProgress();return out};
-/* V7_EXTENSION */
+const v7Style=document.createElement('style');v7Style.textContent=`
+#shell .dm-v5 .v5-top{justify-content:flex-end}
+#shell .dm-v5 .v6-theme-choice.v7-selected{background:linear-gradient(145deg,#e4f9e8,#b9eac7)!important;border:2px solid #299650;animation:v7Select .3s ease both}
+#shell .dm-v5 .v6-theme-choice.v7-selected .v6-theme-arrow{background:#22964e;color:#fff}
+#shell .dm-v5 .v6-theme-choice.v7-muted{opacity:.45}
+#shell .dm-v5 .v7-guide .v5-de{font-weight:600;white-space:pre-line;line-height:1.23}
+#shell .dm-v5 .v7-guide{flex:1.3 1 0}
+@keyframes v7Select{0%,100%{transform:scale(1)}50%{transform:scale(.98)}}
+@media(prefers-reduced-motion:reduce){#shell .dm-v5 .v7-selected{animation:none!important}}
+`;document.head.append(v7Style);
+const v7End=['Jetzt bin ich am Ende meiner Präsentation und bedanke mich herzlich fürs Zuhören.','Mein Vortrag ist jetzt zu Ende und ich bedanke mich fürs Zuhören.','Jetzt bin ich am Ende meines Vortrags und ich bedanke mich für Ihre Aufmerksamkeit.','Herzlichen Dank für Ihre Aufmerksamkeit.'];
+function v7IntroLines(){const phrase=TEST.id==='01'?(P.theme===0?'mit Mobiltelefonen':'mit dem Fernsehen'):'zu diesem Thema';return ['Zuerst spreche ich über meine persönlichen Erfahrungen '+phrase+'.','Dann berichte ich Ihnen über die Situation in meinem Heimatland.','Danach zeige ich einige Vor- und Nachteile auf.','Anschließend sage ich meine Meinung und komme zum Schluss meiner Präsentation.']}
+function v7SelectionSound(){try{apptorUnlock();const ctx=apptorCtx;if(!ctx||ctx.state!=='running')return;for(const [i,hz] of [660,880].entries()){const a=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+i*.095;a.type='sine';a.frequency.value=hz;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.065,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+.12);a.connect(g);g.connect(ctx.destination);a.start(t);a.stop(t+.13)}}catch{}}
+let v7Picking=false;
+function v7SelectTheme(i,button){if(v7Picking)return;v7Picking=true;const p=P;button.classList.add('v7-selected');const arrow=button.querySelector('.v6-theme-arrow');if(arrow)arrow.textContent='✓';for(const b of button.parentElement.children){b.disabled=true;if(b!==button)b.classList.add('v7-muted')}v7SelectionSound();setTimeout(()=>{v7Picking=false;if(P===p&&P.active&&P.part===1&&P.theme===null)chooseSpeakingTheme(i)},320)}
+function v7Guide(){const o=oralState(),slide=TEST.SPEAKING.part2.slides[P.slide];if(!slide||P.theme===null)return;o.v7Guide=true;o.v7Retries=0;o.lunaShown='';o.lunaShownSr='';o.lunaShownPart=1;o.lunaShownSlide=P.slide;
+const text=P.slide===0?v7IntroLines().map((x,i)=>(i+1)+'. '+x).join('\n'):P.slide===4?v7End.join('\n\n'):slide.text;
+const sr=P.slide===0?'Predstavi temu i najavi redosled izlaganja.':P.slide===4?'Izaberi jednu od završnih rečenica i zahvali slušaocima.':slide.sr;o.lunaCard={slide:P.slide,text,translation:sr};renderSpeaking()}
+cardOpening=v7Guide;
+let v7NextTimer=null;function v7CancelNext(){clearTimeout(v7NextTimer);v7NextTimer=null}
+const v7SlideOriginal=goSpeakingSlide;goSpeakingSlide=async function(i){v7CancelNext();return v7SlideOriginal(i)};
+const v7ReviewOriginal=oralReview;oralReview=async function(){v7CancelNext();return v7ReviewOriginal()};
+const v7MicOriginal=oralMic;oralMic=async function(){v7CancelNext();return v7MicOriginal()};
+function v7Proceed(p,slide){v7CancelNext();v7NextTimer=setTimeout(async()=>{v7NextTimer=null;const o=oralState();if(!valid(p,1)||P.slide!==slide||o.listening||o.busy||o.normalizing||o.reviewing||$('dialog')?.open)return;if(slide<4)await goSpeakingSlide(slide+1);else{await oralReview();if(valid(p,1)&&oralState().reviewing)oralAdvance()}},1800)}
+function v7Decision(raw){let state='';const text=String(raw||'').replace(/\[\[SLIDE:(OK|TOPIC|CORRECT|MORE)\]\]/ig,(_,s)=>{state=s.toUpperCase();return ''}).trim();return {state,text}}
+async function v7CheckSlide(){const p=P,o=oralState(),slide=P.slide,h=o.history[1],last=h.at(-1);if(!last||last.role!=='student'||o.busy)return;o.busy=true;o.status='';o.lunaShown=last.text;o.lunaShownPart=1;o.lunaShownSlide=slide;o.lunaShownSr='';renderSpeaking();let advance=false;
+try{const task=JSON.stringify({theme:oralTheme(),card:TEST.SPEAKING.part2.slides[slide],slide:slide+1,presentation:o.slides,correctionAttempts:o.v7Retries||0})+'\nDu bist eine ruhige Deutschlehrerin für B1, A2 bis B1 Wortschatz, vor allem B1. Bewerte den tatsächlichen Beitrag zur aktuellen Folie, auch frühere Beiträge auf derselben Folie. Folie 1: Thema und Aufbau mit eigenen Worten. Folie 2: Erfahrung. Folie 3: Heimatland. Folie 4: Vor- und Nachteile und Meinung. Folie 5: eine angemessene Schlussformel und Dank reicht. Wenn Inhalt ausreichend und verständlich, reply exakt [[SLIDE:OK]], kein gesprochener Kommentar. Wenn deutlich vom Thema abgewichen, kurze Rückführung und [[SLIDE:TOPIC]]. Bei schwerem sinnstörendem Fehler kurz einen tatsächlich gesprochenen Satz korrigieren und einmal um Wiederholung bitten, [[SLIDE:CORRECT]]. Wenn wesentlicher Inhalt fehlt, kurze Frage und [[SLIDE:MORE]]. Akzeptiere sinngleiche korrekte Varianten. Kleine Fehler erst in der Schlussanalyse. Keine Wiederholungsschleife. Übersetzung serbisch lateinisch. Marker nur im reply.';
+const d=await request('/chat',{action:'turn',mode:'presentation',task,history:history(1,true),text:last.text});if(!valid(p,1)||P.slide!==slide)return;
+const result=v7Decision(d.reply);last.translationSr=latin(d.studentTranslation);o.lunaShownSr=last.translationSr;
+const correction=typeof d.correction==='object'&&d.correction?clean(d.correction.corrected||d.correction.correctedText):clean(d.correction);
+if(result.state==='OK'||(result.state==='CORRECT'&&o.v7Retries>=1)){o.v7Guide=false;o.lunaCard={slide,text:slide===4?'Vielen Dank für Ihre Präsentation.':'Weiter zur nächsten Folie.',translation:slide===4?'Hvala na prezentaciji.':'Prelazimo na sledeću karticu.'};advance=true}
+else{if(result.state==='CORRECT')o.v7Retries=(o.v7Retries||0)+1;const feedback=result.text||'Sprechen Sie bitte noch etwas zu dieser Folie.';o.v7Guide=false;const tr=latin(v7Decision(d.translation).text);h.push({role:'teacher',slide:slide+1,text:feedback,translationSr:tr,correction,roleLabel:'Profesorka'});o.lunaCard={slide,text:feedback,translation:tr};oralSpeak(feedback)}
+}catch(e){if(valid(p,1))o.status='Provera prezentacije nije dostupna. Ponovi odgovor ili pređi na sledeću karticu.'}
+finally{if(valid(p,1)){o.busy=false;renderSpeaking();if(advance)v7Proceed(p,slide)}}}
+const v7Render=renderSpeaking;renderSpeaking=function(){const out=v7Render();if(P.active&&P.phase==='talk'&&P.part===1&&oralState().v7Guide)$('main').querySelector('.v5-card')?.classList.add('v7-guide');return out};
+/* V7_QUESTIONS */
 if(directMode)directStart();
 })();
