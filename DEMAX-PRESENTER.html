@@ -65,11 +65,11 @@ html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}
 #mediaCountdownDigits{font-size:clamp(28px,3.5vw,46px);font-weight:800;line-height:1.2;white-space:nowrap}
 #mediaCountdownState{font-size:13px;font-weight:650;color:#516782;margin-top:5px}
 </style></head><body>
-<div class="layout"><aside class="side"><div id="categories" class="category-list"></div><input id="file" type="file" accept=".html,.htm,text/html" multiple hidden><span class="status" id="status"></span><div class="slide-nav"><button id="slideBack" aria-label="Prethodni slajd" disabled>←</button><span class="count" id="count">— / —</span><button id="slideForward" aria-label="Sledeći slajd" disabled>→</button></div><section class="left-preview"><div class="preview" id="preview"><div class="msg" id="previewMsg">Izaberi prezentaciju.</div><img id="nextPicture" class="hidden" alt="Naredni slajd"><iframe id="peek" title="Tihi pregled narednog slajda" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe></div></section><div class="clockbox"><div class="clock" id="clock"></div><div class="date" id="date"></div></div></aside>
+<div class="layout"><aside class="side"><div id="categories" class="category-list"></div><input id="file" type="file" accept=".html,.htm,text/html" multiple hidden><span class="status" id="status"></span><div class="slide-nav"><button id="slideBack" aria-label="Prethodni slajd" disabled>←</button><span class="count" id="count">— / —</span><button id="slideForward" aria-label="Sledeći slajd" disabled>→</button></div><button id="demaxVoiceOpen" type="button" style="width:100%;margin:6px 0;padding:7px 5px;font-size:13px">🔊 Glasovi</button><section class="left-preview"><div class="preview" id="preview"><div class="msg" id="previewMsg">Izaberi prezentaciju.</div><img id="nextPicture" class="hidden" alt="Naredni slajd"><iframe id="peek" title="Tihi pregled narednog slajda" class="hidden" tabindex="-1" aria-hidden="true" sandbox="allow-scripts allow-same-origin"></iframe></div></section><div class="clockbox"><div class="clock" id="clock"></div><div class="date" id="date"></div></div></aside>
 <main class="stage" id="stage"><div class="empty" id="empty"><b>DE-MAX Tutin</b><p>Dodaj lekciju ili izaberi igru sa leve strane.</p></div><iframe id="main" title="Originalna prezentacija" class="hidden" allow="autoplay; fullscreen; microphone" allowfullscreen></iframe></main>
 <aside class="right"><section id="mediaCountdown" hidden aria-label="Preostalo vreme audio zapisa"><div id="mediaCountdownDigits">00:00</div><div id="mediaCountdownState">Preostalo slušanje</div></section></aside>
 </div>
-<dialog id="dialog"><form id="linkForm"><h2 id="dialogTitle">Dodaj link</h2><label for="label">Naziv lekcije / igre</label><input id="label" placeholder="Lektion 1 ili Spiel"><label for="url">GitHub Pages ili drugi HTTPS link</label><input id="url" type="url" placeholder="https://..." required><footer><button type="button" id="cancel">Otkaži</button><button class="blue" type="submit">Dodaj</button></footer></form></dialog>
+<dialog id="demaxVoiceDialog"><h2 style="margin:0 0 8px">DE-MAX · Glasovi</h2><p class="note">Besplatni glasovi iz pregledača. Podešavanje se pamti na ovom računaru.</p><label for="demaxMale" style="color:#1559b1;font-weight:700">Muški glas</label><select id="demaxMale" style="width:100%;padding:8px;border:1px solid #b9c9dc;border-radius:7px"></select><button id="demaxMaleTest" type="button" style="margin-top:6px">▶ Poslušaj momka</button><label for="demaxFemale" style="color:#c51632;font-weight:700">Ženski glas</label><select id="demaxFemale" style="width:100%;padding:8px;border:1px solid #b9c9dc;border-radius:7px"></select><button id="demaxFemaleTest" type="button" style="margin-top:6px">▶ Poslušaj devojku</button><p id="demaxVoiceStatus" class="note" role="status"></p><p id="demaxVoiceTestStatus" class="note" role="status"></p><a href="https://chromewebstore.google.com/detail/piper-text-to-speech-voic/ppnfahcipommelgaapjalhooaeeblmeg" target="_blank" rel="noopener noreferrer">Instaliraj Piper za Chrome</a><footer><button id="demaxVoiceRefresh" type="button">Osveži</button><button id="demaxVoiceClose" class="green" type="button">Zatvori</button></footer></dialog><dialog id="dialog"><form id="linkForm"><h2 id="dialogTitle">Dodaj link</h2><label for="label">Naziv lekcije / igre</label><input id="label" placeholder="Lektion 1 ili Spiel"><label for="url">GitHub Pages ili drugi HTTPS link</label><input id="url" type="url" placeholder="https://..." required><footer><button type="button" id="cancel">Otkaži</button><button class="blue" type="submit">Dodaj</button></footer></form></dialog>
 <dialog id="urlDialog"><form id="urlEditForm"><h2>URL link</h2><label for="visibleUrl">Adresa prezentacije (možeš je zameniti)</label><input id="visibleUrl" type="url" required spellcheck="false" autocomplete="off"><p id="urlEditError" class="note" role="alert" style="color:#b91c1c" hidden></p><footer><button type="button" id="closeUrl">Otkaži</button><button type="button" class="blue" id="copyUrl">Kopiraj URL</button><button type="submit" class="green" id="saveUrl">Sačuvaj link</button></footer></form></dialog>
 <dialog id="renameDialog"><form id="renameForm"><h2>Promeni naziv</h2><label for="newItemName">Naziv lekcije / igre</label><input id="newItemName" type="text" required autocomplete="off"><p id="renameError" class="note" role="alert" style="color:#b91c1c" hidden></p><footer><button type="button" id="cancelRename">Otkaži</button><button type="submit" class="green">Sačuvaj naziv</button></footer></form></dialog>
 <script>
@@ -492,5 +492,63 @@ updateClock();setInterval(updateClock,1000);save();render();
  }
  main.addEventListener('load',()=>{reset();trackedDocument=null;scan()});
  setInterval(scan,200);
+})();
+
+/* DE-MAX VOICE: role-aware settings, no paid services. */
+(()=>{
+ const key='demax-voice-settings-v1', synth=window.speechSynthesis;
+ const el=id=>document.getElementById(id), dialog=el('demaxVoiceDialog');
+ let prefs={male:'',female:''}, testToken=0;
+ try{const p=JSON.parse(localStorage.getItem(key)||'{}');prefs={male:typeof p.male==='string'?p.male:'',female:typeof p.female==='string'?p.female:''}}catch{}
+ const german=vs=>Array.from(vs||[]).filter(v=>/^de(?:[-_]|$)/i.test(v.lang||''));
+ const ident=v=>v.voiceURI||v.name;
+ const name=v=>v.name+' '+(v.voiceURI||'');
+ const male=/thorsten|florian|conrad|killian|stefan|markus|hans|yannick|martin|daniel|\\bmale\\b|männlich/i;
+ const female=/katja|seraphina|amala|gisela|anna|petra|helena|eva|ramona|kerstin|vicki|marlene|\\bfemale\\b|weiblich/i;
+ function pick(role,voices){
+  const de=german(voices), chosen=de.find(v=>ident(v)===prefs[role]);
+  if(chosen)return chosen;
+  const rank=v=>{const n=name(v);return (role==='male'&&/thorsten/i.test(n)?1000:0)+(/medium/i.test(n)?20:0)+(/natural|neural|premium|enhanced/i.test(n)?100:0)+(/^de[-_]DE$/i.test(v.lang)?10:0)};
+  return de.filter(v=>(role==='male'?male:female).test(name(v))).sort((a,b)=>rank(b)-rank(a))[0]||null;
+ }
+ window.DEMAXVoice=Object.freeze({pick});
+ const voiceList=()=>german(synth?.getVoices()||[]);
+ function refresh(){
+  const vs=voiceList();
+  for(const [role,id] of [['male','demaxMale'],['female','demaxFemale']]){
+   const select=el(id), auto=pick(role,vs);
+   select.replaceChildren(new Option('Automatski — '+(auto?.name||'nema prepoznatog glasa'),''));
+   for(const v of vs)select.add(new Option(v.name+' ('+v.lang+')',ident(v)));
+   if(prefs[role]&&!vs.some(v=>ident(v)===prefs[role]))select.add(new Option('Sačuvani glas trenutno nije dostupan',prefs[role]));
+   select.value=prefs[role]||'';
+  }
+  el('demaxVoiceStatus').textContent=vs.length+' nemačkih glasova · '+(vs.some(v=>/thorsten/i.test(name(v)))?'Thorsten prepoznat.':'Thorsten nije na listi HTML glasova. Instalacija dodatka ne garantuje da će biti vidljiv.');
+ }
+ function save(role,id){prefs[role]=el(id).value;try{localStorage.setItem(key,JSON.stringify(prefs))}catch{el('demaxVoiceTestStatus').textContent='Pregledač nije dozvolio trajno čuvanje.';return}refresh()}
+ function test(role){
+  const status=el('demaxVoiceTestStatus'),v=pick(role,voiceList());if(!synth||!v){status.textContent='Nije pronađen odgovarajući glas. Izaberi glas ručno ili instaliraj nemački glas.';return}
+  const t=++testToken;synth.cancel();const u=new SpeechSynthesisUtterance(role==='male'?'Was ist dein Lieblingsbuch? Das Buch ist sehr interessant.':'Mein Lieblingsbuch ist Der kleine Prinz.');u.voice=v;u.lang=v.lang;u.rate=.92;
+  status.textContent='Izabrano: '+v.name;u.onstart=()=>{if(t===testToken)status.textContent='Govori: '+v.name};u.onend=()=>{if(t===testToken)status.textContent='Završeno: '+v.name};u.onerror=e=>{if(t===testToken)status.textContent='Greška reprodukcije: '+e.error};synth.speak(u)
+ }
+ el('demaxVoiceOpen').onclick=()=>{refresh();dialog.showModal()};
+ el('demaxVoiceRefresh').onclick=refresh;
+ el('demaxVoiceClose').onclick=()=>dialog.close();
+ el('demaxMale').onchange=()=>save('male','demaxMale');
+ el('demaxFemale').onchange=()=>save('female','demaxFemale');
+ el('demaxMaleTest').onclick=()=>test('male');
+ el('demaxFemaleTest').onclick=()=>test('female');
+ dialog.addEventListener('close',()=>{++testToken;synth?.cancel()});
+ synth?.addEventListener?.('voiceschanged',refresh);
+ // Connect only lessons with an explicit role-aware bookVoice function.
+ const connected=new WeakSet();
+ function connect(){
+  try{
+   const w=main.contentWindow,d=main.contentDocument;if(!w||!d||connected.has(d)||typeof w.bookVoice!=='function')return;
+   const original=w.bookVoice;
+   w.bookVoice=function(voices,boy){const v=pick(boy?'male':'female',voices);return v?{voice:v,pitch:1,matched:true}:original.call(this,voices,boy)};
+   connected.add(d);
+  }catch{}
+ }
+ main.addEventListener('load',connect);setInterval(connect,500);refresh();
 })();
 </script></body></html>
