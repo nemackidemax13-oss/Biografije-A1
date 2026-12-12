@@ -990,6 +990,30 @@ const v9Prompts=[
 const v9Phrases=[
  [
   [
+   "Heute möchte ich über das Thema „…“ sprechen.",
+   "Danas želim da govorim o temi „…“."
+  ],
+  [
+   "Meine Präsentation besteht aus fünf Teilen.",
+   "Moja prezentacija se sastoji iz pet delova."
+  ],
+  [
+   "Zuerst spreche ich über meine persönlichen Erfahrungen.",
+   "Najpre govorim o svojim ličnim iskustvima."
+  ],
+  [
+   "Danach berichte ich über die Situation in meinem Heimatland.",
+   "Zatim govorim o situaciji u svojoj domovini."
+  ],
+  [
+   "Anschließend nenne ich einige Vor- und Nachteile.",
+   "Nakon toga navodim nekoliko prednosti i nedostataka."
+  ],
+  [
+   "Zum Schluss sage ich meine eigene Meinung.",
+   "Na kraju iznosim svoje mišljenje."
+  ],
+  [
    "Guten Tag, ich begrüße Sie herzlich zu meiner Präsentation.",
    "Dobar dan, srdačno vas pozdravljam na svojoj prezentaciji."
   ],
@@ -998,24 +1022,12 @@ const v9Phrases=[
    "Tema moje prezentacije glasi: …"
   ],
   [
-   "Heute möchte ich über das Thema … sprechen.",
-   "Danas želim da govorim o temi …"
-  ],
-  [
    "Ich habe dieses Thema gewählt, weil …",
    "Izabrao/la sam ovu temu zato što …"
   ],
   [
    "Dieses Thema ist heutzutage sehr wichtig.",
    "Ova tema je danas veoma važna."
-  ],
-  [
-   "Meine Präsentation besteht aus fünf Teilen.",
-   "Moja prezentacija se sastoji od pet delova."
-  ],
-  [
-   "Zuerst spreche ich über meine persönlichen Erfahrungen.",
-   "Prvo ću govoriti o svojim ličnim iskustvima."
   ],
   [
    "Dann berichte ich über die Situation in meinem Heimatland.",
@@ -1040,16 +1052,40 @@ const v9Phrases=[
  ],
  [
   [
-   "Jetzt möchte ich über meine persönlichen Erfahrungen sprechen.",
-   "Sada želim da govorim o svojim ličnim iskustvima."
+   "Was meine persönlichen Erfahrungen betrifft, …",
+   "Što se tiče mojih ličnih iskustava, …"
   ],
   [
    "Aus eigener Erfahrung kann ich sagen, dass …",
-   "Iz sopstvenog iskustva mogu reći da …"
+   "Iz ličnog iskustva mogu reći da …"
+  ],
+  [
+   "Ich persönlich habe die Erfahrung gemacht, dass …",
+   "Lično sam stekao/stekla iskustvo da …"
   ],
   [
    "Als ich jünger war, …",
-   "Kada sam bio/la mlađi/a, …"
+   "Kada sam bio mlađi / bila mlađa, …"
+  ],
+  [
+   "Früher habe ich oft …",
+   "Ranije sam često …"
+  ],
+  [
+   "In meinem Alltag …",
+   "U svom svakodnevnom životu …"
+  ],
+  [
+   "Ich habe damit noch keine Erfahrungen gemacht.",
+   "Još nisam imao/imala iskustva s tim."
+  ],
+  [
+   "Aber ich kenne viele Menschen, die …",
+   "Ali poznajem mnogo ljudi koji …"
+  ],
+  [
+   "Jetzt möchte ich über meine persönlichen Erfahrungen sprechen.",
+   "Sada želim da govorim o svojim ličnim iskustvima."
   ],
   [
    "Ich erinnere mich daran, dass …",
@@ -1098,16 +1134,40 @@ const v9Phrases=[
  ],
  [
   [
-   "Nun komme ich zur Situation in meinem Heimatland.",
-   "Sada prelazim na situaciju u svojoj zemlji."
+   "Jetzt möchte ich über die Situation in meinem Heimatland sprechen.",
+   "Sada želim da govorim o situaciji u svojoj domovini."
   ],
   [
    "In meinem Heimatland ist es üblich, dass …",
-   "U mojoj zemlji je uobičajeno da …"
+   "U mojoj domovini je uobičajeno da …"
+  ],
+  [
+   "Bei uns ist es so, dass …",
+   "Kod nas je tako da …"
   ],
   [
    "Viele Menschen in meinem Heimatland …",
-   "Mnogi ljudi u mojoj zemlji …"
+   "Mnogi ljudi u mojoj domovini …"
+  ],
+  [
+   "Besonders junge Menschen …",
+   "Posebno mladi ljudi …"
+  ],
+  [
+   "In den letzten Jahren hat sich vieles verändert.",
+   "Poslednjih godina mnogo toga se promenilo."
+  ],
+  [
+   "Ein gutes Beispiel dafür ist …",
+   "Dobar primer za to je …"
+  ],
+  [
+   "Im Vergleich zu Deutschland …",
+   "U poređenju sa Nemačkom …"
+  ],
+  [
+   "Nun komme ich zur Situation in meinem Heimatland.",
+   "Sada prelazim na situaciju u svojoj zemlji."
   ],
   [
    "Bei uns ist es oft so, dass …",
@@ -1128,10 +1188,6 @@ const v9Phrases=[
   [
    "Zum Beispiel kenne ich viele Menschen, die …",
    "Na primer, poznajem mnogo ljudi koji …"
-  ],
-  [
-   "In den letzten Jahren hat sich vieles verändert.",
-   "Poslednjih godina mnogo toga se promenilo."
   ],
   [
    "Das hängt auch davon ab, wo man lebt.",
@@ -1156,20 +1212,76 @@ const v9Phrases=[
  ],
  [
   [
-   "Jetzt möchte ich die Vor- und Nachteile nennen.",
-   "Sada želim da navedem prednosti i nedostatke."
+   "Dieses Thema hat sowohl Vorteile als auch Nachteile.",
+   "Ova tema ima kako prednosti tako i nedostatke."
   ],
   [
    "Ein großer Vorteil ist, dass …",
    "Velika prednost je to što …"
   ],
   [
-   "Ein weiterer Vorteil besteht darin, dass …",
-   "Još jedna prednost se sastoji u tome što …"
+   "Ein weiterer Vorteil ist, dass …",
+   "Još jedna prednost je to što …"
+  ],
+  [
+   "Positiv finde ich, dass …",
+   "Pozitivnim smatram to što …"
+  ],
+  [
+   "Auf der anderen Seite gibt es auch Nachteile.",
+   "S druge strane postoje i nedostaci."
+  ],
+  [
+   "Ein großer Nachteil ist, dass …",
+   "Veliki nedostatak je to što …"
+  ],
+  [
+   "Ein weiterer Nachteil ist, dass …",
+   "Još jedan nedostatak je to što …"
   ],
   [
    "Einerseits …, andererseits …",
    "S jedne strane …, s druge strane …"
+  ],
+  [
+   "Meiner Meinung nach …",
+   "Po mom mišljenju …"
+  ],
+  [
+   "Ich bin der Meinung, dass …",
+   "Mišljenja sam da …"
+  ],
+  [
+   "Ich persönlich finde, dass …",
+   "Lično smatram da …"
+  ],
+  [
+   "Ich denke, dass …",
+   "Mislim da …"
+  ],
+  [
+   "Ich bin davon überzeugt, dass …",
+   "Uveren/uverena sam da …"
+  ],
+  [
+   "Für mich ist es wichtig, dass …",
+   "Za mene je važno da …"
+  ],
+  [
+   "Ich bin dafür, weil …",
+   "Ja sam za, zato što …"
+  ],
+  [
+   "Ich bin dagegen, weil …",
+   "Ja sam protiv, zato što …"
+  ],
+  [
+   "Jetzt möchte ich die Vor- und Nachteile nennen.",
+   "Sada želim da navedem prednosti i nedostatke."
+  ],
+  [
+   "Ein weiterer Vorteil besteht darin, dass …",
+   "Još jedna prednost se sastoji u tome što …"
   ],
   [
    "Auf der einen Seite …, auf der anderen Seite …",
@@ -1188,16 +1300,8 @@ const v9Phrases=[
    "Primer za to je …"
   ],
   [
-   "Meiner Meinung nach …",
-   "Po mom mišljenju …"
-  ],
-  [
    "Ich bin der Ansicht, dass …",
    "Mišljenja sam da …"
-  ],
-  [
-   "Ich persönlich finde, dass …",
-   "Lično smatram da …"
   ],
   [
    "Obwohl …, denke ich, dass …",
@@ -1222,12 +1326,32 @@ const v9Phrases=[
  ],
  [
   [
-   "Damit komme ich zum Schluss meiner Präsentation.",
-   "Time dolazim do kraja svoje prezentacije."
+   "Zum Schluss möchte ich sagen, dass …",
+   "Na kraju želim da kažem da …"
   ],
   [
    "Zusammenfassend kann man sagen, dass …",
    "Ukratko se može reći da …"
+  ],
+  [
+   "Damit bin ich am Ende meiner Präsentation.",
+   "Time sam došao/došla do kraja svoje prezentacije."
+  ],
+  [
+   "Ich hoffe, dass Ihnen meine Präsentation gefallen hat.",
+   "Nadam se da vam se moja prezentacija dopala."
+  ],
+  [
+   "Vielen Dank für Ihre Aufmerksamkeit.",
+   "Hvala vam na pažnji."
+  ],
+  [
+   "Wenn Sie Fragen haben, beantworte ich sie gerne.",
+   "Ako imate pitanja, rado ću odgovoriti na njih."
+  ],
+  [
+   "Damit komme ich zum Schluss meiner Präsentation.",
+   "Time dolazim do kraja svoje prezentacije."
   ],
   [
    "Zum Schluss möchte ich betonen, dass …",
@@ -1260,10 +1384,6 @@ const v9Phrases=[
   [
    "Ich hoffe, dass meine Präsentation interessant für Sie war.",
    "Nadam se da vam je moja prezentacija bila zanimljiva."
-  ],
-  [
-   "Wenn Sie Fragen haben, beantworte ich sie gern.",
-   "Ako imate pitanja, rado ću odgovoriti na njih."
   ],
   [
    "Ich bedanke mich bei Ihnen und freue mich auf Ihre Fragen.",
@@ -1428,7 +1548,7 @@ const v10Examples=[
 const v9Planning=['Wann hast du Zeit?','Wie wäre es mit …?','Was hältst du davon, wenn wir …?','Wir könnten …, weil …','Ich schlage vor, dass wir …','Das ist eine gute Idee.','Leider passt mir das nicht.','Könnten wir stattdessen …?','Wer kümmert sich darum?','Was sollen wir mitbringen?','Einverstanden! Dann machen wir es so.','Also, wir haben uns darauf geeinigt, dass …'];
 const v9Questions=['Vielen Dank für Ihre Frage.','Das ist eine interessante Frage.','Meiner Meinung nach …','Ich denke, dass …, weil …','Ein konkretes Beispiel dafür ist …','Das hängt davon ab, ob …','Ich habe damit die Erfahrung gemacht, dass …','Könnten Sie die Frage bitte wiederholen?','Wenn ich Sie richtig verstanden habe, …','Deine Präsentation hat mir gut gefallen, weil …','Besonders interessant fand ich, dass …','Für mich war neu, dass …','Ich sehe das etwas anders, weil …','Ich hätte noch eine Frage zu deinem Thema: …','Was denkst du über …?','Wie ist das in deinem Heimatland?'];
 function v9Dialog(title){const d=$('dialog');if(!d||d.open)return null;const wrap=v5El('div','v9-modal'),head=v5El('header','v9-modal-head'),h=v5El('h2','',title),close=v5Btn('×',()=>d.close(),'v9-close');close.setAttribute('aria-label','Zatvori prozor');head.append(h,close);const body=v5El('div','v9-modal-body');wrap.append(head,body);d.replaceChildren(wrap);d.showModal();return body}
-function v9PhraseDialog(title,lines,example=false){const body=v9Dialog(title);if(!body)return;body.append(v5El('p','v9-empty',example?'Primer izlaganja na nivou B1 · '+(oralTheme()?.title||''):'Izaberi rečenicu koja ti odgovara i dopuni je svojim rečima.'));for(const [i,line] of lines.entries()){const [de,sr]=Array.isArray(line)?line:[line,''];const el=v5El('div','v9-phrase'),copy=v5El('div','v10-phrase-copy'),original=v5El('div','v10-phrase-de',de);original.lang='de';copy.append(original);if(sr&&P.translation){const translation=v5El('div','v10-phrase-sr',sr);translation.lang='sr-Latn';copy.append(translation)}el.append(v5El('span','v9-number',String(i+1)),copy);body.append(el)}}
+function v9PhraseDialog(title,lines,example=false){const body=v9Dialog(title);if(!body)return;body.append(v5El('p','v9-empty',example?'Primer izlaganja na nivou B1 · '+(oralTheme()?.title||''):'Izaberi rečenicu koja ti odgovara i dopuni je svojim rečima.'));for(const [i,line] of lines.entries()){const [de,sr]=Array.isArray(line)?line:[line,''];const el=v5El('div','v9-phrase'),copy=v5El('div','v10-phrase-copy'),original=v5El('div','v10-phrase-de',de);original.lang='de';copy.append(original);if(sr){const translation=v5El('div','v10-phrase-sr',sr);translation.lang='sr-Latn';copy.append(translation)}el.append(v5El('span','v9-number',String(i+1)),copy);body.append(el)}}
 function v9Corrections(parts){const o=oralState(),body=v9Dialog('Ispravke');if(!body)return;let n=0;for(const part of parts){const h=o.history[part];for(let i=1;i<h.length;i++){const t=h[i],prev=h[i-1];if(t.role!=='teacher'||!t.correction||prev.role!=='student')continue;n++;const card=v5El('section','v9-section');card.append(v5El('h3','','Teil '+(part+1)+(t.slide?' · Folie '+t.slide:'')),v5El('p','v9-wrong',prev.text),v5El('p','v9-right',t.correction));body.append(card)}}if(!n)body.append(v5El('p','v9-empty','Još nema zabeleženih jezičkih ispravki. Manje greške biće analizirane na kraju ispita.'))}
 const v9Style=document.createElement('style');v9Style.textContent=`
 #shell .dm-v5 .v5-assist{display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px!important;flex-wrap:nowrap!important;width:100%;flex:none}
