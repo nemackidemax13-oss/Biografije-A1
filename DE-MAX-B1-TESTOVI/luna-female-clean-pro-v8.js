@@ -941,6 +941,37 @@ oralTeacher=async function(){
  finally{if(valid(p,2)){o.busy=false;renderSpeaking()}}
 };
 
-/* V8_EXTENSION */
+function v8Phrases(){const lines=P.slide===0?v7IntroLines():P.slide===4?v7End:guidance[P.slide];v5TextDialog('Korisne rečenice · Folie '+(P.slide+1),lines.map((s,i)=>(i+1)+'. '+s).join('\n\n'),'Koristi ih kao pomoć, a zatim govori svojim rečima.')}
+function v8Presentation(){const o=oralState(),lines=TEST.SPEAKING.part2.slides.map((s,i)=>'Folie '+(i+1)+' · '+s.title+'\n'+(o.slides.find(x=>x.slide===i+1)?.text||'—'));v5TextDialog('Moja prezentacija',lines.join('\n\n'),'')}
+const v8Style=document.createElement('style');v8Style.textContent=`
+#shell .dm-v5 .v8-teacher{flex:0 0 auto!important;min-height:64px;max-height:45%;gap:3px}
+#shell .dm-v5 .v8-teacher .v5-card-copy{flex:0 1 auto!important}
+#shell .dm-v5 .v8-teacher .v5-card-head{min-height:22px}
+#shell .dm-v5 .v8-teacher .v5-de{font-size:clamp(13px,3.8vw,16px)}
+#shell .dm-v5 .v8-teacher .v5-sr{font-size:clamp(10px,2.8vw,12px)}
+#shell .dm-v5 .v5-dialogue:has(.v8-teacher) .student{flex:1 1 0!important}
+#shell .dm-v5 .v8-saving{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;font-size:10px;color:#207344;background:#e5f6ea;border-radius:7px;flex:none}
+#shell .dm-v5 .v8-saving b{font-size:10px}
+#shell .dm-v5 .v8-eval{flex:1;display:grid;place-items:center;text-align:center;padding:14px;color:#23466e}
+#shell .dm-v5 .v8-eval strong{display:block;color:#ad1c35;font-size:19px;margin:8px 0}
+#shell .dm-v5 .v8-eval p{font-size:13px}
+#shell .dm-v5 .v8-spinner{width:36px;height:36px;border:4px solid #f3d3da;border-top-color:#b31d37;border-radius:50%;margin:auto;animation:v8Spin .8s linear infinite}
+@keyframes v8Spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#shell .dm-v5 .v8-spinner{animation:none}}
+`;document.head.append(v8Style);
+function v8Advance(){const o=oralState();oralRecordTime();oralStopVoice();P.completed[P.part]=true;o.dm=null;o.dmRepeatAttempts=0;o.v8Ending=false;P.part++;P.end=Date.now()+TEST.SPEAKING.durations[P.part]*1000;oralEnterPart()}
+async function v8Evaluate(){const p=P,o=oralState();if(o.v8Evaluating)return;oralRecordTime();oralStopVoice();o.v8Evaluating=true;o.busy=true;o.status='';renderSpeaking();
+try{const results=await Promise.allSettled([0,1,2].map(async i=>{if(!o.history[i].some(x=>x.role==='student'))return {review:{summary:'Nema zabeleženog odgovora za ovaj deo.',score:0,corrections:[]}};return oralRequest('review',i,{elapsedSeconds:o.elapsed[i],limitSeconds:TEST.SPEAKING.durations[i]})}));if(!valid(p,2))return;
+results.forEach((x,i)=>{if(x.status==='fulfilled'&&x.value?.review)o.reviews[i]=x.value.review;else o.reviews[i]={summary:'Analiza nije dostupna. Snimci i odgovori su sačuvani u ovoj sesiji.',score:null,corrections:[]}});
+o.v8Evaluating=false;o.busy=false;o.reviewing=true;oralAdvance()
+}finally{if(valid(p,2)){o.v8Evaluating=false;o.busy=false;renderSpeaking()}}}
+oralReview=async function(){v7CancelNext();const p=P,o=oralState();if(o.busy||o.listening||o.normalizing||o.v8Ending||o.reviewing)return;if(!o.history[P.part].some(x=>x.role==='student')){o.status='Prvo izgovori svoj odgovor.';renderSpeaking();return}
+if(P.part===0){v8Advance();return}
+if(P.part===1){if(P.theme===null)return;o.v8Ending=true;const text='Vielen Dank für Ihre Präsentation. Damit ist der zweite Teil beendet.';o.lunaCard={slide:P.slide,text,translation:'Hvala na prezentaciji. Time je drugi deo završen.'};o.history[1].push({role:'teacher',slide:P.slide+1,text,translationSr:o.lunaCard.translation,roleLabel:'Profesorka'});renderSpeaking();let once=false;const next=()=>{if(once)return;once=true;if(valid(p,1))v8Advance()};oralSpeak(text,next);setTimeout(next,25000);return}
+await v8Evaluate()};
+const v8Render=renderSpeaking;renderSpeaking=function(){const out=v8Render();if(!P.active||P.phase!=='talk'||oralState().reviewing)return out;const o=oralState(),m=$('main');if(o.v8Evaluating){const deck=m.querySelector('.v5-dialogue');if(deck){const panel=v5El('div','v8-eval'),wrap=v5El('div','');wrap.append(v5El('div','v8-spinner'),v5El('strong','','Analiziram sva tri dela'),v5El('p','','Provera sadržaja, gramatike i vokabulara na nivou B1.'));panel.append(wrap);deck.replaceChildren(panel)}return out}
+if(P.part===1&&P.theme!==null){const task=m.querySelector('.v5-task');if(task){const saved=new Set(o.slides.map(x=>x.slide));const info=v5El('div','v8-saving');info.append(v5El('b','','✓ Zabeleženo: '+saved.size+'/5 kartica'),v5El('span','','Ocena na kraju'));task.append(info)}}
+return out};
+
 if(directMode)directStart();
 })();
