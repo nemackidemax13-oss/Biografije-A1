@@ -791,7 +791,7 @@ function v5Navigation(m,prep){const nav=v5El('div','v5-nav');for(let i=0;i<3;i++
 function v5Task(m,o){const d=TEST.SPEAKING,task=v5El('section','v5-task');const title=v5El('div','v5-task-title');title.innerHTML=dmTaskIcon(P.part);if(P.part===0){title.append(v5El('span','',d.part1.title));task.append(title);const points=v5El('div','v5-points'),list=d.part1.points.filter(x=>String(x).trim()&&!/^[.…\s]+$/.test(String(x))),dm=dmState();const short=TEST.id==='01'?['Wann besuchen? (Tag, Uhrzeit?)','Wie hinkommen?','Was mitnehmen?','Wie danach helfen?']:list;const next=list.findIndex((_,i)=>!dm.points.includes(i+1));list.forEach((x,i)=>{const done=dm.points.includes(i+1),el=v5El('div','v5-point'+(done?' done':i===next?' active':''));el.title=x;el.append(v5El('i','',done?'✓':String(i+1)),v5El('span','',short[i]||x));points.append(el)});task.append(points)}
  else if(P.part===1){const theme=oralTheme();title.append(v5El('span','',theme?.title||'Wählen Sie ein Thema'));task.append(title);if(!theme){task.classList.add('v6-theme-select');const choices=v5El('div','v6-theme-choices');for(const [i,t] of d.part2.themes.entries()){const btn=v5Btn('',()=>v7SelectTheme(i,btn),'v6-theme-choice');const icon=v5El('span','v6-theme-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=i===0?'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="5" width="22" height="38" rx="5"/><path d="M21 9h6M16 13h16M16 35h16"/><circle cx="24" cy="39" r="1" fill="currentColor"/></svg>':'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="15" width="38" height="25" rx="5"/><path d="m16 5 8 10 8-10M12 40l-2 4m26-4 2 4"/><path d="m21 22 9 5-9 5z" fill="currentColor" stroke="none"/></svg>';const label=v5El('span','v6-theme-label');label.append(v5El('small','','Thema '+(i+1)),v5El('strong','',t.title));if(P.translation&&t.sr)label.append(v5El('em','',t.sr));const arrow=v5El('span','v6-theme-arrow','›');arrow.setAttribute('aria-hidden','true');btn.append(icon,label,arrow);btn.setAttribute('aria-label',t.title);choices.append(btn)}task.append(choices);m.append(task);return}
  const nav=v5El('div','v5-folien');d.part2.slides.forEach((_,i)=>nav.append(v5Btn('Folie '+(i+1),()=>goSpeakingSlide(i),i===P.slide?'active':o.slides.some(x=>x.slide===i+1)?'completed':'',o.busy||o.normalizing||o.listening)));task.append(nav);const slide=d.part2.slides[P.slide];const card=v5El('div','v5-slide');card.append(v5El('strong','',(P.slide+1)+'/5 · '+(P.slide===2?theme.home:slide.title)));const current=o.lunaCard?.slide===P.slide?o.lunaCard.text:'';card.append(v5El('p','',slide.text));if(P.translation)card.append(v5El('em','',slide.sr));task.append(card);const tools=v5El('div','v5-assist');tools.append(v5Btn('Korisne rečenice',v8Phrases));if(TEST.id==='01')tools.append(v5Btn('Primer B1',v5Example));tools.append(v5Btn('Moje izlaganje',v8Presentation));task.append(tools)}
- else{title.append(v5El('span','',oralTheme()?.title||'Über ein Thema sprechen'));task.append(title);const stage=v5El('div','v5-stage');const n=dmState().qAnswered||0;['Pitanje 1','Pitanje 2','Pitanje 3','Rezultat'].forEach((s,i)=>stage.append(v5El('span','v5-point'+(i<n?' done':i===n?' active':''),(i<n?'✓ ':i+1+'. ')+s)));task.append(stage);const tools=v5El('div','v5-assist');tools.append(v5Btn('Moja prezentacija',v8Presentation),v5Btn('Pomoćne rečenice',()=>dmOpenSupport('help')),v5Btn('Ispravke',()=>v9Corrections([1,2])));task.append(tools)}
+ else{title.append(v5El('span','',oralTheme()?.title||'Über ein Thema sprechen'));task.append(title);const stage=v5El('div','v5-stage');const n=dmState().qAnswered||0;['Pitanje 1','Pitanje 2','Komentar','Tvoje pitanje'].forEach((s,i)=>stage.append(v5El('span','v5-point'+(i<n?' done':i===n?' active':''),(i<n?'✓ ':i+1+'. ')+s)));task.append(stage);const tools=v5El('div','v5-assist');tools.append(v5Btn('Moja prezentacija',v8Presentation),v5Btn('Pomoćne rečenice',()=>dmOpenSupport('help')),v5Btn('Ispravke',()=>v9Corrections([1,2])));task.append(tools)}
  m.append(task)}
 function v5Card(kind,title,de,sr,tools=[]){const card=v5El('section','v5-card'+(kind==='student'?' student':''));const head=v5El('div','v5-card-head');head.innerHTML=dmAvatar(kind==='student');head.append(v5El('span','',title));if(tools.length){const t=v5El('span','v5-card-tools');for(const b of tools)t.append(b);head.append(t)}const copy=v5El('div','v5-card-copy');const text=v5El('div','v5-de',de);text.lang='de';copy.append(text);if(P.translation&&sr)copy.append(v5El('div','v5-sr',sr));card.append(head,copy);const more=v5Btn('Ceo tekst',()=>v5TextDialog(title,de,sr),'v5-card-more');more.hidden=true;card.append(more);return card}
 function v5Fit(m){if(!m.isConnected||!m.classList.contains('dm-v5'))return;const deck=m.querySelector('.v5-dialogue');if(deck){const cards=[...deck.querySelectorAll('.v5-card')];for(const card of cards){const copy=card.querySelector('.v5-card-copy'),more=card.querySelector('.v5-card-more');more.hidden=true;card.style.setProperty('--v5-font',innerWidth>600?'18px':'16px');for(let i=0;i<12&&copy.scrollHeight>copy.clientHeight+1;i++){const x=parseFloat(card.style.getPropertyValue('--v5-font'));if(x<=11)break;card.style.setProperty('--v5-font',(x-.5)+'px')}if(copy.scrollHeight>copy.clientHeight+1)more.hidden=false}}
@@ -799,7 +799,7 @@ function v5Fit(m){if(!m.isConnected||!m.classList.contains('dm-v5'))return;const
 let v5FitFrame=0;function v5Schedule(m){cancelAnimationFrame(v5FitFrame);v5FitFrame=requestAnimationFrame(()=>v5Fit(m))}
 window.addEventListener('resize',()=>{if(P.active)v5Schedule($('main'))});
 if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>{if(P.active)v5Schedule($('main'))});
-function v5Controls(f,o){f.classList.add('v5-footer');const lock=o.busy||o.normalizing||o.voiceStopping||o.listening;const left=v5Btn(P.part===1?'‹ Slajd':'Ceo dijalog',P.part===1?()=>goSpeakingSlide(P.slide-1):oralOpenHistory,'v5-action v5-left',P.part===1?(lock||P.slide===0):false);const micBox=v5El('div','v5-mic-box');const mic=v5Btn('',oralMic,'v5-mic'+(o.listening?' recording':''),o.busy||o.normalizing||o.voiceStopping||(!o.listening&&(aliveSpeech()||o.v8Ending||(P.part===1&&P.theme===null)||(P.part===2&&dmState().done))));mic.setAttribute('aria-label',o.listening?'Zaustavi mikrofon':'Pokreni mikrofon');mic.innerHTML=o.listening?'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>';micBox.append(mic,v5El('span','',o.listening?'Zaustavi':'Govori'));const right=v5Btn(P.part===0?'Završi · Teil 2 ›':P.part===2?'Završi usmeni ✓':P.slide===4?'Završi · Teil 3 ›':'Slajd ›',()=>P.part===1&&P.slide<4?goSpeakingSlide(P.slide+1):oralReview(),'v5-action v5-right',lock||o.v8Ending||(P.part===1&&P.theme===null)||(P.part===2&&!dmState().done));f.replaceChildren(left,micBox,right)}
+function v5Controls(f,o){f.classList.add('v5-footer');const lock=o.busy||o.normalizing||o.voiceStopping||o.listening;const left=v5Btn(P.part===1?'‹ Slajd':'Ceo dijalog',P.part===1?()=>goSpeakingSlide(P.slide-1):oralOpenHistory,'v5-action v5-left',P.part===1?(lock||P.slide===0):false);const micBox=v5El('div','v5-mic-box');const mic=v5Btn('',oralMic,'v5-mic'+(o.listening?' recording':''),o.busy||o.normalizing||o.voiceStopping||(!o.listening&&(aliveSpeech()||o.v8Ending||(P.part===1&&P.theme===null)||(P.part===2&&dmState().done))));mic.setAttribute('aria-label',o.listening?'Zaustavi mikrofon':'Pokreni mikrofon');mic.innerHTML=o.listening?'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>';micBox.append(mic,v5El('span','',o.listening?'Zaustavi':'Govori'));const right=v5Btn(P.part===0?'Završi · Teil 2 ›':P.part===2?'Završi usmeni ✓':P.slide===4?'Završi · Teil 3 ›':'Slajd ›',()=>P.part===1&&P.slide<4?goSpeakingSlide(P.slide+1):oralReview(),'v5-action v5-right',lock||o.v8Ending||(P.part===1&&P.theme===null)||(P.part===2&&!o.history[2].some(x=>x.role==='student')));f.replaceChildren(left,micBox,right)}
 function v5Intro(m,f){const intro=v5El('div','v5-intro');const hero=v5El('div','v5-intro-hero');hero.append(v5El('small','','DE-MAX TUTIN · B1'),v5El('h1','','SPRECHEN'),v5El('p','','Mündliche Prüfung · B1'));intro.append(hero);const info=v5El('div','v5-intro-info');info.append(v5El('strong','','Vorbereitung: 15 Minuten'),v5El('p','','Sie bereiten sich allein vor und dürfen Notizen machen. Sprechen Sie möglichst frei.'));intro.append(info);TEST.SPEAKING.durations.forEach((s,i)=>{const card=v5El('div','v5-intro-part');card.style.animationDelay=(i*.08)+'s';card.innerHTML=dmTaskIcon(i);const label=v5El('div','v5-intro-label');label.append(v5El('small','','Teil '+(i+1)),v5El('strong','',speakingPartTitle(i)));card.append(label,v5El('small','','ca. '+s/60+' Min.'));intro.append(card)});m.replaceChildren(intro)}
 renderSpeaking=function(){
  const out=dmPreviousRender();const m=$('main'),f=$('footer');f.classList.remove('v5-footer','dm-modern-footer');if(!P.active)return out;
@@ -816,7 +816,7 @@ renderSpeaking=function(){
  const h=o.history[P.part],lastTeacher=[...h].reverse().find(x=>x.role==='teacher'),lastStudent=[...h].reverse().find(x=>x.role==='student'&&(P.part!==1||x.slide===P.slide+1));
  const teacher=P.part===1?(o.lunaCard?.slide===P.slide?o.lunaCard:null):lastTeacher;
  const teacherText=teacher?.text||(P.part===1?'Stellen Sie Ihr Thema vor.':'Profesorica započinje razgovor…'),teacherSr=teacher?.translationSr||teacher?.translation||'';
- const role='Profesorka';
+ const role=P.part===2&&dmState().role==='partner'?'Partnerka':'Profesorka';
  const deck=v5El('div','v5-dialogue');const tools=[];if(P.part===0)tools.push(v5Btn('Pomoćne rečenice',()=>dmOpenSupport('help')),v5Btn('Ispravke',()=>v9Corrections([0])));if(teacher)tools.push(v5Btn('🔊',()=>oralSpeak(teacherText),'v5-chip',o.listening||aliveSpeech()));const teacherCard=v5Card('teacher',role,teacherText,teacherSr,tools);if(P.part===1)teacherCard.classList.add('v8-teacher');
  let studentText=o.listening?'Govori na nemačkom…':o.normalizing?'Prepoznajem govor…':(o.lunaShownPart===P.part&&(P.part!==1||o.lunaShownSlide===P.slide)?o.lunaShown:'')||lastStudent?.text||'Pritisni mikrofon i odgovori na nemačkom.';
  let studentSr=o.listening||o.normalizing?'':(o.lunaShownPart===P.part&&(P.part!==1||o.lunaShownSlide===P.slide)?o.lunaShownSr:'')||lastStudent?.translationSr||'';
@@ -872,7 +872,7 @@ updateOverallProgress=function(){
   const done=P.completed.filter(Boolean).length;let current=0;
   if(P.part===0)current=Math.min(.95,(o.dm?.points?.length||0)/4);
   else if(P.part===1)current=Math.min(.95,new Set(o.slides.map(s=>s.slide).filter(n=>n>=1&&n<=5)).size/5);
-  else current=Math.min(.95,(o.dm?.qAnswered||0)/3);
+  else current=Math.min(.95,(o.dm?.qAnswered||0)/4);
   fraction=Math.min(.99,(done+current)/3)
  }
  const pct=Math.round(fraction*100);bar.style.width=pct+'%';strip.setAttribute('aria-valuenow',String(pct));strip.setAttribute('aria-label','Napredak usmenog ispita');strip.title='Napredak usmenog: '+pct+'%'
@@ -914,34 +914,39 @@ else{if(result.state==='CORRECT')o.v7Retries=(o.v7Retries||0)+1;let feedback=res
 finally{if(valid(p,1)){o.busy=false;renderSpeaking();if(advance)v7Proceed(p,slide)}}}
 const v7Render=renderSpeaking;renderSpeaking=function(){const out=v7Render();if(P.active&&P.phase==='talk'&&P.part===1&&oralState().v7Guide)$('main').querySelector('.v5-card')?.classList.add('v7-guide');return out};
 const v7TeacherOriginal=oralTeacher;
-oralTeacher=async function(){
- if(P.part!==2)return v7TeacherOriginal();
- const p=P,o=oralState(),h=o.history[2],dm=dmState(),last=h.at(-1),turn=last?.role==='student';
- if(o.busy||o.listening||o.normalizing||o.reviewing||dm.done||(!turn&&h.length))return;
- dm.role='examiner';dm.qAnswered??=0;o.busy=true;o.status='';renderSpeaking();let finish=false;
- try{
-  const count=dm.qAnswered;
-  const task=JSON.stringify({theme:oralTheme(),presentation:o.slides,questionsAnswered:count,retryAlready:!!dm.qRetry})+'\nDu bist eine Deutschlehrerin. Führe ein B1-Gespräch mit verständlichem A2–B1-Wortschatz, überwiegend B1. Stelle insgesamt drei verschiedene konkrete Rückfragen ausschließlich zur tatsächlich gehaltenen Präsentation oder den Antworten. Erfinde keine Aussagen. Immer nur eine Frage. Beim Start stelle Frage 1. Nach einer verständlichen passenden Antwort markiere reply mit [[QUESTION:OK]] und '+(count>=2?'beende freundlich ohne weitere Frage.':'stelle die nächste konkrete Frage.')+' Bei Themenverfehlung oder schwerem Verständnisproblem einmal kurz korrigieren oder nachfragen und [[QUESTION:RETRY]] an reply anhängen. Falls retryAlready wahr ist, akzeptiere den Versuch und fahre fort. Keine eigene Partnerpräsentation. Übersetzung in serbischer Lateinschrift, Marker nicht übersetzen. Maximal 30 Wörter.';
-  const d=await request('/chat',{action:turn?'turn':'start',mode:'questions',task,history:history(2,turn),text:turn?last.text:''});
-  if(!valid(p,2))return;
-  let marker='';let reply=String(d.reply||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,(_,s)=>{marker=s.toUpperCase();return ''}).trim();
-  reply=dmParse(reply).value;
-  let tr=latin(dmParse(String(d.translation||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,'')).value);
-  if(!reply)throw Error('Nedostaje pitanje profesorice.');
-  if(turn){last.translationSr=latin(d.studentTranslation);o.lunaShown=last.text;o.lunaShownSr=last.translationSr;o.lunaShownPart=2;
-   const retry=marker==='RETRY'||(!marker&&oralRepeatRequest(reply));
-   if(retry&&!dm.qRetry)dm.qRetry=true;
-   else{dm.qRetry=false;dm.qAnswered=Math.min(3,count+1)}
-  }
-  if(dm.qAnswered>=3){dm.done=true;finish=true;reply='Vielen Dank für Ihre Antworten. Jetzt ist das Gespräch zu Ende.';tr='Hvala na odgovorima. Razgovor je završen.'}
-  const correction=typeof d.correction==='object'&&d.correction?clean(d.correction.corrected||d.correction.correctedText):clean(d.correction);
-  h.push({role:'teacher',text:reply,translationSr:tr,correction,roleLabel:'Profesorka'});
-  oralSpeak(reply,()=>{if(finish&&valid(p,2)){setTimeout(async()=>{if(!valid(p,2)||oralState().reviewing)return;await oralReview();if(valid(p,2)&&oralState().reviewing)oralAdvance()},500)}});
- }catch(e){if(valid(p,2))o.status='Profesorka nije dostupna. Pritisni Ponovi.'}
- finally{if(valid(p,2)){o.busy=false;renderSpeaking()}}
-};
-
-function v8Phrases(){v9PhraseDialog('Korisne rečenice · Folie '+(P.slide+1),v9Phrases[P.slide])}
+ oralTeacher=async function(){
+  if(P.part!==2)return v7TeacherOriginal();
+  const p=P,o=oralState(),h=o.history[2],dm=dmState(),last=h.at(-1),turn=last?.role==='student';
+  if(o.busy||o.listening||o.normalizing||o.reviewing||dm.done||(!turn&&h.length))return;
+  dm.qAnswered??=0;o.busy=true;o.status='';renderSpeaking();let finish=false;
+  try{
+   const count=dm.qAnswered,other=TEST.SPEAKING.part2.themes.find(t=>t.title!==oralTheme()?.title);
+   const instructions=[
+    'Gib eine kurze sachliche Rückmeldung zur tatsächlichen Präsentation. Stelle dann eine konkrete Frage zur tatsächlichen Aussage des Lernenden. Falls die Präsentation zu kurz oder themenfremd war, frage zum gewählten Thema ohne falsche Behauptungen. Wenn eine passende Antwort erfolgt ist, bestätige sie kurz, markiere OK und stelle eine zweite, andere konkrete Frage.',
+    'Bewerte die Antwort auf die zweite Frage. Bei einer passenden Antwort markiere OK und wechsle dann ausdrücklich in die Rolle der Gesprächspartnerin. Gib eine kurze eigene B1-Musterpräsentation über das andere angebotene Thema (40 bis 65 Wörter, erfundene Beispiele ausdrücklich als Beispiel). Bitte den Lernenden um eine kurze Rückmeldung dazu. Nutze jetzt du.',
+    'Erwarte eine echte Rückmeldung zur Partnerpräsentation. Wenn passend, markiere OK und bitte um eine eigene Frage dazu. Nutze du. Keine eigene Frage anstelle des Lernenden erfinden.',
+    'Erwarte eine echte Frage des Lernenden zur Partnerpräsentation. Wenn passend, beantworte sie in 1–2 Sätzen, markiere OK und verabschiede dich höflich. Nutze du.'
+   ];
+   const task=JSON.stringify({theme:oralTheme(),otherTheme:other,presentation:o.slides,questionsAnswered:count,retryAlready:!!dm.qRetry})+'\nDu führst eine angeleitete Goethe/ÖSD-Zertifikat-B1-Übung. Phase '+count+'. '+instructions[Math.min(count,3)]+' '+(!turn?'Eröffne als Prüfende mit Rückmeldung und Frage 1. Kein Marker beim Start.':'Bei einer sinnvollen Antwort füge [[QUESTION:OK]] an reply an. Bei Themenverfehlung oder schwerem Verständnisproblem stelle eine kurze Hilfsfrage oder korrigiere einen tatsächlich gesprochenen Satz und bitte um Wiederholung; füge [[QUESTION:RETRY]] an. Bei einem zweiten nicht ausreichenden Versuch gib kurze Hilfe, markiere RETRY und lass die Phase unverändert; erfinde keine erfolgreiche Antwort.')+' Verwende verständliches B1, in den ersten zwei Phasen Sie. Nur eine Frage pro Nachricht. Übersetzung serbisch lateinisch, Marker nicht übersetzen.';
+   const d=await request('/chat',{action:turn?'turn':'start',mode:'questions',task,history:history(2,turn),text:turn?last.text:''});
+   if(!valid(p,2))return;
+   let marker='';let reply=dmParse(String(d.reply||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,(_,v)=>{marker=v.toUpperCase();return ''})).value;
+   let tr=latin(dmParse(String(d.translation||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,'')).value);
+   if(!reply)throw Error('Nedostaje pitanje profesorice.');
+   if(turn){
+    last.translationSr=latin(d.studentTranslation);o.lunaShown=last.text;o.lunaShownSr=last.translationSr;o.lunaShownPart=2;
+    if(marker==='OK'&&!oralRepeatRequest(reply)){dm.qRetry=false;dm.qAnswered=Math.min(4,count+1)}
+    else{dm.qRetry=true;if(!marker){reply='Bitte antworten Sie noch einmal auf die letzte Frage.';tr='Molim vas, odgovorite još jednom na poslednje pitanje.'}}
+   }
+   dm.role=dm.qAnswered>=2?'partner':'examiner';
+   if(dm.qAnswered>=4){dm.done=true;finish=true;reply+=' Vielen Dank. Damit ist die mündliche Prüfung beendet.';tr+=' Hvala. Time je usmeni ispit završen.'}
+   const correction=typeof d.correction==='object'&&d.correction?clean(d.correction.corrected||d.correction.correctedText):clean(d.correction);
+   h.push({role:'teacher',text:reply,translationSr:tr,correction,roleLabel:dm.role==='partner'?'Partnerka':'Profesorka'});
+   oralSpeak(reply,()=>{if(finish&&valid(p,2)){setTimeout(async()=>{if(!valid(p,2)||oralState().reviewing)return;await oralReview();if(valid(p,2)&&oralState().reviewing)oralAdvance()},500)}});
+  }catch(e){if(valid(p,2))o.status='Profesorka nije dostupna. Pritisni Ponovi.'}
+  finally{if(valid(p,2)){o.busy=false;renderSpeaking()}}
+ };
+ function v8Phrases(){v9PhraseDialog('Korisne rečenice · Folie '+(P.slide+1),v9Phrases[P.slide])}
 function v8Presentation(){const o=oralState(),body=v9Dialog('Moja prezentacija');if(!body)return;body.append(v5El('div','v9-topic',oralTheme()?.title||'Tema nije izabrana'));TEST.SPEAKING.part2.slides.forEach((sl,i)=>{const card=v5El('section','v9-section'),turns=o.history[1].filter(x=>x.role==='student'&&x.slide===i+1);card.append(v5El('h3','','Folie '+(i+1)+' · '+sl.title));if(!turns.length)card.append(v5El('p','v9-empty','Još nema odgovora.'));for(const t of turns){card.append(v5El('p','v9-copy',t.text));if(P.translation&&t.translationSr)card.append(v5El('p','v9-translation',t.translationSr));}body.append(card)})}
 const v8Style=document.createElement('style');v8Style.textContent=`
 #shell .dm-v5 .v8-teacher{flex:0 0 auto!important;min-height:64px;max-height:45%;gap:3px}
@@ -983,7 +988,7 @@ const v9Prompts=[
  ['Kommen Sie nun bitte zum Schluss Ihrer Präsentation und bedanken Sie sich bei Ihren Zuhörern.','Završite sada prezentaciju i zahvalite se slušaocima.']
 ];
 const v9Phrases=[
- ['Guten Tag, ich begrüße Sie herzlich zu meiner Präsentation.','Das Thema meiner Präsentation lautet: …','Heute möchte ich über das Thema … sprechen.','Ich habe dieses Thema gewählt, weil …','Meine Präsentation besteht aus fünf Teilen.',...v7IntroLines(),'Zum Schluss fasse ich das Wichtigste zusammen.'],
+ ['Guten Tag, ich begrüße Sie herzlich zu meiner Präsentation.','Das Thema meiner Präsentation lautet: …','Heute möchte ich über das Thema … sprechen.','Ich habe dieses Thema gewählt, weil …','Meine Präsentation besteht aus fünf Teilen.','Zuerst spreche ich über meine persönlichen Erfahrungen zu diesem Thema.','Dann berichte ich über die Situation in meinem Heimatland.','Danach nenne ich einige Vor- und Nachteile.','Anschließend sage ich meine Meinung.','Zum Schluss fasse ich das Wichtigste zusammen.'],
  ['Jetzt möchte ich über meine persönlichen Erfahrungen sprechen.','Aus eigener Erfahrung kann ich sagen, dass …','Als ich jünger war, …','Ich erinnere mich daran, dass …','In meiner Familie ist es so, dass …','Ein gutes Beispiel aus meinem Leben ist …','Früher habe ich oft …, aber heute …','Ich habe damit gute / schlechte Erfahrungen gemacht.','Ich selbst habe noch keine Erfahrung damit, aber …','Deshalb denke ich, dass …'],
  ['Nun komme ich zur Situation in meinem Heimatland.','In meinem Heimatland ist es üblich, dass …','Viele Menschen in meinem Heimatland …','Bei uns ist es oft so, dass …','Besonders in großen Städten …','Auf dem Land ist die Situation etwas anders.','Im Vergleich zu früher …','Zum Beispiel kenne ich viele Menschen, die …','In den letzten Jahren hat sich vieles verändert.','Das hängt auch davon ab, wo man lebt.'],
  ['Jetzt möchte ich die Vor- und Nachteile nennen.','Ein großer Vorteil ist, dass …','Ein weiterer Vorteil besteht darin, dass …','Einerseits …, andererseits …','Auf der einen Seite …, auf der anderen Seite …','Ein Nachteil ist jedoch, dass …','Ein Beispiel dafür ist …','Meiner Meinung nach …','Ich bin der Ansicht, dass …','Ich persönlich finde, dass …','Obwohl …, denke ich, dass …','Deshalb würde ich empfehlen, dass …'],
