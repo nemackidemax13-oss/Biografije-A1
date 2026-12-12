@@ -150,7 +150,7 @@ function libraryUpdate(){
  const oralChecked=!TEST.SPEAKING||(P.phase==='done'&&P.oral?.reviews?.length===3&&P.oral.reviews.every(r=>r&&('score' in r?typeof r.score==='number'&&Number.isFinite(r.score):typeof r.summary==='string'&&!!r.summary.trim()&&!/nije dostupna|nije povezana/i.test(r.summary))));
  if(S.finished&&H.done&&writingChecked&&oralChecked)libraryMark('complete');
 }
-function libraryReturn(){location.href='index.html?v=12'}
+function libraryReturn(){sound();setTimeout(()=>location.href='index.html?v=14',145)}
 
 function updateOverallProgress(){
  libraryUpdate();
@@ -161,7 +161,7 @@ function showCover(m,f){
  m.className='main test-cover enter';
  const mods=[['Lesen','65 min','30 zadataka',''],['Hören','40 min','30 zadataka',''],['Schreiben','60 min','3 zadatka',''],['Sprechen','15 min','3 zadatka','']];
  m.innerHTML='<div class="test-cover-wrap"><div class="test-cover-hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>'+esc(TEST.title)+'</h1></div><div class="test-module-list">'+mods.map(x=>'<div class="test-module"><strong>'+x[0]+'</strong><span>'+x[1]+' · '+x[2]+'</span></div>').join('')+'</div></div>';
- f.innerHTML='<button class="btn back" onclick="libraryReturn()">‹ Biblioteka</button><button class="btn next" onclick="go(-1)">Dalje ›</button>';update();clock();
+ f.innerHTML='<button class="btn back" style="background:linear-gradient(135deg,#397fca,#205ba5);color:#fff;border-color:#205ba5;box-shadow:0 2px 6px #205ba530" onclick="libraryReturn()">‹ Biblioteka</button><button class="btn next" onclick="go(-1)">Dalje ›</button>';update();clock();
 }
 function render(){if(P.active){renderSpeaking();return}if(W.active){W.reviewIndex!==null?showWritingCheck(W.reviewIndex):W.done?renderWritingResult():renderWriting();return}if(H.active){H.done?renderHearingResult():renderHearing(false);return}document.documentElement.style.setProperty('--font',S.font+'px');let m=$('main'),f=$('footer'),tools=$('tools');m.className='main enter';f.classList.remove('focus-footer','exam-footer');m.scrollTop=0;tools.classList.toggle('hidden',S.screen<0||S.finished);
 if(S.finished){result();return}if(S.screen===-2){showCover(m,f);return}if(S.screen<0){m.classList.add('lesen-intro');m.innerHTML='<div class="intro"><div class="hero"><img class="test-cover-logo" src="'+COVER_LOGO+'" alt="De-Max Tutin"><h1>Priprema Ispita</h1><p class="level">B1 nivo</p></div><div class="tiles"><div class="tile"><strong>5</strong><small>delova</small></div><div class="tile"><strong>30</strong><small>zadataka</small></div><div class="tile"><strong>65</strong><small>minuta</small></div></div><div class="card overview">'+DATA.map(p=>'<div><b>'+p.title+' · '+p.kind+'</b><span>'+p.time+' min</span></div>').join('')+'</div></div>';f.innerHTML='<button class="btn back" onclick="go(-2)">‹ Nazad</button><button class="btn next" onclick="start()">Počni test ›</button>';update();clock();return}
