@@ -1323,3 +1323,18 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 #shell .oral-live .v17-next-progress{margin:0 2px;gap:2px}
 .v18-slide-meta{display:flex;align-items:center;justify-content:space-between;gap:4px;flex:none}
 @media(max-height:480px){#shell .oral-live .v12-control{grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);padding:4px;gap:4px}#shell .oral-live .v12-mic{width:38px;height:38px}#shell .oral-live .v12-control>button{min-height:28px}#shell .v13-flow>.v12-prof,#shell .v13-flow>.v12-student{padding:5px 7px;min-height:0}}
+
+
+/* V16 — unified blue back and library navigation in the exam. */
+#shell .footer .btn.back,
+#shell:has(.test-cover) .footer .btn.back,
+#shell:has(.lesen-intro) .footer .btn.back,
+#shell:has(.writing-sheet,.writing-result,.writing-review-page,.speaking-sheet) .footer .btn.back,
+#shell .footer button[onclick*="libraryReturn"],
+#shell .footer button[onclick*="index.html"]{
+ background:linear-gradient(135deg,#3986d4,#205ba5)!important;
+ color:#fff!important;border-color:#205ba5!important;
+ box-shadow:0 2px 6px #205ba530!important;
+}
+#shell .footer .btn.back:active,#shell .footer button[onclick*="libraryReturn"]:active{filter:brightness(1.12);transform:scale(.98)}
+#dialog .dialogbtn.neutral{background:linear-gradient(135deg,#3986d4,#205ba5);color:#fff;border-color:#205ba5}
