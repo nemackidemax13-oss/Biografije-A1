@@ -266,7 +266,7 @@ function appendTeacher(o,part,d){
    const checks=[/\b(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|wochenende|uhr|morgen|nachmittag)\b/i,/\b(?:bus|bahn|auto|taxi|fahrrad|zu fuß|mitfahren)\b/i,/\b(?:blumen|schokolade|obst|geschenk|buch|karte|kuchen)\b/i,/\b(?:abholen|einkaufen|kochen|putzen|helfen|besorgen|unterstützen)\b/i];
    dm.touched=[...new Set([...dm.touched,...checks.flatMap((re,i)=>re.test(last.text)?[i+1]:[])])];
   }
-  h.push({role:'teacher',text:reply,translationSr:tr,hideTranslation:!P.translation,correction,roleLabel:part===0?'Partnerka':part===2?(dm.role==='examiner'?'Ispitivačica':'Partnerka'):'Profesorka'});
+  h.push({role:'teacher',text:reply,translationSr:tr,hideTranslation:!P.translation,correction,roleLabel:'Profesorka'});
  if(part===1)o.lunaCard={slide:P.slide,text:reply,translation:tr};
  o.animateNewQuestion=true;o.lunaShown=last?.role==='student'?last.text:o.lunaShown;oralSpeak(reply);
 }
@@ -352,7 +352,7 @@ oralRequest=async function(action,part,extra={}){
  if(action==='review'){
   const rubric=['Aufgabenerfüllung 8, Interaktion 4, Wortschatz/Register 8, Strukturen 8','Aufgabenerfüllung 12, Kohärenz 4, Wortschatz/Register 12, Strukturen 12','Adaptierte Übung: 16 Punkte für verständliche, relevante Antworten auf drei Rückfragen; keine offizielle Teil-3-Bewertung'][part];
    const fullTask=part===1?JSON.stringify({theme:oralTheme(),slides:TEST.SPEAKING.part2.slides,presentation:oralState().slides}):context(part);
-   const d=await request('/chat',{action:'finish',mode:modes[part],task:fullTask+'\nBewerte ausschließlich den Schülerbeitrag im gesamten Teil. Feedback auf Serbisch in lateinischer Schrift: Inhalt, Stärken, tatsächliche Fehler mit richtigen Beispielen und Tipps. Keine Aussprache aus Transkript bewerten. Rubrik: '+rubric+'. Wenn Aufgabenerfüllung null ist, ist der gesamte Teil null. Maximal '+limits[part]+' Punkte. Gib am Ende des Feldes feedback genau einen Marker [[DM_SCORE:NN]] mit der begründeten Punktzahl an; wenn keine ausreichende Grundlage, keinen Marker. Nicht in reply aussprechen. Optional füge bis zu fünf echte, im Transkript belegte Korrekturen als [[DM_CORRECTIONS:[{"original":"...","corrected":"...","explanation":"..."}]]] im feedback an; Erklärung auf Serbisch lateinisch.',history:history(part)});
+   const d=await request('/chat',{action:'finish',mode:modes[part],task:fullTask+'\nBewerte ausschließlich den Schülerbeitrag im gesamten Teil. Zielniveau B1; berücksichtige Relevanz, verständliche zusammenhängende Sätze, Wortstellung, Nebensätze und Wortschatz. A2-Formulierungen akzeptieren, aber die sprachliche Leistung differenziert bewerten. Feedback auf Serbisch in lateinischer Schrift: Inhalt, Stärken, tatsächliche Fehler mit richtigen Beispielen und Tipps. Keine Aussprache aus Transkript bewerten. Rubrik: '+rubric+'. Wenn Aufgabenerfüllung null ist, ist der gesamte Teil null. Maximal '+limits[part]+' Punkte. Gib am Ende des Feldes feedback genau einen Marker [[DM_SCORE:NN]] mit der begründeten Punktzahl an; wenn keine ausreichende Grundlage, keinen Marker. Nicht in reply aussprechen. Optional füge bis zu fünf echte, im Transkript belegte Korrekturen als [[DM_CORRECTIONS:[{"original":"...","corrected":"...","explanation":"..."}]]] im feedback an; Erklärung auf Serbisch lateinisch.',history:history(part)});
   const corrections=[];
   const h=oralState().history[part];
   for(let i=1;i<h.length;i++){const c=clean(h[i].correction);if(h[i].role==='teacher'&&h[i-1].role==='student'&&c)corrections.push({original:h[i-1].text,corrected:c,explanation:'Ispravka iz razgovora.'})}
@@ -872,7 +872,7 @@ updateOverallProgress=function(){
   const done=P.completed.filter(Boolean).length;let current=0;
   if(P.part===0)current=Math.min(.95,(o.dm?.points?.length||0)/4);
   else if(P.part===1)current=Math.min(.95,new Set(o.slides.map(s=>s.slide).filter(n=>n>=1&&n<=5)).size/5);
-  else current=Math.min(.95,(o.dm?.stage||0)/4);
+  else current=Math.min(.95,(o.dm?.qAnswered||0)/3);
   fraction=Math.min(.99,(done+current)/3)
  }
  const pct=Math.round(fraction*100);bar.style.width=pct+'%';strip.setAttribute('aria-valuenow',String(pct));strip.setAttribute('aria-label','Napredak usmenog ispita');strip.title='Napredak usmenog: '+pct+'%'
@@ -914,6 +914,33 @@ else{if(result.state==='CORRECT')o.v7Retries=(o.v7Retries||0)+1;const feedback=r
 }catch(e){if(valid(p,1))o.status='Provera prezentacije nije dostupna. Ponovi odgovor ili pređi na sledeću karticu.'}
 finally{if(valid(p,1)){o.busy=false;renderSpeaking();if(advance)v7Proceed(p,slide)}}}
 const v7Render=renderSpeaking;renderSpeaking=function(){const out=v7Render();if(P.active&&P.phase==='talk'&&P.part===1&&oralState().v7Guide)$('main').querySelector('.v5-card')?.classList.add('v7-guide');return out};
-/* V7_QUESTIONS */
+const v7TeacherOriginal=oralTeacher;
+oralTeacher=async function(){
+ if(P.part!==2)return v7TeacherOriginal();
+ const p=P,o=oralState(),h=o.history[2],dm=dmState(),last=h.at(-1),turn=last?.role==='student';
+ if(o.busy||o.listening||o.normalizing||o.reviewing||dm.done||(!turn&&h.length))return;
+ dm.role='examiner';dm.qAnswered??=0;o.busy=true;o.status='';renderSpeaking();let finish=false;
+ try{
+  const count=dm.qAnswered;
+  const task=JSON.stringify({theme:oralTheme(),presentation:o.slides,questionsAnswered:count,retryAlready:!!dm.qRetry})+'\nDu bist eine Deutschlehrerin. Führe ein B1-Gespräch mit verständlichem A2–B1-Wortschatz, überwiegend B1. Stelle insgesamt drei verschiedene konkrete Rückfragen ausschließlich zur tatsächlich gehaltenen Präsentation oder den Antworten. Erfinde keine Aussagen. Immer nur eine Frage. Beim Start stelle Frage 1. Nach einer verständlichen passenden Antwort markiere reply mit [[QUESTION:OK]] und '+(count>=2?'beende freundlich ohne weitere Frage.':'stelle die nächste konkrete Frage.')+' Bei Themenverfehlung oder schwerem Verständnisproblem einmal kurz korrigieren oder nachfragen und [[QUESTION:RETRY]] an reply anhängen. Falls retryAlready wahr ist, akzeptiere den Versuch und fahre fort. Keine eigene Partnerpräsentation. Übersetzung in serbischer Lateinschrift, Marker nicht übersetzen. Maximal 30 Wörter.';
+  const d=await request('/chat',{action:turn?'turn':'start',mode:'questions',task,history:history(2,turn),text:turn?last.text:''});
+  if(!valid(p,2))return;
+  let marker='';let reply=String(d.reply||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,(_,s)=>{marker=s.toUpperCase();return ''}).trim();
+  reply=dmParse(reply).value;
+  let tr=latin(dmParse(String(d.translation||'').replace(/\[\[QUESTION:(OK|RETRY)\]\]/ig,'')).value);
+  if(!reply)throw Error('Nedostaje pitanje profesorice.');
+  if(turn){last.translationSr=latin(d.studentTranslation);o.lunaShown=last.text;o.lunaShownSr=last.translationSr;o.lunaShownPart=2;
+   const retry=marker==='RETRY'||(!marker&&oralRepeatRequest(reply));
+   if(retry&&!dm.qRetry)dm.qRetry=true;
+   else{dm.qRetry=false;dm.qAnswered=Math.min(3,count+1)}
+  }
+  if(dm.qAnswered>=3){dm.done=true;finish=true;reply='Vielen Dank für Ihre Antworten. Jetzt ist das Gespräch zu Ende.';tr='Hvala na odgovorima. Razgovor je završen.'}
+  const correction=typeof d.correction==='object'&&d.correction?clean(d.correction.corrected||d.correction.correctedText):clean(d.correction);
+  h.push({role:'teacher',text:reply,translationSr:tr,correction,roleLabel:'Profesorka'});
+  oralSpeak(reply,()=>{if(finish&&valid(p,2)){setTimeout(async()=>{if(!valid(p,2)||oralState().reviewing)return;await oralReview();if(valid(p,2)&&oralState().reviewing)oralAdvance()},500)}});
+ }catch(e){if(valid(p,2))o.status='Profesorka nije dostupna. Pritisni Ponovi.'}
+ finally{if(valid(p,2)){o.busy=false;renderSpeaking()}}
+};
+
 if(directMode)directStart();
 })();
