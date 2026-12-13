@@ -1,0 +1,1063 @@
+{
+  "id": "11",
+  "title": "Test 11",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "37.mp3",
+    "38.mp3",
+    "39.mp3",
+    "40.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Manuel",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "h",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "i",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "b",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Sommerfest",
+      "s": "In Ihrer alten Schule findet ein großes Sommerfest statt. Sie wollen mit zwei Freunden hingehen.",
+      "email": "",
+      "q": [
+        "Informieren Sie Ihre Freunde über das Fest und laden Sie sie ein.",
+        "Erzählen Sie, was es auf dem Fest geben wird.",
+        "Schlagen Sie einen Treffpunkt vor."
+      ],
+      "to": "",
+      "number": 11,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Behindertensport in unserer Gesellschaft",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Behindertensport in unserer Gesellschaft“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Ich finde, Behindertensport müsste häufiger im Fernsehen gezeigt werden. Es ist mir absolut klar, dass dieser Sport nicht so populär ist. Aber es ist wirklich faszinierend, was für Leistungen behinderte Sportler vollbringen können. Deshalb verdienen sie unseren Respekt.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Manuel",
+      "number": 11,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Neue Wohnung",
+      "s": "Herr und Frau Stein haben Ihnen bei der Wohnungssuche geholfen. Sie sind nun vor zwei Tagen in die neue Wohnung eingezogen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Ihre Bekannten. Bedanken Sie sich höflich für die Hilfe und laden Sie sie zu sich nach Hause ein."
+      ],
+      "to": "Herr und Frau Stein",
+      "number": 11,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Pozovite prijatelje na letnju proslavu u bivšoj školi, opišite program i predložite mesto sastanka.",
+    "Sport osoba sa invaliditetom: napišite mišljenje o Manuelovom komentaru.",
+    "Zahvalite se poznanicima za pomoć pri traženju stana i pozovite ih kod sebe."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Vorbereitung und Filmaufnahmen",
+      "situation": "Sie möchten an einem Wettbewerb teilnehmen. Die Aufgabe ist, einen kleinen Film von 10 Minuten über Ihre Heimatstadt zu drehen. Vorher müssen Sie alles besprechen und die Einzelheiten planen, denn Sie können das nicht ohne Hilfe machen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wer helfen?",
+        "Was brauchen? (Geräte? …)",
+        "Was filmen?",
+        "Wie den Film besonders interessant machen? (Interviews machen, Musik einspielen …)",
+        "…"
+      ],
+      "sr": "Planirajte snimanje desetominutnog filma o rodnom gradu."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Soziale Netzwerke wie Facebook",
+          "quote": "973 Freunde haben mir zum Geburtstag gratuliert.",
+          "sr": "Društvene mreže poput Facebooka",
+          "home": "Soziale Netzwerke in meinem Heimatland"
+        },
+        {
+          "title": "Wie nützlich ist Schüleraustausch?",
+          "quote": "Ich will meine Englischkenntnisse verbessern!",
+          "sr": "Koliko je korisna razmena učenika?",
+          "home": "Schüleraustausch in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 10, original book pages 151–166, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 10,
+  "paperPages": {
+    "1": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu.\n    Wäh len Sie: Sind die Aussagen richtig oder falsch?\n\n                                                           Neue E-Mail                                        0\n\n\n     S<?nden    Chat Anhang Adressen Schriften   Farben   Als Entwurf sichern   Fo1oilbersich1 Vorlagen einblenden\n\n                  An : 1florian.messner@gmx.de\n\n               Betreff :! Gruß aus Frankfurt\n\n\n      Hallo, Florian,\n      wie geht es euch allen daheim? Tut mir leid, dass ich mich jetzt erst melde, aber ich\n      hatte letztens richtig viel um die Ohren. Mit der Einschreibung an der Uni hat alles\n      geklappt, mein erstes Wintersemester hat vor drei Wochen begonnen und ich bin nun\n      täglich ca. 5 Stunden an der Uni.\n      Der eigentliche Grund aber, weswegen ich 'ne Weile nichts von mir habe hören lassen ,\n      ist ein anderer: die Wohnungssuche. Ich hatte keine Ahnung , wie stressig das sein\n      kann. Ich dachte, dass ich in einer Großstadt wie Frankfurt ziemlich schnell was finden\n      würde. In ein Studentenheim wollte ich von vornherein nicht. Mein Fehler!?! Auf jeden\n      Fall hab ich mich erst mal nach einer möblierten 1-Zimmer-Wohnung umgeschaut.\n      Aber die Mietpreise sind horrend!!! Wie ich festgestellt habe, suchen nämlich nicht nur\n      Studenten nach solchen Wohnungen, sondern auch Bankkaufleute und so. Frankfurt\n      ist ja die Bankmetropole von Europa - Mainhattan, wie es so schön heißt. Nach\n      unheimlich langem Suchen hab ich schließlich ein Zimmer in einer Wohngemeinschaft\n      gefunden - natürlich nicht möbliert, aber wenigstens ist die Miete bezahlbar. Ich habe\n      mir die allernotwendigsten Möbel angeschafft, gebraucht, versteht sich , doch in gutem\n      Zustand . Jetzt fehlt mir nur noch ein Schrank.\n      Außer mir wohnen noch drei Studenten in der WG . Jeder hat sein Zimmer und wir teilen\n      uns Küche, Bad und einen kleinen Abstellraum . Ich wohne erst zehn Tage hier, aber wir\n      vier verstehen uns schon sehr gut. Und mit Küchen- und Putzdienst scheint es auch zu\n      klappen, obwohl ich anfangs ein wenig skeptisch war.\n      Die Wohnung liegt in einem Altbau: hohe Wände, große Fenster, Holzfußboden „ . echt\n      super. Mein Zimmer blickt auf den Hinterhof, ist also ruhig und hell. Ich fühle mich fürs\n      Erste sehr wohl hier und kann mich endlich voll und ganz meinem Studium widmen. Du\n      kannst mich auch jederzeit besuchen, aber bring unbedingt deinen Schlafsack mit.\n      Lass mich wissen , wann du kommst.\n      Grüß den Rest der Clique von mir!\n      Lutz\n\n\n\n\n8   Zertifikat Bl neu",
+    "2": "eil 1                                                                                    @\nBeispiel\nliJ Lutz hatte in letzter Zeit viel zu tun.                                  Rig~ig     ] (   Falsch\n\n\n\nß Lutz ist Studienanfänger.                                                  Richtig   ] (    Falsch\n\n\n\nß In Frankfurt ist die Wohnungssuche in der Regel eine einfache          (   Richtig    ] (   Falsch\n      Sache.\n\nIJ Lutz' Zimmer ist noch nicht ganz eingerichtet.                        (   Richtig   ] (    Falsch\n\n\n\nß Bisher hatte Lutz keine Probleme mit seinen Mitbewohnern.              (   Richtig   ] (    Falsch\n\n\n\n      Der einzige Nachteil der Wohnung ist, dass sie alt ist.            (   Richtig   ] (    Falsch\n\n\n\n .    Florian kann bei Lutz in der WG übernachten, wann immer er will.   (   Richtig   ] (    Falsch\n\n\n\n\n                                                                                       Zertifikat Bl neu   e",
+    "3": "Teil\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n               Mit dem Handyticket durch Berlin\n               Kunden der Berliner Verkehrsbetriebe          kommt eine Rechnung über den Betrag\n               (BVG) können ihre Bus- und Bahnfahr-          der Fahrkarte.\n               ten ab sofort bargeldlos mit dem Handy        Experten für Verkehrsprobleme gehen\n               bezahlen. Das System unter dem Namen          davon aus, dass durch dieses neue Sys-\n               „Touch & Travel\" lief erst als Pilotprojekt   tem Bus- und Bahnfahrten besonders für\n               und gilt nun für das ganze Gebiet der         jüngere Menschen attraktiver werden.\n               BVG. Es funktioniert ganz einfach: Man        Sie hoffen, dass die Menschen ihr Auto\n               braucht nur ein Handy mit der Mög-            auch mal stehen lassen, denn die lästige\n               lichkeit, von dort Geld zu bezahlen, und      Sucherei nach einem Fahrkartenautoma-\n               schon kann man bei „Touch & Travel\"           ten und Kleingeld für die Fahrkarte fällt\n               mitmachen. Vor der Abfahrt mit dem            nun weg. Wer sich mit dem Streckensys-\n               Bus oder einem anderen Verkehrsmittel         tem und den verschiedenen Tarifen nicht\n               der BVG meldet man sich an der Halte-         auskennt, braucht sich auch nicht mehr\n               stelle durch ein Funksignal als Fahrgast      den Kopf zu zerbrechen, denn „Touch\n               an, man steigt ein und fährt an sein Ziel.    & Travel\" rechnet automatisch aus, wie\n               Dort meldet man sich wieder ab. Später        teuer die Fahrt ist.\n\n                                                                                 aus einer deutschen Zeitung\n\n\n    Beispiel\n    l!I Verkehrsexperten ...              0 suchen nach Fahrkartenautomaten.\n                                          (fil vereinfachen das Streckensystem der BVG.\n                                          ~ hoffen auf mehr Menschen, die die Busse und Bahnen\n                                              benutzen.\n\n    ß In diesem Text geht es um .. . 0 die Fahrkosten bei der BVG.\n                                          (fil die Möglichkeit, Fahrkarten mit dem Handy zu bezahlen.\n                                          0 die Verkehrsprobleme durch Busse und Bahnen.\n    D „Touch & Travel\" „.                 0 gilt auf allen Strecken der BVG.\n                                          (fil muss man vor der ersten Fahrt über den Computer anmelden.\n                                          0 heißt eine neue Strecke bei der BVG.\n    0 Junge Menschen „.                   0 finden das System „Touch & Travel\" sehr praktisch.\n                                          (fil kennen das Streckensystem der BVG nicht gut.\n                                          0 sollen mit dem System „Touch & Travel\" zu Kunden werden.\n\n\n8   Zertifikat Bl neu",
+    "4": "Teil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis _12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n         Die Deutschen wollen Urlaub nehmen,        über die Hälfte der Berufstätigen hierzu-\n         um ungestört arbeiten zu können. Die-      lande an, dass sie in ihrer Freizeit von\n         sen Eindruck bekommt man bei den Er-       Kollegen oder von ihrem Chef kontak-\n         gebnissen einer aktuellen Umfrage unter    tiert werden.\n         Beschäftigten. Demnach arbeiten unge-      Zwischen Männern und Frauen gibt es\n         fähr sechs von zehn                                             kaum Unterschiede\n         Berufstätigen auch                                              bezüglich der An-\n         im Urlaub, viele\n         sogar jeden Tag.\n         Und das obwohl\n                               Arbeiten                                  zahl der Urlaubsar-\n                                                                         beiter. Beim Alter\n                                                                         hingegen gilt: je\n         71 Prozent dieser\n         Menschen ihre Ar-\n                               im Urlaub?                                jünger, desto mehr.\n                                                                         Der Anteil derer,\n         beit als anstren-                                               die in der freien\n         gend empfinden. Erstaunlicherweise         Zeit arbeiten, nimmt mit höherem Alter\n         zeigen auch die meisten Lebenspartner      also ab.\n         Verständnis für dieses Verhalten. Nur 22   Warum arbeiten so viele Menschen im\n         Prozent der Berufstätigen in einer Part-   Urlaub, in dem man sich eigentlich\n         nerschaft bekommen deshalb Streit.         erholen sollte? Die meisten geben als\n         Teilweise kommt der Druck zur ,,frei-      Grund das Verantwortungsgefühl an\n         willigen\" Arbeit von der Firmenleitung.    oder „weil sonst die Arbeit nicht fertig\n         Von fast jedem vierten Angestellten er-    wird\". Nur 28 % begründen ihr Verhal-\n         wartet der Arbeitgeber, dass er auch im    ten damit, dass ihnen ihre Arbeit Spaß\n         Urlaub erreichbar ist. Außerdem geben      mache.\n\n                                                                         aus einer deutschen Zeitung\n\n\n\nrI!J In diesem Text geht es darum, „.       0 dass viele Deutsche in den Ferien arbeiten.\n                                            (fil dass Angestellte zu wenig Urlaub haben.\n                                            0 dass die Arbeitsbedingungen in Deutschland sehr\n                                                hart sind .\n\nm   Junge Berufstätige „.                   0 müssen sich nicht so sehr von ihrer Arbeit erholen\n                                                wie ältere.\n                                            (fil arbeiten öfter im Urlaub als ältere.\n                                            0 haben mehr Verantwortungsgefühl als ältere.\nm   Viele Deutsche arbeiten im Urlaub, „.   0 weil ihre Lebenspartner es gut finden.\n                                            (fil damit sie mehr verdienen.\n                                            0 weil sie etwas fertig machen wollen.\n\n\n\n                                                                                         Zertifikat 81 neu   e",
+    "5": "Lesen Sie die Situation en 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    chigen Med ien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Viele Ihrer Bekannten haben einen Garten und suchen immer nach Möglichkeiten, ihn besser zu pfle-\n    gen oder noch mehr Freude an ihm zu haben .\n                                                                                             Anzeige\n    Beispiel\n    l!I Familie Schwarz ist glücklich über ihr neues Haus mit Garten . Aber die Bäume sind       W\n         noch sehr klein und die Kinder haben nichts zum Klettern.\n\n    r!J Charlotte und Jan Kaiser suchen einen Schüler oder Studenten, der ihren Garten pflegt, D\n        wenn sie in Urlaub sind .\n\n    m    Hanna Gruber hat alte Gartenmöbel aus Eisen; sie möchte sie reparieren lassen.         D\n    m   Benjamin Koch findet es nicht lustig, wenn seine Freunde Witze über seine selbst        D\n        gebauten Gartenmöbel machen . Jetzt will er ihnen zeigen , dass er damit auch einen\n        Preis gewinnen kann.\n\n    m   Fabian Kunz sucht jemanden, der seine Apfelbäume schneidet, damit seine Apfelernte      D\n        nächstes Jahr besser wird.\n\n    m   Der junge Mann, der im 1. Stock gewohnt und sich auch um den Garten gekümmert hat,      D\n        ist ausgezogen. Frau Jansen, der das Haus gehört, sucht wieder nach einer ähnlichen\n        Lösung.\n\n    m   In Rafaels und Janas Garten sind viele Bäume kaputt. Doch bevor sie neue Bäume          D\n        kaufen , möchten sie einen Experten fragen.\n\n    m   Für das Hochzeitsfest ihrer Tochter möchten Anna und Hans Moser ihren Garten            D\n        besonders schön dekorieren und suchen nach Ideen.\n\n\n\n\n       Der Sommer ist die bunteste Jahreszeit,\n       im Sommer blüht der ganze Garten, der ganze Balkon, der ganze Innenhof.\n       Schnappen Sie sich eine Kamera und machen Sie Fotos von Ihrem Blumen-\n       paradies.\n       Schicken Sie die beiden besten Fotos zusammen mit Ihren Kontaktdaten\n       bis zum 30. August an info@daszittymagazin.at oder per Post an: „Das Zitty\n       Magazin\", Alte Gasse 10, 2700 Wien Neustadt.\n       Als Preise für die schönsten Blumenparadiese winken Gutscheine von 20,-\n       EUR bis 150,- EUR für Ih re Einkäufe bei der Gärtnerei Zimmermann, dem\n       Sponsoren des Wettbewerbs.\n\n\n\n\ne   Zertifikat Bl neu",
+    "6": "eil 3                                                                                                                           @\n0                                                                 d\n    oBSTBAU                                                           Seriöse, ruh . Dame (Mitte 50) mit kl. Hund (15\n                                                                      Jahre alt) sucht zum 1.8. o. früher ruhige 2-Zi-\n    FRÜCHTEHOF                                                        Wohnung, ca. 50m2 , mit Balk„ Terrasse o. kl. Gar-\n                                                                      ten , bis ca. 400 €warm, bevorzugt ländlich. Gerne\n                        knackfrisch geniessen                         Übernahme v. Gartenpflege \"Zr 0352179097766\n\n                            Birnen, Äpfel\n\n    Sepp Fassbind\n                           Verkauf ab Hof:\n                                                                  ~u~er crrü~lin3san3e6et\n    Am Stutz 27\n                          Mo-Fr 15-19 Uhr                         Spielgerüst mit Kletternetz, Reckstange, Kletterseil und Strickleiter\n    8254 Siebnen\n    Tel. 055 660 1776           Sa9~                              20% reduziert nur EUR 299,00\n                                                                  für Kinder bis zum Alter von 14 Jahren geeignet\n    www.fruechtehof.ch\n\n                                                                                     Ihr Spezialist für:\n\n                                                                                     Kinderspielanlagen •Schaukeln und Türme• Au_fblasartikel\n\n    Neuerbau .de\n    Alles fürs Heimwerken, Reparieren, Basteln!\n                                                                 www.gartenabenteuer.de\n                                                                                                    Unser Geschält: Altfeldstr. 3\n                                                                                                                    85723 Gündingen\n\n\n    Besuchen Sie uns in unserem neuen Baumarkt-Center\n    Am Neuen Ring 30- auch samstags 9.00-20.00 Uhr\n                                                             ~Repariere und pflege Gartenmöbel im Raum Linz,\n                                                               auch Antiquitäten, günstige Preise, Anfahrt inkl„ auch\n    Neue Spezialabteilung: Gartenmöbel (Kunststoff, Holz,\n                                                               Wochenende, Tel. 0732 783245, E-Mail garmo@grnx.at\n    Eisen, Rattan) selbst reparieren\n    Alles, was Sie brauchen - alles, was Sie wissen müssen\n                www.neuerbau.de\n\nhi--~~~~~~~~~~~~~~~~~~\n\n\n\n\n- Ab ins Grüne!\n    Basteln Sie schöne Dekoration für den Garten, bauen Sie\n    individuel le Gartenmöbel oder konstruieren Sie praktisches\n                                                                          Wir\n                                                                          schneiden Obstbäume\n                                                                          fällen Bäume\n    Gartenzubehör? Das alles können Sie dokumentieren und\n    als Anleitung bei unserem neuen Gartenwettbewerb mit-\n    machen lassen.\n                                                                          günstig - schnell - professionell\n    Schreiben Sie eine Anleitung (am besten mit Fotos) und\n    zeigen Sie den anderen, wie es geht.\n                                                                             lil\"'!U\"T1\n                                                                                           mro@ftffii·B\n    Tolle Preise zu gewinnen!                                             www.gartenarbeiter.de\n    Teilnahme kostenlos.                                                  E-Mail: info@gartenarbeiter.de\n    Einsendeschluss: 25.5. - an: expli-mitmachen@expli.de                 Tel.: 0251-172885 (zum Ortstarif)\n\n\n\n                                                                 Showgarten - Pflanzen - Floristik - Garten-\n           Giardirfa                                            möbel - Kulinarisches - Dekoration - Kunst -\n                                                                     Accessoires - Düfte - Gartentechnik -\n                      Leben im Garten                                                 Bade- und Wasserwelt\n                      12. bis 16. März 20 14                                                   Über l 00 Aussteller\n                            Messe Zü rich\n\n\n\n                                                                                                                                                e\n                          www.g iardin a.ch                                       Gartenseminare und Vorträge\n\n\n                                                                                                                      Zertifikat Bl neu",
+    "7": "Teil 4\n\n    Lesen Sie die Texte 20 bis 26. Wäh len Sie: Ist die Person für den Hundeführerschein?\n\n    In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über die Einführung eines Hundeführer-\n    scheins und die Vor- und Nachteile davon.\n\n    Beispiel                                 m    Janina         c:::li] ( Nein )        EZJ Hans          c:::li] ( Nein )\n    liJ Achim           C]IJ [Nein)          fl Nadja            c:::li] [ Nein )        fla Konstantin c:::li] ( Nein )\n    flD Maren           c:::li] ( Nein )     f!J Regula          c:::li] [ Nein )        fD Andreas\n                                                      Leserbriefe\n     Beispiel Der richtige Schritt wäre schon, das Können        f!J Das ist doch nicht zu fassen, was sich die Bürokra-\n     der Hundebesitzer zu überprüfen. Wie soll das aber          ten für die Hundebesitzer überlegen! So einen dummen\n     stattfinden? Das würde doch ausreichendes Personal und      Vorschlag habe ich schon lange nicht mehr gehört.\n     Geld kosten und das will der Staat doch nicht ausgeben.     Stellen Sie sich mal vor, wie auf einer Promenade ein\n     Ich nehme an , es wird nicht funktionieren, obwohl ich      Polizist jemanden anhält und kontrollieren will, ob er\n     die Idee als solche nur unterstützen kann.                  diesen Führerschein hat. Unglaublich!!\n     Achim, 55, Interlaken                                       Regula, 43, Appenzell\n\n     fl!] Jeder Hund muss in jeder Situation vom Besitzer        EZJ Mit noch einer Regelung, die niemand ernst nimmt,\n     kontrollierbar sein. Nicht dass die 80-jährige Oma vom      macht der Staat sich nur noch lächerlicher. Wer wird\n     3-jährigen Schäferhund durch die Gegend gezogen wird.       dann diesen Hundeführerschein kontrollieren? So viele\n     Aber so weit sind wir noch nicht. Deshalb finde ich den     Polizisten gibt es doch nirgendwo, dass so etwas mög-\n     Hundeführerschein unrealistisch. Das kommt mir doch         lich wäre. Ich glaube, hier wollte sich nur wieder ein\n     etwas zu extrem vor.                                        Politiker wichtigmachen, der keine Ahnung hat.\n     Maren, 21, Husum                                            Hans, 16, Ratingen\n\n     EIJ Wie wäre es, wenn wir unseren Kindern beibringen, fla Für die Hunde lohnt sich das sicher, da die Qualität\n     dass nicht jeder Hund gefährlich ist? Heute wechseln        ihrer Besitzer zunehmen würde. Natürlich wären es dann\n     Leute schon panisch die Strassenseite, wenn ich ihnen       sicherli ch einige Hundebesitzer weniger, denn ich kann\n     mit meinem (Nichtkampf-)Hund an lockerer Leine              mir gut vorstellen, dass nicht alle die Prüfung schaffen,\n     entgegenkomme. Dabei interessiert sich meiner weder         so wie beim Autofahren. Ja, ich se he das als Hunde-\n     für andere Hunde noch für andere Menschen. Aber die         schutz.\n     Zeitungsberichte haben alle Leute hysterisch gemacht.       Konstantin, 19, Bregenz\n     Leider haben gerade die Kleinhundebesitzer ihre Vier-\n     beiner meistens nicht im Griff und daran wird auch ein      fD Dieser Hundeführerschein sollte schon seit Jah-\n     Hundeführerschein nichts ändern und wir Normalhunde-        ren da sein, denn es gibt einfach zu viele Menschen,\n     besitzer müssen dann darunter leiden .                      die persönliche Probleme mithilfe eines Hundes lösen\n     Janina, 40, Zug                                             möchten: Hund als Kindersatz, als Waffe, als Ersatz für\n                                                                 menschliche Kontakte. Besonders den Hunden wäre\n     f1J Ich habe selbst einen Hund und erlebe es immer          damit geholfen, wenn ihre Besitzer sich ernsthaft mit\n     wieder, wie auch die kleinen und mittelgroßen Hunde         ihnen beschäftigen und sie nicht artfremd leben müss-\n     sich Menschen und anderen Hunden gegenüber unmög-           ten. Allein, dass den Besitzern klar werden würde, dass\n     lich verhalten oder sogar beißen. Dafür sollte man die      ein Hund grundsätzlich draußen leben sollte, könnte\n     Besitzer knallhart bestrafen und auch hohe Bußgelder        dazu führen, dass einige sich lieber ein Meerschwein-\n     kassieren. Es muss richtig wehtun im Portemonnaie,          chen anschaffen.\n     erst dann lernen es die Leute. Leider wird viel zu wenig    Andreas, 22, Berlin\n     kontrolliert. Der Hundeführerschein ist da genau richtig,\n     aber er muss dann auch für alle gelten, ohne Ausnahme.\n\n\n\ne\n     Nadja, 30, Brandenburg\n\n\n    Zertifikat Bl neu",
+    "8": "eil 5\nArbeitszeit: 10 Minuten\n                                                                                                                @\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie interessieren sich für den Freiwilligendienst und informieren sich über die Aktivitäten des SGI.\n\nfB In den Camps ...                    0 dürfen Freiwillige, die älter als 21 sind, nicht mitmachen.\n                                       (fil arbeiten meistens Freiwillige aus demselben Land zusammen.\n                                       @:) findet die Kommunikation unter den Freiwilligen normaler-\n                                            weise auf Englisch statt.\n\nfil Der Freiwilligendienst ... 0 ist zu allen Jahreszeiten möglich.\n                                       (fil dauert mindestens einen Monat.\n                                       @:) ist eine Sache für Profis.\n\nG!J Die Freiwilligen sollten ... 0 sich um eine Unterkunft kümmern.\n                                       (fil sich auch theoretisch mit dem Thema des Projekts\n                                           beschäftigen.\n                                       @:) unbedingt den Campleitern helfen.\n\nEID Selbst bezahlen muss               0 vielleicht für ein Visum.\n    man ...                            (fil auf jeden Fall für die Organisation der Reise.\n                                       @:) seine Hinreise nur, wenn man ins Ausland fährt.\n\n\n\n     Anpacken ••.                                           international. Campsprache ist in der Regel Englisch.\n                                                            Grundkenntnisse reichen aus.\n                                                            Was soll ich im Camp tun? Für ein gemeinnütziges\n                                                            Projekt arbeitest du unentgeltlich fünf bis sechs Stun-\n     Erst-Info für Neugierige                               den am Tag. Als Freiwillige/r solltest du engagiert sein -\n                                                            aber niemand erwartet Profis.\n    Service Civil International (SCI) organisiert\n                                                            Was darf ich erwarten? Im Studienteil des Camps\n    internationale Freiwilligeneinsätze im Rahmen von\n                                                            bietet dir das Projekt, dich mit seiner Arbeit, seinem\n    Workcamps.\n                                                            politischen und sozialen Umfeld thematisch ausein-\n    Wann? Von Juni bis Oktober, einige im Frühling          anderzusetzen. Im Arbeitsteil wirst du angeleitet. Dei-\n    oder Winter                                             ne Campgruppe erhält eine meist einfache Unterkunft\n                                                            mit Selbstversorgerküche. In vielen Camps stehen dir\n    Wie lange? Zwei, drei oder vier Wochen\n                                                            und den anderen Freiwilligen SCI-Campleiter/innen\n    Wo? In fast allen Ländern Europas, in Nordamerika,      zur Seite.\n    Japan, Mongolei, Südkorea und Australien. Außer-\n                                                            Wie viel (kostet das alles)? Die Vermittlung in ein\n    dem in vielen Ländern der „Dritten Welt\".\n                                                            lnlandcamp kostet 82 €, in ein Auslandscamp 110 €.\n    Für wen? Jede/r kann mitmachen: ab 16 Jahren im         Deine An- und Rückreise organisierst und finanzierst\n    Inland (Deutschland), ab 18 Jahren im Ausland (Af-      du selbst. Für manche Länder musst du ein gebühren-\n    rika, Asien und Lateinamerika ab 21). Eine Altersbe-    pflichtiges Visum beantragen. Unterkunft und Ver-\n    grenzung nach oben gibt es nur in Einzelfällen.         pflegung vor Ort sind frei.\n    Mit wem? Zusammen mit zehn bis zwanzig ande-            Spezielle Bedingungen gibt es für Afrika, Asien und\n    ren Freiwilligen aus den unterschiedlichsten Ländern.   Lateinamerika. Bitte das entsprechende Info anfor-\n    Auch in Camps in Deutschland sind die Gruppen           dern!\n\n\n                                                                                                       Zertifikat Bl neu   8",
+    "9": "Teil\n\n1'91Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wähl en Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     QD Ein Schüler hatte einen Unfall.                   (   Richtig   ) (     FaX'ch\n\n     [!! Wo ist der Schüler jetzt?                        ~ Im Krankenhaus.\n\n                                                          W Bei Nachbarn.\n                                                          @J Auf dem Sportplatz.\n\n     Text 1\n     ß Sie hören eine Information einer Berufsschule.     (   Richtig   ) (     Falsch\n\n     EI Für die Anmeldung braucht man „.                  0 einen Pass.\n                                                          (fil das Zeugnis der Grundschule.\n                                                          @J ein Foto.\n\n     Text 2\n    II Sie hören eine Unfallmeldung.                      (   Richtig   J   (   Falsch\n\n    ß Wer soll sich bei der Polizei melden?               0 Die Frau , die das Auto fuhr.\n                                                          (fil Der Junge, der die Straße überquerte.\n                                                          @J Personen , die den Unfall gesehen haben.\n\n     Text 3\n     ß Der Zug kommt jetzt an.                            (   Richtig   ) (     Falsch\n\n     D Der Zug „ .                                        0 kommt aus Heilbronn.\n                                                          (fil fährt nach Heilbronn.\n                                                          @J kommt aus Eberberg .\n\n     Text 4\n     ß Die Sendung ist von und für Kinder.                (   Richtig   ) (     Falsch\n\n     IJ Eine Viertel Million Tafeln Schokolade „.         0 wurde von Kindern gegessen .\n                                                          (fil haben die Händler bestellt.\n                                                          @J sind in vier Wochen verkauft worden .\n\n     Text 5\n    IJ Sie hören ein Quiz für Kinder.                     (   Richtig   ) [     Falsch\n\n     El!J In die Kunsthalle Bremen wird eingeladen , wer „. 0 seine Meinung über die Testversion des\n                                                              Spiels schreibt.\n                                                          (fil die besten Tipps zur Verbesserung des\n                                                              Spiels gibt.\n                                                          @J den Fragebogen zum Spiel ausfüllt.\n\n8    Zertifikat Bl neu",
+    "10": "rl:J   Sie hören nun einen Text. Sie hören den Text einmal . Dazu lösen Sie fünf Aufgaben. Wählen\n       Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n       Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n       Sie nehmen an einem Schüler-Vortrag zum Tag der Umwelt teil.\n\n\n\n       m   Wer hat den Umwelttag vorbereitet?                   0 Die Lehrer und Lehrerinnen.\n                                                                (fil Schüler aus den Klassen 8 und 9.\n                                                                0 Schüler und Lehrer.\n\n       IE Zu den Themen des Umwelttages gehören auch „ .        0 Heizung und Ernährung.\n                                                                (fil Recycling und Müll.\n                                                                0 Strom und Elektroautos.\n\n       EIJ Wie viele Menschen in Deutschland haben ein Auto?    0 Ein großer Teil.\n                                                                (fil Jeder Dritte.\n                                                                0 Die Hälfte.\n\n       EEJ Wie soll das Pausenbrot eingepackt sein?             0 In Butterbrotpapier.\n                                                                (fil In einer Butterbrotdose.\n                                                                0 In Plastikfolie.\n\n       [E Wer den PC nicht mehr benutzt, soll „.                0 die Fernbedienung ausmachen.\n                                                                (fil auf Wartebetrieb stellen.\n                                                                0 den Stecker ziehen .\n\n\n\n\n                                                                                           Zertifikat Bl neu   e",
+    "11": "1e1 Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wäh len Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie sind an einer Straßenbahnhaltestelle und hören , wie sich eine ältere Frau mit einem jungen\n     Mann über ihr Leben als Rentnerin unterhält.\n\n\n\n     E!iJ Frau Pichler hat in einem Buchladen gearbeitet.                      (   Richtig   l ( Falsch\n\n    m    Simon und Frau Pichler waren Kollegen .                               (   Richtig   l ( Falsch\n\n    IIJ Frau Pichler war froh , als sie in Rente gehen konnte.                 (   Richtig   l [ Falsch\n\n    EI!] Zu den Vereinstreffen können nur Mitglieder kommen.                   [   Richtig   l ( Falsch\n\n    fE Simon hat Frau Pichler vor einigen Tagen angerufen , aber nicht         (   Richtig   l [ Falsch\n         erreicht.\n\n    ED Der Buchladen will regelmäßig Büchernachmittage für Kinder              [   Richtig   l ( Falsch\n         organisieren .\n\n    fl Frau Pichler will auf keinen Fall bei den Kindernachmittagen            [   Richtig   l ( Falsch\n         mitmachen.\n\n\n\n\n8   Zertifikat Bl neu",
+    "12": "@\nl'.J   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n       Aufgaben.\n       Ordnen Sie die Aussagen zu: Wer sagt was?\n       Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n       Eine Journalistin diskutiert mit der Volksschullehrerin Eva Fink und mit Paul Egger vom Verein\n       „Kindernothilfe\" über das Thema „Kinderarbeit\".\n\n\n\n                                                                  Journalistin     E. Fink       P Egger\n       Beispiel\n       l!J In der Sendung geht es um ein trauriges Thema.              ~             (fil           0\n\n       f1l Die „Kindernothilfe\" hilft Kindern auf der ganzen           0             (fil           0\n           Welt.\n\n\n       fZJ Millionen Kinder sind gezwungen zu arbeiten.                0             (fil           0\n\n       fD In Indien werden Bälle produziert.                           0             (fil           0\n\n       fD In der Klasse sollten die Kinder einen Ball nähen.           0             (fil           0\n\n       fl An einem Tag müssen zwei Bälle fertig werden.                0             (fil           0\n\n       fIJ Der Basar war ein voller Erfolg.                            0             (fil           0\n\n       fil Wer etwas gegen Kinderarbeit tun will, sollte               0             (fil           0\n           Produkte mit dem Zeichen „Fairtrade\" kaufen.\n\n\n       Elll Manche Kinder können trotz Arbeit eine Schule              0             (fil           0\n           besuchen.\n\n\n\n\n                                                                                             Zertifikat Bl neu   8"
+  },
+  "pdfFile": "10. Modelsatz 10.pdf"
+}
