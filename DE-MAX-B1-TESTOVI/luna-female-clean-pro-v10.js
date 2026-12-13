@@ -532,7 +532,7 @@ document.head.append(style);
 const oldReview=oralReview,oldAdvance=oralAdvance,oldReviewHTML=oralReviewHTML,oldToggleTranslation=toggleSpeakingTranslation,oldRepeatSpeaking=repeatSpeaking,oldBeginSpeaking=beginSpeaking;
 const directMode=new URLSearchParams(location.search).get('section')==='sprechen';
 function directStart(){W.active=false;H.active=false;P.active=true;renderSpeaking()}
-if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href='usmeni-testovi.html?v=45'};repeatSpeaking=function(){resetSpeaking();directStart()}}
+if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href='usmeni-testovi.html?v=47'};repeatSpeaking=function(){resetSpeaking();directStart()}}
 beginSpeaking=function(){if(exam()&&P.theme===null){P.part=1;P.phase=P.phase==='intro'?'prep':P.phase;renderSpeaking();const el=document.createElement('div');el.className='sp-error';el.textContent='Prvo izaberi temu za prezentaciju.';$('main').prepend(el);return}return oldBeginSpeaking()};
 toggleSpeakingTranslation=function(){if(exam())return;return oldToggleTranslation()};
 oralReview=async function(){const p=P,part=P.part;await oldReview();if(P===p&&exam()&&P.part===part&&oralState().reviewing)oralAdvance()};
@@ -1611,6 +1611,36 @@ function dmFinalResult(){
  panel.after(focus);
  m.querySelectorAll('.oral-final-card').forEach((card,i)=>{card.open=i===order[0];const summary=card.querySelector('summary');if(summary)summary.textContent='Teil '+(i+1)+' · '+speakingPartTitle(i)+' · '+(Number.isFinite(scores[i])?scores[i]:'—')+'/'+limits[i];const corrections=o.reviews[i]?.corrections||[];card.querySelectorAll('.oral-correction').forEach((el,j)=>{const c=corrections[j];if(!c?.corrected)return;const b=document.createElement('button');b.type='button';b.className='dm-correction-listen';b.textContent='🔊 Poslušaj ispravnu rečenicu';b.onclick=()=>oralSpeak(c.corrected);el.append(b)})});
 }
+
+
+/* V47: separate equally sized start and test-library actions in standalone oral mode. */
+const oralSplitStyle=document.createElement('style');
+oralSplitStyle.textContent=`
+#shell #footer.oral-split-footer{display:flex!important;align-items:center;gap:6px!important;flex-wrap:nowrap!important}
+#shell #footer.oral-split-footer .oral-split-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;flex:1 1 0;min-width:0}
+#shell #footer.oral-split-footer .oral-split-actions .btn{width:100%;max-width:none;min-width:0;min-height:36px;height:100%;margin:0;padding:6px 4px;font-size:clamp(10px,2.7vw,14px);white-space:normal;font-weight:850;position:relative;overflow:hidden}
+#shell #footer.oral-split-footer .oral-tests-button{color:#fff!important;background:linear-gradient(145deg,#a98ae6,#7951bd)!important;border:1px solid #7951bd!important;box-shadow:0 2px 0 #65409f,0 3px 8px #7951bd30!important;border-radius:8px}
+#shell #footer.oral-split-footer .oral-tests-button:active{transform:scale(.96);filter:brightness(1.12)}
+#shell #footer.oral-split-footer .oral-tests-button:focus-visible{outline:2px solid #7650b5;outline-offset:2px}
+#shell #footer.oral-split-footer .sp-font{flex:0 0 30px!important;min-width:0}
+`;
+document.head.append(oralSplitStyle);
+const oralSplitRender=renderSpeaking;
+renderSpeaking=function(){
+ const out=oralSplitRender(),f=$('footer');
+ f.classList.remove('oral-split-footer');
+ if(!directMode||!P.active||!['intro','prep','ready'].includes(P.phase))return out;
+ const start=f.querySelector('.btn.next');
+ if(!start)return out;
+ const oldBack=f.querySelector('.btn.back');
+ if(oldBack)oldBack.remove();
+ const group=document.createElement('div');group.className='oral-split-actions';
+ start.before(group);group.append(start);
+ const list=document.createElement('button');list.type='button';list.className='btn oral-tests-button';list.textContent='Testovi';list.setAttribute('aria-label','Nazad na izbor usmenih testova');
+ list.onclick=()=>{if(list.disabled)return;list.disabled=true;window.DemaxMotion?.sound('back');window.DemaxMotion?.local(list);setTimeout(()=>leaveSpeaking(),window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:260)};
+ group.append(list);f.classList.add('oral-split-footer');
+ return out;
+};
 
 if(directMode)directStart();
 })();
