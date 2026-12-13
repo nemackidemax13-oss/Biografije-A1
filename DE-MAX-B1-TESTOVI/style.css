@@ -1338,3 +1338,22 @@ dialog.reading-zoom-dialog{width:min(96vw,720px);max-width:720px;max-height:90dv
 }
 #shell .footer .btn.back:active,#shell .footer button[onclick*="libraryReturn"]:active{filter:brightness(1.12);transform:scale(.98)}
 #dialog .dialogbtn.neutral{background:linear-gradient(135deg,#3986d4,#205ba5);color:#fff;border-color:#205ba5}
+
+/* V43 – original-paper mode */
+#main.pdf-exam{display:block!important;overflow:auto!important;min-height:0;overscroll-behavior:contain}
+.pdf-exam .paper-actions{display:flex;gap:8px;margin:8px 0}
+.pdf-exam .paper-actions button{flex:1}
+.paper-panel{padding:10px!important;margin:8px 0!important;min-width:0}
+.paper-caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;color:#183760;margin-bottom:8px}
+.paper-caption span,.paper-page-label{font-size:12px;color:#58708e}
+.paper-page{overflow-x:auto;max-width:100%;margin:8px 0;border-top:1px solid #d9e4f2}
+.paper-page-label{padding:6px 0}
+.paper-page canvas{width:var(--paper-width,100%);max-width:none;height:auto;display:block;background:#fff;margin:auto}
+.paper-page canvas[hidden],.paper-fallback[hidden]{display:none!important}
+.paper-fallback{font:var(--paper-font,12px)/1.45 ui-monospace,monospace;white-space:pre;color:#183760;overflow:auto;max-width:100%;background:#fff;margin:0;padding:8px}
+.paper-answers{padding:5px 0 16px;scroll-margin-top:8px}
+.paper-answers .question{margin:8px 0;min-width:0}
+.paper-answers .options{display:flex;gap:8px;flex-wrap:wrap}
+.paper-answers .choice{flex:1;min-height:40px;min-width:70px}
+.paper-hearing #hearContent{display:block!important;overflow-y:auto!important;min-height:0;overscroll-behavior:contain}
+.paper-hearing #hearContent .paper-panel,.paper-hearing #hearContent .paper-answers{height:auto!important;max-height:none!important}
