@@ -1,0 +1,1038 @@
+{
+  "id": "08",
+  "title": "Test 7",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "25.mp3",
+    "26.mp3",
+    "27.mp3",
+    "28.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "i",
+  "commentExampleName": "Franz",
+  "commentExampleAnswer": "Ja",
+  "partFiveLabel": "Begleithundprüfung",
+  "writingGuestLabel": "Stefan",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "Grüezi, Facebook-Freunde!",
+          "sub": "Urs Merz · 15. Mai",
+          "body": "Letzten Freitag fand unser Betriebsausflug statt. Ziel war der Freizeitpark am Atzmännig in der Nähe von Zürich. Als ich das hörte, war ich ehrlich gesagt etwas skeptisch. Freizeitpark? Das ist doch nichts für Erwachsene!! Die Kollegen waren aber schon letztes Jahr da gewesen und schwärmten davon. Und weil ich neu im Betrieb bin, habe ich mich mit meiner Meinung zurückgehalten. Teilnehmen wollte ich auf jeden Fall, um die Kollegen besser kennenzulernen.\n\nVon Zürich aus erreichten wir den Vergnügungspark in nur 45 Minuten. Er liegt am Fusse eines Berges. Eine Seilbahn beförderte uns in die Höhe. Oben angekommen bot sich uns ein atemberaubendes Panorama. Da das Wetter mitspielte, konnten wir über den Zürichsee sehen. In der Ferne waren sogar die Berner Alpen zu erkennen. Dann begann das eigentliche Programm. Wir konnten zwischen zwei Alternativen wählen. Entweder eine dreistündige Wanderung ins Tal oder auf der Sommerrodelbahn bergab und dann einen Parcours im Seilpark. Ich entschied mich für Letzteres.\n\nDie Rutschbahn war ziemlich lang: 700 Meter mit 17 Kurven. Es ging sehr schnell abwärts. Was für eine Adrenalin-Spritze! Schade nur, dass man so viel von der schönen Natur verpasste.\n\nNachdem wir unten angekommen waren, ging es dann zum Kletterpark. Insgesamt gab es 7 Parcours mit unterschiedlichen Schwierigkeitsgraden. Meine Gruppe wählte einen mittleren Schwierigkeitsgrad, da alle (ausser mir) schon etwas Erfahrung damit hatten. Dass es für mich das erste Mal war, sagte ich nicht.\n\nEs war wirklich ein tolles Erlebnis. Man muss aber geschickt sein und sich gut miteinander koordinieren können. An einer Stelle habe ich nicht aufgepasst und wäre fast gefallen, wenn ein Kollege mich nicht gehalten hätte. Ich habe mir den Arm leicht verletzt. Nichts Schlimmes.\n\nAm Schluss, als auch die Wandergruppe im Tal angekommen war, gab es im Restaurant ein warmes Menü. (Das Zürcher Geschnetzelte ist jedem zu empfehlen!!) Dann gab's noch Kaffee und Kuchen mit frischem Rahm auf der Sonnenterrasse.\n\nEin wunderbarer Tag! Kommenden Samstag bin ich mit drei Kollegen wieder dort verabredet. Seid ihr auch da?",
+          "qs": [
+            [
+              1,
+              "Urs fand das Ausflugsziel zuerst nicht besonders gut.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              2,
+              "Der Freizeitpark ist nicht weit von der Großstadt entfernt.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              3,
+              "Sie wanderten drei Stunden den Berg hoch.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              4,
+              "Urs hatte schon mal Parcours gemacht.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              5,
+              "Als Urs fiel, half ihm ein Kollege aufzustehen.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              6,
+              "Urs wird den Freizeitpark bald wieder besuchen.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ]
+          ],
+          "example": "Der Ausflug fand an einem Arbeitstag statt. — Richtig"
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Lernen in Slums",
+          "sub": "Aus einer deutschen Zeitung",
+          "body": "Obwohl es eine Schulpflicht gibt, gehen Millionen Kinder in Indien nicht zur Schule. Besonders die Bewohner der Slums können das Geld für Schuluniform, Hefte und Bücher nicht aufbringen. Die Hilfsorganisation Boscome möchte die Bildung zu den Kindern bringen und hat daher vor einigen Jahren begonnen, in ganz einfachen Hütten Schulen mit jeweils zwei Lehrern einzurichten. Die Kinder lernen Lesen, Schreiben und Rechnen und haben auch in den Bastelstunden Gelegenheit, mal wirklich Kinder zu sein.\n\nObwohl die Schulen nichts kosten, kommen längst nicht alle zum Unterricht. Viele Eltern schämen sich, dass sie so arm sind. Die Organisation versucht deshalb, den Schulbesuch möglichst attraktiv zu machen. Der Unterricht dauert nur bis 11 Uhr, damit die Kinder den Eltern danach bei der Arbeit helfen können. Außerdem bekommen die Kinder nach dem Unterricht noch warme Mahlzeit – eine zusätzliche Motivation, die Kinder in die Schule zu schicken.\n\nBoscome möchte die Kinder fit für eine staatliche Schule machen. Und der Erfolg zeigt sich: Viele Kinder besuchen inzwischen eine höhere Schule, während andere nach Ende der Schulpflicht mit 14 Jahren eine praktische Berufsausbildung beginnen.",
+          "qs": [
+            [
+              7,
+              "In diesem Text geht es um …",
+              "Unterricht für Kinder in Slums.",
+              "das staatliche Schulsystem in Indien.",
+              "die Ernährung von Kindern im Slum.",
+              0,
+              ""
+            ],
+            [
+              8,
+              "Im Unterricht …",
+              "lernen die Kinder das Alphabet.",
+              "essen die Kinder.",
+              "basteln die Kinder auch.",
+              2,
+              ""
+            ],
+            [
+              9,
+              "Die Hilfsorganisation …",
+              "besteht aus zwei Lehrern.",
+              "hat zum Ziel, Slumkinder für die staatliche Schule vorzubereiten.",
+              "wurde von Slum-Bewohnern gegründet.",
+              1,
+              ""
+            ]
+          ],
+          "example": "Beispiel: kümmert sich auch um ein Mittagessen für die Kinder. — b"
+        },
+        {
+          "title": "Solarium-Verbot für Jugendliche",
+          "sub": "Aus einer österreichischen Zeitung",
+          "body": "Jugendliche unter 18 Jahren dürfen nicht mehr ins Solarium. Das verlangt nun ein Gesetz in Österreich. Die Ärzte freuen sich, die Solarienbesitzer ärgern sich. Jugendliche dürfen ab 16 Jahren Alkohol trinken und rauchen, aber nicht ins Solarium? Darüber wundern sich auch die Betroffenen selbst.\n\nÄußerst positiv sehen nur Dermatologen dieses Gesetz. Sie wissen, dass sich Hautschäden, die durch ultraviolette Strahlen verursacht werden, umso stärker bemerkbar machen, je früher sie im Leben stattfinden. Dabei spielt keine Rolle, ob die Strahlen von der Sonne oder vom Solarium gekommen sind. Wenn die Sonne in Kindheit und Jugend die Haut verbrannt hat, sei das der wichtigste Risikofaktor für die Entwicklung des Melanoms, sagen die Fachleute. Sie finden es gut, dass man die Jugendlichen vor dieser Gefahr schützt. Denn Jugendliche denken selten an die Folgen ihres Verhaltens und rechnen nicht damit, dass sie später krank werden und Hautkrebs bekommen könnten.\n\nTeenager müssen jetzt aber nicht gänzlich auf einen braunen Teint verzichten. Immerhin gibt es die Möglichkeit, Selbstbräuner zu benutzen. Das ist eine Creme, die auf der Haut verteilt wird und dann bräunt, ohne Sonne oder Solarium. Der einzige Nachteil: Die Bräune aus der Tube hält nur einige Tage.",
+          "qs": [
+            [
+              10,
+              "In diesem Text geht es darum, …",
+              "was österreichische Jugendliche dürfen.",
+              "warum das Solarium für Jugendliche schädlich ist.",
+              "wie man sich vor der Sonne schützen kann.",
+              1,
+              ""
+            ],
+            [
+              11,
+              "Die Ärzte …",
+              "empfehlen den Jugendlichen eine Creme, die selbst bräunt.",
+              "wollen, dass alle Solarien schließen.",
+              "meinen, dass Jugendliche nicht daran denken, was später passieren könnte.",
+              2,
+              ""
+            ],
+            [
+              12,
+              "Die Sonne …",
+              "kann der Haut genauso schaden wie das Solarium.",
+              "tut der Haut gut.",
+              "schadet Jugendlichen weniger als Erwachsenen.",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Jede Anzeige darf nur einmal verwendet werden. Die Anzeige b ist bereits im Beispiel verwendet. Für eine Situation gibt es keine passende Anzeige (0).",
+      "articles": [
+        {
+          "title": "Hilfe und Angebote",
+          "sub": "Sie haben einige ältere Bekannte, die Hilfe brauchen und nach passenden Angeboten suchen.",
+          "example": "Frau Walters Nähmaschine ist kaputt. Doch kann sie die Maschine nicht selbst zur Reparatur bringen, denn sie ist zu schwer. — i",
+          "ads": [
+            [
+              "a",
+              "Wir suchen Zusteller",
+              "Für das Münchner Wochenblatt und Werbe-Prospekte. Nur für Schüler, Rentner. Verdienst: ca. 5–6 Euro/Std. Zeit: ca. 2–4 Std., 1–2-mal pro Woche. Verteilung im Wohngebiet."
+            ],
+            [
+              "b",
+              "Strickkurs",
+              "Wir führen Sie am langen Faden. Lernen Sie unter fachlicher Leitung die Grundbegriffe des Strickens! Verschiedene Anschläge, Musterstricken, Pullover und Socken stricken usw. Frau Mertel führt Sie ein in die faszinierende Welt der modischen Garne."
+            ],
+            [
+              "c",
+              "Alles aus einer Hand",
+              "Elektro- und Malerarbeiten, Wohnungsumbau, Badsanierung. Komplette Ausführung aller Arbeiten von Fachleuten. Übrigens sind wir auch für Ihre kleinen Probleme da, z. B. tropfende Wasserhähne, Lampenwechsel usw."
+            ],
+            [
+              "d",
+              "Rentner und pensionierte Pädagogen",
+              "Rentner (Ingenieure, Techniker, Informatiker), pensionierte Pädagogen bzw. Studenten für die Erteilung von Mathematik- bzw. Physik-Nachhilfeunterricht (Mittel- und Oberstufe) bei freier Zeiteinteilung gesucht. Möchten Sie gerne unterrichten?"
+            ],
+            [
+              "e",
+              "Gartenhilfe gesucht",
+              "Mit entsprechender Erfahrung, ab sofort, flexible Arbeitszeit, deutsche Sprache erwünscht."
+            ],
+            [
+              "f",
+              "Gärtner übernimmt",
+              "Sämtliche anfallenden Arbeiten."
+            ],
+            [
+              "g",
+              "Haushaltshilfe gesucht",
+              "Für älteres Ehepaar, ab sofort, dt. Sprachkenntnisse, 3-mal pro Woche je 4–5 Std., für alle Hausarbeiten mit Kochen."
+            ],
+            [
+              "h",
+              "Welt der Handarbeit",
+              "Das Handarbeitsgeschäft der besonderen Art. Wolle, Stickgarne u. Stoffe in großer Auswahl. Kurse in allen Stick- und Stricktechniken."
+            ],
+            [
+              "i",
+              "Bäckers Nähstudio",
+              "Nähmaschinen-Reparaturen. Schnell, preiswert, gut. Abholservice und Lieferservice."
+            ],
+            [
+              "j",
+              "Suche Job in Privathaushalt",
+              "Betreuung älterer Menschen, Einkaufen, Spazieren, leichte Pflege."
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Die Lampe im Wohnzimmer von Herrn Rathenau funktioniert nicht mehr. Allein schafft er es leider nicht, den Schaden zu reparieren.",
+              "c",
+              ""
+            ],
+            [
+              14,
+              "Frau Eggers war Mathematiklehrerin und ist jetzt in Pension. Sie würde gerne ab und zu wieder Unterricht geben.",
+              "d",
+              ""
+            ],
+            [
+              15,
+              "Frau Bäuerle hat oft Rückenschmerzen. Sie braucht jemanden, der ihre Einkäufe erledigt, weil sie nichts Schweres tragen darf.",
+              "j",
+              ""
+            ],
+            [
+              16,
+              "Das Ehepaar Schütte liebt seinen Garten über alles. Die zwei können ihn aber nicht mehr allein pflegen.",
+              "f",
+              ""
+            ],
+            [
+              17,
+              "Die Haushaltshilfe von Herrn Reuter ist in eine andere Stadt gezogen. Deshalb sucht er eine neue Haushaltshilfe.",
+              "0",
+              ""
+            ],
+            [
+              18,
+              "Herr Mayer war früher Briefträger. Er bekommt jetzt zwar eine gute Rente, aber er langweilt sich zu Hause und sucht einen Teilzeitjob.",
+              "a",
+              ""
+            ],
+            [
+              19,
+              "Frau Hetzel möchte für ihre Enkelkinder Pullover stricken. Sie braucht dafür blaue und weiße Mohair-Wolle.",
+              "h",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot von Plastiktüten?",
+      "articles": [
+        {
+          "title": "Leserbriefe",
+          "sub": "Ist die Person für ein Verbot von Plastiktüten?",
+          "example": "Franz: Er findet ein Verbot von Plastiktüten logisch. — Ja",
+          "comments": [
+            [
+              20,
+              "Axel, 26, Hameln",
+              "Verbieten der Tüten ist nicht die beste Lösung. Allerdings könnte man die Geschäfte dazu zwingen, sie nicht mehr kostenlos zu geben, so wie es in Supermärkten ist. Dann werden sich viele Leute genau überlegen, ob jede Tüte in jedem Geschäft wirklich sein muss oder ob sie lieber darauf verzichten. Auch so könnte man die Plastiktüten reduzieren."
+            ],
+            [
+              21,
+              "Miriam, 22, St. Moritz",
+              "Ich habe immer eine Tasche dabei, die sich sehr klein zusammenfalten lässt. Darin lassen sich Bücher aus der Bibliothek genauso wie Einkäufe oder alles andere transportieren. Ich meine, Plastiktüten sehen schrecklich aus. Ausserdem schmeisst man die dann auch irgendwann in den Müll. Diese Tüten sind nicht nur unnötig, sondern auch umweltschädlich."
+            ],
+            [
+              22,
+              "Sarah, 17, München",
+              "Aber was würden wir dann nehmen? Ich denke, dass auch Papiertüten schlecht für die Umwelt sind, weil dafür Bäume gefällt werden. Meiner Meinung nach sind Plastiktüten in Deutschland kein Problem mehr. Die Leute gehen damit sparsam um und benutzen sie immer wieder, bis sie auseinanderfallen. Danach werden sie dann recycelt. Was soll daran schädlich sein?"
+            ],
+            [
+              23,
+              "Tom, 19, Salzburg",
+              "Habt ihr schon mal die Fotos von Delfinen und Wasserschildkröten gesehen, die an Plastiktüten erstickt sind? Spätestens dann sollte jedem klar sein, dass wir uns umstellen müssen und andere Formen der Verpackung benutzen sollten. Plastiktüten tragen nicht nur dazu bei, dass wir viel mehr Müll haben, sie bringen auch den Tod!"
+            ],
+            [
+              24,
+              "Madsen, 50, Erlangen",
+              "Früher wurden die Supermarktplastiktüten praktisch vollständig als Mülltüten weiterverwendet. Seit es sie nicht mehr kostenlos gibt, kauft man sich nun Mülltüten, weil sie einfach gebraucht werden. Im Vergleich zu dem ganzen anderen Plastikmüll sind die Tüten übrigens nur ein relativ geringer Teil. Darum sollte nicht so viel Wirbel gemacht werden. Die paar Geschäfte, die sie noch so geben, können das meiner Meinung nach weiterhin tun."
+            ],
+            [
+              25,
+              "Luisa, 46, Konstanz",
+              "In Deutschland wird der Verpackungsmüll mit deutscher Gründlichkeit gesammelt, weiterverarbeitet und zu Blumenkübeln, Gartenbänken oder anderen Gegenständen gepresst. Deshalb liegen Strände und Wiesen bei uns nicht voller Tüten und deshalb ist das hier kein großes Problem. Noch ein Gesetz dafür brauchen wir nicht."
+            ],
+            [
+              26,
+              "Frederike, 27, Gera",
+              "Vor ein paar Tagen habe ich gelesen, dass es Leute gibt, die das Plastik ganz aus ihrem Leben verbannt haben. Die haben also zu Hause keinen einzigen Gegenstand mehr aus Plastik. Ich meine, das ist unser Ziel. So können wir sowohl die Umwelt schützen, als auch die Rohstoffe der Erde sparen. Ein Verbot von Plastiktüten wäre ein erster Schritt in die richtige Richtung."
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Axel",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              21,
+              "Miriam",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              22,
+              "Sarah",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              23,
+              "Tom",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              24,
+              "Madsen",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              25,
+              "Luisa",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              26,
+              "Frederike",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Für die Begleithundprüfung",
+          "sub": "Sie möchten mit Ihrem Hund an Hundesportprüfungen teilnehmen. Voraussetzung dafür ist aber das Bestehen der Begleithundprüfung und deshalb lesen Sie die Bestimmungen des VDH für diese Prüfung.",
+          "body": "Relevanter Auszug aus der Prüfungsordnung des Verbandes für das Deutsche Hundewesen (VDH)\n\nPrüfungstermine\nPrüfungsveranstaltungen können das ganze Jahr hindurch durchgeführt werden, wenn die Wetterverhältnisse es erlauben und die Sicherheit und Gesundheit von Mensch und Tier nicht gefährdet sind. Ansonsten muss von der Durchführung einer Prüfungsveranstaltung Abstand genommen werden. Die Entscheidung darüber trifft der verantwortliche Prüfungsleiter.\n\nPrüfungsteilnehmer\nDer Prüfungsteilnehmer muss den Meldeschluss der Prüfungsveranstaltung einhalten. Mit Abgabe der Meldung verpflichtet sich der Teilnehmer, die Startgebühr zu bezahlen. Sollte ein Teilnehmer aus irgendwelchen Gründen am Erscheinen verhindert sein, muss er dies unverzüglich dem Prüfungsleiter mitteilen. Der Teilnehmer muss die für den Veranstaltungsort geltenden Veterinär- und Tierschutzbestimmungen einhalten.\n\nZugelassen sind Hunde aller Rassen und Größen ab dem Alter von fünfzehn Monaten. Um eine Begleithundprüfung durchführen zu können, müssen mindestens vier Hunde teilnehmen. Die zulässige Teilnehmerzahl an einem Prüfungstag für einen Prüfungsleiter beträgt 12 Starter.\n\nBewertung\nHunde, die im Teil A (Begleithundprüfung auf dem Übungsgelände) nicht die erforderlichen 70 % der Punkte erreichen, werden nicht zu Teil B (Prüfung im Verkehr) mitgenommen. Am Schluss der Prüfung werden keine Ergebnisse nach Punkten, sondern nur ein Werturteil „Bestanden“ oder „Nicht bestanden“ vom Richter bekannt gegeben. Die Prüfung ist bestanden, wenn im Teil A 70 % der zu erreichenden Punkte und im Teil B die Übungen vom Prüfungsleiter als ausreichend erachtet wurden.",
+          "qs": [
+            [
+              27,
+              "Jeder Teilnehmer muss …",
+              "Mitglied in einem Tierschutzverein sein.",
+              "Geld für die Teilnahme an der Prüfung zahlen.",
+              "vor der Prüfung den Hund von einem Tierarzt untersuchen lassen.",
+              1,
+              ""
+            ],
+            [
+              28,
+              "Für die Teilnahme an Prüfungsteil B …",
+              "muss der Hund zuerst Prüfungsteil A bestanden haben.",
+              "kann der Hund bis zu 70 Punkten erhalten.",
+              "kann man vor der Prüfung mit dem Hund auf einem Übungsplatz trainieren.",
+              0,
+              ""
+            ],
+            [
+              29,
+              "Prüfungsveranstaltungen finden …",
+              "bei schlechtem Wetter nicht statt.",
+              "nur zu bestimmten Terminen statt.",
+              "jederzeit mit Erlaubnis des Prüfungsleiters statt.",
+              0,
+              ""
+            ],
+            [
+              30,
+              "Für die Begleithundprüfung gilt:",
+              "Es dürfen nur bestimmte Hunderassen teilnehmen.",
+              "Es gibt ein Mindestalter für die Hunde.",
+              "Bei weniger als zwölf Teilnehmern findet die Prüfung nicht statt.",
+              1,
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Es gibt einen Wettbewerb für Schüler.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Postoji takmičenje za učenike.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Wer kann teilnehmen?",
+      [
+        "Kinder im Alter von 8 bis 10 Jahren.",
+        "Die Eltern bayerischer Schüler.",
+        "Realschüler aus den Klassen 8, 9 und 10."
+      ],
+      null,
+      "Ko može učestvovati?",
+      [
+        "Deca uzrasta od 8 do 10 godina.",
+        "Roditelji bavarskih učenika.",
+        "Učenici 8, 9. i 10. razreda realne škole."
+      ]
+    ],
+    [
+      3,
+      "Sie hören das Konzertprogramm der Philharmonie.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Čujete koncertni program filharmonije.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Wie kann man sich über Abonnements informieren?",
+      [
+        "Telefonisch.",
+        "Über Internet.",
+        "Per E-Mail."
+      ],
+      null,
+      "Kako se može informisati o pretplatama?",
+      [
+        "Telefonom.",
+        "Preko interneta.",
+        "Mejlom."
+      ]
+    ],
+    [
+      5,
+      "In Zürich wird ein Bahnhof gebaut.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "U Cirihu se gradi železnička stanica.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Die Bauarbeiten dauern …",
+      [
+        "weniger als ein Jahr.",
+        "länger als ein Jahr.",
+        "vier Jahre."
+      ],
+      null,
+      "Građevinski radovi traju…",
+      [
+        "manje od godinu dana.",
+        "duže od godinu dana.",
+        "četiri godine."
+      ]
+    ],
+    [
+      7,
+      "Sie hören eine Reisewerbung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Čujete reklamu za putovanje.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Wo verbringt man den Urlaub?",
+      [
+        "In Kolberg.",
+        "An der Ostsee.",
+        "An der Nordsee."
+      ],
+      null,
+      "Gde se provodi odmor?",
+      [
+        "U Kolbergu.",
+        "Na Baltičkom moru.",
+        "Na Severnom moru."
+      ]
+    ],
+    [
+      9,
+      "Sie hören Nachrichten über Deutschland.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Čujete vesti o Nemačkoj.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Wer hat das Nummernschild gefunden?",
+      [
+        "Ein Mann aus München.",
+        "Ein Motorradfahrer.",
+        "Die Polizei."
+      ],
+      null,
+      "Ko je pronašao registarsku tablicu?",
+      [
+        "Muškarac iz Minhena.",
+        "Motociklista.",
+        "Policija."
+      ]
+    ],
+    [
+      11,
+      "Den Tierpark gibt es seit …",
+      [
+        "1900.",
+        "1970.",
+        "1973."
+      ],
+      null,
+      "Zoološki vrt postoji od…",
+      [
+        "1900.",
+        "1970.",
+        "1973."
+      ]
+    ],
+    [
+      12,
+      "Welche Tiere sehen Kinder am liebsten im Tierpark?",
+      [
+        "Tiger.",
+        "Affen.",
+        "Vögel."
+      ],
+      null,
+      "Koje životinje deca najradije gledaju?",
+      [
+        "Tigrove.",
+        "Majmune.",
+        "Ptice."
+      ]
+    ],
+    [
+      13,
+      "Der Sprecher verteilt …",
+      [
+        "Zeichenblöcke.",
+        "Malstifte.",
+        "Arbeitsblätter."
+      ],
+      null,
+      "Govornik deli…",
+      [
+        "blokove za crtanje.",
+        "bojice.",
+        "radne listove."
+      ]
+    ],
+    [
+      14,
+      "Etwas bezahlen muss man für …",
+      [
+        "das Klettern.",
+        "den Kinderspielplatz.",
+        "das Reiten."
+      ],
+      null,
+      "Mora se platiti za…",
+      [
+        "penjanje.",
+        "dečje igralište.",
+        "jahanje."
+      ]
+    ],
+    [
+      15,
+      "Was sollte man im Tierpark machen?",
+      [
+        "Musik spielen.",
+        "Die Schilder lesen.",
+        "Skateboard fahren."
+      ],
+      null,
+      "Šta treba raditi u zoološkom vrtu?",
+      [
+        "Puštati muziku.",
+        "Čitati natpise.",
+        "Voziti skejtbord."
+      ]
+    ],
+    [
+      16,
+      "Das Haus ist viel teurer als die Wohnung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Kuća je mnogo skuplja od stana.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Die Wohnung ist neuer als das Haus.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Stan je noviji od kuće.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Die Familie hat einen Hund.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Porodica ima psa.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Die Mutter findet Nachbarn im selben Haus positiv.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Majka smatra da su komšije u istoj zgradi dobra stvar.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Lennard verspricht, bei der Gartenarbeit zu helfen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Lennard obećava da će pomagati u bašti.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Das Haus hat mehr Zimmer als die Wohnung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Kuća ima više soba od stana.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Der Vater von Lennard ist Architekt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Lennardov otac je arhitekta.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Wer am Weltspartag sein Geld auf ein Konto einzahlt, bekommt ein kleines Geschenk.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Ko na Svetski dan štednje uplati novac na račun, dobija mali poklon.",
+      []
+    ],
+    [
+      24,
+      "Die erste Erfahrung auf der Sparkasse war nicht angenehm.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Prvo iskustvo u štedionici nije bilo prijatno.",
+      []
+    ],
+    [
+      25,
+      "Kinder haben viele Fragen.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Deca imaju mnogo pitanja.",
+      []
+    ],
+    [
+      26,
+      "Das Sparbuch war ein Geschenk vom Großvater.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Štedna knjižica bila je poklon od dede.",
+      []
+    ],
+    [
+      27,
+      "Viele Erwachsene kaufen auf Kredit ein.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Mnogi odrasli kupuju na kredit.",
+      []
+    ],
+    [
+      28,
+      "Man braucht sich keine Sorgen um das Geld auf der Bank zu machen.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Ne treba brinuti o novcu u banci.",
+      []
+    ],
+    [
+      29,
+      "Euskirchen liegt in der Nähe von Bonn.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Euskirchen se nalazi blizu Bona.",
+      []
+    ],
+    [
+      30,
+      "Man bekommt mehr Geld von der Bank, wenn man viel spart.",
+      [
+        "Journalistin",
+        "Alexander Klein",
+        "Katja Grewe"
+      ],
+      null,
+      "Dobija se više novca od banke ako se mnogo štedi.",
+      []
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pet kratkih tekstova, svaki dva puta. Prvo pročitajte primer; imate 10 sekundi.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sind zu Besuch im Tierpark Haag.",
+      "sr": "Poseta zoološkom vrtu Haag.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sitzen in einem Restaurant und hören, wie sich zwei Eltern und ihr Sohn über den Kauf eines Hauses oder einer Wohnung unterhalten.",
+      "sr": "Razgovor roditelja i sina o kupovini kuće ili stana.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Eine Journalistin diskutiert mit Alexander Klein, Finanzexperte bei einer Bank, und der 13-jährigen Katja Grewe über das Thema „Geld sparen“.",
+      "sr": "Diskusija o štednji novca.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Ein Fußballspieler",
+      "s": "Sie haben gestern in einem Einkaufszentrum zufällig einen Fußballspieler Ihrer Lieblingsmannschaft gesehen und ihn angesprochen. Sie wollen natürlich sofort Ihrem Freund/Ihrer Freundin davon erzählen.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie das Treffen.",
+        "Begründen Sie: Warum wollen Sie jetzt Mitglied im Fan-Club der Mannschaft werden?",
+        "Schlagen Sie vor, gemeinsam ein Spiel der Mannschaft zu sehen."
+      ],
+      "to": "",
+      "number": 7,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Rauchen",
+      "s": "Sie haben im Radio eine Diskussionssendung zum Thema „Rauchen“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+      "email": "Rauchen schadet der Gesundheit. Ich glaube, das ist sogar den Rauchern klar. Jeder kann aber tun, was er will. Es geht letztendlich um sein eigenes Leben. Hauptsache ist, dass man Rücksicht auf die anderen nimmt.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Stefan",
+      "number": 7,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Stadtführung in Hamburg",
+      "s": "Für Ihre Reise nach Hamburg haben Sie eine persönliche Stadtführung gebucht. Als Treffpunkt war der Hauptbahnhof verabredet, aber nun möchten Sie lieber, dass Ihr Stadtführer Andreas Sie an Ihrem Hotel abholt.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Andreas. Entschuldigen Sie sich höflich und erklären Sie, warum Sie den Treffpunkt ändern möchten."
+      ],
+      "to": "Andreas",
+      "number": 7,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Slučajno ste sreli fudbalera omiljenog tima. Opišite susret, objasnite zašto želite u klub navijača i predložite da zajedno gledate utakmicu.",
+    "Pušenje: napišite svoje mišljenje o Stefanovom komentaru.",
+    "Rezervisali ste obilazak Hamburga. Ljubazno se izvinite Andreasu i objasnite zašto želite da promenite mesto sastanka."
+  ],
+  "hearingExamples": [
+    "<div class=\"hear-ex\"><b>Beispiel</b><br>Das Reisebüro ist im Moment geschlossen. — Richtig<br>Wann ist das Reisebüro geöffnet? — c) Von 10.00 Uhr bis 19.30 Uhr.</div>",
+    "",
+    "",
+    "<div class=\"hear-ex\"><b>Beispiel</b><br>Den Weltspartag gibt es seit 1925. — b) Alexander Klein</div>"
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Klassenraum verschönern",
+      "situation": "Ihre Klasse hat beschlossen, den Klassenraum zu verschönern. Zuerst möchten Sie Ideen sammeln und dann die Aktion planen. Überlegen Sie, wie Sie das am besten machen können.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wer mitmachen?",
+        "Was besorgen? (Material? Wofür? …)",
+        "…"
+      ],
+      "sr": "Vaše odeljenje želi da ulepša učionicu. Sakupite ideje, dogovorite ko učestvuje i koji materijal je potreban."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Lohnt es sich, eine exotische Fremdsprache zu lernen?",
+          "quote": "",
+          "sr": "Da li se isplati učiti egzotičan strani jezik?",
+          "home": "Die Rolle von exotischen Fremdsprachen in meinem Heimatland"
+        },
+        {
+          "title": "Sollten Kinder ein Musikinstrument lernen?",
+          "quote": "",
+          "sr": "Da li deca treba da uče da sviraju instrument?",
+          "home": "Musik und Musikunterricht in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 7, supplied PDF 7. Modeltest.pdf. Hören answer key unverified."
+}
