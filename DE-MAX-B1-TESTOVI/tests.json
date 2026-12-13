@@ -27,5 +27,17 @@
     "title": "Test 5",
     "available": true,
     "description": "B1 · Übungsprüfung"
+  },
+  {
+    "id": "07",
+    "title": "Test 6",
+    "available": true,
+    "description": "B1 · Übungsprüfung"
+  },
+  {
+    "id": "08",
+    "title": "Test 7",
+    "available": true,
+    "description": "B1 · Übungsprüfung"
   }
 ]
