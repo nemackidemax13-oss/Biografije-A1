@@ -1,0 +1,1062 @@
+{
+  "id": "14",
+  "title": "Test 14",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "49.mp3",
+    "50.mp3",
+    "51.mp3",
+    "52.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Philipp",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "e",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "f",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Weihnachtsgeschenk",
+      "s": "Bald ist Weihnachten und Sie finden es wie immer schwierig zu entscheiden, was Sie Ihrem Vater schenken sollen. Sie schreiben deshalb einer Freundin/einem Freund.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie, was Ihrem Vater gefällt und was er gerne macht.",
+        "Begründen Sie, warum es so schwierig ist, für ihn ein passendes Geschenk zu finden.",
+        "Machen Sie Vorschläge für mögliche Geschenke und bitten Sie Ihre Freundin/Ihren Freund um Rat."
+      ],
+      "to": "",
+      "number": 14,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Sinn von Bürgerinitiativen",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Sinn von Bürgerinitiativen“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "In meiner Nachbarschaft soll ein Parkplatz gebaut werden. Viele Leute sind nun dagegen. Was tun sie? Sie gründen eine Bürgerinitiative und fordern, dass der Parkplatz in einem anderen Stadtteil gebaut wird. Das ist in meinen Augen Egoismus. Und überhaupt, warum wird man nur dann aktiv, wenn einen etwas stört?",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Philipp",
+      "number": 14,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Elektriker",
+      "s": "Sie brauchen einen Elektriker, aber als Sie zum Geschäft von Herrn Walter kommen, ist er nicht da. Deshalb hinterlassen Sie ihm eine Nachricht.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an den Elektriker. Beschreiben Sie kurz Ihr Problem und bitten Sie ihn höflich, sich zu melden."
+      ],
+      "to": "Herr Walter",
+      "number": 14,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Tražite poklon za oca za Božić. Opišite šta voli, zašto je teško izabrati poklon, predložite poklone i tražite savet.",
+    "Smisao građanskih inicijativa: napišite mišljenje o Philippovom komentaru.",
+    "Potreban vam je električar. Opišite problem i ljubazno zamolite da vam se javi."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Den Empfang des Bürgermeisters und das Interview planen",
+      "situation": "In zwei Wochen wird der Bürgermeister den Jugendclub in Ihrem Stadtteil besuchen. Sie möchten ihn nicht nur empfangen, sondern auch ein Interview mit ihm machen. Überlegen Sie, was Sie organisieren müssen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Empfang organisieren?",
+        "Fragen sammeln (Vorschläge? Bis wann?)",
+        "Fragen stellen (Wie viele Personen? Hilfe?)",
+        "…"
+      ],
+      "sr": "Isplanirajte doček gradonačelnika i intervju."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Sollten Schüler jobben?",
+          "quote": "Ich möchte neben der Schule auch arbeiten.",
+          "sr": "Treba li učenici da rade uz školu?",
+          "home": "Schülerjobs in meinem Heimatland"
+        },
+        {
+          "title": "Studium oder Berufsausbildung?",
+          "quote": "Und was soll ich nach der Schule machen?",
+          "sr": "Studiranje ili stručno obrazovanje?",
+          "home": "Wofür sich Jugendliche in meinem Heimatland entscheiden"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 13, original book pages 199–214, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 13,
+  "paperPages": {
+    "1": "Teil lJ\n                                                                                               Arbeitszeit: 10 Minuten\n\n\n    Lesen Sie den Text und die Aufgaben 1 bis 6 dazu.\n    Wählen Sie: Sind die Aussagen richtig oder falsch?\n\n    0 00\n    E8@J[D fo                                                                             ~1\n\n\n         ~ - Forum - Wir sind für dich da! - t9 Werbetricks\n\n         Ich möchte auch von meiner Erfahrung mit Werbetricks berichten . Meine Freundin\n         und ich haben uns schon immer für eine ausgewogene Ernährungsweise\n         interessiert. Deswegen aßen wir zum Frühstück gern und oft Getreideflocken der\n         Marke „Fit\" mit Milch oder Joghurt. Ab und zu gab es sie bei uns sogar zu Abend.\n         Nicht nur versprachen sie dem Werbetext zufolge einen hohen Anteil an Vollkorn,\n         sondern auch „einen leichten Genuss für die Linie'; da wenig Fett und Zucker darin\n         enthalten seien. Gutgläubig, wie wir nun mal waren, konsumierten wir umso\n         mehr von dem Produkt und meinten, etwas Gutes für unseren Körper zu tun . Und\n         außerdem schmecken die „Fit\"-Flocken verdammt gut!\n         Nach einiger Zeit stellten wir allerdings fest, dass wir beide zugenommen hatten.\n         Wir führten dies anfangs auf einen Mangel an Bewegung zurück. Meine Partnerin\n         und ich sind nämlich beide voll berufstätig und verbringen viele Stunden im Büro.\n         Wir nahmen uns also vor, an Wochenenden mehr Sport zu treiben. Doch das führte\n         auf die Dauer nicht zum erwünschten Ergebnis. Wir waren zwar körperlich fitter,\n         aber abgenommen hatte keiner von uns.\n         Da stieß ich zufällig im Internet auf eine Website zum Thema Werbetricks. Und\n         siehe da: Unsere so „ gesunden\" „ Fit\"-Cerealien waren dort ein Paradebeispiel\n         dafür, wie durch falsche Informationen die Konsumenten zum Kauf eines Produkts\n         verlockt werden . Ich erfuhr, dass die meisten Cornflakes viel zu viel Zucker\n         enthalten. Bei der Marke unserer Wahl waren es ganze 30 %. Ich holte schnell die\n         „Fit\"-Packung aus der Küche und las tatsächlich : 35 Gramm Zucker pro 100 Gramm.\n         Und die tägliche Verzehrsempfehlung: 40 Gramm!! Wer wird davon eigentlich\n         satt? Ich könnte den Vormittag danach ohne Magenknurren nicht überstehen. Wir\n         haben immer mindestens die doppelte Menge gegessen.\n         Und was das Vollkorn betrifft, ist auch alles Schwindel. 20 Prozent Vollkornanteil\n         sind noch lange kein echtes Vollkornprodukt. In Vollkornbrot beispielsweise\n         müssen mindestens 90 Prozent Vollkorn stecken. Kein Wunder also, dass wir\n         zugenommen haben, obwohl wir dachten, uns leicht und gesund zu ernähren.\n         Seitdem essen wir zum Frühstück eine Scheibe Vollkornbrot mit Margarine,\n         Frischkäse und Marmelade. Das kommt auf deutlich weniger Zucker pro 100\n         Gramm. Trotz Marmelade. Und wir haben auch schon etwas abgenommen .\n\n\n         Bernd Geißner\n\n\n\n\ne   Zertifikat Bl neu",
+    "2": "@\nBeispiel\nl!JBernd und seine Freundin aßen ab und zu zum Frühstück                     [   Richtig    ] [     FaJfch\n   „Fit\"-Flocken.\n\nß „Fit\"-Flocken hielt Bernd für gesund.                                      [   Richtig    ] [     Falsch\n\n\n\nfJ Obwohl Bernd viele Stunden arbeitete, fand er täglich Zeit für            [   Richtig    J   [   Falsch\n      Fitness-Übungen.\n\n      Die „Fit\"-Flocken werden fast ausschließlich aus Zucker hergestellt.   [   Richtig    ] [     Falsch\n\n\n\nß Auf der „Fit\"-Packung stehen nur Lügen .                                   (   Richtig    J   (   Falsch\n\n\n\n      Bernd nahm zu, da er zu viel von den Flocken aß.                       [   Richtig    ] [     Falsch\n\n\n\nD Die „Fit\"-Flocken sind eigentlich kein Vollkornprodukt.                    [   Richtig    J   [   Falsch\n\n\n\n\n                                                                                           Zertifikat Bl neu   e",
+    "3": "Arbeitszeit: 20 Minuten\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n                                Velo 1-Abenteuer\n            Beim Stichwort ,,Alpentransit\" denken die         ort Cortina d' Ampezzo radelt, bekommt\n            meisten an Verkehrspolitik und Staus. Nicht       unterwegs eine Menge geboten. Dabei wird\n            so die Mountainbiker. Für sie sind die Alpen      das unbestrittene Highlight zum Schluss\n            eine willkommene Gelegenheit, die eigenen         serviert, quasi als Dessert mit hohem Er-\n            Grenzen auszuprobieren; eins der letzten          innerungswert. Doch schön der Reihe nach:\n            grossen Gebiete im sonst weitgehend er-           Zuerst fährt man oberhalb der Brenner-Au-\n            schlossenen Europa. Von Wien bis Nizza            tobahn und hat einen herrlichen Panorama-\n            sind die Alpen nicht nur eine Klima- und          blick, vorbei an Apfelplantagen. Das erste\n            Wasserscheide. Abseits grosser Ballungs-          Highlight ist ein Bergweg an der Steilwand\n            räume und Autobahnen geht hier alles ei-          des Kreuzkofels entlang, direkt an der Baum-\n            nen etwas ruhigeren Gang. Die Alpen bieten        grenze mit Ausblick auf weitere Dolomiten-\n            für jeden Geschmack passende Routen, das          berge. Am Ende der Tour erreicht man den\n            reicht von der vier Meter breiten Schotter-       Fanes-Kessel, das absolute Highlight. Dort\n            strasse bis zu Feld- und Alpwegen oberhalb        gibt es rundum steile Bergflanken, unten\n            der Baumgrenze.                                   einige Bergseen, gespeist von Wasserfällen,\n            Landschaftlich wie historisch lohnen sich         und natürlich auch Berghütten, in denen\n            besonders die Dolomiten. Wer innert fünf          man sich bei Apfelschorle und leckerer Pasta\n            Tagen von Innsbruck zum italienischen Ski-        Napoli stärken kann. Einfach unvergesslich!\n\n         ' Velo = Schweizer Standard für „ Fahrrad\"                                  aus einer Schweizer Zeitung\n\n\n    Beispiel\n    l!J In den Alpen „.                                    ~ gibt es viele unterschiedliche Reisewege.\n                                                           [fil sind oberhalb der Baumgrenze keine Wege.\n                                                           0 gibt es Essen für jeden Geschmack.\n    D In diesem Text geht es um „.                         0 Umweltprobleme in den Alpen.\n                                                           [fil Velofahren in der Schweiz.\n                                                           0 Velo-Touren in den Alpen.\n    0 Auf der Tour von Innsbruck nach                      0 gibt es schöne Desserts.\n        Cortina d 'Ampezzo „ .\n                                                           [fil kann man viel sehen.\n                                                           0 reisen die Mountainbiker sehr gern.\n        In den Berghütten des Fanes-Kessels „.             0 gibt es nur Getränke.\n                                                           [fil kann man schlafen.\n                                                           0 kann man lecker essen.\n\ne   Zertifikat Bl neu",
+    "4": "iTeil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n                      Eine virtuelle Reise\n       E   ine Reise um die Welt, zu bedeutenden\n           Orten, Bauwerken oder Denkmälern muss\n       heute nicht anstrengend oder teuer sein. Wa-\n                                                        möglich wie ein Flug um die Spitze der Frei-\n                                                        heitsstatue oder ein Rundgang durch den\n                                                        Grand Canyon.\n       ren Sie schon auf dem Schiefen Turm von Pisa?\n       Nein. Zu viele Touristen in der Warteschlange?\n       Zu teuer? Keine Zeit? Oder nicht mehr gut zu\n                                                        M    ittlerweile sind virtuelle Reisen zu Denk-\n                                                             mälern quer durch Kontinente und rund\n                                                        um die Welt kein Problem mehr. Auch zahl-\n       Fuß? Alles kein Problem. Der Digitalisierung     reiche Anwendungen für Smartphone - soge-\n       sei Dank.                                        nannte Apps - konservieren die Kunstschätze\n\n       W      enn man nicht zu den Denkmälern\n              kommt, dann kommen diese eben zu\n       Ihnen. Eine Weltreise kann einfach am iPad\n                                                        der Welt für die nächsten Generationen. In der\n                                                        Österreichischen Nationalbibliothek werden\n                                                        die bedeutenden Werke digitalisiert und auch\n       oder am Computer erfolgen. Bücher, Denk-         Google macht seit Jahren mehr oder weniger\n       mäler oder Museumsbesuche sind als virtuelle     bekannte, aber auf jeden Fall erhaltenswerte\n       Touren im Internet verfügbar. Ein Rundgang       Schriften aus Museen, Bibliotheken und Bü-\n       durch den Pariser Louvre ist somit ebenso        chereien der digitalen Welt zugänglich.\n\n                                                  von Gregor Kucera aus der Wiener Zeitung vom 30.09.2012\n\n\n\nEm In diesem Text geht es um „.              0 viele Möglichkeiten, eine Reise zu machen.\n                                             (fil eine neue Art, Sehenswürdigkeiten kennenzulernen.\n                                             0 österreichische Denkmäler.\n[D Google „.                                 0 sorgt dafür, dass Internetnutzer Schriften aus Museen\n                                                 sehen und lesen können.\n                                             (fil arbeitet mit der Österreichischen Nationalbibliothek\n                                                 zusammen.\n                                             0 sammelt bekannte Werke aus Museen.\nm  Weite Reisen ...                          0 kosten immer viel Geld.\n                                             (fil werden von vielen Touristen unternommen.\n                                             0 können müde machen.\n\n\n\n\n                                                                                              Zertifikat Bl neu   e",
+    "5": "@                                                                                            Arbeitszeit: 10 Minuten\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    ch igen Medien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Die meisten Ihrer Bekannten haben ein Auto. Aber ein Auto ist nicht nur praktisch, sondern es macht\n    auch Arbeit und manchmal hat man auch Probleme. Ihre Bekannten suchen nach Lösungen.\n                                                                                                Anzeige\n    Beispiel\n    l!I Gerlinde muss nach Wien. Auf ihrem Programm stehen zahlreiche Geschäftstermine.            Ch]\n        Mit dem eigenen Auto und dauernder Parkplatzsuche schafft sie das nie.\n\n    IE Ehepaar Jansen bringt sein Auto zum Waschen regelmäßig in eine Autowaschanlage.                             0\n          Es sucht aber immer nach Möglichkeiten, dabei auch etwas Gutes für andere zu tun.\n\n    m     Benno hat seit Kurzem den Führerschein , möchte aber noch mehr über sicheres und                         D\n          energiesparendes Fahren lernen.\n\n    m     Frau Wyss ist mit ihrem alten Elektro-Auto nicht mehr zufrieden und möchte sich über                     D\n          die neuesten E-Modelle der verschiedenen Automarken informieren.\n\n    m     Herr Wieser ist gehbehindert und fährt deshalb immer mit dem Auto ins Büro. Aber die                     D\n          Strecke von Klosterneuburg bis ins Zentrum von Wien ist lang und Benzin wird immer teurer.\n\n    m     Melissa hat seit drei Monaten einen Führerschein und findet es nicht gut, dass sie noch                  D\n          nicht einmal einen Reifen wechseln kann .\n\n    m     Bei ihrem letzten Unfall war Frau Schulte zwei Tage ohne Auto, was ihr bei ihrer Arbeit                  D\n          als Versicherungsvertreterin viele Probleme verursacht hat.\n\n    m     Herr Nowak hatte leider schon wieder einen Unfall. Das letzte Mal hat er sich sehr                       D\n          über die Werkstatt und die Versicherungsvertreter geärgert.\n\n\n                            Zusa mmen mit der Volkshochschule\n                            Ulm bieten w ir ex klusiv Pannenkur-\n                            se für Frauen an. Di e Anm eldung für\n                            diese Fortb ildung ist kostenlos und\n                            nur über die VH Ulm mögli ch!\n                            Nächster Termin : 15. Oktober\n                                                                              ~   Nach 10 Autowäschen in einem\n                            Wir schre iben SERVICE groß:                          CleanestCar-Autopflege-Center\n                            Reparaturen, jährl iche Hauptu nter-                  bekommen Sie bei uns eine\n                            suchu ng, Pannen- und Unfa ll hilfe -                 Luxus-Autowäsche inkl. Wachs.\n       ~                    al les zu fa iren Preisen                             Farbauffrischung und Feigen-\n                                                                                  reinigung zum HALBEN PREIS.\n\n      f Hoffma?iA\\                                                                Bei allen CleanestCar-Auto-\n                                                                                  pflege-Center, bis zum 30. 12.\n      Au to-Profi Hoffmann · Lindenburgstr. 89 · 12980 Breitenau\n\n\n\n\ne\n            Tel.: 01278 32 17 · www.auto_profi _hoffmann.de                       www.cleanestcar.de\n\n\n    Zertifikat Bl neu",
+    "6": "iTeil 3\n\n c   !--~~~~~~~~~~~~~~~~~~~~\n                                                                                                                                          @\n                                                                                                                   Bergerstr. 17 78934 Saalfeld\n     Umweltbewusst fahren - zu fairen Preisen                                  Autohaus                      ~     Telefon (06510) 17 78-0\n     autoscout24 - Österreichs größter Automarkt                              @           Hellmer                  www.autohaus-hellmer.de\n     jetzt auc h in Klosterneuburg                                                                                 info@autohaus-hellmer.de\n     Große Ausw ahl an gebrau chten Elektroautos                              Ihr Markgräfler Autopartner\n     Super-Sonderangebot zur Eröffnung:\n                                                                              Mobilitätsgarantie\n                                        ---~\n              10%oufalle ~                                                    bis zum 1.5. nur 89,- Euro (pro Jahr inkl. jährl iche\n                                 /.\n\n                                                     .. . , /\n                E·Autos                                                       Hauptuntersuchung)\n                                                                              Mobilitätsgarantie - 365 Tage im Jahr, 24 Stunden am Tag:\n                                                                              - Pannenhilfe dahei m und unterwegs\n                                                                              - Bergen und Abschleppen bei Unfä llen\n                                                                              - Ersatzwagen b is zu 3 Tagen oder Hotelübernachtung für Sie\n     www.au loscoul.o l                                                         und Ihre M itfahrer\n\n\n\n[!]\n      Autowaschen für einen guten Zweck                                                                             ~\n      Na, was machen Sie so                                                                      ~c:::11c~:r't; mo&;r\n                                                                Unfallinstandsetzung\n      regelmäßig am Samstag?\n                                                                                                 ~\n                                                                im eig enen Haus\n\n      Ab mit dem Auto in die Waschanlage?                       Der abso lute\n                                                                Allround-Service:              Auto- und Motorrad-Service -\n      Im April können Sie das jeden Samstag                                                    alle gängigen Marken\n                                                                - alle Reparaturen\n      bei Car Wash Royal am Klusenweg 10 in                                                    eckert mobil\n                                                                - nur Original- Ersa tzteile\n      Schwerte auch tun und dazu noch einen                                                    Eindhovener Stra ße 77\n                                                                - gesamte Unfa ll abwick-\n      guten Zweck unterstützen.                                                                417 5 Aachen\n                                                                  lung inkl. Fahrzeug-\n      Von jeder Fahrzeugwäsche gehen 4,- €                        abholung am Unfallort\n                                                                                               Tel.: 021 62/10209 51\n      in die Spendenkasse, sodass mit einer                       und Regelung aller           E-Mail: info @eckertm obil.dell . u~-~~I\n      schönen Summe gerechnet werden darf,                        Formalien mit der                                                   ~ · --.. · -~·\n      di~ anschließend an die Jugendfeuerwehr                     Versicherung\n      Schwerte übergeben werden kann.\n\n\n[!)  -~~~~~~~~~~~~~~~~~\n\n\n     Allein ist langweilig und teuer!\n     Suche tägl. Mitfahrgelegenheit Kloster-\n     neuburg - Wien-Zentrum, Büroarbeits-\n     zeiten. Selbstverständlich nicht umsonst,\n     übernehme meinen Teil der Benzinkosten.\n     Kontakt: Maximilian 0650-8977234\n\n\n i                                                     j~\n     Sicherfahren lerne~IJ:t:\"~,\n     Umweltschonend    ~,._~,.                                                     Besuchen Sie den Auto Salon Genf -\n     und energiesparend fahren lernen                       ~                      Dieses Jahr im Blickpunkt:\n     Fahrschule Peter Rüegg - Ausbildung in allen Klassen                          Das E-Auto: neue Modelle - neue Technologien -\n     Nächster Ferienlehrgang in den Sommerferien vom                               bessere Leistungen\n     15.01.-21.0?. Jederzeit sind Intensivkurse möglich.               Buchen Sie jetzt:\n     Nicht für Jungfohrer. ~eRili!J                                    2 Wochenend-Eintrittskarten, 1 Übernachtung\n     Informationen: _JS°e            ew                         ---~-i (Doppelzimmer, 4-Stern e-H ot el am Messegelände,\n                     FAHRSCHULE                                        inkl. Frühstücksbuffet)\n                          Peter Rüegg                                  nur CHF 320 (bei Buchung bi s zum 15. 3. )\n                                                                                                 ..::::::                  ........\n               Servicebüro: Dammstrasse 45, Zürich\n                                                                                                       Reiseagentur Genevi\"\"\n          Mo.-Fr. 14:00-18:00 Uhr, Handy: 079-6135691                                           Quai du Valai s 15 - 1305 Genf\n                 oder: www.fahrschule·rueegg.ch                                      Telefon: 058 451 49 32 E-Mail: info @ch-trave l. ch\n\n\n                                                                                                                          Zertifikat 81 neu            e",
+    "7": "Arbeitszeit: 15 Minuten\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot?\n\n    In einer Zeitschrift lesen Sie Kommentare zu einem Artike l über Graffiti an den Wänden der Stadt\n    und die Möglichkeit, dies zu verbieten.\n\n    Beispiel                         fE Anton                    ( I ) (Nein )         m     lnge           ( I ) ( Nein)\n    l'!J Jakob           ( I ) CHJEJ ED Ernst                    ( I ) (Nein )         m     Gabriele       ( I ) ( Nein)\n                                             f1J Conni           ( I ) (]iliJ           Em Mara             ( I ) ( Nein)\n                                             fJl Torben          ( I ) ( Nein )\n\n\n                                                      Leserbriefe\n     Beispiel Ich frage mic h oft, ob Graffiti Kunst ist oder    fJl Die Frage erübrigt sich. Stellt euch doch ma l vor,\n     nicht. Manchmal machen die Sprayer richtig schöne           wie monoton unsere Städte wären. Mic h nervt das\n     Bilder oder Comics, das gefällt bestimmt jedem. Jedoch      Geordnete und übermässig Saubere. Man muss doch\n     einfach nur Farbe hinzuschmie ren, finde ich doof. Aber     mal etwas anderes sehen können. Wenn ich mir Fotos\n     wenn ich das entscheiden müsste, würde ich es doch          von früher anschaue, bevor es Graffiti gab, finde ich\n     nicht verbieten .                                           die Stadt unvorstellbar langweilig und nichtssagend. So\n     Jakob, 16, Neuruppin                                        kann unsere Welt nicht sein!\n                                                                 Torben, 18, Luzern\n     fE Meine ältere Schwester hat schon mal mit Freun-\n     den gesprayt. Die sind da am Sonntagmargen zu einem         fl Ich weiß nur, dass diese Farben ungesund sind.\n     Industriege lände gegangen . Ich war am nächsten Tag        Einmal habe ich sogar gelesen, dass man beim Spray-\n     auch da, aber mir hat ihr Kunstwerk nicht gefa llen, weil   en eine Gesichtsmaske tragen soll, um die giftigen\n     es nicht so gut war. Als unsere Eltern das hörten, sind     Dämpfe nicht einzuatmen . Das kann nicht zugelassen\n     sie ausgerastet. Sie waren richtig böse und haben meine     werden . Sogar junge Leute müssen das verstehen. Oder\n     Schwester auch bestraft. Aber trotzdem, ich finde so        kann man dabei zusehen, wie sie sich ihre Gesundheit\n     etwas allgemein sehr cool.                                  zerstören?\n     Anton, 14, Wolfratshausen                                   Inge, 52, Bonn\n\n     ED Ich mag es gern, wenn alles gepflegt und schön           fl3 Graffiti ist übera ll. Wir Älteren wurden nie gefragt,\n     ist. Wenn überall Graffiti sind, sieht es unordentlich      ob wir das wollen oder nicht. So ka nn doch eine De-\n     und chaotisch aus - schrecklich! Mich stört das. Wie        mokratie nicht funktionieren. Da haben die Lehrer und\n     soll man diesen Anblick nur tagein, tagaus ertragen?        Eltern versagt. Es zeigt geradezu, dass die Erziehungs-\n     Kommen Sie mal zu mir, in meine Straße, und sehen Sie       berechtigten einfach alles durchgehen lassen. Ihnen\n     es sich an , dann verstehen Sie sofort, was ich meine.      allen so llte ein Denkzettel verpasst werden . Die richtige\n     Ernst, 48, Heidelberg                                       Maßnahme wäre, streng durchzugreifen .\n                                                                 Gabriele, 40, Hannover\n     f1J Was ich zu Graffiti meine? Schwer zu sagen. Es gab\n     ja früher schon Fassadenmalereien an großen Mietshäu-       fD Kaum hat sich ma l jemand etwas Aufregendes aus-\n     sern in der Stadt, aber das war nicht ganz so unruhig       gedacht, schon müssen alle darüber schimpfen. Das ist\n     und natürlich hatte es jemand gegen Geld gemacht.           immer so. Es war genauso mit Piercing, Tattoo und allen\n     Graffiti hat immer etwas Illegales und ich denke auch,      Dingen, die Jugendlichen gefa llen. Haben junge Leute\n     es wäre besser, so etwas nicht zu dulden . Schließlich      in unserer Gesellschaft nie etwas zu sagen, können sie\n     soll nicht jeder machen können , was er will, dann hät-     sich nicht frei ausdrücken? Ich lehne eine solche Bevor-\n     ten wir hier ein Chaos.                                     mundung schlichtweg ab.\n     Conni, 37, Regensburg                                       Mora, 22, Flensburg\n\n\n\n\ne   Zert ifikat Bl neu",
+    "8": "ifeil 5\nArbeitszeit: 10 Minuten\n\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWäh len Sie bei jeder Aufgabe d ie richtige Lösung a, b oder c.\n\nSie informieren sich mithilfe der Packungsbeilage über den Fenchelhonig, weil Ihr kleiner\nCousin krank ist.\n\nfi Mögliche Nebenwirkungen: 0 Fenchelhonig zeigt keine Nebenwirkungen.\n                                               (fil Es kann zu Zahnschäden kommen.\n                                               0 Bei Allergikern kommt es häufig für kurze Zeit zu Hautreaktionen.\nfIJ Kinder können                              0 obwohl er sehr bitter schmeckt.\n    Fenchelhonig nehmen, ···                   (fil obwohl das Medikament nur künstliche Wirkstoffe enthält.\n                                               0 wenn sie mindestens zwölf Monate alt sind.\nfE Man muss wissen, dass ... 0 der Sirup nach dem Öffnen noch ein halbes Jahr verwendet\n                                                     werden kann.\n                                               (fil der Sirup vor der Verwendung warm gemacht werden muss.\n                                               0 dass der Sirup immer im Kühlschrank stehen muss.\nEI!J Die übliche Dosis ...                     0 bestimmt der Arzt.\n                                               (fil kann man mit jedem Getränk einnehmen.\n                                               0 gilt für jüngere und ältere Kinder.\n\n                              Packungsbeilage - Gebrauchsinformation:\n                                   Information für den Anwender\n                                  Fenchelhonig gegen Husten und Heiserkeit\n                                               Für Kinder ab 1 Jahr\n                            Wirkstoff: 100 g Sirup enthalten SO mg bitteres Fenchelöl\n     WAS IST FENCHELHONIG GEGEN HUSTEN                              Sehr selten können allergische Reaktionen der Haut und der\n     UND HEISERKEIT?                                                Atemwege auftreten.\n    Fenchelhonig gegen Husten und Heiserkeit ist ein pflanz-        Der häufige und dauernde Gebrauch von Fenchelhonig\n    licher Sirup mit angenehmem Geschmack gegen Erkältungs-         gegen Husten und Heiserkeit kann schädlich für die Zähne\n    krankheiten der oberen Atemwege mit zähflüssigem Schleim        sein (Karies).\n    bei Kindern.\n                                                                    HINWEISE ZUR AUFBEWAHRUNG VON FENCHELHONIG\n     WIE IST FENCHELHONIG GEGEN HUSTEN UND                          GEGEN HUSTEN UND HEISERKEIT\n     HEISERKEIT EINZUNEHMEN?                                        ·Nicht über 30°C lagern; bei höheren Temperaturen im Kühl-\n    Falls vom Arzt nicht anders verordnet, ist die übliche Dosis:    schrank aufbewahren\n    Kinder ab einem Jahr bekommen 2- bis 3-mal täglich je einen     •Sie dürfen den Sirup nach dem auf dem Etikett angege-\n    Messlöffel (5 ml / 6,5 g) [entsprechend 3,25 mg Fenchelöl]       benen Verfallsdatum nicht mehr verwenden. Das Verfalls-\n    Fenchelhonig gegen Husten und Heiserkeit in Wasser, Tee          datum bezieht sich auf den letzten Tag des Monats.\n    oder pur.                                                       ·Nach Öffnen der Flasche ist das Medikament bei Beachtung\n                                                                     der Aufbewahrungsbedingungen 6 Monate haltbar.\n     WELCHE NEBENWIRKUNGEN SIND MÖGLICH?\n    Wie alle Arzneimittel kann Fenchelhonig gegen Husten und            Wie alle Medikamente ist F~nchelhonig gegen '\n    Heiserkeit Nebenwirkungen haben, die aber nicht bei jedem         Husten und Heiserkeit kindersicher aufzubewahren.\n\n\n\n\n                                                                                                                                    e\n    auftreten müssen.\n\n\n\n                                                                                                                Zertifikat Bl neu",
+    "9": "1 ~ 1 Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     [!JJ Sie hören eine Auskunft eines Elektrogeschäfts. ( Richtig ] [ FaJ,\\fh\n     Qm Wo werden die meisten Geräte repariert?           0 In der Werkstatt.\n                                                           (fil Beim TÜV-Kundendienst.\n                                                          !iJ Zu Hause beim Kunden.\n     Text 1\n     ß Der Tipp ist für junge Leute, die studieren wollen. [ Richtig     ] (   Falsch\n\n          Wo kann man aktiv sein?                          0 In einem Krankenhaus.\n                                                           (fil In einem Altenheim .\n                                                           0 In einer Arztpraxis.\n     Text 2\n     D Die Polizei kennt den Täter.                        [   Richtig   ] (   Falsch\n\n     II Wie geht es der Kellnerin?                         0 Sie ist verletzt.\n                                                           (fil Sie ist tot.\n                                                           0 Sie ist betrunken.\n     Text 3\n         Die Informationen sind für Reisende, die auf      (   Richtig   ] [   Falsch\n         dem Flughafen ankommen.\n     D Wer muss sich beeilen?                              0 Die Passagiere nach Frankfurt.\n                                                           (fil Die Passagiere nach Köln.\n                                                           0 Die Passagiere Siebert und Johannsen.\n     Text 4\n     D Sie hören eine Auskunft über die Bestellung         [   Richtig   ] [   Falsch\n          von Eintrittskarten.\n     D Wann kann man bestellen?                            0 Samstag und Sonntag von 7.30 Uhr bis\n                                                               18.00 Uhr.\n                                                           (fil Montag bis Sonntag von 7.30 Uhr bis\n                                                               20.00 Uhr.\n                                                           0 Montag bis Freitag bis 20.00 Uhr.\n     Text 5\n     IJ  Sie hören eine Werbung für Reisen.                [   Richtig   ] [   Falsch\n\n     Er!] Alle Angebote kosten ...                         0 über 100 Euro.\n                                                           (fil unter 100 Euro.\n\n\ne    Zertifikat Bl neu\n                                                           0 98 Euro.",
+    "10": "Teil 2\n                                                                                               @\n~ Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen\n    Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n    Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Sie nehmen an einer Informationsveranstaltung über Ballonfahrten teil.\n\n\n\n    m   Wer besucht die Informationsveranstaltung?         0 Wer eine Ballonfahrt gewonnen hat.\n                                                           lliJ Wer das Sportmagazin liest.\n                                                           0 Wer an dem Quiz teilnehmen möchte.\n\n    m   Die Piloten der Ballons ...                        0 kommen aus der Schweiz.\n                                                           lliJ holen die Gäste ab.\n                                                           0 fliegen seit über 20 Jahren.\n\n    EEJ Wie hoch kann ein Ballon steigen?                  0 Bis zu 30 Metern.\n                                                           lliJ Bis zu 300 Metern.\n                                                           0 Bis zu 3000 Metern.\n\n    ErJ Die Fahrgäste sollten ...                          0 keine Höhenangst haben.\n                                                           lliJ einen Fotoapparat dabeihaben.\n                                                           0 vom Ballon nicht hinunterschauen. ·\n\n    EJD In dem ersten Ballon, der in die Luft stieg, ...   0 war ein König.\n                                                           lliJ waren Josef und Etienne Montgolfier.\n                                                           0 waren Tiere.\n\n\n\n\n                                                                                        Zertifikat Bl neu   e",
+    "11": "l ~I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie stehen an einer Bushaltestelle in Wien und hören, wie sich ein Mann und eine Frau über eine\n     Klassenreise unterhalten.\n\n\n\n     m   Herr Brunner und die Schüler organisieren die Klassenreise           (   Richtig   l ( Falsch\n         gemeinsam .\n\n     m   Die Klasse hat beschlossen , eine Radtour zu machen.                     Richtig   l [ Falsch\n\n     II] Die meisten Schüler lernen nur Englisch.                             [   Richtig   l ( Falsch\n\n     Em Viktoria hat es in London nicht gefallen .                            (   Richtig   l [ Falsch\n\n     fE Herr Brunner war gegen eine Klassenreise nach Paris.                  [   Richtig   l ( Falsch\n\n     fD Es gibt Eltern , für die eine Auslandsreise zu teuer ist.             (   Richtig   l ( Falsch\n\n     fE Die Schüler wollen , dass alle mitfahren können.                      (   Richtig   l [ Falsch\n\n\n\n\ne    Zertifikat Bl neu",
+    "12": "@\n1-j\n  Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal . Dazu lösen Sie acht\n  Aufgaben.\n  Ordnen Sie die Aussagen zu: Wer sagt was?\n  Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n  Der Moderator der Radiosendung „MitTalk\" diskutiert mit den Studenten Juliane Schulz, aktivem\n  Mitglied der Stiftung „Tafel\" und Lukas Tilmann, einem Künstler der besonderen Art, zum Thema\n  „Wie gehen wir mit dem Essen um?\".\n\n\n\n                                                                           Juliane        Lukas\n                                                            Moderator      Schulz        Tilmann\n  Beispiel\n  l!J Die Namen der Kunstwerke sind fantasievoll.              ~             (fil           0\n\n  fE Die Reaktion anderer auf das erste Werk war eine          0             (fil           0\n      Herausforderung.\n\n\n  fZJ Die Objekte entstehen aus dem, was übrig bleibt.         0             (fil           0\n\n  fl3 Hunger gibt es nicht nur in armen Ländern.               0             (fil           0\n\n  fE Mit dem Essen aus Europas Müll könnte man alle            0             (fil           0.\n  '   hungrigen Menschen ernähren.\n\n\n  fi Manche Produkte dürfen weder verkauft noch                0             (fil           0\n      verschenkt werden.\n\n\n  EI!J Essen auf dem Müll ist auch ein Problem für die         0             (fil           0\n      Umwelt.\n\n\n  G!J Aus Protest aus dem Müll zu essen ist sinnlos.           0             (fil           0\n\n  EI!J Die Kunstausstellung soll der „Tafel\" helfen.           0             (fil           0\n\n\n\n\n                                                                                     Zertifikat Bl neu   e"
+  },
+  "pdfFile": "13. modelsatz.pdf"
+}
