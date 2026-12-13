@@ -924,7 +924,7 @@
     },
     {
       "title": "Vegetarische Ernährung",
-      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Vegetarische Ernährung“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "s": "Sie haben im Internet einen Artikel zum Thema „Vegetarische Ernährung“ gelesen. Im Gästebuch der Internetseite finden Sie folgende Meinung:",
       "email": "Ich habe mich für eine vegetarische Ernährung entschieden, weil mir die Tiere leidtun. Meine Mutter behauptet zwar, dass es ungesund ist, kein Fleisch zu essen. Aber Tiere haben auch das Recht auf Leben.",
       "q": [
         "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
@@ -972,14 +972,14 @@
     "prepMinutes": 15,
     "pairMinutes": 15,
     "part1": {
-      "title": "Eine Bilderausstellung organisieren",
+      "title": "Ausstellung und Feier planen",
       "situation": "Sie haben einen Malkurs besucht und möchten nun zum Kursende mit Ihren Mitschülern aus dem Kurs eine Ausstellung Ihrer Bilder organisieren. Ihr Lehrer hat keine Zeit, Ihnen dabei zu helfen, deshalb müssen Sie sich allein um die Organisation kümmern. Zur Ausstellung soll es auch eine Eröffnungsfeier geben.",
       "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
       "points": [
         "Wann ausstellen?",
         "Wo ausstellen?",
         "Wie bekannt machen? (Zeitung, Internet …)",
-        "Eröffnungsfeier planen?",
+        "Essen und Getränke anbieten?",
         "…"
       ],
       "sr": "Organizujte izložbu slika na kraju kursa slikanja i njeno otvaranje."
