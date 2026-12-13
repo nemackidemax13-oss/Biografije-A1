@@ -1,6 +1,6 @@
 {
   "id": "08",
-  "title": "Test 7",
+  "title": "Test 8",
   "schemaVersion": 1,
   "audioFiles": [
     "25.mp3",
@@ -1036,5 +1036,6 @@
       120
     ]
   },
-  "source": "Zertifikat B1 neu, Modelltest 7, supplied PDF 7. Modeltest.pdf. Hören keys from original book solutions, page 250."
+  "source": "Zertifikat B1 neu, Modelltest 7, supplied PDF 7. Modeltest.pdf. Hören keys from original book solutions, page 250.",
+  "modelNumber": 7
 }
