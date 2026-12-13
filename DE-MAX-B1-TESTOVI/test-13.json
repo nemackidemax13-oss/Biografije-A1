@@ -924,7 +924,7 @@
     },
     {
       "title": "Urlaub mal anders: freiwillig arbeiten",
-      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Urlaub mal anders: freiwillig arbeiten“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "s": "Sie haben im Radio eine Diskussionssendung zum Thema „Urlaub mal anders: freiwillig arbeiten“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
       "email": "Vorigen Sommer war ich in einem Workcamp in Campolungo, in Italien. Da habe ich mit 19 anderen Jugendlichen aus ganz Europa an einem kleinen Weg in den Bergen gearbeitet. Wir sicherten den Weg, machten ihn sauber und sammelten Müll. Das hatte mir großen Spaß gemacht, denn es war eine tolle Gelegenheit, ein anderes Land und viele junge Leute kennenzulernen. Und ganz wichtig: Ich habe in den Ferien etwas Sinnvolles gemacht.",
       "q": [
         "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
@@ -976,9 +976,10 @@
       "situation": "Ihre Sprachschule möchte eine eigene Internetseite haben und hat Sie beauftragt, alles dafür zu organisieren. Sie müssen auch ein Team zusammenstellen, um diese Aufgabe zu erledigen.",
       "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
       "points": [
-        "Wer macht mit?",
+        "Wer mitmachen?",
         "Treffen? (Wie oft? Wo?)",
         "Welche Informationen kommen auf die Seite? (über Sprachschule, Sprachenlernen allgemein …)",
+        "Werbung aufnehmen?",
         "…"
       ],
       "sr": "Formirajte tim i organizujte internet stranicu škole jezika."
