@@ -1,0 +1,1063 @@
+{
+  "id": "16",
+  "title": "Test 16",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "57.mp3",
+    "58.mp3",
+    "59.mp3",
+    "60.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Lina",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "e",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "c",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Einladung zum Ausflug",
+      "s": "Sie möchten einen Freund/eine Freundin, der/die Ihnen in einer schwierigen Situation geholfen hat, zu einem Ausflug einladen.",
+      "email": "",
+      "q": [
+        "Begründen Sie: Warum war seine/ihre Hilfe so wichtig?",
+        "Beschreiben Sie: Wohin geht der Ausflug und was haben Sie geplant?",
+        "Erklären Sie, warum er/sie auf keinen Fall ablehnen kann."
+      ],
+      "to": "",
+      "number": 16,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Vegetarische Ernährung",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Vegetarische Ernährung“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Ich habe mich für eine vegetarische Ernährung entschieden, weil mir die Tiere leidtun. Meine Mutter behauptet zwar, dass es ungesund ist, kein Fleisch zu essen. Aber Tiere haben auch das Recht auf Leben.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Lina",
+      "number": 16,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Krankes Kind",
+      "s": "Ihr Sohn ist krank und die Kinderärztin hat empfohlen, dass er eine Woche zu Hause bleibt. Sie möchten seinem Klassenlehrer, Herrn Hackl, Bescheid geben.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Herrn Hackl. Entschuldigen Sie höflich das Fehlen Ihres Sohnes und informieren Sie ihn, wann er wieder zum Unterricht kommen kann."
+      ],
+      "to": "Herr Hackl",
+      "number": 16,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Pozovite prijatelja na izlet kao zahvalnost za pomoć. Objasnite zašto je pomoć bila važna, opišite izlet i zašto ne bi trebalo da odbije.",
+    "Vegetarijanska ishrana: napišite mišljenje o Lininom komentaru.",
+    "Sin je bolestan. Opravdajte izostanak kod razrednog starešine i navedite kada se vraća na nastavu."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Eine Bilderausstellung organisieren",
+      "situation": "Sie haben einen Malkurs besucht und möchten nun zum Kursende mit Ihren Mitschülern aus dem Kurs eine Ausstellung Ihrer Bilder organisieren. Ihr Lehrer hat keine Zeit, Ihnen dabei zu helfen, deshalb müssen Sie sich allein um die Organisation kümmern. Zur Ausstellung soll es auch eine Eröffnungsfeier geben.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wann ausstellen?",
+        "Wo ausstellen?",
+        "Wie bekannt machen? (Zeitung, Internet …)",
+        "Eröffnungsfeier planen?",
+        "…"
+      ],
+      "sr": "Organizujte izložbu slika na kraju kursa slikanja i njeno otvaranje."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Sollten schon 16-Jährige den Autoführerschein machen dürfen?",
+          "quote": "Führerschein ab 16!",
+          "sr": "Da li bi šesnaestogodišnjaci smeli da polažu za auto?",
+          "home": "Die Rolle, die Autos und das Autofahren in meinem Heimatland spielen"
+        },
+        {
+          "title": "Sport als Beruf?",
+          "quote": "Berufssportler schaden ihrer Gesundheit!",
+          "sr": "Sport kao profesija?",
+          "home": "Die Rolle von Sport in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 15, original book pages 231–246, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 15,
+  "paperPages": {
+    "1": "Arbeitszeit: 10 Minuten\n\n\n    Lesen Sie den Text und die Aufgaben 1 bis 6 dazu.\n    Wählen Sie: Sind die Aussagen richtig oder falsch?\n\n    0 00\n    G:a@] IT] re-\n\n         Meine Erlebnisse\n         25. August\n\n         Mein Handy-Unfall ereignete sich im Sommerurlaub in Griechenland.\n         Ich hatte das Handy in der Tasche meiner Badehose und bin damit ins\n         Meer gelaufen. Dort habe ich natürlich relativ schnell festgestellt, dass\n         mein Handy noch in der Tasche ist. Leider stand ich schon hüfttief im\n         Wasser.\n         Ich bin sofort zurück an den Strand gelaufen und habe das Handy aus\n         meiner Tasche geholt. Meine erste Reaktion war, das Handy mit dem\n         Handtuch trocken zu wischen. Danach habe ich es auseinandergebaut\n         und die einzelnen Teile ebenfalls mit dem Handtuch getrocknet.\n         Doch bereits da wurde mir klar, dass mein Handy nur eine geringe\n         Überlebenschance hatte. Ich habe es dann für den Rest des\n         Strandtages in die Sonne gelegt. Im Hotel angekommen habe ich das\n         Handy trocken geföhnt, doch auch das sollte nicht helfen. Es ging zwar\n         an, aber der Bildschirm hat nur wirre Pixel angezeigt. Ich hatte keinen\n         Zugriff aufs Menü und konnte weder telefonieren noch SMS schreiben.\n         Auf einer Online-Plattform erfuhr ich, das Beste sei es, das Handy ein\n         paar Tage ausgeschaltet zu lassen. Ein nicht ganz leicht zu befolgender\n         Hinweis, wenn man im Urlaub ist. Schließlich wollte ich Kontakt zu\n         meiner Familie und meinen Freunden aufnehmen.\n         Es war der erste Urlaubstag, somit war es doppelt ärgerlich. Aber\n         einen guten Aspekt hatte es dann doch. Ich habe Geld gespart, da\n         teure Auslandsgespräche und SMS aus dem Ausland nicht mehr\n         möglich waren.\n         Zu Hause kam dann die große Erleichterung: Die SIM-Karte war\n         glücklicherweise noch zu gebrauchen und so hatte ich weder Nummern\n         noch Nachrichten verloren. Hätte ich ein neueres Modell gehabt,\n         wären die wohl weg gewesen, denn da speichert sich fast alles auf\n         dem Mobilfunkgerät selber und nicht auf der SIM-Karte. Finanziell\n         hielt sich der Schaden in Grenzen, da es kein ganz neues Handymodell\n         war. Leider konnte ich keine Garantieansprüche geltend machen. Ein\n         Wasserschaden läuft nämlich nie auf Garantie. Aber ich habe das\n         Handy meiner Oma bekommen, das war das gleiche Modell.\n         Noch einmal wird mir so etwas nicht passieren. Ich ziehe nur noch\n         Badehosen ohne Taschen an, damit ich gar nicht erst auf die Idee\n         komme, mein Handy in die Hosentasche zu stecken.\n         Marie-Charlotte Maas\n                                                                                     .\n\n\n\ne   Zertifikat 81 neu",
+    "2": "Beispiel\nl!J Sven ist mit seinem Handy schwimmen gegangen .                     Rigl{tig    ) [    Falsch\n\n\n\nß Svens Handy ging kaputt, als er es mit dem Handtuch zu               Richtig     ) [    Falsch\n    trocknen versuchte.\n\n    Den Rest des Tages verbrachte Sven am Strand in der Sonne.     [   Richtig    J   [   Falsch\n\n\n\nIJ Sven informierte sich im Internet darüber, was er tun sollte.       Richtig    ) [     Falsch\n\n\n\nß Sven ärgerte sich zwar sehr, doch er konnte Geld sparen .        [   Richtig    ) [     Falsch\n\n\n\nß Weil die SIM-Karte in Ordnung war, blieben sowohl Nummern        [   Richtig    J   [   Falsch\n    als auch Nachrichten gespeichert.\n\nß Sven hat sich das gleiche Modell wie seine Oma angeschafft.      [   Richtig    J   [   Falsch\n\n\n\n\n                                                                                  Zertifikat 81 neu   e",
+    "3": "Teil l\n                                                                                                 Arbeitszeit: 20 Minuten\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n\n               Oft, da\n               An den Feiertagen schätzen die Deutschen das Zusam-\n               mensein im Kreis der Familie. Traditionell trifft sie sich\n               am Abend des 24. Dezember, um zusammen zu fei-\n               ern. Manchmal kommen alle auch noch an den zwei\n               folgenden Weihnachtsfeiertagen zusammen. Nur fünf\n               Prozent aller Deutschen sagten in einer Umfrage, sie\n               würden Weihnachten gern ohne die Verwandten\n               verbringen. Die große Mehrheit, nämlich 92 Prozent,\n               freuen sich darauf, die Familie zu sehen und genießen\n               die Gesellschaft ihrer Verwandten.\n               Erstaunlicherweise zeigte die Umfrage auch, dass auch das\n               festliche Essen und der Weihnachtsbaum für die Deutschen recht\n               wichtig sind. Beides gehört für sie unbedingt zum Fest. Dagegen spielen Geschenke eine er-\n               staunlich geringe Rolle: 61 Prozent der Befragten sagten, es ginge auch ohne das gegenseitige\n               Beschenken. Das sehen die Altersgruppen allerdings differenziert: Während 73 Prozent der\n               über 60-Jährigen nicht so viel Wert auf Geschenke legen, würden nur 42 Prozent der unter\n               30-Jährigen auch ohne Geschenke zufrieden sein. Die gleiche Meinung haben die Deutschen\n               über die traditionellen Weihnachtsreden von Präsident und Papst, die jedes Jahr im Fernsehen\n               kommen: Mehr als drei Viertel aller Befragten würde sie als Erstes vom Programm nehmen.\n                                                                                 aus einem deutschen Magazin\n\n\n    Beispiel\n    l!J Die Mehrheit der Deutschen .      „         0 sieht sich die Rede des Präsidenten an.\n                                                    [fil hört lieber den Papst als den Präsidenten reden.\n                                                   P!J möchte zu Weihnachten keine Reden hören.\n    ß In diesem Text geht es darum,           „.    0 wie die Deutschen gern an Weihnachten feiern.\n                                                    [fil welche Weihnachtsgeschenke zurzeit beliebt sind.\n                                                    0 wer in Deutschland Weihnachten feiert.\n    l'J Die meisten Deutschen ...                   0 wollen zu Weihnachten Geschenke haben.\n                                                    [fil möchten auf jeden Fall einen Weihnachtsbaum haben.\n                                                    0 gehen an Weihnachten zu Freunden.\n    IJ Die Familie „.                               0 gehört für die Deutschen beim Weihnachtsfest dazu.\n                                                    [fil ist für die Deutschen immer sehr wichtig .\n                                                    0 feiert in Deutschland drei Tage lang Weihnachten.\n\ne   Zertifikat Bl neu",
+    "4": "Lesen Sie den Text aus der Presse und die Aufgaben 1O bis 12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n         Wenn die Eltern ihre Kinder zum ersten     „Viele Studienanfänger haben heute\n         Mal :Zu Unibeginn verabschieden, dann      ein sehr enges Verhältnis zu ihren Fami-\n         ist das ein emotionaler Moment für sie.    lien. In dieser Hinsicht hat sich einiges\n         Mögen die Kinder inzwischen auch           verändert\", sagt die Professorin Mar-\n         volljährig sein - das                                        tina Blasberg-Kuhnke\n         Entlassen ihrer Spröss-                                      von der Universität\n         linge ins Studenten-\n         leben fällt Eltern zu-\n                                  Goodbye,                            Osnabrück.\n                                                                      Auch an deutschen\n         nehmend schwerer.                                            Unis gibt es nun für\n         Amerikanische Eltern\n         nehmen sich zu Se-            Mama                           die Uni-Neulinge ei-\n                                                                      nen Eltern- oder Fa-\n         mesterbeginn      nicht                                      milientag, an dem die\n         selten Zimmer in der Nähe der Uni,         Eltern ihre Kinder offiziell an der Uni\n         um immer für ihre Kinder erreichbar zu     „abgeben\".\n         sein. Manche besuchen sogar mit ihren      Aber nicht nur Eltern und Studenten\n         jungen Studenten gemeinsam die ers-        soll mit den Familien-Veranstaltungen\n         ten Vorlesungen. Mehrere SMS-Nach-         entgegengekommen werden. Auch die\n         richten pro Tag und tägliche Anrufe per    Hochschulen selbst profitieren, denn\n         Skype sind ebenfalls normal.               das habe einen Werbeeffekt für die Uni.\n         Dass sich das Verhältnis von Studen-       Gerade Eltern von mehreren Kindern\n         ten und ihren Eltern in den vergange-      seien interessiert an der Hochschule\n         nen Jahren gewandelt hat, beobach-         und der Stadt - und empfehlen sie oft\n         ten auch Professoren in Deutschland.       an die jüngeren Geschwister weiter.\n\n                                                                        aus einer deutschen Zeitung\n\n\n\n\nUD In diesem Text geht es darum, ...    0 welche Schüler studieren.\n                                        (fil wie sich die Eltern der neuen Studenten verhalten.\n                                        0 wie ein „Elterntag\" an einer Uni ist.\nm   In den USA .. .                     0 dürfen Eltern mit ihren Kindern studieren.\n                                        (fil suchen die Eltern die Unis für die Kinder aus.\n                                        0 halten viele Eltern engen Kontakt mit ihren studierenden\n                                           Kindern.\n\nm   Die Universitäten ...               0 machen mit dem „Elterntag\" auch Werbung für sich.\n                                        (fil möchten die Eltern der Studienanfänger kennenlernen.\n                                        0 bekommen Geld von den Eltern.\n\n\n\n                                                                                        Zertifikat Bl neu   e",
+    "5": "Arbeitszeit: 10 Minuten\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    chigen Medien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation· gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Eine Familie zu haben ist schön, bringt aber manchmal auch Sorgen und Probleme. Ihre Bekannten\n    suchen nach Lösungen.\n                                                                                                        Anzeige\n    Beispiel\n    l!J Es ist Ostersonntag. Aber anstatt Ostereier zu suchen, liegt Alinas Tochter müde auf               CD\n        dem Sofa und hat plötzlich hohes Fieber.\n\n    E!J Eriks Tante ist psychisch krank. Er sucht nach einem Seminar, wo er lernen kann, sie               0\n        besser zu verstehen und ihr zu helfen .\n\n    m   Klaras Vater hat wieder geheiratet und Klara mag ihre neue „Mama\" überhaupt nicht. Sie             D\n        will ausziehen und allein wohnen . Sie ist aber erst 16 und weiß nicht, ob sie das darf.\n\n    m   Herr Lenz wollte sich letzte Woche noch einmal bei der Elternberatung wegen der Diät               D\n        seines Sohnes Rat holen, aber es war niemand da.\n\n    m   Daniel steht kurz vor dem Realschulabschluss, weiß aber noch immer nicht, was er                   D\n        danach machen möchte. Seine Eltern möchten mit ihm zu einer Beratung gehen .\n\n    m   Alexia und Gregor planen, sich eine neue Küche anzuschaffen . Heute wollen sie in die              D\n        Stadt, um sich in verschiedenen Geschäften zu informieren. Da wird plötzlich die\n        Babysitterin krank.\n\n    m   Die Mutter von Simon ist krank und sehr alt und manchmal wird das Zusammenleben                    D\n        schwierig. Er möchte gern von den Erfahrungen anderer lernen.\n\n    m   Antonia erwartet ihr erstes Kind und möchte sich nicht nur darauf verlassen, was sie               D\n        in Büchern gelesen hat.\n\n\n\n\n                                                                     (I)\n                                                                      1\n       Wir beraten                                                         Erziehungsberatung gemeinsam ...\n       anonym, vertraulich, kostenfrei                                     für Kinder, Jugendliche und Eltern\n                                                                           Mo-Mi-Fr. 17.00-20.00 Uhr\n       in allen Rechtsgebieten, egal ob Strafrecht, Familienrecht,\n                                                                           im Hause des VHKE,\n       Arbeitsrecht, Vertragsrecht etc.\n                                                                           Kommunalstraße 96, Linz\n       Jeden 1. und 3. Mittwoch im Monat von 16.00 Uhr bis 18.00           oder Telefonberatung:\n       Uhr in der Gartenstr. 25, in Kassel                                 07271/ 46 826\n       In dringenden Fällen kannst Du eine Nachricht auf unserem           Verein Hilfe für Kinder und Eltern\n\n\n\ne\n       Anrufbeantworter hinterlassen: (0561) 88035\n\n\n    Zertifikat Bl neu",
+    "6": "Teil 3\n                                                                                                          @\n  Gebäude · Energie · Technik                        ffi--------------------,\n                                                      1\n  vom 25. bis 27. Februar, 10.00 Uhr bis 18.00 Uhr             eki Eltern-Kind-Initiative e.V.\n          GET·Messe Freiburg, Europaplatz\n    Haus, Heizen, Küche: neue Technologien zum              Bürozeiten für die Elternberatung ändern sich\n                   Energiesparen                                            ab 1. März\n    Während der Messeöffnungszeiten wird eine\n                                                      1   Mo u. Do: 15.00-17.00 Uhr, Erziehungsberatung               1\n            Kinderbetreuung angeboten.\n       Informationen unter: www.get.freiburg.de       1   Di u. Mi: 16.00-18.00 Uhr, Gesundheitsberatung              1\n\n                                                                      ELTERN · KIND   Friedrichstr. 1 s, Erfurt\n                                                                      INITIATIVE      Tel.: 0361-2244567\n                                                      L -                             ----------..!\n0 Kantonales Arbeitsamt Basel-Stadt\n                   Neu!                                             Ärztlicher Bereitschaftsdienst\n     Persönliche Beratungsgespräche für                             der Notdienstpraxis Chur\n            Jugendliche und Eltern                                  zusätzlich kinderärztlicher Not-\n    zu allem, was für die erste Berufswahl                          dienst samstags/sonntags und\n                  wichtig ist.                                      an Feiertagen\n          Anmeldung: 061/27 89 242                                  Rufnummer: 081-254 34 00\n          Basel-Stadt, Utengasse 12\n\n\n\n\n           St. Martins\n           Krankenhaus\n\n\n\n\n                                                     j !--~~~~~~~~~~~~~~~~~~-...\n            Die Tagesstätte vom                      Verein Gemeinsam e. V.\n       Verein für die Rehabilitation\n          psychisch Kranker e. V.\n      sucht Aufträge in den Bereichen\n                                                     .„„„„„„„„„„„\n                                                     Freie Alten-, Kranken- und Behindertenhilfe\n                                                     Wir laden ein zur/zum\n       Montage-, Versand-, Sortier-                  Gesprächsrunde/ Erfahrungsaustausch\n        oder Verpackungsarbeiten                     für pflegende Angehörige alter Menschen\n                                                     Donnerstag, 16. Juni, um 19 Uhr\n    oder Ähnlichem, die wir preisgünstig\n                                                     Petersstraße 20, Cottbus\n             für Sie ausführen.\n                                                     Tel. 0355-80351\n\n\n                                                                                                                          e\n            Tel. (0 731) 370 400                     E-Mail: gemeinsamev-freiburg@web.de\n\n                                                                                                  Zertifikat Bl neu",
+    "7": "@                                                                                                                  Teil 4\n                                                                                                       Arbeitszeit: 15 Minuten\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person dafür, dass Gehsteige grundsätzlich\n    nur noch für Fußgänger sind?\n\n    In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über eine neue Verkehrsordnung, di~ nur\n    noch Fußgänger auf den Gehsteigen erlaubt.\n\n    Beispiel                                 fD Olav             OiJ [Nein)              E%J Alina           OiJ (Nein )\n    l!J Anke                                 fla Karen           [ l i ] (]ili)          fE Jonas            OiJ (Nein)\n    EID Sven                                 f1l Paul            OiJ (Nein)              fD Ken              OiJ (]ili)\n\n                                                      Leserbriefe\n     Beispiel Ich fahre häufig mit meinen Kindern Rad .          f1l Das Trottoir ist den Passanten vorbehalten, aber\n                                                                                    1\n\n     Das ist kompliziert! Denn Kinder bis 8 Jahre müssen auf     es sind längst nicht nur Passanten auf dem Trottoir un -\n     den Gehsteigen und Kinder bis 10 Jahre dürfen darauf        terwegs. Velos 2 werden von der Strasse auf die Trottoirs\n     fahren. Ich als Erwachsene muss den Radweg oder die         verdrängt oder gar legal auf diesen geführt. Autos und\n     Straße benutzen. Allerdings bin ich froh, dass die Kinder   Töffs werden auf den Trottoirs abgestellt. Ich meine, die\n     auf dem Gehsteig vor Autos sicher sind, deshalb finde       vorgeschlagene Regelung ist zu streng. Nur die Velos\n     ich die vorgeschlagene Regelung gefährlich.                 sollten vom Trottoir verschwinden bzw. nur noch gestos-\n     Anke, 38, Bremen                                            sen werden.\n                                                                 Paul, 26, Thun\n     EID Schon seit Jahren bin ich begeisterter Inline-\n     Skater. Das ist nicht immer einfach, denn man kann          E%J Stellen Sie sich mal vor, ich habe zwei kleine Kin-\n     nicht überall gut fahren. Wenn man uns jetzt noch vom       der, mit denen ich gern mal auf dem Gehsteig spazie-\n     Gehsteig runterschmeißt, dann können wir nur noch auf       ren gehe. Das ist bei uns fast unmöglich, weil ständig\n     extra Skaterbahnen fahren oder auf Skater-Events, wenn      jemand an uns vorbei rast, auf Skatern, auf Rollern, auf\n     die Straßen gesperrt werden . Das wäre schlimm! Wo          Fahrrädern. Wenn Sie mich fragen, stimme ich der Rege-\n     sollen wir dann noch fahren??                               lung zu, weil sie meine Kinder schützt.\n     Sven, 23, Wittenberg                                        Alina, 30, Kufstein\n\n     fD Ich fahre mit dem Skateboard zur Schule. Um dahin fE Vor ein paar Tagen hat mich ein Inline-Skater an -\n     zu kommen, muss ich auch auf dem Gehsteig fahren ,          gefahren . Ich humple immer noch, dabei möchte ich mir\n     denn die Fahrradfahrer lassen mich nicht auf den            nicht vorstellen, wie es mir gehen würde, wenn ich ein\n     Radweg. Ich bin aber immer sehr vorsichtig und weiche       alter Mann wäre „ . Eigentlich waren mir solche Regeln\n     Fußgängern aus, deshalb gibt es keinen Grund, uns           und Gesetze immer egal, aber hier habe ich nun eine\n     Skateboardfahrern diese Fahrmöglichkeit wegzunehmen.        Meinung. Die habe ich mir gebildet, weil ich betroffen\n     Olav, 17, Helmstedt                                         bin. Auf die Bürgersteige sollen nur Bürger, also Fuß-\n                                                                 gänger, wie das Wort schon sagt.\n     fla Mit dem völligen Verschwinden von Personen , die        Jonas, 18, Karlsruhe\n     sich ganz auf die altmodische Art, per Fuß, fortbe-\n     wegen, wird gerechnet. Wie ich auf so etwas komme?          fD Ich glaube, der Kern des Problems liegt in der\n     Nun, ich würde sagen, aufgrund meiner Erfahrungen .         stetig steigenden Rücksichtslosigkeit gegenüber den\n     Warum sonst gibt es häufig keine, und wenn, dann oft        Mitmenschen. Es gibt leider immer mehr Egoisten, die\n     zu schmale Gehsteige? Warum sonst machen zunehmend          nur an sich denken. Wenn aber alle Passanten - ega l\n     mehr Radfahrer auf den Gehsteigen den Fußgängern den        ob mit Velos, Roller oder nur zu Fuss - aufpassen und\n     Platz streitig? So eine Regelung würde uns Fußgängern       höflich sind, brauchen wir keine neuen Regeln. Das\n     helfen.                                                     wünsche ich mir.\n     Karen, 47, Landeck                                          Ken, 29, Zug\n\n\n\n\ne\n                                                                   1\n                                                                       das Trottoir= der Gehsteig (Schweizer Standardvariante)\n                                                                  2\n                                                                       das Velo= das Fahrrad (Schweizer Standardvariante)\n\n    Zertifikat Bl neu",
+    "8": "Teil 5\nArbeitszeit: 10 Minuten\n\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie lesen die Anmeldeinformationen der SommerKinderUni Graz, weil Sie im Programm der Univer-\nsität interessante Angebote gefunden haben.\n\nfB Eltern können schriftlich             0 ihr Kind von einem Betreuer abgeholt werden soll.\n    erklären, dass ...\n                                         lliJ sie selbst ihr Kind zur Uni bringen.\n                                         @) ihr Kind selbstständig nach Hause geht.\n\nfD Für das Essen der Kinder ... 0 müssen die Eltern selbst sorgen.\n                                         lliJ zahlen die Eltern wöchentlich eine bestimmte Summe.\n                                         @) müssen die Eltern ihren Kindern täglich Geld mitgeben.\n\nfil Medikamente ...                     0 dürfen die Betreuer den Kindern nicht geben.\n                                        lliJ kann man im Notfall im KinderUniBüro bekommen .\n                                        @) für Allergiker müssen im KinderUniBüro abgegeben werden.\n\nEI!J Für die Anmeldung gilt:            0 Es können nur Kinder und Jugendliche zwischen 9 und 15\n                                             Jahren angemeldet werden.\n                                        lliJ Man kann sich jeweils nur für einen Workshop anmelden.\n                                        @) Die Teilnehmerzahl ist begrenzt.\n\n\n\n\n     GSrmadz                                                Kosten:\n                                                            Pro Woche fäl lt eine Verpflegungspauschale in per\n                                                            Höhe von 45,00 €an. Dieser Beitrag wird in bar je-\n                                                            weils am Montag in der Früh , am allgemeinen Treff-\n                                                            punkt SR 15 .03, für die laufende Woche eingehoben.\n                                                            Er inkludiert Frühstück, Jause, Mittagessen und Ge-\n                                                            tränke .\n    Anmeldeinformationen\n                                                            Erkrankung/ Fernbleiben:\n    Aufnahme und Anmeldung:                                 Erkrankt ein Kind, oder ist es verhindert die Sommer-\n    Die SommerKinderUni Graz ist für Kinder bzw. Ju-        Ki nderUni Graz zu besuchen , so ist dies umgehend\n    gendliche im Alter von 9 bis 15 Jahren empfohlen.       im KinderUniBüro bekannt zu geben. Den Betreuerin-\n    Anmeldungen beg inn en am 22. Juni. Die Anmeldung       nen ist es nicht gestattet, Medikamente zu verabrei-\n    ist nur für ganze Wochen über die Homepage der          chen . Bei Vorliegen einer Allergie bitten wir Sie, diese\n    KinderUni Graz möglich. Insgesamt werden für die        bekannt zu geben und entsprechende Notfallsmedi-\n    Veranstaltungen (Workshops) bis zu max. 60 Kinder       kamente zur SommerKinderUni Graz mitzugeben.\n    pro Woche aufgenommen .\n                                                            Übergabe und Abholung Ihres Kindes:\n    Öffnungszeiten:                                         Die Eltern haben dafür zu sorgen, dass Jugendliche\n    Die SommerKinderUni Graz ist von 11. Juli bis 29 .      im Alter von 9 bis 15 Jahren von den Eltern selbst\n    Juli geöffnet. Die Betreuung ist von Montag bis Frei-   oder deren bevollmächtigten Vertretern ordnungsge-\n    tag von 8.00 bis 17.00 Uhr ganztags möglich. Ers -      mäß in die Obhut der Betreuerinnen der SommerKin-\n    ter gemeinsamer Treffpunkt aller Teilnehmerinnen        derUni Graz übergeben und von dort wieder abge-\n    ist immer Montag früh um 8.15 Uhr im Seminarraum        holt werden. Alleiniges Nach-Hause-Gehen muss von\n    SR 15 .03, (Universitätsstraße 15, Erdgeschoß), Karl-   den Eltern im Vorhinein mittels Unterschrift bestätigt\n\n\n\n                                                                                                                           e\n    Franze ns-U n iversität.                                werden.\n\n\n                                                                                                       Zertifikat Bl neu",
+    "9": "Teil\n\n1 ~ 1 Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     mJ Die Firma ist zurzeit geschlossen .            Ri~ig       ] (     Falsch\n     tim Die Firma .. .                            !XJ öffnet von Montag bis Freitag um 9.00 Uhr.\n                                                   (fil hat am Freitag länger geöffnet als von Montag bis\n                                                        Donnerstag.\n                                                   0 schließt jeden Tag um 19.00 Uhr.\n     Text 1\n     ß Sie hören eine Information für Reisende. ( Richtig ] ( Falsch\n     ß Wer braucht für den Pass nicht zu           0 Kleinkinder bis 2 Jahre.\n         zahlen?\n                                                   (fil Kinder unter 13 Jahren.\n                                                   0 Kinder über 12 Jahre.\n     Text 2\n     EJ Sie hören ein Angebot für                  [   Richtig     J   [   Falsch\n         Privatunterricht in Englisch .\n     ß Für wen ist der Sprachkurs?                 0 Für Berufstätige.\n                                                   (fil Für Studenten .\n                                                   0 Für Schüler.\n     Text 3\n     ß   Es wird wärmer.                           (   Richtig     ] (     Falsch\n\n     IJ Es regnet am ...                           0 Donnerstag .\n                                                   (fil Freitag.\n                                                   0 Samstag.\n     Text 4\n     D Es gibt einen Vortrag .                     (   Richtig     ] (     Falsch\n\n     D Worum geht es?                              0 Um Medizin.\n                                                   (fil Um Informatik.\n                                                   0 Um Robotik.\n     Text 5\n     liJ Dennis und Claudia wollen sich treffen.   [   Richtig     ] [     Falsch\n\n     El!J Um zum Zoo zu kommen , ...               0 fährt Dennis sieben Stationen mit U- oder S-Bahn .\n                                                   (fil braucht Dennis ungefähr 35 Minuten.\n\n\ne    Zertifikat Bl neu\n                                                   0 muss Dennis zweimal umsteigen.",
+    "10": "Teil 2\n\n~I Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen\n     Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n     Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n    Sie nehmen an einer Dampferschifffahrt auf dem Rhein teil.\n\n\n\n    m   Wann wurde das Schiff gebaut?                     0 Vor 2010.\n                                                          (fil Nach 2010.\n                                                          0 Vor 100 Jahren.\n\n    Efa Was kann man auf der Burg Maus sehen?             0 Katzen .\n                                                          (fil Mäuse.\n                                                          (I) Vögel.\n\n\n    l!J Wo gehen die Passagiere an Land?                  0 In Bacherau .\n                                                          (fil In Rüdesheim.\n                                                          0 In Sankt Goarshausen.\n\n    IJ An der Bar gibt es ...                             0 Wein vom Rhein.\n                                                          (fil verschiedene Getränke.\n                                                          0 warme Mahlzeiten.\n\n    m   Rauchen darf man ...                              0 im Freien auf dem Schiff.\n                                                          (fil in den inneren Räumen.\n                                                          0 in einer Kabine.\n\n\n\n\n                                                                                        Zertifikat Bl neu   e",
+    "11": "@)                                                                                                      Teil 3\n\n\n~ Sie hören nun ein Gespräch. Sie hören das Gespräch einmal . Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie sitzen in einem Cafe in Zürich und hören , wie sich ein alter Mann und ein Mädchen über die\n     Schweizer Küche unterhalten.\n\n\n\n    IIJ Lenas Großvater mag Kuchen nicht.                                           [   Richtig   l [ Falsch\n\n    II Lenas Großvater hat noch nie Rüeblitorte gegessen .\n                                                  1\n                                                                                    [   Richtig   l [ Falsch\n\n    D!J Lena braucht Geld für einen Kochkurs.                                           Richtig   l [ Falsch\n\n    UD Lenas Oma kocht gern schweizerische Gerichte.                                [   Richtig   l [ Falsch\n\n    fl!J Traditionelle Gerichte zu kochen ist umweltfreundlich.                     [   Richtig   l [ Falsch\n\n    fD Die mexikanische Küche ist nicht so gesund für Schweizer.                    [   Richtig   l [ Falsch\n\n    fl Lenas Großvater kann ihr das Geld nicht geben.                               [   Richtig   l [ Falsch\n\n                                                  ' die Rüeblitorte =der Möhrenkuchen (Schweizer Standardvariante)\n\n\n\n\ne   Zertifikat Bl neu",
+    "12": "Teil 4\n                                                                                                             @\n[~ Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal . Dazu lösen Sie acht\n    1\n\n        Aufgaben.\n        Ordnen Sie die Aussagen zu: Wer sagt was?\n        Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n        Der Moderator der Radiosendung „Topideen\" diskutiert mit Annette Vinke und Michael Schönberg\n        über ein einmaliges Projekt, das Spitalradio 1 .\n\n\n\n                                                                                          Annette        Michael\n                                                                        Moderator          Vinke        Schönberg\n        Beispiel\n        l!J Der Radiosender im Krankenhaus war eine Idee von                lXl              (fil            0\n            Annette Vinke.\n\n\n        fl Die gute Laune der Moderatoren ist viel wert.                    @                (fil            0\n\n        fZl Ausgeschlossen vom Programm sind traurige                       @                (fil            0\n            Mitteilungen.\n\n\n     f11 Werbung hat auch für die Zuhörer Vorteile.                         @                (fil            0\n\n     ft1 Werbung macht die Finanzierung des Senders                         @                (fil            0\n            möglich.\n\n\n     fi „Spitalfunk\" hat es ohne Werbung geschafft.                         @                (fil            0\n\n     fD Wer will, kann beim Radio mitmachen.                                @                (fil            0\n\n     fl1l Über Fehler wird gelacht.                                         @                (fil            0\n\n     EI!J Für die Geräte muss man viel Geld ausgeben.                       @                (fil            0\n\n                                                     1\n                                                         das Spital= das Krankenhaus (österreichische Standardvariante)\n\n\n\n\n                                                                                                     Zertifikat Bl neu    e"
+  },
+  "pdfFile": "15. modelsatz.pdf"
+}
