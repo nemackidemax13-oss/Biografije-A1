@@ -1,0 +1,1072 @@
+{
+  "id": "06",
+  "title": "Test 6",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "17.mp3",
+    "18.mp3",
+    "19.mp3",
+    "20.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "b",
+  "commentExampleName": "Sandra",
+  "commentExampleAnswer": "Nein",
+  "partFiveLabel": "Citybike Wien",
+  "writingGuestLabel": "Eva",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "Der Sportblog",
+          "sub": "",
+          "example": "Sandra ist Trainerin bei einer Fußball-Mannschaft. — Richtig",
+          "body": "Hallo,\nich heiße Sandra, bin 17 Jahre alt und spiele nicht nur gern Fußball, sondern trainiere ein Jugend-Team und neuerdings bin ich auch noch als Schiedsrichterin tätig. Von dieser letzten Erfahrung möchte ich berichten, damit besonders die Jungen unter euch einsehen, dass Fußball nicht mehr reine Männersache ist.\n\nFür den Schein musste ich drei Tage lang bei einem Lehrgang das gesamte Regelwerk lernen. Dann kam die Prüfung und schon war ich Schiedsrichterin. Zumindest auf dem Papier.\n\nAber auf meinen ersten Einsatz musste ich nicht lange warten. Schon am nächsten Wochenende sollte ich ran, ein Jugend-Spiel, gleich bei den Jungs.\n\nEine Stunde vor Spielbeginn bin ich am Platz angekommen. Als Schiedsrichterin hat mich dort natürlich erstmal niemand erkannt. Wahrscheinlich dachten die Leute eher, ich sei die große Schwester eines Spielers. Nachdem ich mich vorgestellt hatte, konnte ich mich in einer kleinen Kabine umziehen. Ich bin dann raus auf den Platz, um alles zu kontrollieren. Das habe ich extra so früh gemacht, damit der Verein noch Zeit hat, Fehler zu beseitigen.\n\nBei der Passkontrolle haben die kleinen Jungs fast alle etwas komisch geguckt. Die wurden wohl noch nie von einer Frau gepfiffen. Ich kenne hier im Kreis aber bis jetzt auch nur drei andere Schiedsrichterinnen.\n\nDann konnte ich das Spiel endlich anpfeifen. Hinter einer Bande haben etwa 25 Eltern das Spiel verfolgt. Ich hatte eigentlich fest damit gerechnet, dass es da ganz schön laut werden würde – aber nichts. Kein Geschreie, keine Beschwerden und keine dummen Sprüche.\n\nVon den Jungs auf dem Spielfeld habe ich mich völlig ernst genommen gefühlt. Die haben wahnsinnig fair gespielt, trotzdem musste ich ziemlich oft pfeifen. Da habe ich immer an den Lehrgang gedacht. Dort haben sie uns ganz oft gezeigt, wie wir kräftig in die Pfeife pusten müssen, damit wir die Spieler auf uns aufmerksam machen.\n\n Am Schluss stand es 8:0. Die Zeit ging viel schneller rum, als ich dachte. Als ich gegangen bin, hat mich keiner mehr wegen Fehlentscheidungen oder meiner Leistung angesprochen. Eine schöne Premiere.\n\nMein nächstes Spiel wird im Februar oder März stattfinden. Ob Jungs oder Mädchen ist mir eigentlich egal.",
+          "qs": [
+            [
+              1,
+              "Sie musste zuerst eine Prüfung machen, bevor sie Schiedsrichterin wurde.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              2,
+              "Sandra ist die Schwester eines jungen Fußballspielers.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              3,
+              "Die Jungen kennen noch drei andere Schiedsrichterinnen.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              4,
+              "Weil Eltern zuschauten, gab es keine Schwierigkeiten.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              5,
+              "Sandra weiß, was sie tun muss, damit die Spieler sie beachten.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              6,
+              "Sie ist mit ihrer ersten Leistung als Schiedsrichterin zufrieden.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Die Tandemfamilie",
+          "sub": "Aus einer Schweizer Zeitung",
+          "example": "In „Wir Kinder aus Bullerbü“ gibt es sieben Kinder. — a",
+          "body": "Die Tandemfamilie ist ein Kinderbetreuungsmodell, das einst insbesondere in ländlichen Gegenden selbstverständlich war. Es bedeutet, dass benachbarte Familien gegenseitig auf die Kinder aufpassen. Prominentestes Beispiel aus der Literatur ist wohl die Kinderbuchreihe „Wir Kinder aus Bullerbü“ von Astrid Lindgren. Diese Erzählung spielt in einem schwedischen Weiler, wo sich die insgesamt sieben Kinder frei zwischen den drei elterlichen Höfen bewegen und überall willkommen sind.\n\nNun hat das zersiedelte schweizerische Mittelland des 21. Jahrhunderts nicht viel gemein mit dem Bullerbü vergangener Zeiten. Nichtsdestotrotz ist eine verlässliche Tandemfamilie zeitgemässer denn je: Oft wohnen die Grosseltern und andere Verwandte zu weit weg, um auf die Kinder aufzupassen. Und selbst wenn Grossmütter kleiner Kinder in der Nähe wohnen, sind sie häufig noch berufstätig und haben daher nur wenig Zeit, ihre Enkel zu beaufsichtigen. Kindergarten- oder Hortplätze als Alternative sind selten, kosten Geld und haben oft zu kurze Öffnungszeiten. Die Vorteile eines Betreuungstandems sind klar: Es belastet das Budget nicht, die Betreuungszeiten sind flexibler und je länger man sich kennt, desto grösser wird das gegenseitige Vertrauen. Familien, die sich so gegenseitig helfen, wachsen zusammen. Im Idealfall entsteht eine jahrelange Freundschaft, von der Eltern und Kinder gleichermassen profitieren. Darum: Höchste Zeit für die Wiederentdeckung der Tandemfamilie!",
+          "qs": [
+            [
+              7,
+              "In diesem Text geht es um …",
+              "Kinderbücher von Astrid Lindgren.",
+              "eine Möglichkeit der Kinderbetreuung.",
+              "Probleme der Menschen, die auf dem Land wohnen.",
+              1,
+              ""
+            ],
+            [
+              8,
+              "In der ländlichen Schweiz …",
+              "wohnen Familien oft nicht in der Nähe der Großeltern.",
+              "haben die Familien kaum Kontakte zu anderen.",
+              "arbeiten die Großmütter noch in hohem Alter.",
+              0,
+              ""
+            ],
+            [
+              9,
+              "Der Kindergarten ist in der Schweiz …",
+              "nicht sehr beliebt.",
+              "nur für reiche Familien.",
+              "nicht umsonst.",
+              2,
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Spielen gehört zum Menschen",
+          "sub": "Aus einem Schweizer Magazin",
+          "body": "Spielen gehört zum Menschen dazu, seit es Menschen gibt. Und so manches Spiel, das wir heute noch lieben, haben die Menschen schon vor 4000 Jahren gespielt. Philosophen behaupten gar, erst das Spielen mache den Menschen zum Menschen. Da ist es kein Wunder, dass schon unsere Urahnen begeisterte Spieler waren. Selbst die kleinen Tierfiguren, die man in Steinzeithöhlen gefunden hat, sehen wie Spielzeug aus. Das zeigt uns eindeutig: Unsere Spiele sind oft schon sehr alt. Sie haben sich über Jahrtausende zu dem entwickelt, was wir heute noch spielen. Bretter für Mühle und andere Spiele wurden von Spiele-Forschern schon in Gräbern in China, Troja, Sri Lanka und Ägypten gefunden. Daher wissen wir, dass sich diese Spiele schon vor tausenden von Jahren verbreitet hatten. Bilder auf antiken Vasen beweisen: Mit Jo-Jos haben vor 2500 Jahren schon die alten Griechen gespielt.\n\nDer Spieltrieb ist uns genau wie den Tieren angeboren. Tiere spielen, um sich auf den Ernstfall vorzubereiten: Kämpfen oder Jagen zum Beispiel. Auch Kinder spielen, um sich auf ihr späteres Leben vorzubereiten. Spielen ist äusserst wichtig für die kindliche Entwicklung. Wir umsorgen eine Puppe und lernen dabei, ein Baby zu pflegen. Wir spielen mit Bauklötzchen oder einem Ball und lernen komplizierte Bewegungsabläufe. Ohne Spiel sind die Menschen einfach nicht für ihr Leben gewappnet.",
+          "qs": [
+            [
+              10,
+              "In diesem Text geht es darum, …",
+              "dass Spiele schon sehr lange existieren.",
+              "dass Kinder heute zu wenig spielen.",
+              "welche Spiele für Kinder am besten sind.",
+              0,
+              ""
+            ],
+            [
+              11,
+              "Tierkinder spielen, …",
+              "um sich auf das Leben vorzubereiten.",
+              "damit ihre Eltern sich freuen.",
+              "um sich zu unterhalten.",
+              0,
+              ""
+            ],
+            [
+              12,
+              "Antike Vasen …",
+              "dienten auch zum Spielen.",
+              "zeigen, dass früher gespielt wurde.",
+              "hatten immer ein Spiel als Schmuck.",
+              1,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Jede Anzeige darf nur einmal verwendet werden. Die Anzeige b ist bereits im Beispiel verwendet. Für eine Situation gibt es keine passende Anzeige (0).",
+      "articles": [
+        {
+          "title": "Musik",
+          "sub": "Musik spielt für Ihre Freundinnen und Freunde eine wichtige Rolle. Immer wieder suchen sie nach Gelegenheiten, ihrem Hobby nachzugehen.",
+          "example": "Sebastian ist ein großer Opernfan. Er hat viele CDs mit Arien und geht auch in entsprechende Veranstaltungen, wenn er kann. — b",
+          "ads": [
+            [
+              "a",
+              "Benefizkonzert für UNICEF",
+              "14. Dezember, 20.00 Uhr, Philharmonie im Gasteig. Es spielen die Münchner Philharmoniker unter der Leitung von Zubin Mehta. Auf dem Programm stehen von F. Mendelssohn Bartholdy das Konzert für Violine und Orchester e-Moll, op. 64 mit dem Solisten Maxim Vengerov sowie Gustav Mahler die Symphonie Nr. 5 cis-Moll."
+            ],
+            [
+              "b",
+              "16. Sommerfestspiele",
+              "Im archäologischen Park Xanten. Große Opern-Neuinszenierungen in der römischen Arena: Fr. 24. Juli / Sa. 25. Juli / So. 26. Juli. Wolfgang Amadeus Mozart: Die Zauberflöte. Eintrittskarten sind ab sofort bundesweit im Vorverkauf zu erhalten."
+            ],
+            [
+              "c",
+              "Gesangsunterricht und Stimmbildung",
+              "Erfahrene Sängerin am Opernhaus Lübeck erteilt Gesangsunterricht. Geeignet für Jugendliche und Erwachsene, Anfänger und Fortgeschrittene. Einzelunterricht, üblicherweise einmal oder zweimal wöchentlich. Inhalte: Stimmbildung, Atemtechnik, Intonation, Erweiterung des Stimmvolumens, Verbesserung des musikalischen Ausdrucks."
+            ],
+            [
+              "d",
+              "Bach-Chor",
+              "Mit Beginn der Konzertsaison nimmt der Bach-Chor wieder neue Mitglieder auf. Vorausgesetzt werden sichere Notenkenntnisse, Erfahrung im Chorgesang und die Bereitschaft, regelmäßig zweimal wöchentlich an den Proben sowie allen Konzerten und Konzertreisen im In- und Ausland teilzunehmen (ca. 12–15 Termine jährlich)."
+            ],
+            [
+              "e",
+              "Gemeinsam musizieren",
+              "Und über einen Fehler lachen, ausklingen lassen – und ganz überraschend eine Serenade vorführen. Meine Flöte (8 Jahre Konservatorium) sucht Begleitung: klassische Gitarre, Fagott, Oboe, Streicher, Klavier … Ich freue mich auf die Kammermusik."
+            ],
+            [
+              "f",
+              "Gitarrenunterricht in Brühl",
+              "Für Anfänger, Wiedereinsteiger und Fortgeschrittene. Ich unterrichte sowohl Akustik- als auch E-Gitarre. Der Unterricht beinhaltet einen leicht verständlichen Übungs- und Lernverlauf. Kreativität und Motivation sollen durch individuelle Förderung gestärkt werden. Zudem vermittle ich Noten- und Harmonielehre sowie Kenntnisse der Musiktheorie. Repertoire: Pop, Rock, Metal, Punk, Liedermacher, Blues, Schlager, Oldies. Unterricht in Brühl oder auf Wunsch zu Hause (ab 45 Minuten)."
+            ],
+            [
+              "g",
+              "OpenAir im Park",
+              "Bad Krozingen. Sa., 30. Juli: Roger Hodgson & Band, ehemaliger Supertramp-Frontmann. Fr., 5. August: Uriah Heep, Hardrock-Ikone."
+            ],
+            [
+              "h",
+              "Profi erteilt modernen Gitarrenunterricht in Mainz",
+              "Unterricht für E-Gitarre und Bass-Gitarre nach eigener erfolgreicher Methode. Erfolg schon nach kurzer Zeit. Unterrichtsbegleitendes Noten- und Audiomaterial gratis. Für Kinder, Jugendliche und Erwachsene."
+            ],
+            [
+              "i",
+              "Freude am Musizieren!",
+              "Qualifizierter, individueller Klavier- und Gesangsunterricht für Jugendliche und Erwachsene. Klavier-Gesangspädagoge / Konzertmusiker unterrichtet Klavier & Gesang in angenehmer Atelier-Atmosphäre. Anfänger, Wiedereinsteiger und Fortgeschrittene sind herzlich willkommen."
+            ],
+            [
+              "j",
+              "Musikschule Allegro",
+              "Große Auswahl an Instrumentalfächern wie Klavier, Blockflöte, Gitarre, Geige, Querflöte, Akkordeon, Klarinette und Saxofon. Einzel- und Gruppenunterricht. Eine Unterrichtsstunde kann je nach Wunsch 30, 45 oder 90 Minuten dauern. Regelmäßige Konzerte."
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Niklas spielt schon vier Jahre lang klassische Gitarre. Er möchte gern mit anderen Musik machen. Bisher hatte er leider kein Glück.",
+              "e",
+              ""
+            ],
+            [
+              14,
+              "Ela hat als Kind Klavier gelernt und singt gern. Sie will jetzt ihre Klavierkenntnisse auffrischen und gleichzeitig das Singen üben.",
+              "i",
+              ""
+            ],
+            [
+              15,
+              "Susanne bekommt seit drei Jahren Gesangsunterricht und ist auch Mitglied im Schulchor. Sie träumt davon, als Chorsängerin um die Welt zu reisen.",
+              "d",
+              ""
+            ],
+            [
+              16,
+              "Alex möchte in der Schülerband mitmachen, die seine Mitschüler gegründet haben. Es fehlt nur noch der Bassist, deshalb muss Alex relativ schnell das Instrument spielen lernen.",
+              "h",
+              ""
+            ],
+            [
+              17,
+              "Ira will gemeinsam mit ihrer sechsjährigen Tochter Klavierspielen lernen. Der Unterricht darf aber nicht zu lange dauern, weil das Kind schnell müde wird.",
+              "j",
+              ""
+            ],
+            [
+              18,
+              "Marei möchte ein Instrument lernen, am liebsten E-Gitarre. Ihre Mutter ist einverstanden, meint aber, dass Musiktheorie im Unterricht nicht fehlen darf.",
+              "f",
+              ""
+            ],
+            [
+              19,
+              "Leo spielt E-Gitarre. Er würde gern in einer Rock-Band mitmachen und an Konzerten teilnehmen.",
+              "0",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Ist die Person dafür, wieder aufs Land zu ziehen?",
+      "articles": [
+        {
+          "title": "Leserbriefe",
+          "sub": "Ist die Person dafür, wieder aufs Land zu ziehen?",
+          "example": "Sandra: Es ist ihr im Moment wichtig, viel Neues kennenzulernen; das geht in der Stadt besser. — Nein",
+          "comments": [
+            [
+              20,
+              "Dörthe, 14, Augsburg",
+              "Ich wohne in einer Stadt. Zwar ist Augsburg nicht so groß, aber es ist doch eine Stadt. Um Augsburg gibt es viele schöne Dörfer. Ab und zu fahren wir da mal hin, um zu wandern oder ein Picknick zu machen. Das ist ehrlich gut. Umzusiedeln wäre aber eine andere Sache. Trotz aller Pluspunkte kann mich das Land als Wohnort nicht überzeugen."
+            ],
+            [
+              21,
+              "Alexander, 40, Hamburg",
+              "Das kann ich mir für mich gut vorstellen. Denn dort kann man die Seele „baumeln“ lassen, wie man so schön sagt. Es gibt keinen Lärm, kaum Verbrechen, keine Staus … Ja, ich stelle mir das paradiesisch vor. Ich würde es sofort tun."
+            ],
+            [
+              22,
+              "Norbert, 19, Essen",
+              "Darüber habe ich noch nie nachgedacht. Warum sollte man das eigentlich machen? Dann wird ja der Weg zur Arbeit viel länger. Das fände ich unpraktisch. Aber sicher ist es in einem kleinen Ort auch schöner, denn man kann die Natur erleben und man braucht keine Ausflüge zu machen; das Grün liegt ja direkt vor der Tür. Ja, das könnte sich lohnen, zumal man dort auch gesund lebt. Die Argumente dafür haben mehr Gewicht."
+            ],
+            [
+              23,
+              "Julius, 30, Weimar",
+              "Mit meiner Frau habe ich schon oft darüber diskutiert. So eine Entscheidung will wohl überlegt sein. Bis jetzt tendieren wir aber zur Stadt, besonders auch wegen der Schulen, die unsere Kinder hier besuchen können. Und sie können allein zu Fuß hinlaufen. Das wäre ja vom Dorf aus nicht möglich. Unser Alltag würde komplizierter werden. Ich denke, das kommt im Moment nicht in Frage."
+            ],
+            [
+              24,
+              "Laura, 17, Chur",
+              "Also, das ruhige Landleben finde ich unerträglich. Es passiert zu wenig. Natürlich kann man ab und zu in eine Stadt fahren, aber trotzdem verpasst man einfach zu viel. Sicher ist die Luft dort besser, aber ich halte es für einen Fehler wegzuziehen. Das würde ich niemandem raten."
+            ],
+            [
+              25,
+              "Yvette, 22, Trier",
+              "Schwierige Frage. Ich würde mal denken, das kommt darauf an, wo man arbeitet. Wenn ich das nun entscheiden müsste, würde es mir sehr schwer fallen. Letztendlich sehe ich meine Zukunft aber eher in einer städtischen Gegend. Ich brauche eine gewisse Lebendigkeit um mich herum, vielleicht auch den Stress, der mit so einem Leben einhergeht."
+            ],
+            [
+              26,
+              "Nicola, 55, Lugano",
+              "Also da kann ich einfach nur zustimmen. Das kommt mir sehr logisch und gut vor. Bei mir liegt es nur an den Finanzen, denn das Land ist auch nicht so billig, wie alle immer denken. Im Tessin sind günstige Wohnungen in der Natur extrem selten. Sollte ich so etwas mal finden, würde ich sofort meine Sachen packen, ist doch klar."
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Dörthe",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              21,
+              "Alexander",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              22,
+              "Norbert",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              23,
+              "Julius",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              24,
+              "Laura",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              25,
+              "Yvette",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              26,
+              "Nicola",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Mobil mit dem Citybike",
+          "sub": "Sie lesen eine Informationsbroschüre über das Citybike Wien, da Sie bald nach Wien fahren werden und ein begeisterter Radfahrer sind.",
+          "body": "Das Citybike-Wien-System ist ein innovatives und umweltfreundliches öffentliches Verkehrsmittel und kein traditioneller Radverleih.\n\nDie Räder können an über 120 Bikestationen in ganz Wien entlehnt werden. Die Rückgabe ist an jeder beliebigen Station möglich, unabhängig davon, wo die Fahrt begonnen wurde. Und das 24 Stunden lang, 7 Tage die Woche. Also mobil sein, wann immer Sie wollen.\n\nUm Citybiker / Citybikerin zu werden, bedarf es einer einmaligen Anmeldung. Melden Sie sich jetzt im Internet an, um am Terminal Zeit zu sparen! (Sie können die Anmeldung auch an jedem Citybike-Terminal vornehmen.)\n\nFür jede Anmeldung benötigen Sie eine der unten angeführten Karten. Damit können Sie, beliebig oft, ein Citybike entlehnen. Möchten Sie mehrere Citybikes gleichzeitig entlehnen, benötigen Sie mehrere Karten.\n\nDie jeweils erste Stunde fahren Sie mit dem Citybike gratis. Jede weitere Stunde ist kostenpflichtig. Das Prozedere der Anmeldung erfordert eine einmalige Gebühr von € 1,00. Diese wird Ihnen nach erfolgter Anmeldung für Ihre Fahrten gutgeschrieben.\n\nCitybike-Card\nSie erhalten eine eigene Karte für Ihren Zugang zu Citybike! Die Abrechnung erfolgt über Bankeinzug von einem österreichischen Konto. Die Zusendung der Karte dauert ca. 3 Wochen. Für Angehörige können Sie zusätzliche Partnerkarten beantragen.\n\nAndere Karten\nÖsterreichische Bankomatkarten und alle Kreditkarten lassen sich ganz unkompliziert um die Funktion einer Citybike-Card erweitern.",
+          "qs": [
+            [
+              27,
+              "Mit dem Citybike …",
+              "kann man höchstens 60 Minuten pro Tag fahren.",
+              "kann man umsonst fahren, solange man möchte.",
+              "kann man fahren, sooft man will.",
+              2,
+              ""
+            ],
+            [
+              28,
+              "Ausländische Touristen …",
+              "können sich keine Räder entlehnen.",
+              "brauchen für die Citybike-Card eine Bankomatkarte.",
+              "können ihre Kreditkarte zur Citybike-Card erweitern.",
+              2,
+              "Im vorliegenden Text steht ausdrücklich, dass alle Kreditkarten um die Citybike-Funktion erweitert werden können. Der veröffentlichte Lösungsschlüssel nennt b, der abgebildete Aufgabentext stützt jedoch c."
+            ],
+            [
+              29,
+              "Um ein Citybike fahren zu können, …",
+              "kann man sich auch an einem Terminal anmelden.",
+              "muss man sich für das Rad, das man entlehnen will, im Internet anmelden.",
+              "braucht man unbedingt die Citybike-Card.",
+              0,
+              ""
+            ],
+            [
+              30,
+              "Die Fahrräder des Citybike-Wien-Systems …",
+              "sind umweltfreundlicher als traditionelle Räder.",
+              "müssen an der Startstation zurückgegeben werden.",
+              "können an mehr als 80 Bikestationen abgeholt und abgegeben werden.",
+              2,
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Es wird ein Ausflug in einen Zoo angeboten.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Nudi se izlet u zoološki vrt.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Was gibt es in Walsrode?",
+      [
+        "Vögel.",
+        "Bäume.",
+        "Flugzeuge."
+      ],
+      0,
+      "Šta ima u Valsrodeu?",
+      [
+        "Ptice.",
+        "Drveće.",
+        "Avioni."
+      ]
+    ],
+    [
+      3,
+      "Sie hören eine Nachricht aus einem Kochstudio.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Čujete poruku iz studija za kuvanje.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Was kann man schicken?",
+      [
+        "Ein Kochbuch.",
+        "Ein Familienrezept.",
+        "Einen Kochtopf."
+      ],
+      1,
+      "Šta se može poslati?",
+      [
+        "Kuvar.",
+        "Porodični recept.",
+        "Lonac."
+      ]
+    ],
+    [
+      5,
+      "In der Sendung bekommen Touristen Tipps.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "U emisiji turisti dobijaju savete.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Assistent/Assistentin wird man …",
+      [
+        "in zehn Monaten.",
+        "in drei Monaten.",
+        "in drei Jahren."
+      ],
+      0,
+      "Asistent se postaje…",
+      [
+        "za deset meseci.",
+        "za tri meseca.",
+        "za tri godine."
+      ]
+    ],
+    [
+      7,
+      "Luigi und Thomas sind verabredet.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Luiđi i Tomas su se dogovorili da se nađu.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Wie lange läuft Luigi vom Hotel bis zur Gedächtniskirche?",
+      [
+        "30 Minuten.",
+        "20 Minuten.",
+        "10 Minuten."
+      ],
+      1,
+      "Koliko dugo Luiđi pešači od hotela do Memorijalne crkve?",
+      [
+        "30 minuta.",
+        "20 minuta.",
+        "10 minuta."
+      ]
+    ],
+    [
+      9,
+      "Der Zug kommt an.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Voz stiže.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Wo kann man schlafen?",
+      [
+        "Im Zug in der Mitte.",
+        "Im Zug vorn.",
+        "Im Zug hinten."
+      ],
+      2,
+      "Gde se može spavati?",
+      [
+        "U sredini voza.",
+        "Na početku voza.",
+        "Na kraju voza."
+      ]
+    ],
+    [
+      11,
+      "Wie viele Mannschaften nahmen 1972 an den olympischen Sommerspielen teil?",
+      [
+        "Über 100.",
+        "Fast 100.",
+        "8000."
+      ],
+      0,
+      "Koliko ekipa je učestvovalo na Olimpijskim igrama 1972?",
+      [
+        "Preko 100.",
+        "Skoro 100.",
+        "8000."
+      ]
+    ],
+    [
+      12,
+      "Was gibt es seit 2005 im Olympiastadion nicht mehr?",
+      [
+        "Fußballspiele.",
+        "Konzerte.",
+        "Sportwettkämpfe."
+      ],
+      0,
+      "Čega od 2005. nema na Olimpijskom stadionu?",
+      [
+        "Fudbalskih utakmica.",
+        "Koncerta.",
+        "Sportskih takmičenja."
+      ]
+    ],
+    [
+      13,
+      "Die Zeltdachtour dauert …",
+      [
+        "20 Minuten.",
+        "eine halbe Stunde.",
+        "zwei Stunden."
+      ],
+      2,
+      "Obilazak krova traje…",
+      [
+        "20 minuta.",
+        "pola sata.",
+        "dva sata."
+      ]
+    ],
+    [
+      14,
+      "Wie ist das Wetter heute?",
+      [
+        "Es ist bewölkt.",
+        "Wie gestern.",
+        "Sehr günstig."
+      ],
+      2,
+      "Kakvo je danas vreme?",
+      [
+        "Oblačno.",
+        "Kao juče.",
+        "Veoma povoljno."
+      ]
+    ],
+    [
+      15,
+      "Wo können die Besucher etwas essen und trinken?",
+      [
+        "In einem Restaurant.",
+        "In einem Self-Service.",
+        "Im Biergarten."
+      ],
+      1,
+      "Gde posetioci mogu jesti i piti?",
+      [
+        "U restoranu.",
+        "U samouslužnom restoranu.",
+        "U pivskoj bašti."
+      ]
+    ],
+    [
+      16,
+      "Robin war schon oft zum Skifahren in Österreich.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Robin je često skijao u Austriji.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Die Skilehrerprüfung ist ziemlich schwer.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Ispit za instruktora skijanja je prilično težak.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Große Skischulen bieten den Skilehrern bessere Unterkünfte.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Velike škole skijanja nude instruktorima bolji smeštaj.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Laura unterrichtet nur Kinder.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Laura podučava samo decu.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Robin möchte lieber Erwachsenenkurse machen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Robin bi radije držao časove odraslima.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Laura verdient viel Geld als Skilehrerin.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Laura zarađuje mnogo kao instruktorka skijanja.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Robin findet die Skilehrerprüfung teuer.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Robin smatra da je ispit za instruktora skijanja skup.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Nur sehr wenige Studierende wollen ein Kind bekommen, solange sie studieren.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      1,
+      "Vrlo malo studenata želi dete tokom studija.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      24,
+      "Je nach Studienrichtung ist es einfacher oder schwerer, ein Kind zu haben.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      2,
+      "U zavisnosti od studijskog programa lakše je ili teže imati dete.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      25,
+      "Die Unterstützung studierender Eltern durch den Staat reicht nicht aus.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      2,
+      "Državna podrška roditeljima koji studiraju nije dovoljna.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      26,
+      "Gewöhnliche Kitas helfen studierenden Eltern oft nicht.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      1,
+      "Obični vrtići često ne pomažu roditeljima studentima.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      27,
+      "Die Kitas der Universitäten haben zu wenig Plätze.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      0,
+      "Univerzitetski vrtići imaju premalo mesta.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      28,
+      "Es gibt europäische Länder, in denen es einfacher ist, als Student ein Kind zu haben.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      0,
+      "Postoje evropske zemlje u kojima je lakše imati dete tokom studija.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      29,
+      "Karla berät andere studierende Eltern.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      2,
+      "Karla savetuje druge roditelje studente.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ],
+    [
+      30,
+      "Während des Studiums Kinder zu bekommen, kann für die spätere Karriere gut sein.",
+      [
+        "Moderatorin",
+        "Karla",
+        "Walter"
+      ],
+      1,
+      "Imati decu tokom studija može biti dobro za kasniju karijeru.",
+      [
+        "Voditeljka",
+        "Karla",
+        "Walter"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pet kratkih tekstova, svaki dva puta. Prvo pročitajte primer; imate 10 sekundi.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie nehmen an einer Führung auf dem Zeltdach des Olympiastadions München teil.",
+      "sr": "Obilazak krova Olimpijskog stadiona u Minhenu. Snimak jednom; 60 sekundi za pitanja.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sitzen in einem Café und hören, wie sich zwei junge Leute über die Arbeit als Skilehrer unterhalten.",
+      "sr": "Razgovor o poslu instruktora skijanja. Jednom; 60 sekundi za pitanja.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Die Moderatorin der Radiosendung „Eltern-Magazin“ diskutiert mit den Eltern Karla und Walter zum Thema „Studieren mit Kind?“.",
+      "sr": "Diskusija o studiranju uz decu. Dva puta; 60 sekundi za pitanja.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Austauschschüler",
+      "s": "Sie schreiben dem deutschen Austauschschüler / der deutschen Austauschschülerin, der/die nächsten Monat eine Woche lang bei Ihnen leben wird.",
+      "email": "",
+      "q": [
+        "Begründen Sie: Warum finden Sie es toll, dass der Austauschschüler / die Austauschschülerin kommt?",
+        "Beschreiben Sie: Wie ist Ihre Wohnung und wo wird er/sie schlafen?",
+        "Schreiben Sie, was er/sie unbedingt mitbringen soll und warum."
+      ],
+      "to": "",
+      "number": 6,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Gibt es noch Zeitungsleser?",
+      "s": "Sie haben im Radio eine Diskussionssendung zum Thema „Gibt es noch Zeitungsleser?“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+      "email": "Ich informiere mich nicht nur durch das Internet, sondern lese auch mindestens einmal pro Woche Zeitung. Seitdem ich das mache, habe ich eine eigene Meinung. Jetzt kann ich auch mitreden, wenn mein Freund mit seinen Freunden über Politik spricht.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Eva",
+      "number": 6,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Ferienjob",
+      "s": "Sie suchen einen Ferienjob und lesen im Jugendzentrum eine Anzeige. Frau Gehrmann braucht jemanden, der ihr im Garten hilft. Da Frau Gehrmann nicht zu Hause ist, wollen Sie ihr eine Nachricht in den Briefkasten werfen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Frau Gehrmann. Erklären Sie höflich, warum Sie sich für den Job interessieren und wie man Sie erreichen kann."
+      ],
+      "to": "Frau Gehrmann",
+      "number": 6,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Pišete nemačkom učeniku na razmeni koji će kod vas boraviti jednu nedelju. Objasnite zašto se radujete dolasku, opišite stan i mesto za spavanje, i recite šta mora poneti i zašto.",
+    "Da li još postoje čitaoci novina? Eva čita novine najmanje jednom nedeljno i smatra da joj to pomaže da formira svoje mišljenje i razgovara o politici. Napišite svoje mišljenje.",
+    "Tražite posao tokom raspusta. Gospođi Gehrmann potrebna je pomoć u bašti. Ljubazno objasnite zašto vas posao zanima i kako može da vas kontaktira."
+  ],
+  "hearingExamples": [
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Sie bekommen Informationen zu Stadtrundfahrten. — Richtig<br>Um wie viel Uhr beginnt die erste Sightseeing-Tour? — c) Um 10 Uhr.</div>",
+    "",
+    "",
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Fünf Prozent der Studierenden in Deutschland haben mindestens ein Kind. — a) Moderatorin</div>"
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas b je već iskorišćen. Svaki oglas koristite samo jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za povratak na selo?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Gruppe organisieren und für den Test lernen",
+      "situation": "Ihr Deutschkurs endet bald und Sie müssen in wenigen Tagen einen schwierigen Test schreiben. Sie möchten gemeinsam mit Ihren Mitschülern aus dem Deutschkurs dafür lernen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wer mitmachen?",
+        "Wo treffen?",
+        "Wie oft und wann lernen?",
+        "Was lernen? (Wortschatz, Grammatik, …)",
+        "…"
+      ],
+      "sr": "Kurs nemačkog se uskoro završava. Želite zajedno sa kolegama da učite za težak test. Dogovorite ko učestvuje, gde, kada i koliko često ćete se sastajati i šta ćete učiti."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Einkaufen im Einkaufszentrum",
+          "quote": "Gehen wir in die Mall?",
+          "sr": "Kupovina u tržnom centru",
+          "home": "Einkaufen in meinem Heimatland"
+        },
+        {
+          "title": "Sollen Kinder selbst entscheiden, was sie mit ihrem Taschengeld machen?",
+          "quote": "Ich will aber kein Konto eröffnen!",
+          "sr": "Da li deca treba sama da odlučuju o svom džeparcu?",
+          "home": "Taschengeld in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · supplied PDF 6. test.pdf (Modelltest 5); reading 28 uses c because the uploaded page explicitly supports c, unlike the published key."
+}
