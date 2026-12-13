@@ -435,7 +435,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Postoji takmičenje za učenike.",
       [
         "Tačno",
@@ -450,7 +450,7 @@
         "Die Eltern bayerischer Schüler.",
         "Realschüler aus den Klassen 8, 9 und 10."
       ],
-      null,
+      2,
       "Ko može učestvovati?",
       [
         "Deca uzrasta od 8 do 10 godina.",
@@ -465,7 +465,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Čujete koncertni program filharmonije.",
       [
         "Tačno",
@@ -480,7 +480,7 @@
         "Über Internet.",
         "Per E-Mail."
       ],
-      null,
+      0,
       "Kako se može informisati o pretplatama?",
       [
         "Telefonom.",
@@ -495,7 +495,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "U Cirihu se gradi železnička stanica.",
       [
         "Tačno",
@@ -510,7 +510,7 @@
         "länger als ein Jahr.",
         "vier Jahre."
       ],
-      null,
+      1,
       "Građevinski radovi traju…",
       [
         "manje od godinu dana.",
@@ -525,7 +525,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Čujete reklamu za putovanje.",
       [
         "Tačno",
@@ -540,7 +540,7 @@
         "An der Ostsee.",
         "An der Nordsee."
       ],
-      null,
+      1,
       "Gde se provodi odmor?",
       [
         "U Kolbergu.",
@@ -555,7 +555,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Čujete vesti o Nemačkoj.",
       [
         "Tačno",
@@ -570,7 +570,7 @@
         "Ein Motorradfahrer.",
         "Die Polizei."
       ],
-      null,
+      1,
       "Ko je pronašao registarsku tablicu?",
       [
         "Muškarac iz Minhena.",
@@ -586,7 +586,7 @@
         "1970.",
         "1973."
       ],
-      null,
+      2,
       "Zoološki vrt postoji od…",
       [
         "1900.",
@@ -602,7 +602,7 @@
         "Affen.",
         "Vögel."
       ],
-      null,
+      1,
       "Koje životinje deca najradije gledaju?",
       [
         "Tigrove.",
@@ -618,7 +618,7 @@
         "Malstifte.",
         "Arbeitsblätter."
       ],
-      null,
+      2,
       "Govornik deli…",
       [
         "blokove za crtanje.",
@@ -634,7 +634,7 @@
         "den Kinderspielplatz.",
         "das Reiten."
       ],
-      null,
+      2,
       "Mora se platiti za…",
       [
         "penjanje.",
@@ -650,7 +650,7 @@
         "Die Schilder lesen.",
         "Skateboard fahren."
       ],
-      null,
+      1,
       "Šta treba raditi u zoološkom vrtu?",
       [
         "Puštati muziku.",
@@ -665,7 +665,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Kuća je mnogo skuplja od stana.",
       [
         "Tačno",
@@ -679,7 +679,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Stan je noviji od kuće.",
       [
         "Tačno",
@@ -693,7 +693,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Porodica ima psa.",
       [
         "Tačno",
@@ -707,7 +707,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Majka smatra da su komšije u istoj zgradi dobra stvar.",
       [
         "Tačno",
@@ -721,7 +721,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Lennard obećava da će pomagati u bašti.",
       [
         "Tačno",
@@ -735,7 +735,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Kuća ima više soba od stana.",
       [
         "Tačno",
@@ -749,7 +749,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Lennardov otac je arhitekta.",
       [
         "Tačno",
@@ -764,7 +764,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      1,
       "Ko na Svetski dan štednje uplati novac na račun, dobija mali poklon.",
       []
     ],
@@ -776,7 +776,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      2,
       "Prvo iskustvo u štedionici nije bilo prijatno.",
       []
     ],
@@ -788,7 +788,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      1,
       "Deca imaju mnogo pitanja.",
       []
     ],
@@ -800,7 +800,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      1,
       "Štedna knjižica bila je poklon od dede.",
       []
     ],
@@ -812,7 +812,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      0,
       "Mnogi odrasli kupuju na kredit.",
       []
     ],
@@ -824,7 +824,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      1,
       "Ne treba brinuti o novcu u banci.",
       []
     ],
@@ -836,7 +836,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      0,
       "Euskirchen se nalazi blizu Bona.",
       []
     ],
@@ -848,7 +848,7 @@
         "Alexander Klein",
         "Katja Grewe"
       ],
-      null,
+      1,
       "Dobija se više novca od banke ako se mnogo štedi.",
       []
     ]
@@ -1036,5 +1036,5 @@
       120
     ]
   },
-  "source": "Zertifikat B1 neu, Modelltest 7, supplied PDF 7. Modeltest.pdf. Hören answer key unverified."
+  "source": "Zertifikat B1 neu, Modelltest 7, supplied PDF 7. Modeltest.pdf. Hören keys from original book solutions, page 250."
 }
