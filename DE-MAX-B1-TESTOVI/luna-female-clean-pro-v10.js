@@ -1,7 +1,7 @@
 /* DE-MAX B1 — Luna + Transcribe + instant German browser speech; no model downloads. */
 (()=>{
 'use strict';
-const base='https://demax-b1-luna.nemackidemax13.workers.dev';
+const base=String(window.DEMAX_SPEAKING_WORKER||'https://demax-b1-luna.nemackidemax13.workers.dev').replace(/\/$/,'');
 const oldRender=renderSpeaking,oldReset=resetSpeaking,oldLeave=leaveSpeaking,oldTheme=chooseSpeakingTheme,oldSlide=goSpeakingSlide,oldComposer=oralComposer;
 let rec=null, speechId=0, talking=false, audio=null, activeUtterance=null, voiceTimer=null;
 const valid=(p,part)=>P===p&&P.active&&P.phase==='talk'&&P.part===part;
@@ -30,7 +30,15 @@ const dmOpenings=[
 function dmState(){const o=oralState();return o.dm||(o.dm={points:[],stage:0,done:false,role:'partner',confirmed:false,help:false,example:false,touched:[],opened:false})}
 function dmParse(text){let meta=null;const value=String(text||'').replace(/\[\[DM:([\s\S]*?)\]\]/g,(_,raw)=>{try{meta=JSON.parse(raw)}catch{}return ''}).trim();return {value,meta}}
 function dmScore(text,max){let score=null;const value=String(text||'').replace(/\[\[\s*DM_SCORE\s*:\s*(\d+(?:[.,]\d+)?)\s*\]\]/gi,(_,n)=>{const v=Number(n.replace(',','.'));if(Number.isFinite(v)&&v>=0&&v<=max)score=v;return ''}).trim();return {value,score}}
-function dmQuestionFallback(o,part){const d=dmState();if(part===0&&TEST.id==='02'){const i=[0,1,2,3].find(i=>!d.points.includes(i+1));const de=['Welchen Film wollen wir sehen? Auf Deutsch?','Wo und wann treffen wir uns?','Wer bringt Essen und Getränke mit?','Wer hilft beim Aufräumen?'];const sr=['Koji film gledamo? Na nemačkom?','Gde i kada se sastajemo?','Ko donosi hranu i piće?','Ko pomaže pri sređivanju?'];return {reply:de[i]||'Sind wir uns über unseren Plan einig?',translation:sr[i]||'Da li smo se dogovorili?'}}if(part===0){const i=[0,1,2,3].find(i=>!d.points.includes(i+1));const q=['Wann wollen wir ihn besuchen?','Wie kommen wir zum Krankenhaus?','Was wollen wir ihm mitbringen?','Wie können wir ihm nach der Entlassung helfen?'];return {reply:'Danke für deine Antwort. '+(q[i]||'Sind wir uns über unseren Plan einig?'),translation:['Hvala na odgovoru. Kada ćemo ga posetiti?','Hvala na odgovoru. Kako ćemo do bolnice?','Hvala na odgovoru. Šta ćemo poneti?','Hvala na odgovoru. Kako mu možemo pomoći posle izlaska iz bolnice?'][i]||'Da li smo se dogovorili?'}}return {reply:'Danke. Kannst du noch etwas dazu sagen?',translation:'Hvala. Možeš li još nešto reći o tome?'}}
+function taskPoints(){return TEST.SPEAKING.part1.points.filter(x=>String(x).trim()&&!/^[.…\s]+$/.test(String(x)))}
+function dmQuestionFallback(o,part){
+ const d=dmState();
+ if(part===0){
+  const pts=taskPoints(),i=pts.findIndex((_,j)=>!d.points.includes(j+1));
+  return i<0?{reply:'Sind wir uns über unseren Plan einig?',translation:'Da li smo se dogovorili?'}:{reply:'Danke! Was meinst du zu diesem Punkt: '+pts[i],translation:'Hvala! Šta misliš o ovoj tački zadatka?'};
+ }
+ return {reply:'Danke. Kannst du noch etwas dazu sagen?',translation:'Hvala. Možeš li još nešto reći o tome?'};
+}
 
 function clean(x){return String(x||'').trim()}
 const cyr='АБВГДЂЕЖЗИЈКЛЉМНЊОПРСТЋУФХЦЧЏШ',lat=['A','B','V','G','D','Đ','E','Ž','Z','I','J','K','L','Lj','M','N','Nj','O','P','R','S','T','Ć','U','F','H','C','Č','Dž','Š'];
@@ -48,10 +56,10 @@ async function request(route,body){
 function context(part){
  const d=TEST.SPEAKING,o=oralState();
  const task=part===0?{title:d.part1.title,situation:d.part1.situation,points:d.part1.points,instruction:d.part1.instruction}:part===1?{theme:oralTheme(),slide:P.slide+1,card:d.part2.slides[P.slide]}:{theme:oralTheme(),task:d.part3,presentation:o.slides};
- const rules=part===0?'Bearbeite die vier Stichpunkte in der Reihenfolge, erkenne bereits beantwortete Punkte. Bei einem wichtigen Fehler korrigiere kurz und bitte einmal um Wiederholung. Nach einer korrekten Wiederholung auch zusätzliche Antworten akzeptieren. Nach höchstens einem weiteren Versuch weitergehen. Am Ende gemeinsam zusammenfassen und freundlich abschließen.':part===1?'Beziehe dich nur auf diese Folie. Gib kurze Rückmeldung, ob der Auftrag erfüllt ist. Korrigiere echte Fehler; bei fehlendem Inhalt stelle eine kurze passende Frage. Bei erfüllter Aufgabe sage, dass die nächste Folie folgen kann.':'Stelle zunächst konkrete Rückfragen zur gehaltenen Präsentation. Danach gib als Partner einen kurzen eigenen Beitrag, bitte um Rückmeldung und um eine Frage. Beantworte diese und schließe freundlich ab.';
+ const rules=part===0?'Bearbeite alle übermittelten konkreten Stichpunkte in der Reihenfolge (Auslassungspunkte nicht als eigenen Pflichtpunkt zählen), erkenne bereits beantwortete Punkte. Bei einem wichtigen Fehler korrigiere kurz und bitte einmal um Wiederholung. Nach einer korrekten Wiederholung auch zusätzliche Antworten akzeptieren. Nach höchstens einem weiteren Versuch weitergehen. Am Ende gemeinsam zusammenfassen und freundlich abschließen.':part===1?'Beziehe dich nur auf diese Folie. Gib kurze Rückmeldung, ob der Auftrag erfüllt ist. Korrigiere echte Fehler; bei fehlendem Inhalt stelle eine kurze passende Frage. Bei erfüllter Aufgabe sage, dass die nächste Folie folgen kann.':'Stelle zunächst konkrete Rückfragen zur gehaltenen Präsentation. Danach gib als Partner einen kurzen eigenen Beitrag, bitte um Rückmeldung und um eine Frage. Beantworte diese und schließe freundlich ab.';
  const dm=dmState();
  const modeRules=exam()?'Prüfungssimulation: keine Korrektur, keine Wiederholungsaufforderung, keine Hilfen, keine Bewertung während des Gesprächs. Reagiere natürlich; Fehler erst in der Schlussanalyse.':'Übungsmodus: kurze Hilfen, echte Fehler kurz korrigieren. Akzeptiere sinngleiche grammatisch richtige Varianten und Zusatzinformationen. Bei einer Wiederholung maximal zwei Versuche insgesamt, danach weiter.';
- const flow=part===0?'Bereits vereinbarte Punkte (1–4): '+JSON.stringify(dm.points)+'. Ergänze nur wirklich gemeinsam vereinbarte Punkte anhand der Schülerantworten, nicht anhand deiner Fragen. Mache gelegentlich einen Gegenvorschlag. Setze done erst nach Zusammenfassung aller vier Punkte. Frage nicht erneut nach bereits vereinbarten Punkten. Reagiere auf Fragen des Lernenden. Wenn nur der Tag, aber keine Uhrzeit genannt wurde, frage nach der Uhrzeit. Bei einer offenen Frage keine Einigung behaupten.':part===2?'Ablauf: 0 konkrete Rückfragen zur tatsächlichen Präsentation, 1 eigener kurzer Partnerbeitrag (andere angebotene Thematik), 2 bitte um Rückmeldung, 3 bitte um eine eigene Frage, 4 beantworte die Frage und beende freundlich. Aktuelle Stufe '+dm.stage+'. Partnerbeitrag darf 65 Wörter haben.':'Bewerte nur die aktuelle Folie im Übungsmodus.';
+ const flow=part===0?'Bereits vereinbarte Punkte: '+JSON.stringify(dm.points)+'. Ergänze nur wirklich gemeinsam vereinbarte Punkte anhand der Schülerantworten, nicht anhand deiner Fragen. Mache gelegentlich einen Gegenvorschlag. Setze done erst nach Zusammenfassung aller konkreten Punkte. Frage nicht erneut nach bereits vereinbarten Punkten. Reagiere auf Fragen des Lernenden. Wenn ein Stichpunkt ausdrücklich Tag und Uhrzeit verlangt, kläre beide; erfinde keine zusätzlichen Pflichtpunkte. Bei einer offenen Frage keine Einigung behaupten.':part===2?'Ablauf: 0 konkrete Rückfragen zur tatsächlichen Präsentation, 1 eigener kurzer Partnerbeitrag (andere angebotene Thematik), 2 bitte um Rückmeldung, 3 bitte um eine eigene Frage, 4 beantworte die Frage und beende freundlich. Aktuelle Stufe '+dm.stage+'. Partnerbeitrag darf 65 Wörter haben.':'Bewerte nur die aktuelle Folie im Übungsmodus.';
  const marker=part===1?'':' Am ENDE des Feldes reply füge unsichtbare maschinenlesbare Metadaten exakt in diesem Format an: [[DM:{"points":[1],"stage":0,"role":"partner","done":false}]]. points enthält alle wirklich vereinbarten Punkte, stage 0–4 für Teil 3, role partner oder examiner, done nur bei vollständiger Aufgabe. Nicht übersetzen oder aussprechen.';
  return JSON.stringify({...task,otherTheme:part===2?d.part2.themes.find(x=>x.title!==oralTheme()?.title):undefined}).slice(0,12000)+'\n'+rules+' '+modeRules+' '+flow+' Kurze vollständige Sätze, normalerweise maximal 25 Wörter, eine Frage, A1–B1. Im Partnergespräch du, als Prüfende Sie.'+marker;
 }
@@ -246,7 +254,7 @@ window.addEventListener('pagehide',()=>{stopRec(true);oralStopVoice()});
 function appendTeacher(o,part,d){
  const h=o.history[part],last=h.at(-1);
  const parsed=dmParse(d.reply),dm=dmState();let reply=parsed.value,tr=latin(dmParse(d.translation).value);
-  if(parsed.meta&&part!==1){const m=parsed.meta;dm.confirmed=true;if(part===0&&last?.role==='student'&&Array.isArray(m.points))dm.points=[...new Set([...dm.points,...m.points.filter(n=>Number.isInteger(n)&&n>=1&&n<=4)])];if(part===2&&Number.isInteger(m.stage))dm.stage=Math.max(dm.stage,Math.min(4,Math.max(0,m.stage)));dm.role=m.role==='examiner'?'examiner':'partner';dm.done=m.done===true&&(part===0?dm.points.length===4:dm.stage===4);}
+  if(parsed.meta&&part!==1){const m=parsed.meta;dm.confirmed=true;if(part===0&&last?.role==='student'&&Array.isArray(m.points))dm.points=[...new Set([...dm.points,...m.points.filter(n=>Number.isInteger(n)&&n>=1&&n<=taskPoints().length)])];if(part===2&&Number.isInteger(m.stage))dm.stage=Math.max(dm.stage,Math.min(4,Math.max(0,m.stage)));dm.role=m.role==='examiner'?'examiner':'partner';dm.done=m.done===true&&(part===0?dm.points.length===taskPoints().length:dm.stage===4);}
   if(exam()&&oralRepeatRequest(reply)){const f=dmQuestionFallback(o,part);reply=f.reply;tr=f.translation;}
  if(!reply)throw Error('AI nije vratio odgovor.');
  const prev=last?.role==='student'?h.slice(0,-1).reverse().find(x=>x.role==='teacher'):null;
@@ -289,7 +297,7 @@ oralTeacher=async function(){
  o.busy=true;o.status='';renderSpeaking();
  try{
   const task=context(part)+(turn&&oralRepeatPending(h.slice(0,-1).reverse().find(x=>x.role==='teacher'))?'\nLetzte Antwort ist ein Wiederholungsversuch. Akzeptiere korrekte Varianten und Zusatzinformationen, keine Wiederholungsschleife.':'');
-  const instruction=(part===2?(dm.stage===0?'\nStelle genau eine konkrete Frage als Prüfende zur echten Schülerpräsentation; stage bleibt 0, role examiner.':dm.stage>=2?'\nAntworte auf die tatsächliche Frage des Lernenden zur Partnerpräsentation. Wenn noch keine Frage gestellt wurde, bitte darum. Wenn die Frage beantwortet ist, beende höflich und setze stage 4, done true.':''):'')+'\nÜbersetze ausschließlich in serbische lateinische Schrift (sr-Latn, niemals Kyrillisch). '+(!turn?'Eröffne das Gespräch jetzt mit einer konkreten Frage; verabschiede dich nicht.':'');
+  const instruction=(part===2?(dm.stage===0?(turn?'\nReagiere auf die Antwort zur Präsentation, dann gib als Partnerin einen kurzen eigenen Beitrag zum anderen angebotenen Thema und bitte um Rückmeldung. Setze stage 2, role partner.':'\nStelle genau eine konkrete Frage als Prüfende zur echten Schülerpräsentation; stage bleibt 0, role examiner.'):dm.stage>=2?'\nAntworte auf die tatsächliche Frage des Lernenden zur Partnerpräsentation. Wenn noch keine Frage gestellt wurde, bitte darum. Wenn die Frage beantwortet ist, beende höflich und setze stage 4, done true.':''):'')+'\nÜbersetze ausschließlich in serbische lateinische Schrift (sr-Latn, niemals Kyrillisch). '+(!turn?'Eröffne das Gespräch jetzt mit einer konkreten Frage; verabschiede dich nicht.':'');
   if(turn){o.lunaShown=last.text;o.lunaShownPart=part;o.lunaShownSlide=P.slide;o.lunaShownSr='';renderSpeaking()}
   o.nextQuestionAt=0;
   const d=await request('/chat',{action:turn?'turn':'start',mode:modes[part],task:task+instruction,history:history(part,turn),text:turn?last.text:''});
@@ -524,7 +532,7 @@ document.head.append(style);
 const oldReview=oralReview,oldAdvance=oralAdvance,oldReviewHTML=oralReviewHTML,oldToggleTranslation=toggleSpeakingTranslation,oldRepeatSpeaking=repeatSpeaking,oldBeginSpeaking=beginSpeaking;
 const directMode=new URLSearchParams(location.search).get('section')==='sprechen';
 function directStart(){W.active=false;H.active=false;P.active=true;renderSpeaking()}
-if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href=location.pathname+'?test='+encodeURIComponent(TEST.id)+'&v=3'};repeatSpeaking=function(){resetSpeaking();directStart()}}
+if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href='usmeni-testovi.html?v=45'};repeatSpeaking=function(){resetSpeaking();directStart()}}
 beginSpeaking=function(){if(exam()&&P.theme===null){P.part=1;P.phase=P.phase==='intro'?'prep':P.phase;renderSpeaking();const el=document.createElement('div');el.className='sp-error';el.textContent='Prvo izaberi temu za prezentaciju.';$('main').prepend(el);return}return oldBeginSpeaking()};
 toggleSpeakingTranslation=function(){if(exam())return;return oldToggleTranslation()};
 oralReview=async function(){const p=P,part=P.part;await oldReview();if(P===p&&exam()&&P.part===part&&oralState().reviewing)oralAdvance()};
@@ -572,7 +580,7 @@ renderSpeaking=function(){
    if(listen){const isRetry=/pokreni razgovor/i.test(listen.textContent);if(!isRetry){listen.textContent='🔊';listen.setAttribute('aria-label','Poslušaj profesorku');controls.append(listen);if(voiceRow&&!voiceRow.children.length)voiceRow.remove()}}
    role.append(controls);
   }else if(header){const b=document.createElement('button');b.className='luna-translate-all';b.textContent='Prevod';b.setAttribute('aria-pressed',String(P.translation));b.onclick=()=>{P.translation=!P.translation;for(const h of o.history)for(const x of h)x.hideTranslation=!P.translation;renderSpeaking()};header.append(b)}
-  const question=m.querySelector('.v20-pinned-points');if(question){question.classList.add('luna-compact-task');const dm=dmState();if(!exam())question.querySelectorAll('.v20-points-grid>div').forEach((el,i)=>{const done=dm.points.includes(i+1);const touched=dm.touched.includes(i+1);el.classList.toggle('dm-point-mentioned',!done&&touched);const active=!done&&i===Array.from({length:4},(_,j)=>j).find(j=>!dm.points.includes(j+1));el.classList.toggle('dm-point-done',done);el.classList.toggle('dm-point-active',active);if(done)el.querySelector('span').textContent='✓';else if(touched)el.querySelector('span').textContent='•';el.title=done?'Dogovoreno prema AI proceni':touched?'Pomenuto u odgovoru; dogovor još nije potvrđen':'Još nije potvrđeno'});}
+  const question=m.querySelector('.v20-pinned-points');if(question){question.classList.add('luna-compact-task');const dm=dmState();if(!exam())question.querySelectorAll('.v20-points-grid>div').forEach((el,i)=>{const done=dm.points.includes(i+1);const touched=dm.touched.includes(i+1);el.classList.toggle('dm-point-mentioned',!done&&touched);const active=!done&&i===taskPoints().findIndex((_,j)=>!dm.points.includes(j+1));el.classList.toggle('dm-point-done',done);el.classList.toggle('dm-point-active',active);if(done)el.querySelector('span').textContent='✓';else if(touched)el.querySelector('span').textContent='•';el.title=done?'Dogovoreno prema AI proceni':touched?'Pomenuto u odgovoru; dogovor još nije potvrđen':'Još nije potvrđeno'});}
   const student=m.querySelector('.v12-student');if(student&&o.lunaShown&&!o.listening)student.classList.add('luna-has-answer');
   const task=m.querySelector('.oral-topic');if(task&&!task.querySelector('button')){const b=document.createElement('button');b.className='v12-translate';b.textContent='Postavka ›';b.onclick=oralOpenTask;task.append(' ',b)}
   const prof=m.querySelector('.v12-prof');
@@ -873,7 +881,7 @@ updateOverallProgress=function(){
  if(P.phase==='done')fraction=1;
  else if(P.phase==='talk'){
   const done=P.completed.filter(Boolean).length;let current=0;
-  if(P.part===0)current=Math.min(.95,(o.dm?.points?.length||0)/4);
+  if(P.part===0)current=Math.min(.95,(o.dm?.points?.length||0)/Math.max(1,taskPoints().length));
   else if(P.part===1)current=Math.min(.95,new Set(o.slides.map(s=>s.slide).filter(n=>n>=1&&n<=5)).size/5);
   else current=Math.min(.95,(o.dm?.qAnswered||0)/4);
   fraction=Math.min(.99,(done+current)/3)
