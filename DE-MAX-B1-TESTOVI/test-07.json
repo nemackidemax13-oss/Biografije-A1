@@ -435,7 +435,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Voz polazi.",
       [
         "Tačno",
@@ -450,7 +450,7 @@
         "transportiert sowohl Personen als auch Autos.",
         "hat einen Liegewagen, aber keinen Schlafwagen."
       ],
-      null,
+      1,
       "Voz…",
       [
         "dolazi iz Beča.",
@@ -465,7 +465,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Čujete termine pozorišnih predstava.",
       [
         "Tačno",
@@ -480,7 +480,7 @@
         "Am Donnerstag und Freitag.",
         "Nur am Donnerstag."
       ],
-      null,
+      1,
       "Kada je božićna priredba?",
       [
         "U subotu i nedelju.",
@@ -495,7 +495,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Čujete večernje vesti.",
       [
         "Tačno",
@@ -510,7 +510,7 @@
         "ging zu Fuß.",
         "war mit dem Fahrrad unterwegs."
       ],
-      null,
+      2,
       "Dečak…",
       [
         "vozio se tramvajem.",
@@ -525,7 +525,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Marie-Luise ne može da dođe u pozorište.",
       [
         "Tačno",
@@ -540,7 +540,7 @@
         "An der Theaterkasse warten.",
         "Ihre Freundin vom Büro abholen."
       ],
-      null,
+      0,
       "Šta Adele treba da uradi?",
       [
         "Preuzme karte.",
@@ -555,7 +555,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Saznajete gde se nalazi hotel.",
       [
         "Tačno",
@@ -570,7 +570,7 @@
         "Die Ausstellung.",
         "Der Bahnhof."
       ],
-      null,
+      2,
       "Šta je bliže hotelu?",
       [
         "Aerodrom.",
@@ -586,7 +586,7 @@
         "1968.",
         "1993."
       ],
-      null,
+      2,
       "Muzej lutaka postoji od…",
       [
         "1883.",
@@ -602,7 +602,7 @@
         "unpersönlich und kalt.",
         "warm und weich."
       ],
-      null,
+      2,
       "Prva lutka Käthe Kruse bila je…",
       [
         "veoma teška.",
@@ -618,7 +618,7 @@
         "Weil ihre Puppen Kindern ähnlich waren.",
         "Weil ihre Puppen wie Erwachsene waren."
       ],
-      null,
+      1,
       "Zašto je Käthe Kruse postala poznata?",
       [
         "Jer tada nije bilo lutaka.",
@@ -634,7 +634,7 @@
         "Eine Puppe herstellen.",
         "Käthe Kruse interviewen."
       ],
-      null,
+      0,
       "Šta se još može raditi u muzeju lutaka?",
       [
         "Posetiti radionicu.",
@@ -650,7 +650,7 @@
         "unter sechs Jahre alt ist.",
         "bis zu zwölf Kinder einlädt."
       ],
-      null,
+      2,
       "U muzeju se može slaviti rođendan ako…",
       [
         "se povedu roditelji, baka ili deka.",
@@ -665,7 +665,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Hannu boli zub.",
       [
         "Tačno",
@@ -679,7 +679,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Hanna je kupila majicu i suknju.",
       [
         "Tačno",
@@ -693,7 +693,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Majica je koštala 13 evra.",
       [
         "Tačno",
@@ -707,7 +707,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      0,
       "Vreme je još malo hladno.",
       [
         "Tačno",
@@ -721,7 +721,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Majica je crna.",
       [
         "Tačno",
@@ -735,7 +735,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Hanna ne želi da zameni majicu.",
       [
         "Tačno",
@@ -749,7 +749,7 @@
         "Richtig",
         "Falsch"
       ],
-      null,
+      1,
       "Majka poklanja Hanni majicu.",
       [
         "Tačno",
@@ -764,7 +764,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      0,
       "Deci je lakše dosadno nego odraslima.",
       []
     ],
@@ -776,7 +776,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      2,
       "Aktivni ljudi imaju mnogo uspomena kada ostare.",
       []
     ],
@@ -788,7 +788,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      0,
       "Upravljanje vremenom je aktuelna tema.",
       []
     ],
@@ -800,7 +800,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      1,
       "Upravljanje vremenom pomaže protiv stresa.",
       []
     ],
@@ -812,7 +812,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      1,
       "Pri planiranju treba misliti i na radno i na slobodno vreme.",
       []
     ],
@@ -824,7 +824,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      0,
       "Penzioneri imaju dovoljno vremena jer ne rade.",
       []
     ],
@@ -836,7 +836,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      2,
       "Ne treba se predugo baviti rasporedom.",
       []
     ],
@@ -848,7 +848,7 @@
         "Leo Hofl",
         "Mario Kulmer"
       ],
-      null,
+      1,
       "Svi ljudi imaju jednako vremena svakog dana.",
       []
     ]
@@ -1036,5 +1036,5 @@
       120
     ]
   },
-  "source": "Zertifikat B1 neu, Modelltest 6, supplied PDF 6. Modelsatz.pdf. Hören answer key unverified."
+  "source": "Zertifikat B1 neu, Modelltest 6, supplied PDF 6. Modelsatz.pdf. Hören keys from original book solutions, page 250."
 }
