@@ -152,7 +152,7 @@ function libraryUpdate(){
  const oralChecked=!TEST.SPEAKING||(P.phase==='done'&&P.oral?.reviews?.length===3&&P.oral.reviews.every(r=>r&&('score' in r?typeof r.score==='number'&&Number.isFinite(r.score):typeof r.summary==='string'&&!!r.summary.trim()&&!/nije dostupna|nije povezana/i.test(r.summary))));
  if(S.finished&&H.done&&HEARING_DATA.every(q=>Number.isInteger(q[3]))&&writingChecked&&oralChecked)libraryMark('complete');
 }
-function libraryReturn(){sound();setTimeout(()=>location.href='index.html?v=43',145)}
+function libraryReturn(){sound();setTimeout(()=>location.href='index.html?v=45',145)}
 
 function updateOverallProgress(){
  libraryUpdate();
@@ -408,7 +408,7 @@ function requestWritingGrade(i){
  if(!answer.trim()){attempt.results[i]={score:0,maxScore:t.max,empty:true};return Promise.resolve()}
  attempt.errors[i]='';
  const job=(async()=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),85000);
- try{const r=await fetch('https://b1osdgoethemejl.nemackidemax13.workers.dev/api/check-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({aufgabe:i+1,taskNumber:t.number,title:t.title,situation:t.s,sourceComment:t.email,recipient:t.to,questions:t.q,answer}),signal:controller.signal});const data=await r.json();if(!r.ok)throw Error(data.error||'HTTP '+r.status);if(data.mode!=='ai'||data.verificationVersion!=='demax-b1-writing-v1'||data.aufgabe!==i+1||data.maxScore!==t.max||!Number.isFinite(data.score)||!Array.isArray(data.rubric)||data.rubric.length!==4)throw Error('Worker nije vratio očekivani B1 rezultat.');if(W===attempt&&attempt.answers[i]===answer)attempt.results[i]=data}
+ try{const r=await fetch('https://b1osdgoethemejl.nemackidemax13.workers.dev/api/check-email',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({testId:TEST.id,aufgabe:i+1,taskNumber:t.number,title:t.title,situation:t.s,sourceComment:t.email,recipient:t.to,questions:t.q,answer}),signal:controller.signal});const data=await r.json();if(!r.ok)throw Error(data.error||'HTTP '+r.status);if(data.mode!=='ai'||data.verificationVersion!=='demax-b1-writing-v1'||data.aufgabe!==i+1||data.maxScore!==t.max||!Number.isFinite(data.score)||!Array.isArray(data.rubric)||data.rubric.length!==4)throw Error('Worker nije vratio očekivani B1 rezultat.');if(W===attempt&&attempt.answers[i]===answer)attempt.results[i]=data}
  catch(e){if(W===attempt&&attempt.answers[i]===answer)attempt.errors[i]=e.name==='AbortError'?'Provera nije odgovorila na vreme.':String(e.message||e)}
  finally{clearTimeout(timer)}
  })();attempt.pending[i]=job;job.finally(()=>{if(attempt.pending[i]===job)attempt.pending[i]=null;if(W===attempt&&W.active&&!W.done)updateWritingCheckButton()});return job
