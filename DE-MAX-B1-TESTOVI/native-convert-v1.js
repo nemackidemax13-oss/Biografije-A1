@@ -177,12 +177,12 @@ function make(id,raw,keys,template){
  const rmc=(qs,start,len,part,pg)=>{if(!qs){fallback(part,pg,"Antworttexte aus der Vorlage nicht sicher getrennt");qs=Array.from({length:len},(_,k)=>({q:"Aufgabe "+(start+k)+" – siehe Originalaufgabe",opts:["a","b","c"]}));}return qs.map((q,k)=>row(q.q,start+k,q.opts,rkey[start+k-1]));};
  const data=[];
  const p1=sourceOne(L[0]);data.push({title:"Teil 1",time:10,kind:"Richtig / Falsch",instruction:"Lesen Sie den Text und die Aufgaben 1 bis 6. Entscheiden Sie: Richtig oder Falsch?",articles:[{...p1,sub:"Lesetext",qs:rtf(tfRows(L[1],6,true),1,6,"L1",[1,2])}]});
- const q7=mcRows(L[2],3,true),q10=mcRows(L[3],3,false);
+ const ex=L[2].findIndex(l=>/^\s*Beispiel\s*$/i.test(l)); const q7=(ex>=0?mcRows(L[2].slice(ex),3,true):null)||mcRows(L[2],3,true),q10=mcRows(L[3],3,false);
  data.push({title:"Teil 2",time:20,kind:"a, b oder c",instruction:"Lesen Sie die Pressetexte und wählen Sie a, b oder c.",articles:[{...articleBefore(L[2]),sub:"Text 1",qs:rmc(q7,7,3,"L2a",[3])},{...articleBefore(L[3]),sub:"Text 2",qs:rmc(q10,10,3,"L2b",[4])}]});
  let aq=adRows(L[4]);
  if(!aq){aq=Array.from({length:7},(_,i)=>"Situation "+(i+13)+" – siehe Originalaufgabe");fallback("L3",[5,6],"Situationen aus Vorlage nicht sicher getrennt");}
  else fallback("L3",[5,6],"Anzeigen enthalten grafische Elemente; Original zur Zuordnung verwenden");
- data.push({title:"Teil 3",time:10,kind:"Anzeigen zuordnen",instruction:"Ordnen Sie den Situationen 13 bis 19 die passenden Anzeigen a bis j zu. Wenn keine passt, wählen Sie 0.",articles:[{title:"Anzeigen",sub:"Anzeigen a–j",body:"",ads:[],qs:aq.map((q,i)=>[13+i,q,rkey[12+i],"Lösung laut Lösungsschlüssel."])}]});
+ data.push({title:"Teil 3",time:10,kind:"Anzeigen zuordnen",instruction:"Ordnen Sie den Situationen 13 bis 19 die passenden Anzeigen a bis j zu. Wenn keine passt, wählen Sie 0.",articles:[{title:"Anzeigen",sub:"Anzeigen a–j",body:"",ads:"abcdefghij".split("").map(c=>[c,"Anzeige "+c,"Originalanzeige im Ausschnitt"]),qs:aq.map((q,i)=>[13+i,q,rkey[12+i],"Lösung laut Lösungsschlüssel."])}]});
  fallback("L4",[7],"Leserbriefe und Namen müssen mit Vorlage abgeglichen werden");
  const ci=commentsSource(L[6]);data.push({title:"Teil 4",time:15,kind:"Ja / Nein",instruction:clean(L[6].find(l=>/Wählen Sie: Ist die Person|Wählen Sie: Würde/i.test(l))||"Lesen Sie die Meinungen und entscheiden Sie: Ja oder Nein."),articles:[{title:"Leserbriefe",sub:"Meinungen zum Thema",example:"",comments:[[20,"Leserbriefe – Originalreihenfolge",ci]],qs:Array.from({length:7},(_,k)=>row("Person "+(20+k),20+k,["Ja","Nein"],rkey[19+k]))}]});
  const q27=mcRows(L[7],4,false);let qstart=L[7].findIndex(l=>candidates(l).length);let last=L[7].findLastIndex(l=>candidates(l).length);
@@ -204,7 +204,7 @@ function make(id,raw,keys,template){
  let h3=tfRows(L[10],7,false);if(!h3)fallback("H3",[11],"Aussagen nicht sicher getrennt");
  for(let k=0;k<7;k++)H.push(hq(16+k,h3?.[k]||"Aufgabe "+(16+k)+" – siehe Originalaufgabe",["Richtig","Falsch"]));
  fallback("H4",[12],"Sprecherzuordnung mit Original abgleichen");
- for(let k=0;k<8;k++)H.push(hq(23+k,"Aussage "+(23+k)+" – siehe Originalaufgabe",["a","b","c"]));
+ const h4rows=L[11].map(l=>l.replace(/\s{4,}(?:[abcO0□]|[[(][^ ]{1,5})\s.*$/,"")).map(stripNum).filter(l=>valid(l)&&/^.{12,}$/.test(l)&&!/Aufgaben|Wählen Sie|Sie hören|Beispiel|Teil 4|Moderator|Arbeitszeit|Zertifikat|richtig oder/i.test(l)); for(let k=0;k<8;k++)H.push(hq(23+k,"Aussage "+(23+k)+" – siehe Originalaufgabe",["a","b","c"]));
  const wp=writing(L[12]);fallback("W",[13],"Schreibaufgaben aus Vorlage automatisch übertragen");
  const sp=speak(L[13],L[14],L[15],template.SPEAKING);fallback("S",[14,15,16],"Handschriftliche Stichpunkte und Themen mit Original abgleichen");
  const translations=data.flatMap(p=>p.articles.map(a=>({title:"Prevod još nije pripremljen",sub:"",body:"",qs:[],ads:[],comments:[]})));
