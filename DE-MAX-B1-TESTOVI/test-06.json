@@ -1,6 +1,6 @@
 {
   "id": "06",
-  "title": "Test 5",
+  "title": "Test 6",
   "schemaVersion": 1,
   "audioFiles": [
     "17.mp3",
@@ -1068,5 +1068,6 @@
       120
     ]
   },
-  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · supplied PDF 6. test.pdf (Modelltest 5); reading 28 uses c because the uploaded page explicitly supports c, unlike the published key."
+  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · supplied PDF 6. test.pdf (Modelltest 5); reading 28 uses c because the uploaded page explicitly supports c, unlike the published key.",
+  "modelNumber": 5
 }
