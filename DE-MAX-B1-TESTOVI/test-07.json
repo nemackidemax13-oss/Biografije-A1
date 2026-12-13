@@ -971,10 +971,11 @@
       "points": [
         "Wie betreuen? (Zur Schule bringen, Hausaufgaben, …)",
         "Was essen? (Frühstück, Pausenbrot, …)",
+        "Schlafen gehen?",
         "Was bei Krankheit tun? (Medikamente, Arzt, …)",
         "…"
       ],
-      "sr": "Komšinica ide na dva dana u drugi grad. Dogovorite kako ćete čuvati njenu sedmogodišnju ćerku, šta će jesti i šta ćete učiniti ako se razboli."
+      "sr": "Komšinica ide na dva dana u drugi grad. Dogovorite kako ćete čuvati njenu sedmogodišnju ćerku, šta će jesti, kada će ići na spavanje i šta ćete učiniti ako se razboli."
     },
     "part2": {
       "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
