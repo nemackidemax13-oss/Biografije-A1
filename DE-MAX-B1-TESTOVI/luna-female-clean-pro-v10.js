@@ -532,7 +532,7 @@ document.head.append(style);
 const oldReview=oralReview,oldAdvance=oralAdvance,oldReviewHTML=oralReviewHTML,oldToggleTranslation=toggleSpeakingTranslation,oldRepeatSpeaking=repeatSpeaking,oldBeginSpeaking=beginSpeaking;
 const directMode=new URLSearchParams(location.search).get('section')==='sprechen';
 function directStart(){W.active=false;H.active=false;P.active=true;renderSpeaking()}
-if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href='usmeni-testovi.html?v=47'};repeatSpeaking=function(){resetSpeaking();directStart()}}
+if(directMode){leaveSpeaking=function(){oralStopVoice();stopRec(true);location.href='usmeni-testovi.html?v=50'};repeatSpeaking=function(){resetSpeaking();directStart()}}
 beginSpeaking=function(){if(exam()&&P.theme===null){P.part=1;P.phase=P.phase==='intro'?'prep':P.phase;renderSpeaking();const el=document.createElement('div');el.className='sp-error';el.textContent='Prvo izaberi temu za prezentaciju.';$('main').prepend(el);return}return oldBeginSpeaking()};
 toggleSpeakingTranslation=function(){if(exam())return;return oldToggleTranslation()};
 oralReview=async function(){const p=P,part=P.part;await oldReview();if(P===p&&exam()&&P.part===part&&oralState().reviewing)oralAdvance()};
@@ -1620,6 +1620,8 @@ oralSplitStyle.textContent=`
 #shell #footer.oral-split-footer .oral-split-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;flex:1 1 0;min-width:0}
 #shell #footer.oral-split-footer .oral-split-actions .btn{width:100%;max-width:none;min-width:0;min-height:36px;height:100%;margin:0;padding:6px 4px;font-size:clamp(10px,2.7vw,14px);white-space:normal;font-weight:850;position:relative;overflow:hidden}
 #shell #footer.oral-split-footer .oral-tests-button{color:#fff!important;background:linear-gradient(145deg,#a98ae6,#7951bd)!important;border:1px solid #7951bd!important;box-shadow:0 2px 0 #65409f,0 3px 8px #7951bd30!important;border-radius:8px}
+#shell #footer.oral-split-footer .oral-exercises-button{color:#fff!important;background:linear-gradient(145deg,#22aa65,#168044)!important;border:1px solid #168044!important;box-shadow:0 2px 0 #106737,0 3px 8px #16804430!important;border-radius:8px}
+#shell #footer.oral-split-footer .oral-exercises-button:active{transform:scale(.96);filter:brightness(1.12)}
 #shell #footer.oral-split-footer .oral-tests-button:active{transform:scale(.96);filter:brightness(1.12)}
 #shell #footer.oral-split-footer .oral-tests-button:focus-visible{outline:2px solid #7650b5;outline-offset:2px}
 #shell #footer.oral-split-footer .sp-font{flex:0 0 30px!important;min-width:0}
@@ -1638,7 +1640,9 @@ renderSpeaking=function(){
  start.before(group);group.append(start);
  const list=document.createElement('button');list.type='button';list.className='btn oral-tests-button';list.textContent='Testovi';list.setAttribute('aria-label','Nazad na izbor usmenih testova');
  list.onclick=()=>{if(list.disabled)return;list.disabled=true;window.DemaxMotion?.sound('back');window.DemaxMotion?.local(list);setTimeout(()=>leaveSpeaking(),window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:260)};
- group.append(list);f.classList.add('oral-split-footer');
+ group.prepend(list);
+ if(P.phase==='intro'){start.textContent='Vežbe';start.classList.add('oral-exercises-button');start.setAttribute('aria-label','Pokreni vežbe i pripremu za usmeni ispit');}
+ f.classList.add('oral-split-footer');
  return out;
 };
 
