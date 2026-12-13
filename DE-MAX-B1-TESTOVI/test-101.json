@@ -1,0 +1,1411 @@
+{
+  "id": "101",
+  "title": "DE-MAX Original 01 · B1",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": "",
+  "adExample": "i",
+  "commentExampleName": "Mara",
+  "commentExampleAnswer": "Nein",
+  "partFiveLabel": "Werkstattordnung",
+  "writingGuestLabel": "Lea · 08.12. · 17:30 Uhr",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6. Entscheiden Sie: Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "Ein Wochenende ohne Auto",
+          "sub": "Noras Stadtblog · Sonntag, 6. Dezember",
+          "body": "Letzten Freitag musste ich mein Auto zur Reparatur bringen. Eigentlich wollte ich am Samstag meine Schwester besuchen, die in einem kleinen Ort etwa 35 Kilometer entfernt wohnt. Als mir der Mechaniker sagte, dass das Auto erst am Montag fertig sein würde, wollte ich den Besuch zunächst absagen. Meine Schwester schlug aber vor, mit dem Zug zu kommen. \n\nAm Samstagmorgen fuhr ich mit dem Fahrrad zum Bahnhof. Zum Glück gab es dort eine überdachte Abstellanlage. Die Fahrkarte hatte ich schon am Abend zuvor im Internet gekauft. Der Zug hatte zehn Minuten Verspätung, aber ich konnte trotzdem den Bus am Zielbahnhof erreichen. Meine Schwester wartete dort nicht auf mich, denn sie musste noch einkaufen. Ich ging deshalb direkt zu ihrer Wohnung.\n\nNach dem Mittagessen wollten wir spazieren gehen. Weil es plötzlich regnete, besuchten wir stattdessen eine kleine Ausstellung im Gemeindehaus. Der Eintritt war frei. Besonders interessant fand ich alte Fotos vom Ort, auf denen meine Schwester einige Häuser wiedererkannte. Am Abend nahm ich den letzten Zug nach Hause. Ich hatte zwar länger gebraucht als mit dem Auto, konnte während der Fahrt aber in Ruhe lesen.\n\nAm Montag holte ich mein Auto ab. Trotzdem habe ich beschlossen, bei kurzen Ausflügen öfter öffentliche Verkehrsmittel zu benutzen. Nur für den wöchentlichen Großeinkauf möchte ich weiterhin das Auto nehmen.",
+          "qs": [
+            [
+              1,
+              "Nora wollte den Besuch zunächst absagen.",
+              "Richtig",
+              "Falsch",
+              0,
+              "Sie wollte den Besuch zunächst absagen."
+            ],
+            [
+              2,
+              "Nora kaufte ihre Zugfahrkarte erst am Bahnhof.",
+              "Richtig",
+              "Falsch",
+              1,
+              "Sie kaufte sie am Vorabend online."
+            ],
+            [
+              3,
+              "Trotz der Verspätung erreichte Nora ihren Bus.",
+              "Richtig",
+              "Falsch",
+              0,
+              "Sie konnte den Bus trotzdem erreichen."
+            ],
+            [
+              4,
+              "Noras Schwester holte sie am Bahnhof ab.",
+              "Richtig",
+              "Falsch",
+              1,
+              "Die Schwester musste noch einkaufen."
+            ],
+            [
+              5,
+              "Für die Ausstellung mussten die Schwestern nichts bezahlen.",
+              "Richtig",
+              "Falsch",
+              0,
+              "Der Eintritt war frei."
+            ],
+            [
+              6,
+              "Nora möchte in Zukunft ganz auf ihr Auto verzichten.",
+              "Richtig",
+              "Falsch",
+              1,
+              "Für den Großeinkauf möchte sie es weiterhin benutzen."
+            ]
+          ],
+          "example": "Beispiel: Noras Auto war in der Werkstatt. — Richtig"
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die beiden Pressetexte. Wählen Sie bei den Aufgaben 7 bis 12 die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Eine Bibliothek für Dinge",
+          "sub": "Stadtleben · Lokale Initiative",
+          "body": "Seit drei Monaten gibt es im Stadtteil Linden eine besondere Bibliothek. Statt Büchern können die Mitglieder dort Werkzeuge, Küchengeräte und Spiele ausleihen. Die Idee entstand, weil viele Menschen Dinge kaufen, die sie nur selten verwenden. Eine Bohrmaschine zum Beispiel braucht man vielleicht zweimal im Jahr. \n\nFür 24 Euro im Jahr erhalten Erwachsene einen Mitgliedsausweis. Jugendliche ab 16 Jahren zahlen die Hälfte. Die meisten Gegenstände darf man sieben Tage behalten. Wer ein Gerät länger braucht, kann online nachfragen, ob eine Verlängerung möglich ist. Die Mitarbeiter erklären bei der Abholung, wie die Geräte sicher benutzt werden. \n\nDie Leiterin ist zufrieden: Schon über 200 Personen haben sich angemeldet. Besonders gefragt sind Werkzeuge und große Kuchenformen. Im kommenden Frühjahr möchte das Team auch kostenlose Reparaturkurse anbieten. Für die Kurse werden noch freiwillige Helfer gesucht.",
+          "qs": [
+            [
+              7,
+              "Die Bibliothek möchte vor allem …",
+              "den Verkauf von Geräten fördern.",
+              "Gegenstände gemeinsam nutzbar machen.",
+              "Bücher für Jugendliche sammeln.",
+              1,
+              "Man kann selten benötigte Dinge ausleihen."
+            ],
+            [
+              8,
+              "Jugendliche ab 16 bezahlen jährlich …",
+              "12 Euro.",
+              "24 Euro.",
+              "7 Euro.",
+              0,
+              "Sie zahlen die Hälfte von 24 Euro."
+            ],
+            [
+              9,
+              "Im Frühjahr plant das Team …",
+              "eine höhere Mitgliedsgebühr.",
+              "längere Öffnungszeiten.",
+              "Kurse zum Reparieren.",
+              2,
+              "Kostenlose Reparaturkurse sind geplant."
+            ]
+          ]
+        },
+        {
+          "title": "Mit dem Nachtbus zum Arbeitsplatz",
+          "sub": "Verkehr · Neue Verbindung",
+          "body": "In der Region Neustadt fahren seit Anfang November auch nachts Busse zwischen dem Hauptbahnhof und dem Industriegebiet. Viele Beschäftigte beginnen dort ihre Arbeit bereits um fünf Uhr morgens. Bisher mussten sie entweder mit dem Auto kommen oder sich von Kollegen mitnehmen lassen.\n\nDie neue Linie fährt werktags zwischen 23 Uhr und 5 Uhr alle 40 Minuten. Am Wochenende gilt ein anderer Fahrplan, weil dann weniger Betriebe geöffnet sind. Wer bereits eine Monatskarte besitzt, muss für den Nachtbus nichts zusätzlich bezahlen. \n\nDie Stadt finanziert das Angebot zunächst für sechs Monate. Danach wird untersucht, wie viele Fahrgäste die Verbindung nutzen. Falls die Nachfrage groß genug ist, soll die Linie dauerhaft bleiben. Die erste Befragung zeigt, dass die meisten Fahrgäste nicht mehr als fünf Minuten zur Haltestelle laufen müssen. Einige wünschen sich allerdings einen zusätzlichen Halt am Krankenhaus.",
+          "qs": [
+            [
+              10,
+              "Die neue Buslinie hilft besonders Menschen, die …",
+              "nachts im Industriegebiet arbeiten.",
+              "am Wochenende ins Theater gehen.",
+              "am Bahnhof einkaufen möchten.",
+              0,
+              "Die Linie richtet sich an Beschäftigte mit frühen Arbeitszeiten."
+            ],
+            [
+              11,
+              "Mit einer gültigen Monatskarte …",
+              "muss man nachts den doppelten Preis zahlen.",
+              "darf man nur am Wochenende fahren.",
+              "kostet die Fahrt keinen Aufpreis.",
+              2,
+              "Monatskarten gelten ohne Zusatzkosten."
+            ],
+            [
+              12,
+              "Ob die Linie bleibt, hängt davon ab, …",
+              "wie viele Fahrer die Stadt einstellt.",
+              "wie viele Menschen sie nutzen.",
+              "ob das Krankenhaus geschlossen wird.",
+              1,
+              "Nach sechs Monaten wird die Nachfrage geprüft."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Ordnen Sie die Situationen 13 bis 19 den Anzeigen a bis j zu. Jede Anzeige darf nur einmal verwendet werden. Anzeige i ist das Beispiel. Wenn keine Anzeige passt, wählen Sie 0.",
+      "articles": [
+        {
+          "title": "Freizeit und Lernen",
+          "sub": "Angebote in der Stadt",
+          "example": "0 · Paul möchte gelesene Bücher gegen andere tauschen. — i",
+          "ads": [
+            [
+              "a",
+              "Kochabend für Berufstätige",
+              "Mittwochs 19–21 Uhr. Schnelle vegetarische Gerichte für den Alltag. Zutaten inklusive. Anmeldung für einzelne Termine möglich."
+            ],
+            [
+              "b",
+              "Radwerkstatt am Park",
+              "Samstags kostenlose Hilfe zur Selbsthilfe: Reifen wechseln, Bremsen prüfen, Kette pflegen. Bringen Sie Ihr eigenes Fahrrad mit."
+            ],
+            [
+              "c",
+              "Sprachcafé am Vormittag",
+              "Deutsch sprechen bei Tee und Kaffee, Montag und Donnerstag 10–11.30 Uhr. Kinderbetreuung für Kinder ab drei Jahren."
+            ],
+            [
+              "d",
+              "Fit im Wasser",
+              "Anfängerschwimmkurs für Erwachsene, dienstags 18 Uhr. Kleine Gruppen, beheiztes Hallenbad. Zehn Termine."
+            ],
+            [
+              "e",
+              "Foto-Spaziergang",
+              "Sonntags entdecken wir die Altstadt mit der Kamera. Für Anfänger geeignet. Smartphone oder Kamera selbst mitbringen."
+            ],
+            [
+              "f",
+              "Musikschule am Markt",
+              "Einzelunterricht für Klavier und Gitarre für Kinder ab sechs Jahren. Unterricht nach der Schule."
+            ],
+            [
+              "g",
+              "Computerhilfe für Senioren",
+              "E-Mails, Videotelefonie und sichere Internetnutzung. Persönliche Beratung freitags in der Stadtbibliothek."
+            ],
+            [
+              "h",
+              "Garten teilen",
+              "Wir suchen Menschen, die gemeinsam Gemüse anbauen möchten. Geräte vorhanden. Treffen samstags morgens."
+            ],
+            [
+              "i",
+              "Bücher tauschen",
+              "Bringen Sie gelesene Bücher mit und nehmen Sie andere kostenlos mit. Jeden ersten Sonntag im Monat."
+            ],
+            [
+              "j",
+              "Bewerbung online",
+              "Workshop für Erwachsene: Lebenslauf schreiben und digitale Vorstellungsgespräche üben. Montagabend online."
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Amir möchte lernen, kleinere Schäden an seinem Fahrrad selbst zu reparieren.",
+              "b",
+              "Die Radwerkstatt bietet Hilfe zur Selbsthilfe."
+            ],
+            [
+              14,
+              "Lena möchte nach der Arbeit vegetarisch kochen lernen.",
+              "a",
+              "Der Kochabend findet abends statt."
+            ],
+            [
+              15,
+              "Milan sucht einen Kurs, in dem er sich auf ein Online-Bewerbungsgespräch vorbereitet.",
+              "j",
+              "Der Workshop übt digitale Vorstellungsgespräche."
+            ],
+            [
+              16,
+              "Sofia möchte mit anderen Gemüse anbauen, besitzt aber keine Gartengeräte.",
+              "h",
+              "Geräte sind vorhanden."
+            ],
+            [
+              17,
+              "Ruth ist 70 und möchte lernen, mit ihrer Familie per Video zu telefonieren.",
+              "g",
+              "Die Computerhilfe bietet Videotelefonie für Senioren."
+            ],
+            [
+              18,
+              "Daniel möchte für seinen fünfjährigen Sohn einen Geigenkurs finden.",
+              "0",
+              "Es gibt keinen passenden Geigenkurs für Fünfjährige."
+            ],
+            [
+              19,
+              "Elif möchte vormittags Deutsch sprechen und ihr vierjähriges Kind mitbringen.",
+              "c",
+              "Das Sprachcafé bietet vormittags Kinderbetreuung ab drei Jahren."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Meinungen 20 bis 26. Ist die Person für ein Verbot von Telefonaten in Leseräumen?",
+      "articles": [
+        {
+          "title": "Leserforum",
+          "sub": "Soll man Telefonate in Leseräumen von Bibliotheken verbieten?",
+          "example": "Mara: Ich finde ein Verbot unnötig. Ein kurzer leiser Anruf ist kein Problem. — Nein",
+          "comments": [
+            [
+              20,
+              "Julia, 29",
+              "Ich finde, dass man in öffentlichen Bibliotheken telefonieren dürfen sollte. Viele Menschen arbeiten dort und müssen manchmal einen kurzen Anruf beantworten. Für mich reichen klare Regeln, damit niemand lange oder laut spricht."
+            ],
+            [
+              21,
+              "Tom, 42",
+              "Wer in eine Bibliothek geht, möchte in Ruhe lesen. Gestern musste ich meinen Platz wechseln, weil neben mir jemand telefonierte. Deshalb bin ich für ein Verbot von Telefonaten in allen Leseräumen."
+            ],
+            [
+              22,
+              "Eva, 21",
+              "Ein generelles Verbot ist meiner Meinung nach übertrieben. In der Bibliothek gibt es doch schon einen Raum, in dem absolute Ruhe gilt. Warum sollten kurze Gespräche in anderen Bereichen nicht erlaubt sein?"
+            ],
+            [
+              23,
+              "Farid, 35",
+              "Ich bereite mich dort oft auf Prüfungen vor. Selbst kurze Gespräche stören mich sehr. Ich wünsche mir deshalb, dass in den Leseräumen grundsätzlich nicht telefoniert werden darf."
+            ],
+            [
+              24,
+              "Anna, 51",
+              "Natürlich soll jeder Rücksicht nehmen. Aber wenn mich die Schule meines Kindes anruft, möchte ich kurz antworten können. Ich bin gegen ein Verbot; leise sprechen sollte möglich sein."
+            ],
+            [
+              25,
+              "Luis, 26",
+              "Ein Raum zum Telefonieren wäre eine gute Lösung. In allen Leseräumen sollte es dagegen verboten sein, Anrufe anzunehmen. Dann wissen alle Besucher genau, was erlaubt ist."
+            ],
+            [
+              26,
+              "Karin, 63",
+              "Für mich gehören Bibliotheken zu den wenigen Orten, an denen man noch ungestört lesen kann. Wer telefonieren muss, kann nach draußen gehen. Ein Verbot in den Leseräumen unterstütze ich."
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Julia",
+              "Ja",
+              "Nein",
+              1,
+              "Sie möchte kurze Anrufe erlauben."
+            ],
+            [
+              21,
+              "Tom",
+              "Ja",
+              "Nein",
+              0,
+              "Er fordert ein Verbot."
+            ],
+            [
+              22,
+              "Eva",
+              "Ja",
+              "Nein",
+              1,
+              "Sie lehnt ein generelles Verbot ab."
+            ],
+            [
+              23,
+              "Farid",
+              "Ja",
+              "Nein",
+              0,
+              "Er möchte keine Telefonate in Leseräumen."
+            ],
+            [
+              24,
+              "Anna",
+              "Ja",
+              "Nein",
+              1,
+              "Sie ist gegen ein Verbot."
+            ],
+            [
+              25,
+              "Luis",
+              "Ja",
+              "Nein",
+              0,
+              "Er möchte Telefonate in Leseräumen verbieten."
+            ],
+            [
+              26,
+              "Karin",
+              "Ja",
+              "Nein",
+              0,
+              "Sie unterstützt das Verbot."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Werkstattordnung und wählen Sie bei den Aufgaben 27 bis 30 die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Benutzungsordnung der offenen Werkstatt",
+          "sub": "Information für Mitglieder",
+          "body": "Anmeldung: Wer die Werkstatt zum ersten Mal besucht, muss an einer Einführung teilnehmen. Diese dauert etwa 30 Minuten und ist kostenlos. Danach dürfen Mitglieder die freigegebenen Werkzeuge selbstständig benutzen.\n\nÖffnungszeiten: Die Werkstatt ist Dienstag bis Freitag von 16 bis 20 Uhr und am Samstag von 10 bis 14 Uhr geöffnet. An Feiertagen bleibt sie geschlossen.\n\nMaterial: Kleine Mengen Schrauben und Nägel sind im Mitgliedsbeitrag enthalten. Holz, Farbe und andere Materialien bringen die Mitglieder selbst mit oder kaufen sie vor Ort.\n\nSicherheit: Während der Arbeit mit Maschinen ist eine Schutzbrille Pflicht. Schutzbrillen können kostenlos ausgeliehen werden. Kinder unter 14 Jahren dürfen nur mit einer erwachsenen Begleitperson in die Werkstatt kommen.\n\nArbeitsplatz: Planen Sie zehn Minuten zum Aufräumen ein. Werkzeuge werden gereinigt und an ihren Platz zurückgebracht. Beschädigte Geräte melden Sie sofort dem Personal. Gegenstände dürfen nicht über Nacht in der Werkstatt bleiben.",
+          "qs": [
+            [
+              27,
+              "Beim ersten Besuch muss man …",
+              "eine Einführung besuchen.",
+              "eine Schutzbrille kaufen.",
+              "einen eigenen Werkzeugkoffer mitbringen.",
+              0,
+              "Die Einführung ist Pflicht."
+            ],
+            [
+              28,
+              "Samstags schließt die Werkstatt um …",
+              "10 Uhr.",
+              "14 Uhr.",
+              "20 Uhr.",
+              1,
+              "Samstags geöffnet von 10 bis 14 Uhr."
+            ],
+            [
+              29,
+              "Holz und Farbe …",
+              "sind immer gratis.",
+              "dürfen nicht mitgebracht werden.",
+              "muss man selbst mitbringen oder kaufen.",
+              2,
+              "Materialien selbst mitbringen oder vor Ort kaufen."
+            ],
+            [
+              30,
+              "Kaputte Geräte soll man …",
+              "sofort dem Personal melden.",
+              "über Nacht in der Werkstatt lassen.",
+              "selbst ohne Rückfrage reparieren.",
+              0,
+              "Beschädigte Geräte sofort melden."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": [
+    {
+      "title": "Vikend bez automobila",
+      "sub": "Norin blog",
+      "body": "Nora je u petak ostavila automobil na popravci. Planirala je posetu sestri udaljenoj oko 35 kilometara. Pošto će auto biti gotov tek u ponedeljak, prvo je htela da otkaže posetu, ali sestra je predložila voz. U subotu je biciklom stigla do stanice, kartu kupila prethodne večeri, a uprkos kašnjenju voza stigla je na autobus. Sestra je kupovala, pa ju je Nora posetila kod kuće. Zbog kiše su otišle na besplatnu izložbu starih fotografija. Uveče se vratila poslednjim vozom. Iako put traje duže, mogla je da čita. Ubuduće će češće koristiti javni prevoz, ali automobil zadržava za veliku kupovinu.",
+      "qs": [
+        [
+          1,
+          "Nora je prvobitno htela da otkaže posetu."
+        ],
+        [
+          2,
+          "Kartu za voz kupila je tek na stanici."
+        ],
+        [
+          3,
+          "Uprkos kašnjenju stigla je na autobus."
+        ],
+        [
+          4,
+          "Sestra ju je dočekala na stanici."
+        ],
+        [
+          5,
+          "Izložba je bila besplatna."
+        ],
+        [
+          6,
+          "Nora želi potpuno da odustane od automobila."
+        ]
+      ]
+    },
+    {
+      "title": "Biblioteka stvari",
+      "sub": "Lokalna inicijativa",
+      "body": "U gradskoj četvrti Linden otvorena je biblioteka u kojoj se pozajmljuju alati, kuhinjski uređaji i igre. Ideja je zajedničko korišćenje predmeta koji se retko koriste. Odrasli plaćaju 24 evra godišnje, mladi od 16 godina polovinu. Predmeti se uglavnom pozajmljuju na sedam dana, a produženje se traži preko interneta. Zaposleni objašnjavaju bezbednu upotrebu. Već se prijavilo preko 200 ljudi. Najtraženiji su alati i veliki kalupi za kolače. Na proleće se planiraju besplatni kursevi popravke.",
+      "qs": [
+        [
+          7,
+          "Biblioteka pre svega želi…",
+          "da podstakne prodaju uređaja.",
+          "da omogući zajedničko korišćenje predmeta.",
+          "da prikuplja knjige za mlade."
+        ],
+        [
+          8,
+          "Mladi od 16 godina plaćaju godišnje…",
+          "12 evra.",
+          "24 evra.",
+          "7 evra."
+        ],
+        [
+          9,
+          "Na proleće tim planira…",
+          "veću članarinu.",
+          "duže radno vreme.",
+          "kurseve popravke."
+        ]
+      ]
+    },
+    {
+      "title": "Noćnim autobusom na posao",
+      "sub": "Nova linija",
+      "body": "Od početka novembra noćni autobusi povezuju glavnu železničku stanicu i industrijsku zonu. Mnogi počinju da rade u pet ujutru. Ranije su morali dolaziti kolima ili sa kolegama. Radnim danima autobus ide od 23 do 5 sati na 40 minuta. Vikendom je red vožnje drugačiji. Mesečna karta važi bez doplate. Grad finansira liniju šest meseci, a zatim odlučuje prema broju putnika. Većina do stanice pešači najviše pet minuta, neki žele stanicu kod bolnice.",
+      "qs": [
+        [
+          10,
+          "Linija posebno pomaže ljudima koji…",
+          "rade noću u industrijskoj zoni.",
+          "vikendom idu u pozorište.",
+          "žele kupovati na stanici."
+        ],
+        [
+          11,
+          "Sa mesečnom kartom…",
+          "plaća se dupla cena noću.",
+          "može se voziti samo vikendom.",
+          "nema doplate."
+        ],
+        [
+          12,
+          "Da li linija ostaje zavisi od…",
+          "broja zaposlenih vozača.",
+          "broja korisnika.",
+          "zatvaranja bolnice."
+        ]
+      ]
+    },
+    {
+      "title": "Slobodno vreme i učenje",
+      "sub": "Ponude u gradu",
+      "ads": [
+        [
+          "a",
+          "Veče kuvanja",
+          "Sredom 19–21, brza vegetarijanska jela, sastojci uključeni."
+        ],
+        [
+          "b",
+          "Biciklistička radionica",
+          "Subotom besplatna pomoć pri popravci sopstvenog bicikla."
+        ],
+        [
+          "c",
+          "Jezički kafe",
+          "Ponedeljkom i četvrtkom 10–11.30, čuvanje dece od tri godine."
+        ],
+        [
+          "d",
+          "Plivanje",
+          "Početni kurs za odrasle utorkom u 18."
+        ],
+        [
+          "e",
+          "Foto-šetnja",
+          "Nedeljom, stari grad, za početnike, sopstveni telefon ili kamera."
+        ],
+        [
+          "f",
+          "Muzička škola",
+          "Klavir i gitara za decu od šest godina, posle škole."
+        ],
+        [
+          "g",
+          "Računarska pomoć za starije",
+          "Mejlovi, video pozivi, bezbedan internet, petkom."
+        ],
+        [
+          "h",
+          "Zajednička bašta",
+          "Gajenje povrća, alati dostupni, subotom ujutru."
+        ],
+        [
+          "i",
+          "Razmena knjiga",
+          "Besplatna razmena pročitanih knjiga prve nedelje u mesecu."
+        ],
+        [
+          "j",
+          "Prijava za posao",
+          "CV i onlajn razgovor za posao, ponedeljkom uveče."
+        ]
+      ],
+      "qs": [
+        [
+          13,
+          "Amir želi sam da popravlja bicikl."
+        ],
+        [
+          14,
+          "Lena želi vegetarijansko kuvanje posle posla."
+        ],
+        [
+          15,
+          "Milan želi pripremu za onlajn razgovor za posao."
+        ],
+        [
+          16,
+          "Sofia želi da gaji povrće sa drugima, nema alat."
+        ],
+        [
+          17,
+          "Ruth ima 70 godina i želi video pozive sa porodicom."
+        ],
+        [
+          18,
+          "Daniel traži kurs violine za petogodišnjeg sina."
+        ],
+        [
+          19,
+          "Elif želi prepodne da govori nemački i dovede četvorogodišnje dete."
+        ]
+      ]
+    },
+    {
+      "title": "Forum čitalaca",
+      "sub": "Treba li zabraniti telefonske razgovore u čitaonicama?",
+      "comments": [
+        [
+          20,
+          "Julia, 29",
+          "Kratki tihi pozivi treba da budu dozvoljeni uz jasna pravila."
+        ],
+        [
+          21,
+          "Tom, 42",
+          "Zbog buke je morao da promeni mesto; želi zabranu u svim čitaonicama."
+        ],
+        [
+          22,
+          "Eva, 21",
+          "Opšta zabrana je preterana; postoje posebne tihe prostorije."
+        ],
+        [
+          23,
+          "Farid, 35",
+          "Čak i kratki pozivi ometaju pripremu za ispite; želi zabranu."
+        ],
+        [
+          24,
+          "Anna, 51",
+          "Želi da može kratko da se javi školi svog deteta."
+        ],
+        [
+          25,
+          "Luis, 26",
+          "Posebna soba za telefoniranje, zabrana u čitaonicama."
+        ],
+        [
+          26,
+          "Karin, 63",
+          "Za razgovor se može izaći; podržava zabranu."
+        ]
+      ],
+      "qs": [
+        [
+          20,
+          "Julia"
+        ],
+        [
+          21,
+          "Tom"
+        ],
+        [
+          22,
+          "Eva"
+        ],
+        [
+          23,
+          "Farid"
+        ],
+        [
+          24,
+          "Anna"
+        ],
+        [
+          25,
+          "Luis"
+        ],
+        [
+          26,
+          "Karin"
+        ]
+      ]
+    },
+    {
+      "title": "Pravila otvorene radionice",
+      "sub": "Informacije za članove",
+      "body": "Prva poseta zahteva besplatno uvođenje od oko 30 minuta. Otvoreno utorak–petak od 16 do 20, subotom 10–14; praznicima zatvoreno. Malo šrafova i eksera uključeno je u članarinu. Drvo i boju doneti ili kupiti na licu mesta. Zaštitne naočare su obavezne uz mašine i mogu se besplatno pozajmiti. Deca mlađa od 14 dolaze sa odraslim. Deset minuta odvojiti za čišćenje, alat vratiti, kvarove odmah prijaviti, predmeti ne ostaju preko noći.",
+      "qs": [
+        [
+          27,
+          "Pri prvoj poseti mora se…",
+          "pohađati uvod.",
+          "kupiti naočare.",
+          "doneti alat."
+        ],
+        [
+          28,
+          "Subotom se zatvara u…",
+          "10.",
+          "14.",
+          "20."
+        ],
+        [
+          29,
+          "Drvo i boja…",
+          "uvek su besplatni.",
+          "ne smeju se donositi.",
+          "donose se ili kupuju."
+        ],
+        [
+          30,
+          "Pokvarene uređaje treba…",
+          "odmah prijaviti osoblju.",
+          "ostaviti preko noći.",
+          "samostalno popraviti bez pitanja."
+        ]
+      ]
+    }
+  ],
+  "readingExamples": {
+    "0": "Nora je ostavila auto u radionici. — Tačno.",
+    "3": "Paul želi razmenu knjiga. — i",
+    "4": "Mara smatra da zabrana nije potrebna. — Ne."
+  },
+  "readingInstructions": [
+    "Pročitajte tekst i označite tačno ili netačno.",
+    "Pročitajte tekstove i izaberite a, b ili c.",
+    "Spojite situacije sa oglasima; ako nema odgovarajućeg oglasa označite 0.",
+    "Da li osoba podržava zabranu telefonskih razgovora u čitaonicama?",
+    "Pročitajte pravila i izaberite a, b ili c."
+  ],
+  "HEARING_DATA": [
+    [
+      1,
+      "Der Zahnarzttermin findet später statt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Termin kod zubara je pomeren na kasnije."
+    ],
+    [
+      2,
+      "Frau Keller soll …",
+      [
+        "ihre Versicherungskarte mitbringen.",
+        "eine E-Mail schreiben.",
+        "zehn Euro überweisen."
+      ],
+      0,
+      "Gospođa Keller treba da…",
+      [
+        "ponese karticu osiguranja.",
+        "napiše mejl.",
+        "uplati deset evra."
+      ]
+    ],
+    [
+      3,
+      "Das Hallenbad ist am Samstag geschlossen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Zatvoreni bazen je u subotu zatvoren."
+    ],
+    [
+      4,
+      "Am Samstag beginnt der Kurs um …",
+      [
+        "8 Uhr.",
+        "9 Uhr.",
+        "10 Uhr."
+      ],
+      2,
+      "U subotu kurs počinje u…",
+      [
+        "8.",
+        "9.",
+        "10."
+      ]
+    ],
+    [
+      5,
+      "Die Durchsage betrifft einen Zug nach Bonn.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Obaveštenje se odnosi na voz za Bon."
+    ],
+    [
+      6,
+      "Der Zug fährt heute von Gleis …",
+      [
+        "2.",
+        "4.",
+        "6."
+      ],
+      1,
+      "Voz danas polazi sa perona…",
+      [
+        "2.",
+        "4.",
+        "6."
+      ]
+    ],
+    [
+      7,
+      "Die Bestellung ist schon vollständig angekommen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Porudžbina je već u potpunosti stigla."
+    ],
+    [
+      8,
+      "Was fehlt noch?",
+      [
+        "Ein Tisch.",
+        "Zwei Lampen.",
+        "Vier Stühle."
+      ],
+      2,
+      "Šta još nedostaje?",
+      [
+        "Sto.",
+        "Dve lampe.",
+        "Četiri stolice."
+      ]
+    ],
+    [
+      9,
+      "Am Nachmittag wird es in der Region trocken.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Popodne će biti suvo."
+    ],
+    [
+      10,
+      "Wie warm wird es höchstens?",
+      [
+        "12 Grad.",
+        "16 Grad.",
+        "21 Grad."
+      ],
+      1,
+      "Najviša temperatura?",
+      [
+        "12 stepeni.",
+        "16 stepeni.",
+        "21 stepen."
+      ]
+    ],
+    [
+      11,
+      "Die Gruppe besucht heute …",
+      [
+        "eine Bäckerei.",
+        "einen Stadtgarten.",
+        "eine Schule."
+      ],
+      1,
+      "Grupa danas posećuje…",
+      [
+        "pekaru.",
+        "gradsku baštu.",
+        "školu."
+      ]
+    ],
+    [
+      12,
+      "Wie lange gibt es das Projekt schon?",
+      [
+        "Seit zwei Jahren.",
+        "Seit fünf Jahren.",
+        "Seit zehn Jahren."
+      ],
+      1,
+      "Koliko dugo postoji projekat?",
+      [
+        "Dve godine.",
+        "Pet godina.",
+        "Deset godina."
+      ]
+    ],
+    [
+      13,
+      "Was sollen die Gäste zuerst tun?",
+      [
+        "Kräuter sammeln.",
+        "Fotos machen.",
+        "Die Geräte im Schuppen ansehen."
+      ],
+      2,
+      "Šta gosti prvo treba da urade?",
+      [
+        "Beru bilje.",
+        "Fotografišu.",
+        "Pogledaju alat u šupi."
+      ]
+    ],
+    [
+      14,
+      "Wer darf Gemüse mitnehmen?",
+      [
+        "Nur Mitglieder.",
+        "Alle Gäste nach Rücksprache.",
+        "Nur Kinder."
+      ],
+      0,
+      "Ko sme poneti povrće?",
+      [
+        "Samo članovi.",
+        "Svi gosti uz dogovor.",
+        "Samo deca."
+      ]
+    ],
+    [
+      15,
+      "Wo treffen sich alle nach der Pause?",
+      [
+        "Am Eingang.",
+        "Unter dem großen Baum.",
+        "Im Gewächshaus."
+      ],
+      2,
+      "Gde se sastaju posle pauze?",
+      [
+        "Na ulazu.",
+        "Ispod velikog drveta.",
+        "U stakleniku."
+      ]
+    ],
+    [
+      16,
+      "Mia hat ihre neue Wohnung schon bezogen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Mia se već uselila."
+    ],
+    [
+      17,
+      "Die Wohnung liegt näher an ihrer Arbeitsstelle.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Stan je bliži njenom poslu."
+    ],
+    [
+      18,
+      "Ein Freund hat ihr beim Umzug geholfen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Prijatelj joj je pomogao pri selidbi."
+    ],
+    [
+      19,
+      "Mia hat ein neues Sofa gekauft.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Mia je kupila novi kauč."
+    ],
+    [
+      20,
+      "Im Haus gibt es einen Aufzug.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "U zgradi ima lift."
+    ],
+    [
+      21,
+      "Mia kennt bereits alle Nachbarn.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Mia već poznaje sve komšije."
+    ],
+    [
+      22,
+      "Mia lädt ihren Kollegen am Freitag ein.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Mia poziva kolegu u petak."
+    ],
+    [
+      23,
+      "Viele Schüler können sich besser konzentrieren, wenn ihr Handy nicht auf dem Tisch liegt.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      1,
+      "Mnogi učenici se bolje koncentrišu kada telefon nije na stolu.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      24,
+      "Digitale Geräte können im Unterricht nützlich sein.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      2,
+      "Digitalni uređaji mogu biti korisni na nastavi.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      25,
+      "Die Regeln sollten gemeinsam besprochen werden.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      0,
+      "O pravilima treba zajednički razgovarati.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      26,
+      "In der Pause sollten Kinder mehr miteinander sprechen.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      1,
+      "Na odmoru deca treba više da razgovaraju međusobno.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      27,
+      "Eltern sollen bei dringenden Problemen das Sekretariat anrufen.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      2,
+      "Roditelji u hitnim situacijama treba da zovu sekretarijat.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      28,
+      "Einige Schulen haben bereits verschiedene Regeln ausprobiert.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      0,
+      "Neke škole već su isprobale različita pravila.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      29,
+      "Ein Verbot ohne Erklärung bringt wenig.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      2,
+      "Zabrana bez objašnjenja malo pomaže.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ],
+    [
+      30,
+      "Für jüngere Kinder sind klare Grenzen besonders wichtig.",
+      [
+        "Moderator",
+        "Frau Berg",
+        "Herr Yilmaz"
+      ],
+      1,
+      "Jasne granice su posebno važne za mlađu decu.",
+      [
+        "Voditelj",
+        "Gospođa Berg",
+        "Gospodin Yilmaz"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören fünf kurze Texte jeweils zweimal. Lösen Sie zu jedem Text zwei Aufgaben.",
+      "sr": "Pet kratkih tekstova, svaki dva puta. Za svaki tekst dva zadatka.",
+      "clips": [
+        0
+      ]
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören eine Führung. Wählen Sie a, b oder c.",
+      "context": "Sie besuchen einen Stadtgarten.",
+      "sr": "Čujete vođenje kroz gradsku baštu. Izaberite a, b ili c.",
+      "clips": [
+        0
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören ein Gespräch. Entscheiden Sie: Richtig oder Falsch.",
+      "context": "Zwei Kollegen unterhalten sich über einen Umzug.",
+      "sr": "Dvoje kolega razgovara o selidbi. Označite tačno ili netačno.",
+      "clips": [
+        0
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören eine Diskussion zweimal. Wer sagt was?",
+      "context": "Moderator, Frau Berg und Herr Yilmaz diskutieren über Handys in der Schule.",
+      "sr": "Diskusija o telefonima u školi. Ko šta kaže?",
+      "clips": [
+        0
+      ]
+    }
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "hearingScripts": [
+    [
+      [
+        "Text eins. Guten Tag, Frau Keller. Hier ist die Zahnarztpraxis Dr. König. Leider kann Ihr Termin morgen um neun Uhr nicht stattfinden. Wir haben für Sie um halb zwölf einen neuen Termin reserviert. Bitte bringen Sie Ihre Versicherungskarte mit. Vielen Dank.",
+        "f"
+      ],
+      [
+        "Text zwei. Liebe Teilnehmerinnen und Teilnehmer des Schwimmkurses. Das Hallenbad ist am Samstag wie gewohnt geöffnet. Allerdings beginnt unser Kurs wegen einer Veranstaltung erst um zehn Uhr statt um neun. Bitte kommen Sie zehn Minuten früher.",
+        "m"
+      ],
+      [
+        "Text drei. Achtung, eine Information für die Reisenden nach Bonn. Der Regionalexpress um vierzehn Uhr zwanzig fährt heute nicht von Gleis zwei, sondern von Gleis vier ab. Die Abfahrtszeit bleibt unverändert.",
+        "f"
+      ],
+      [
+        "Text vier. Guten Morgen, Herr Wagner. Hier ist das Möbelhaus. Ihr Tisch und die beiden Lampen sind bereits bei uns angekommen. Die vier Stühle werden voraussichtlich erst am Donnerstag geliefert. Wir melden uns, sobald alles da ist.",
+        "m"
+      ],
+      [
+        "Text fünf. Das Wetter für unsere Region. Am Vormittag regnet es noch. Ab Mittag ziehen die Wolken weiter, und am Nachmittag bleibt es trocken. Die Höchsttemperatur liegt bei sechzehn Grad. Am Abend kann es wieder windig werden.",
+        "f"
+      ]
+    ],
+    [
+      [
+        "Herzlich willkommen in unserem Stadtgarten! Ich bin Martin und führe Sie heute durch die Anlage. Vor fünf Jahren haben Anwohner dieses Gelände gemeinsam in einen Garten verwandelt. Damals standen hier nur alte Garagen. Heute wachsen hier mehr als zwanzig verschiedene Gemüsearten. Bevor wir zu den Beeten gehen, schauen wir uns zuerst die Geräte im Schuppen an. So sehen Sie, welche Werkzeuge wir gemeinsam benutzen. Bitte pflücken Sie unterwegs nichts ohne Erlaubnis. Gemüse mit nach Hause nehmen dürfen nur Mitglieder, weil sie sich regelmäßig um die Pflanzen kümmern. Kräuter dürfen Sie natürlich riechen und anfassen. Nach unserem Rundgang machen wir eine kurze Pause. Sie können sich unter dem großen Baum ausruhen oder einen Kaffee holen. Danach treffen wir uns alle im Gewächshaus. Dort zeige ich Ihnen, wie wir im Winter junge Pflanzen vorbereiten. Wer möchte, kann anschließend noch Fragen zur Mitgliedschaft stellen.",
+        "m"
+      ]
+    ],
+    [
+      [
+        "Hallo Mia! Hast du den Umzug inzwischen geschafft?",
+        "m"
+      ],
+      [
+        "Ja, seit Sonntag wohne ich in der neuen Wohnung. Ich muss allerdings etwas länger zur Arbeit fahren, weil sie weiter weg liegt als meine alte Wohnung.",
+        "f"
+      ],
+      [
+        "Hast du alles allein getragen?",
+        "m"
+      ],
+      [
+        "Nein, zum Glück hat mir mein Freund Ben geholfen. Die schweren Sachen wären allein unmöglich gewesen.",
+        "f"
+      ],
+      [
+        "Und hast du auch neue Möbel gekauft?",
+        "m"
+      ],
+      [
+        "Nur ein Regal. Mein altes Sofa ist noch gut, also habe ich es mitgenommen. Zum Glück hat das Haus einen Aufzug. Das hat den Umzug viel einfacher gemacht.",
+        "f"
+      ],
+      [
+        "Kennst du deine Nachbarn schon?",
+        "m"
+      ],
+      [
+        "Zwei Familien habe ich schon getroffen, aber die anderen kenne ich noch nicht. Alle wirken freundlich. Sag mal, hast du am Freitagabend Zeit? Ich möchte dich zum Essen einladen und dir die Wohnung zeigen.",
+        "f"
+      ],
+      [
+        "Sehr gerne. Soll ich etwas mitbringen?",
+        "m"
+      ],
+      [
+        "Nein, du musst nichts mitbringen. Komm einfach gegen sieben.",
+        "f"
+      ]
+    ],
+    [
+      [
+        "Moderator: Guten Abend, heute sprechen wir über Handys in der Schule. Einige Schulen haben bereits unterschiedliche Regeln ausprobiert. Bei uns sind Frau Berg, Lehrerin, und Herr Yilmaz, Vater von zwei Kindern. Frau Berg, wie sehen Sie das?",
+        "m"
+      ],
+      [
+        "Frau Berg: Ich beobachte im Unterricht, dass viele Schüler sich besser konzentrieren, wenn das Handy nicht auf dem Tisch liegt. Gerade bei jüngeren Kindern finde ich klare Grenzen besonders wichtig.",
+        "f"
+      ],
+      [
+        "Herr Yilmaz: Ich verstehe das. Aber digitale Geräte können im Unterricht auch sehr nützlich sein, zum Beispiel für Recherchen oder Wörterbücher. Man sollte sie nicht grundsätzlich ablehnen.",
+        "m"
+      ],
+      [
+        "Moderator: Wir haben auch über die Pausen gesprochen. Was passiert dort?",
+        "m"
+      ],
+      [
+        "Frau Berg: In der Pause sollten die Kinder mehr miteinander sprechen, statt ständig auf den Bildschirm zu schauen. Das ist wichtig für ihre sozialen Kontakte.",
+        "f"
+      ],
+      [
+        "Herr Yilmaz: Wenn Eltern ihr Kind dringend erreichen müssen, können sie das Sekretariat anrufen. So war es früher auch. Ein Handy muss dafür nicht ständig eingeschaltet sein.",
+        "m"
+      ],
+      [
+        "Moderator: Die Regeln sollten gemeinsam mit Lehrern, Schülern und Eltern besprochen werden. Dann verstehen alle, warum es sie gibt.",
+        "m"
+      ],
+      [
+        "Herr Yilmaz: Genau. Ein Verbot ohne Erklärung bringt meiner Meinung nach wenig. Kinder müssen verstehen, wann und warum sie digitale Geräte sinnvoll verwenden können.",
+        "m"
+      ]
+    ]
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Ein gemeinsamer Ausflug",
+      "s": "Sie haben am Wochenende mit Ihrem Deutschkurs einen Ausflug gemacht. Eine Freundin aus dem Kurs konnte nicht mitkommen.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie, wohin Sie gefahren sind und was Sie dort gemacht haben.",
+        "Erklären Sie, was Ihnen besonders gefallen hat und warum.",
+        "Schlagen Sie einen gemeinsamen Ausflug vor."
+      ],
+      "to": "",
+      "number": 18,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Einkaufen im Internet",
+      "s": "Sie haben eine Diskussionssendung zum Thema „Einkaufen im Internet“ gesehen. Im Online-Gästebuch lesen Sie folgende Meinung:",
+      "email": "Ich bestelle fast alles im Internet. Das ist bequem und spart Zeit. Aber kleine Geschäfte in der Stadt sind auch wichtig. Deshalb kaufe ich manche Dinge lieber persönlich.",
+      "q": [
+        "Schreiben Sie Ihre Meinung zum Thema (circa 80 Wörter)."
+      ],
+      "to": "Lea",
+      "number": 18,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Termin im Sprachkurs",
+      "s": "Ihr Kursleiter, Herr Weber, möchte am Mittwoch mit Ihnen über Ihre Prüfungsvorbereitung sprechen. Sie können an diesem Tag nicht kommen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Herrn Weber. Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie um einen anderen Termin."
+      ],
+      "to": "Herr Weber",
+      "number": 17,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Bili ste na izletu sa kursom. Prijateljica nije mogla da dođe. Opišite izlet, objasnite šta vam se najviše dopalo i zašto, predložite zajednički izlet. Oko 80 reči.",
+    "Gledali ste diskusiju o kupovini preko interneta. Lea smatra da je onlajn kupovina praktična, ali da su važne i male prodavnice. Napišite svoje mišljenje, oko 80 reči.",
+    "Profesor Weber želi u sredu razgovor o pripremi ispita. Ne možete doći. Izvinite se, navedite razlog i zamolite za drugi termin. Oko 40 reči."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Einen Lernnachmittag organisieren",
+      "situation": "Ihre Deutschprüfung ist in zwei Wochen. Sie möchten mit Ihrer Gesprächspartnerin oder Ihrem Gesprächspartner einen gemeinsamen Lernnachmittag für den Kurs organisieren.",
+      "instruction": "Machen Sie Vorschläge, reagieren Sie darauf und treffen Sie gemeinsam Entscheidungen.",
+      "points": [
+        "Wann und wo treffen?",
+        "Welche Aufgaben üben?",
+        "Welche Materialien mitbringen?",
+        "Wer informiert die anderen Teilnehmer?",
+        "…"
+      ],
+      "sr": "Ispit je za dve nedelje. Organizujte zajedničko popodne za učenje: vreme, mesto, zadaci, materijali i obaveštavanje ostalih."
+    },
+    "part2": {
+      "instruction": "Wählen Sie ein Thema. Präsentieren Sie es anhand der fünf Folien.",
+      "themes": [
+        {
+          "title": "Soll man öfter mit dem Fahrrad fahren?",
+          "quote": "„Kurze Wege, weniger Autos?“",
+          "sr": "Treba li češće voziti bicikl?",
+          "home": "Fahrradfahren in meinem Heimatland"
+        },
+        {
+          "title": "Lernen mit digitalen Medien",
+          "quote": "„Mit dem Handy für die Prüfung lernen?“",
+          "sr": "Učenje uz digitalne medije",
+          "home": "Digitale Medien in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Rückmeldung und Fragen",
+      "afterOwn": "Antworten Sie auf Rückmeldungen und Fragen zu Ihrer Präsentation.",
+      "afterPartner": [
+        "Geben Sie eine kurze Rückmeldung zur Präsentation.",
+        "Stellen Sie eine passende Frage."
+      ],
+      "sr": "Odgovorite na komentare i pitanja o svojoj prezentaciji. Dajte komentar na prezentaciju partnera i postavite pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  }
+}
