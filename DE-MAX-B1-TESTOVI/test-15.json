@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Andrea",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Benutzungsordnung",
   "writingGuestLabel": "Emily",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Meine Erlebnisse",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "25. September Letzten August war ich zu Besuch bei meinem Onkel in Michelstadt. Michelstadt ist ein kleines, mittelalterliches Städtchen im Odenwald. Es ist sehr malerisch und … da ist meistens nicht viel los. Hinzu kam, dass der letzte Sommer ziemlich verregnet war. Die meiste Zeit verbrachte ich mit Stubenhocken. Nicht gerade anregend!! Doch an einem Samstag schlug meine Tante vor, dass wir abends zum Michelstädter Altstadtfest gehen. Ich machte mir zwar keine große Hoffnung auf gute Unterhaltung, aber da ich nichts Besseres zu tun hatte und das Wetter ausnahmsweise gut war, stimmte ich zu. Das Fest fand im Zentrum statt, das für den Verkehr gesperrt war. Wir konnten also nicht mit dem Auto in die Innenstadt fahren und mussten zu Fuß gehen. Unterwegs erlebte ich schon die erste Überraschung. Die Geschäfte waren alle auf, Straßen und Gassen waren mit Kerzen erleuchtet. Es war „lange Einkaufsnacht''. Wir bummelten durch die Straßen, sahen uns die Attraktionen an, die der Gewerbeverein organisiert hatte, und ließen uns ein-zwei Schnäppchen nicht entgehen. Schließlich kamen wir auf den Hof der Michelstädter Burg-Kellerei, den Ort, wo das Herz des Altstadtfests schlug. Hier waren Tische und Bänke aufgestellt, an denen schon viele Leute saßen. Man grüßte sich, saß beisammen, amüsierte sich … eine tolle Stimmung. Für das leibliche Wohl war bestens gesorgt: Bratwurst, Currywurst, Pommes, Erbsensuppe mit Bockwurst - und natürlich Bier von der heimischen Brauerei. Und ab 21.00 Uhr spielte eine Rock-'n'-Roll-Band live. In Michelstadt war wirklich was los. Doch das war nicht alles. Meine Tante drängte uns. Wir sollten weiter zum „Schwiegermutterbrunnen\", denn da gab eine Gruppe, die Art Artistica, eine Show. Eigentlich wollte ich nicht weg, weil die Musikband super spielte. Aber sie bestand so sehr darauf, dass wir nachgaben. Und sie hatte recht. Die Artistengruppe bot eine Show mit Feuer-Acts. Es war sehr eindrucksvoll. In der sommerlichen Nacht sah man die Artisten ihre Kunststücke vorführen und man hörte nur das Knistern und Zischen des Feuers. Es war ein einmaliges Schauspiel. Zu Fuß kehrten wir in der mondhellen Nacht langsam nach Hause zurück. Ich werde dieses Fest nie vergessen und kann nur jedem empfehlen: Auch Michelstadt im Odenwald ist eine Reise wert (besonders im August!!) Eure Nicole",
+          "example": "In Michelstadt kann man oft etwas erleben.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Auf dem Fest konnte man sich trotz des schlechten Wetters gut unterhalten.",
               "Richtig",
               "Falsch",
               1,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "Im Stadtzentrum durften während des Fests keine Privatwagen fahren.",
               "Richtig",
               "Falsch",
               0,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "EJ In der „langen Einkaufsnacht\" waren nur wenige Läden geschlossen.",
               "Richtig",
               "Falsch",
               1,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Die Speisen bot die heimische Brauerei umsonst an.",
               "Richtig",
               "Falsch",
               1,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Die Artisten zeigten ihre Feuer-Show zu lauter Musik.",
               "Richtig",
               "Falsch",
               1,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "Nicole meint, es lohnt sich, Michelstadt zu besuchen.",
               "Richtig",
               "Falsch",
               0,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Die Alten wollen kein Internet?",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Die Alten wollen kein Internet rotz des gern verbreiteten Bildes vom mun- T ter surfenden Senior sind es die Haushalte älterer Bürger, die zu einer stillstehenden Statistik der Online-Haushalte in der Schweiz führen : Laut Bundesamt für Statisti k wollen diese 20 Prozent partout nicht online gehen. Damit liegt die Schweiz hinter den skandinavischen Ländern und den Niederlanden, wo insgesamt mehr private Haushalte Internet haben als bei uns. Dafür gibt es verschiedene Gründe. Bei einer Befragung wurden mangelndes Interesse, wenig\n\nFachkenntnis oder kein Selbstvertrauen von den älteren Menschen angegeben. Fachleute nehmen auch an, dass den Senioren der spielerische Kon takt zum Internet fehlt. Sie sind einfach nicht damit aufgewachsen und zögern, die neuen Medien jetzt noch kennenzulernen. Aber in der Befragung zeigte sich auch, dass jüngere Internetbenutzer in der Schweiz sich über verschiedene Gefahren Sorgen machen. Im Vordergrund steht hier die Angst vor Viren, gefolgt von der Furcht davor, dass persönliche Informationen in falsche Hände kommen, die Angst, dass über das Internet ihre Kreditkarten von Kri minellen benutzt werden, oder vor Risiken in Zusammenhang mit Kindern. Allerdings greifen die Schweizer Online-Nutzer auch zu Schutzmassnahmen. 80 Prozent von ihnen haben eine Sicherheitssoftware, aber nur 30 Prozent der Haushalte mit Kindern nutzen ein Kinderschutzprogramm für ihren Computer. aus einer Schweizer Zeitung",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es darum, …",
+              "dass die Schweizer im Internet vor allem spielen.",
+              "wie sich die Zahl der Online-Haushalte in der Schweiz entwickelt.",
+              "warum Kinder vor dem Internet geschützt werden müssen.",
               1,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Senioren …",
+              "haben selten Computerkenntnisse.",
+              "benutzen Schutzprogramme für ihre Computer.",
+              "haben Angst vor Computerviren.",
               0,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In den Niederlanden …",
+              "gibt es die gleichen Probleme mit dem Internet wie in der Schweiz.",
+              "haben mehr Haushalte Internet als in der Schweiz.",
+              "spielen ältere Leute viel im Internet.",
               1,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "In der Schweiz… · haben 80 Prozent der Haushalte Internet. · haben nur wenige Internetnutzer Schutzprogramme gegen Viren. · surfen ältere Menschen gern im Internet."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Essen als Medizin",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Essen als Medizin Stark im Trend liegt zurzeit Functional- Food. Das ist Essen, das nicht nur satt macht, sondern auch für die Gesundheit sorgt. Dazu gehören beispielsweise cholesterinsenkende Drinks, mit Omega- 3-Fettsäuren versetzte Margarine oder auch Fertiggerichte mit Vitaminzusätzen. Der Weltmarkt für Functional-Food-Produkte wird derzeit auf über 80 Milliarden Euro geschätzt. In Deutschland und in Österreich dürfte der Anteil funktioneller Lebensmittel rund drei Prozent des Gesamtabsatzes betragen, und das ist nicht wenig. Wie lässt sich der zunehmende Konsum von Functional-Food begründen? Immer mehr Menschen erklären die Gesundheit zu ihrem höchsten Gut: Sie wollen vorbeu-\n\ngen oder reparieren, ohne auf Genuss zu verzichten. Auf diesen Wunsch setzt die Werbung, um den Verkauf solcher Produkte zu erhöhen. Sie betont in ihren Anzeigen und Werbespots, dass Functional- Food sowohl gut schmeckt, als auch der Gesundheit nützt. Die Käufer bekommen das Gefühl, durch Essen gesünder zu leben. Allerdings zwingen die Gesetze der Europäischen Union die Firmen, die in der Werbung genannte gesundheitsfördernde Wirkung auch wissenschaftlich zu beweisen. Und sollte sich bei Tests herausstellen, dass zum Beispiel versprochene zusätzliche Vitamine nicht in den Lebensmitteln zu finden sind, wird dieser Firma verboten, weiterhin damit zu werben. aus einer österreichischen Zeitung",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es darum, …",
+              "dass man sich gesund ernähren sollte.",
+              "dass die Menschen lieber viel essen als Medikamente oehmen.",
+              "warum Functional-Food beliebt ist.",
               2,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Gesundheit …",
+              "interessiert nur sehr wenige Menschen.",
+              "ist für immer mehr Menschen das Wichtigste.",
+              "zwingt manche Personen, Functional-Food zu essen.",
               1,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Functional-Food …",
+              "ist in.",
+              "ist nicht wirklich gesund.",
+              "wird in Deutschland ohne jede Werbung verkauft.",
               0,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Einige Personen aus Ihrem Bekanntenkreis interessieren sich besonders für die Probleme unserer Zeit und möchten aktiv Hilfe leisten. Sie suchen nach passenden Möglichkeiten. Anzeige Beispiel l!J Annita hat zwei Mäntel, die ihr nicht mehr passen. Sie sind in gutem Zustand, deshalb CI] möchte sie sie nicht wegwerfen.",
+          "example": "Annita hat zwei Mäntel, die ihr nicht mehr passen. Sie sind in gutem Zustand, deshalb CI] möchte sie sie nicht wegwerfen.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "Helfende Hände herzlich willkommen\n\n                                                           \"*\n       Sie können gut vorlesen oder spielen gerne mit Kindern?\n       Sie wollen Ihre Erfahrung aus dem Beruf an ~\n       einen Schüler weitergeben? Dann sind Sie •         •\n       unser Typ: Bringen Sie Ihre Talente ein in \"\"      o :ri;:I\\.\n                                                                     0\n       das Angebot der Caritas. Viele alte und junge, kranke\n                    und behinderte Menschen freuen sich                \\\n\n\n\n\n        a\n                    auf die Zeit, die Sie ihnen schenken.             ~    Ä RZTE OHNE GRENZEN e.V. • Am Kö llnische n Park 1\n                                                                           10179 Be rlin • www.aerzte-ohne- grenzen.de\n\n                     Informieren Sie sich unter ~             1'~          Spendenkonto 97 o 97\n                                                                                                 1\n                                                                           Bank für           ~\n                     www.caritas.de ~- ..-- ra_M                           Sozialwirtschaft ~  I' A ~\n                                                                                                    MEOECINHANlFRONTIERES\n      ~                                      ~                             BLZ 370 205 00\n\n\n\n\ne\n                                                               \"                                    ...,.....- ÄRZTE OHNE GRENZEN e.V.\n                                      ~\n\nDu bist gerne in der Natur und möchtest dich für ihren                                                                     Deutsches\n     Schutz einsetzen?                                                                                                          Rotes\n     Dann bist du bei der NAJU genau ri chtig! W erde zusammen mit\n                                                                                                                                Kreuz\n     75.000 anderen l<indern und jugendlichen akt iv für die Natur!\n     www.NAJU.de\n                                                                                   ~\n                                                                                                               Bitte daran denken:\n     Die NJlursrh11t1juqmd (NAJU) i~t diP /llC\"J<'!ldor911nis11tion dPs NABU und\n     dcutschlandweit der qroßtc Kinder- \\lnd Jugendverband irn Natur- und\n     Umwclt.;;rhul7.\n                                                                                                               Altkleidersammlung im\n     NAJU im NABUJC hari 1 e~ 1 rc1nc 31!0 117 Bcrlinj030 284984-1900\n     NAJU~NA IU.d c 1Mvw.NAfU.dc 1 filc.cbookcorn/ natursdul zjugrnd\n                                                                                   NAJU                       Auftrag des DRK - alle vier\n                                                                                                              Wochen zusammen mit der\n                                                                                                                    blauen Tonne.\n\n\n                                                                                        Verschenken Sie eine\n                                                                                           Mitgliedschaft im\n\n\n\n                                                                                                          und gleichzeitig damit etwas Gutes für den\n                                                                                     Erhalt und Schutz unserer Natur und Umwelt tun? Ihr Geschenk\n                                                                                     soll si nnstiftend und etwas „anders\" als andere Geschenke sein?\n                                                                                     Dann verschenken Sie doch eine Mitgliedschaft im NABU!\n                ) ) )        ~ommen Sie doc~ ( ( (\n                                                                                     Der Beschenkte wird sich freue n.\n                            einfach mal vorbei!\n                                                                                     Für weitere In forma tionen klicken Sie hier:\n       Bürgerinitiative Ausländische Mitbü rgerinnen e.V.\n\n\n\n\ng    Häusliche Pflege ~                                                                Ihr- Bab~ i<;t vn<;\n     Brauchen Sie Hilfe bei Ihrer Körperpflege und\n     ärztlich verordnete Behandlungen? An 7 Tagen\n     in der Woche bieten unsere Pfleger und Sozial-                                    nickt+ <;c.hnvppe.!\n     arbeiter unseren Kunden Hilfe in jeglicher\n                                                                                       Deshalb gibt's für junge Familien\n\n\n\n\n    h~~~~~~~~~\n                                                                                       unsere Schnuppermitgliedschaft.\n                                                                                       Ein Jahr kostenlos. Wenn Sie uns diese Anzeige schicken, er-\n                                                                                       fahren Sie mehr und bekommen gratis Umwelttipps für Eltern.\n\n                                                                                                      Bund für Umwelt und Naturschutz Deutschland\n                                                                                                                 53333 Bonn, Fax 02 28 300 79 40\n       Petersstraße 50 · 41717 Viersen                    ~\n             Telefon 0 2162/1 76 78\n\n\nqJ- ---------------------------,\n    Ga,D K~KS e.V. www.keks.org\n    Sommerrainstr. 61 • 70347 Stuttgart • Telefon 07 11 / 9 65 78 68\n\n    Wenn jeder Bissen im Hals stecken bleibt ...\n    Wir helfen und unterstützen bundesweit Kinder, die\n    wegen einer kranken Speiseröhre nicht essen können.\n                                                                                           Schreiben Sie uns unter\n                                                                                           Kennwort: „Nach barschaftsh ilfe\"\n    Spendenkonto: Baden-Württembergische Bank\n                                                                                           Postfach 712007, 81475 München\n\n\n\n                                                                                                                                                         e\n                  BLZ 600 507 0 •Kto.-Nr. 1230450\n                                                                                           Postkarte genügt. Absender nicht vergessen.",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Frau Wickert hat ein Herz für Kinder. Sie möchte eine Geldsumme für eine Organisation geben, die sich besonders um Kinder in Deutschland kümmert.",
               "i",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Herr Geiger ist Biologielehrer. Er will das Interesse seiner Schüler für die Natur und ihren Schutz wecken.",
               "c",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Tobias ist ein Tier- und Naturfreund. Weil er in zwei Wochen Geburtstag hat, sucht sein Freund Lukas nach einem Geschenk.",
               "f",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Sara hat viele ausländische Freunde in der Nachbarschaft und möchte aktiv für das friedliche Zusammenleben von Menschen aus verschiedenen Ländern arbeiten.",
               "e",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Frau Anders will etwas für junge Familien tun, die arm sind.",
               "0",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Philipp ist Krankenpfleger. Er würde sein Wissen gern für die Hilfe behinderter Menschen 0 einsetzen.",
               "a",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Gabriel ist vor ein paar Monaten Vater geworden. Er und seine Frau interessieren sich für den Umweltschutz und möchten auch ihr Kind dazu erziehen.",
               "h",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person dafür, dass Schü ler unter 18 Jahren schon studieren dürfen?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person dafür, dass Schü ler unter 18 Jahren schon studieren dürfen?",
+          "example": "Andrea",
+          "comments": [],
+          "commentSource": "Beispiel Die einen müssen Wartesemester in Kauf              fJJ Bei uns gibt es das noch nicht. Ich kann mir aber\n     nehmen, um einen Studienplatz zu bekommen und wer-           vorstellen , dass es besonders für begabte Schüler ein\n     den älter und älter. Die anderen hingegen werden besser      gutes Angebot ist. Diese jungen Leute werden in der\n     behandelt: Sie dürfen schon als Schüler studieren. Wie       Schule sowieso unterfordert und müssen sich kaum\n     unfair. Das erscheint mir eine verkehrte Welt zu sein.       anstrengen . Dabei brauchen sie eine Herausforderung,\n     Andrea, 22, Germersheim                                      um viel zu leisten . Unsere Gesellschaft braucht diese\n                                                                  Menschen . Warum dann bis zur Matura mit dem Studium\n     EiJ Da gibt es grundsätzlich ein Problem: Die Univer-        warten?\n     sitäten sind auf einmal verantwortlich für Minderjähri -     Chiara, 30, Klosters\n     ge! Stellt die Uni dann „Aufpasser\" ein, die immer bei\n     diesen Jugendlichen sind und auf sie aufpassen? Das ist      flJ Mit 16 oder 17 sind die Jugend lichen ja noch in\n     doch verrückt! Ein Glück, dass ich eben jene Universität     der Pubertät. Die interessieren sich doch nur dafür, wie\n     vor Kurzem verlassen habe. Und wie würde das denn            sie aussehen und ob sie cool sind. In dem Alter ist man\n     vom Recht her geregelt werden? Kommt mir alles sehr          doch noch gar nicht reif für ein Studium . Ich kann nicht\n     utopisch vor.                                                glauben, dass so junge Menschen schon ernsthaft dabei\n     Petra, 27, Koblenz                                           sind. Nicht umsonst sollte man dafür erwachsen sein.\n                                                                  Reiner, 22, Kitzbühel\n     fll Selbst den Bibliotheksausweis kann ich als Student\n     unter 18 nicht einfach so beantragen . Ich brauche die\n     Unterschrift meiner Mutter oder meines Vaters. Beson-\n                                                                  m    Bei mir ist das Studium schon länger her. Ich kann\n                                                                  nur sagen, es war eine schöne Zeit, auch weil man\n     ders umständlich ist auch , dass ich mich nicht über das     intensiv mit anderen zusammenarbeitete, die ähnliche\n     Online-System der Uni für Prüfungen anmelden kann .          Interessen hatten . Das motiviert und erweitert den eige-\n     Stattdessen muss ich persönlich bei der Professorin          nen Horizont. Wenn diese Erfahrung nun schon zeitlich\n     vorbeigehen . Trotzdem lohnt es sich .                       früher im Leben gemacht wird, umso besser.\n     Willi, 17, Stuttgart                                         Helen, 45, Braunschweig\n\n     fl Die wichtigsten Erfahrungen macht man doch in             fD Hier in der Nähe gibt es das nicht. Scheint mir aber\n     der Praxis. Viel richtiger wäre, dass alle jungen Leute in   wert zu sein, es mal zu testen . Ich weiss nur nicht, wie\n     ihrem Leben etwas Kon kretes lernen, auch bevor sie stu-     man dann nebenbei noch die Verpflichtungen des Gym-\n     dieren . Die Praxis wird sie im Leben weiterbringen, nicht   nasiums zeitlich schafft. Oder bekommen diese Schüler\n     die Theorie. Egal wie alt sie sind. Es bringt nichts, dass   schulfrei? Bei uns ist jedenfalls neben den Schulstunden\n     sie nur studieren. Dieses Programm ist diesem Gedan ken      nicht mehr viel Zeit für anderes.\n     ganz entgegengesetzt.                                        Ferdinand, 16, Andermatt\n     Torsten, 58, Innsbruck",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Petra",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Willi",
               "Ja",
               "Nein",
               0,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Torsten",
               "Ja",
               "Nein",
               1,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Chiara",
               "Ja",
               "Nein",
               0,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Reiner",
               "Ja",
               "Nein",
               1,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Helen",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Ferdinand",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Benutzungsordnung",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Benutzungsordnung Einschreibung Die Bibliotheken der Pestalozzi-Bibliothek Zürich (PBZ) steht allen Interessierten zur Benutzung offen. Gegen Vorlage eines amtlichen Ausweises wird eine persönliche Bibliothekskarte ausgestellt, die bei jeder Ausleihe mitzubringen ist. Die Bibliothekska1te ist nicht übertragbar, auch nicht innerhalb der Familie oder des Haushalts. Bei Personen ohne dauerhaften Wohnsitz in der Schweiz kann die Ausleihe eingeschränkt werden. Adress- und Namensänderungen sowie der Verlust der Bibliothekskarte sind umgehend zu melden. Ein Ersatzausweis kann gegen eine Gebühr bezogen werden. Benutzung Es können maximal 25 Artikel (Bücher, Zeitschriften, CDs oder DVDs) gleichzeitig ausgeliehen werden. Die Ausleihdauer beträgt in der Regel 4 Wochen. Für bestimmte Artikel (wie beispielsweise DVDs) kann die Bibliothek abweichende Leihfristen festlegen. Eine zweimalige Verlängerung ist möglich. Ausgenommen sind reservie1te Artikel. Die Verlängerung kann in der Biblio-\n\nthek, telefonisch oder online via Internet erfolgen. Ausgeliehene Artikel können reserviert werden. Sobald die reservierten Artikel bereitstehen, wird dies telefonisch oder per SMS mitgeteilt. Die Artikel sind dann innerhalb einer Woche abzuholen. Für Reservationen wird eine Gebühr erhoben. Ebenso können gegen Gebühr Artikel, die nicht im lokalen Bestand vorhanden sind, bei einer anderen Bibliothek der PBZ zur Ausleihe besorgt werden, mit Ausnahme von DVDs. Haftung Kundinnen und Kunden sind für die ausgeliehenen Artikel verantwmtlich und zu schonendem Umgang mit dem Bibliothekseigentum verpflichtet. Bei Beschädigung oder Verlust werden neben den Kosten für Reparatur oder Ersatz auch Bearbeitungsgebühren verrechnet. Schäden dürfen nicht selbst repariert werden. Wer die Bestimmungen der Bibliothek nicht beachtet oder sich ungebührlich verhält, kann vorübergehend oder gänzlich von der Benutzung ausgeschlossen werden.",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Wenn man etwas reservieren lässt, …",
+              "muss man die Artikel eine Woche nach Reservierung abholen.",
+              "muss man die Artikel bei einer anderen Bibliothek der PBZ abholen.",
+              "muss man dafür einen Geldbetrag zahlen.",
               2,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Bei Nichtbeachtung der Bibliotheksbestimmungen …",
+              "muss man eine Strafgebühr zahlen.",
+              "kann es sein, dass man die PBZ nicht mehr benutzen darf.",
+              "muss man sofort alle ausgeliehenen Artikel zurückgeben.",
               1,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Man kann …",
+              "auch DVDs reservieren lassen.",
+              "einmal im Monat bis zu 25 Artikeln ausleihen.",
+              "auch reservierte Artikel verlängern lassen.",
               0,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Um die PBZ benutzen zu können, …",
+              "muss man in Zürich wohnen.",
+              "muss man jedes Mal die Bibliothekskarte bei sich haben.",
+              "braucht man eine Bibliothekskarte pro Familie oder Haushalt.",
               1,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Auf der A 1 ist ein Unfall passiert.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Warum gibt es Stau?",
       [
-        "a",
-        "b",
-        "c"
+        "Weil das Wetter schlecht ist.",
+        "Weil auf der Autobahn gebaut wird.",
+        "Weil eine Ausfahrt geschlossen ist."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Sie hören eine Information eines Fotostudios.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "An welchem Tag ist das Haus geschlossen?",
       [
-        "a",
-        "b",
-        "c"
+        "Am Montag.",
+        "Am Dienstag.",
+        "Am Mittwoch."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Sie hören Tipps zu Freizeitaktivitäten für Jugendliche.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      "Für welche Veranstaltung muss man sich vorher anmelden?",
       [
-        "a",
-        "b",
-        "c"
+        "Für die Ausstellung.",
+        "Für die Fahrt mit dem Schneemobil.",
+        "Zum Skifahren."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "In Augsburg findet ein Weihnachtsmarkt statt.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Wie lange ist der Christkindlesmarkt in Betrieb?",
       [
-        "a",
-        "b",
-        "c"
+        "Länger als einen Monat.",
+        "Weniger als einen Monat.",
+        "135 Tage."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie hören einen Polizeibericht.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Wer konnte die Besitzerin der Katze befreien?",
       [
-        "a",
-        "b",
-        "c"
+        "Der Schlüsseldienst.",
+        "Ein Nachbar.",
+        "Die Polizei."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Wie lange dauert die Rundfahrt?",
       [
-        "a",
-        "b",
-        "c"
+        "Zwanzig Minuten.",
+        "Fünfzehn Minuten.",
+        "Neunzig Minuten."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Auf der Mozart-City-Tour besichtigt man …",
       [
-        "a",
-        "b",
-        "c"
+        "das Wohnhaus Mozarts.",
+        "das Geburtshaus Mozarts.",
+        "das Schloss Leopoldskron."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Von wem wurde das Mozarteum gegründet?",
       [
-        "a",
-        "b",
-        "c"
+        "Von Mozart.",
+        "Von Wissenschaftlern.",
+        "Von Salzburgern."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "IEJ Wem gehörte das Geburtshaus Mozarts?",
       [
-        "a",
-        "b",
-        "c"
+        "Der Familie Mozart.",
+        "Einern Händler.",
+        "Mozarts Nachbarin."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "Was sieht man in dem Museum?",
       [
-        "a",
-        "b",
-        "c"
+        "Mozarts Kinder-Violine.",
+        "Mozarts Klavier.",
+        "Möbel der Familie Mozart."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "lsabella hat von ihren Eltern ein neues Handy bekommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "lsabella zeigt Jonas Fotos auf ihrem Handy.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "lsabella fährt gern auf die Chalkidiki.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "lsabella mag Andreas.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "Jonas ist dieses Jahr allein mit seiner Schwester verreist.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "lsabellas Eltern sind nicht so sportlich wie die Eltern von Jonas.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Jonas findet Ferien am Strand langweilig.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "Fast alle Schüler finden Herrn X sympathisch.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "Eine Minderheit der Schüler ist mit dem Gerichtsurteil nicht einverstanden.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "fl1 Die verletzte Schulter des Lehrers spielte eine wichtige Rolle für das Gerichtsurteil.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Der Lehrer hatte nicht die Absicht, die Schülerin zu schlagen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Das Mädchen wollte, dass der Lehrer seine Arbeit verliert.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Das Mädchen und seine Freunde sind nicht in die Klasse integriert.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Die Klasse macht heute außerhalb des Unterrichts nichts gemeinsam.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Die ersten Tage der Klassenfahrten waren immer ein bisschen schwierig.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderatorin",
+        "Lara",
+        "Simon"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie nehmen an der Mozart-City-Tour teil.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie fahren mit der Straßenbahn und hören, wie sich zwei Jugendliche über die Ferien unterhalten.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Die Moderatorin der Radiosendung „School for you\" diskutiert mit den Schülern Lara und Simon zum Thema: „Darf ein Lehrer einen Schüler schlagen?\"",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "11!1Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie fahren mit der Straßenbahn und hören , wie sich zwei Jugendliche über die Ferien unterhalten.\n\n\n\n     ED lsabella hat von ihren Eltern ein neues Handy bekommen.               (   Richtig   ) (   Falsch\n\n\n\n     m    lsabella zeigt Jonas Fotos auf ihrem Handy.                         [   Richtig   ) (   Falsch\n\n\n\n     ID lsabella fährt gern auf die Chalkidiki.                               (   Richtig   ) [   Falsch\n\n\n\n     ß!l lsabella mag Andreas.                                                (   Richtig   ) (   Falsch\n\n\n\n     E!J Jonas ist dieses Jahr allein mit seiner Schwester verreist.          (   Richtig   ) (   Falsch\n\n\n\n     fD lsabellas Eltern sind nicht so sportlich wie die Eltern von Jonas.    (   Richtig   ) (   Falsch\n\n\n\n     fa Jonas findet Ferien am Strand langweilig.                             [   Richtig   ) [   Falsch\n\n\n\n\ne    Ze rtifi kat Bl neu",
     "12": "Teil 4\n                                                                                            @\n~Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n    Aufgaben.\n    Ordnen Sie die Aussagen zu: Wer sagt was?\n    Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Die Moderatorin der Radiosendung „School for you\" diskutiert mit den Schülern Lara und Simon\n    zum Thema: „Darf ein Lehrer einen Schüler schlagen?\"\n\n\n\n                                                               Moderatorin    Lara        Simon\n    Beispiel\n    l!JDas Gericht hat gegen die Entlassung des Lehrers\n                                                                   ~          (fil          0\n       entschieden.\n\n\n    fl Fast alle Schüler finden Herrn X sympathisch.               0          (fil          0\n\n    fZI Eine Minderheit der Schüler ist mit dem Gerichts-          0          (fil          0\n          urteil nicht einverstanden.\n\n\n    fl1 Die verletzte Schulter des Lehrers spielte eine            0          (fil          0\n          wichtige Rolle für das Gerichtsurteil.\n\n\n    fIJ Der Lehrer hatte nicht die Absicht, die Schülerin zu       0          (fil          0\n          schlagen.\n\n\n    fl Das Mädchen wollte, dass der Lehrer seine Arbeit            0          (fil          0\n          verliert.\n\n\n    fIJ Das Mädchen und seine Freunde sind nicht in die            0          (fil          0\n          Klasse integriert.\n\n\n    fD Die Klasse macht heute außerhalb des Unterrichts            0          (fil          0\n          nichts gemeinsam.\n\n\n    EI!J Die ersten Tage der Klassenfahrten waren immer ein        0          (fil          0\n          bisschen schwierig .\n\n\n\n\n                                                                                     Zertifikat Bl neu   e"
   },
-  "pdfFile": "14. modelsatz.pdf"
+  "pdfFile": "14. modelsatz.pdf",
+  "nativeSourceLayout": true
 }

@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Jana",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Hausordnung für Jugendherbergen in Österreich",
   "writingGuestLabel": "Lena",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Reisebericht London (für Teenager)",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Ich und meine zwei Freundinnen wollten London erleben, wie es nicht im Reiseführer steht. Unser Abenteuer begann mit einer Busfahrt in einem roten Doppeldecker: Linie 15. Mit einer Tageskarte kriegt man da die Sehenswürdigkeiten fast zum Nulltarif. Trafalgar Square, St. Paul's Cathedral bis hin zum Tower of London. Aber was uns vorerst mehr beeindruckt hat als die Sehenswürdigkeiten, war der riesige Strom aus Bussen, Taxis und Radfahrern um uns herum. Ausgestiegen sind wir in der Nähe der Markthallen von Covent Garden. Das ist ein Einkaufszentrum. Meine Freundinnen wollten gern shoppen. Es gab auch tatsächlich viele Souvenirs, T-Shirts und Schmuck, aber wir haben uns sehr über die Preise geärgert. Viel witziges Design, aber keine Schnäppchen. Dafür gab es eine Menge Straßenkünstler, besonders junge Musiker. Wir haben ein wenig zugehört, sind dann jedoch weitergegangen. Unser Taschengeld wollten wir lieber nicht auf der Straße lassen. Am Südufer der Themse in der Nähe der Tower Bridge war viel los: Skater, fliegende Händler und Jogger. London live! Wir sahen sogar eine Schulklasse mit den altmodischen Uniformen, wie sie hier üblich sind. Ich könnte mir gar nicht vorstellen, so rumzulaufen. Der Besuch der Tower Bridge ist kostenpflichtig. Auf dem Fußgängerweg zwischen den Türmen über der Themse blieben wir hinter Glas. Das fanden wir enttäuschend. Auch die Brückenausstellung war völlig uninteressant. Den Tower oder Madame Tussauds Wachsfigurenkabinett hätten wir gern besichtigt, aber ohne Vorbestellung kann man das vergessen: zu voll, zu teuer. Notting Hili war allerdings echt cool. Der Stadtteil ist berühmt für seinen Obst- und Gemüsemarkt, die Antiquitäten und Szeneläden. Und fast jedes Reihenhaus hat eine andere Farbe. Hier haben wir auch endlich einige interessante Mitbringsel kaufen können. ·Nach einer kurzen Stärkung bei McDonald's sind wir schließlich in den Hyde-Park, haben uns auf die Liegestühle gesetzt und den Reitern, kickenden Jugendlichen und graubraunen Eichhörnchen zugeschaut. Wir waren ziemlich müde. Eins steht für uns fest: London ist für Teenager eine super Stadt. Wir kommen bestimmt wieder. Mia Baumgartner, 16",
+          "example": "Die drei Teenager sind mit dem Bus durch London gefahren.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Die Tageskarte hat nichts gekostet.",
               "Richtig",
               "Falsch",
               1,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "In London war viel Verkehr.",
               "Richtig",
               "Falsch",
               0,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "In Covent Garden wollten die Jugendlichen einkaufen, aber alles war zu teuer.",
               "Richtig",
               "Falsch",
               0,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Der Besuch der Tower Bridge hat den Mädchen nicht gefallen.",
               "Richtig",
               "Falsch",
               0,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "In Notting Hili haben sie Obst gekauft.",
               "Richtig",
               "Falsch",
               1,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "Im Hyde-Park haben sie sich ausgeruht.",
               "Richtig",
               "Falsch",
               0,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Lange Nacht der Museen",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Lange Nacht der Museen Wollen Sie in der Nacht in den Räumen des Alten Museums neben antiken Vasen und Schätzen ein klassisches Konzert hören? Wären vielleicht eine Nachtwanderung im Wald und der Besuch des Waldmuseums für Sie interessant? Oder sind Sie lieber im Museum für Film und Fernsehen zu später Stunde auf Spurensuche nach\n\neinem unvollendeten Romy-Schneider-Film? Da~ können Sie alles auch dieses Jahr bei der „Langen Nacht der Museen\" in Berlin. Eine inzwischen in vielen deutschen Städten angebotene Attraktion, die 1997 in den Museen der Hauptstadt geboren wurde. Zweimal im Jahr, im Januar und im August, öffnen viele Museen in Berlin ihre Tore auch für einen Nachtbesuch, der bis um 2 Uhr dauern kann. Um von einem Museum zum anderen zu gelangen, gibt es für die Nachtschwärmer auch einen Bus- Shuttle-Service, der im Ticket inbegriffen ist. Es dürfen mit diesem Ticket auch alle regulären Verkehrsmittel mitbenutzt werden. Schüler und Studenten können ermäßigte Karten bekommen und Kinder unter 12 Jahren dürfen sogar umsonst die Lange Nacht genießen. aus einer deutschen Zeitung",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es darum, dass …",
+              "man nachts umsonst zu den Museen fahren kann.",
+              "an zwei Tagen im Jahr die Nächte besonders lang sind.",
+              "die Museen Berlins eine besondere Idee hatten.",
               2,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Während der „Langen Nacht der Museen\" …",
+              "gibt es einen besonderen Busverkehr für die Museumsbesucher.",
+              "gibt es günstige Eintrittspreise.",
+              "dürfen keine Kinder ins Museum.",
               0,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Ein Berliner Museum …",
+              "bietet in der „Langen Nacht der Museen\" ein Open-Air-Konzert an.",
+              "organisiert in der „Langen Nacht der Museen\" eine Nachtwanderung.",
+              "zeigt einmal pro Stunde einen Romy-Schneider- Film.",
               1,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "In vielen deutschen Städten … · haben die Museen auch nachts auf. · gibt es ähnliche Attraktionen wie in Berlin. · gibt es eine „Lange Nacht der Museen\"."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Barbie",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Barbie ist nun auch schon über 50 Jahre alt. Wer hätte das gedacht? Man sieht es ihr nicht an, aber schließlich ist sie aus Plastik. Auch wenn sie schon viele Jobs hatte, Flugbegleiterin oder Präsidentschaftskandidatin zum Beispiel, ist sie immer noch so jung wie am ersten Tag. Das war 1959 auf der Spielwarenmesse in New York in den USA. Die beiden Gründer der Spielzeugfirma Matte! stellten sie dort vor. Ken, ihr Ex-Freund, war damals übrigens noch nicht dabei. Damals hatte niemand damit gerechnet, dass Barbie einmal die am meisten verkaufte Puppe der Welt werden würde. Und nicht nur dieses Ziel hat sie erreicht, sie gilt auch als Synonym einer Modepuppe schlechthin. Warum ist sie so beliebt? Bestimmt ist ein Grund dafür, dass sie immer mit zahlreichen modernen Klamotten angezogen werden kann und stets mit der Zeit gegangen ist - sie wurde praktisch nie altmodisch. Außer ihren Kleidern kann man auch Autos und Häuser für sie kaufen und so ein Leben nachspielen, das kaum ein Mädchen je haben wird. Bisweilen wird sie auch zum Star, beispielsweise gibt es eine Barbie, die der Sängerin Madonna nachgebildet wurde. Aber Barbie war nie überall beliebt. Viele Frauen kritisieren ihre Figur, die es in Lebensgröße kaum auf der Welt gibt. aus einem deutschen Magazin",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "II!] In diesem Text geht es darum, dass…",
+              "Barbie ein Verkaufshit ist.",
+              "Barbie eine tolle Erfindung ist.",
+              "Barbie zu alt ist.",
               0,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Barbie trägt…",
+              "meistens Kleider von Madonna.",
+              "immer aktuelle Mode.",
+              "Kleidung, die zu ihrem Auto passt.",
               1,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Im Jahr 1959…",
+              "wurde Barbies Freund Ken auf den Markt gebracht.",
+              "hatte die Firma Matte! großen Erfolg auf der Spielzeugmesse.",
+              "gab es die erste Barbie-Puppe.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Wegen der günstigen Angebote ziehen einige Ihrer Freundinnen und Freunde für ihre Anschaffungen Gebrauchtwaren vor. Deswegen suchen Sie immer nach entsprechenden Anzeigen. Anzeige Beispiel l!J Miriam ist in eine neue Wohnung umgezogen und braucht einen Spiegel für ihr W Wohnzimmer.",
+          "example": "Miriam ist in eine neue Wohnung umgezogen und braucht einen Spiegel für ihr Wohnzimmer.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "~---------------------: ,\n    0\n                                                              Flohmarktartikel:\n        ~~~~~~~~~~~~~~~\n\n\n\n\n        Aus Haushaltsauflösung noch zu ver-\n        schenken: Geschirr u. Besteck, Küchen-                 z.B. alte Uhr, Besteckkasten,\n        tisch mit 4 Stühlen, Bücher, Bettwäsche,              Gehwagen, alte Waage, Holz-\n        am Sa. den 2.5., von 10-13 Uhr\n                                                             spiegel, 13 versch. Schlitten m.\n        Gartenweg 7, 97228 Bräuheim, Farn.\n        Köllner, Tel. 017112147300                           Abfahrtskikufen, Chippendale-\n                                                                Ti sch 84x120, ausziehb., 5\n                                                            Stühle, 1 Sessel, 3 Stehlam. uvm .\n                                                           , Tel. 01371-174653 o.175211 •\n\n58-jähriges Kleinkind                                              11\n                                                                               Kleiderflohmarkt\n      kauft altes Spielzeug ...\n  Blechspielzeug, Blechautos,                                                      .••.. „„·:·.-.. S c h ö n e b e r:' g\n  Flugzeuge, Schiffe, Karussells,                                                 .-.-.·····.:::::::::::;:::::::~:::::::::·:.:•:\\._.-.-...:\"§ . . .„.         -· : ·: : : : : : :~: :-:\n  Eisenbahnen aller Spurwei-\n  ten, ganze Anlagen, Figuren,                                                Direkt auf dem Platz vor dem Rathaus Schöneberg,\n  Dampfmaschinen, Militärspielzeug + Soldaten,                                wo einst John F. Kennedy den legendären Satz ,,Ich\n  Teddybären, Steiff-Tiere, Käthe Kruse- +Schild-                             bin ein Berliner\" sagte, stehen j etzt die Stände des\n  kröt-Puppen, Puppenküchen, Kaufläden + Pup-                                 Flohmarkts. Die Holzstände bilden Zeltgassen, die\n  penstuben, alter Christbaumschmuck, alles von                               auch bei nicht so schönem Wetter zum Bummeln ein-\n  1800 bis 1960.                                                              laden. Hier· kann man in Ruhe zwei, drei Stunden\n  Tel. 06317-16363 oder 0161-2873695                                          stöbern und alle erdenklichen Bekleidungsartikel.für\n                                                                              Jung und Alt erstehen. Wer Hung er bekommt, kann\n                                                                              gleich am Imbiss-Stand Getränke und Bratwürstchen\n  0                                                                           bestellen. Der Kleiderflohmarkt in Schöneberg öffnet\n        Hi-Fi-Schallplatten-Flohmarkt                                         samstags sowie sonntags von 8. oo bis 16 .00 Uhr.\n        riesige Mengen, gut sortiert, Ver-\n        kauf am Samstag 10-16 Uhr, altes                                   0···················································\n        Schulhaus, Möllheim-Oberweiler,                                        Computer-Flohmarkt\n        Frauenverein Oberweiler                                                        Sa. 19.02. von 15-18 Uhr im\n g>--~~~~~~~~~~~~~~~~                                                              „Haus der Begegnung\" in FR-Landwas-\n      Secondhand-Börse                                                                ser. Hardware, Software, Spiele,\n      Stände ausgebucht, bei trockenem Wetter                                            Konsolen. Standgeb. Euro 9.\n      zusätzliche Stände außen möglich, mit                                                  Anmeldung u. Info:\n      großem Fahrradmarkt, Kuchenverkauf nur                                                   Tel. 0762-14 15 39 oder\n      zur Mitnahme: So., 20. März, 10-18 Uhr,                                    1 ..,...\"\"\"\"\"~~-;...u-·                      web@floh-freiburg.pe\n      Marktplatz Fessenheim,                                                            ~~\n      Tel. 0285/7 4 42 43\n                  f~~I .;:-~tü111llJ.   '__   111 _ _,, __   .„,,.,,\n                                                                                        Stereo-Anlage, komplett\n                                                                                  v. privat zu verkaufen, auch viele\n                                                                                  CDs (vor allem 60er-80er Jahre),\n                                                                                  guter Zustand / günstige Preise.\n                                                                                  Tel./SMS 0 1250 1545 155\n\nITJ\n  Kinderwagen                                                          BABY·FLOHMARKT AHLERSTEOT\n  Teutonia Team Alu 54 84 mit                                          Saalflohmarkt: 06. November\n  Softtragetasche, auch als Sportw.\n                                                                       Anmeldung ab 04. Oktober 9 .00 Uhr\n  nutzbar, guter\n                                                                       Anmelden können Sie sich unter\n  Zustand. Beige/kariert. NP im 201 O\n  über 500 Euro, VHB 200 Euro.\n                                                                       folgenden Telefonnummern:\n                                                                       Bitte immer erst ab 9 Uhr anrufen\n                                                                                                                                                            --·-· f\n  Tel. 07633/218075.\n                                                                       04616/ 315 oder04616/ 5777                                                            J J~           1\n                                                                   :r",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Lea und Jana sammeln seit Jahren alte Spielpuppen.",
               "0",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Monika liest sehr gern. Ihrer Meinung nach müssen es aber nicht immer Neuerscheinungen sein.",
               "a",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Dennis beschäftigt sich in seiner Freizeit meistens mit seinem Laptop. Seine Freunde suchen nach einem Geschenk für ihn.",
               "f",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Andy und Luzie haben einen Sohn bekommen und brauchen dringend einen Kinderwagen.",
               "i",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Sascha liebt Disco-Musik aus den?Oer Jahren. Er freut sich immer über solche Musik-CDs. D",
               "h",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Jutta möchte nicht mehr so viel Auto fahren. Sie sucht ein gebrauchtes Fahrrad in gutem Zustand.",
               "g",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Stefan verbringt seine Sonntage gern auf Flohmärkten. Dort kann er nämlich nicht nur billig einkaufen, sondern auch spazieren gehen und etwas Kleines essen.",
               "d",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine zweisprachige Erziehung von Kindern?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine zweisprachige Erziehung von Kindern?",
+          "example": "Jana",
+          "comments": [],
+          "commentSource": "Beispiel Zwei Sprachen zu können, ist zwar ein              fIJ Das ist doch zu begrüssen. So gut wie im Kindes-\n     Vorteil, aber für Kinder ist es sehr verwirrend. Die        alter lernt man nie wieder eine Sprache, besonders die\n     meisten zweisprachigen Kinder, die ich kenne, sprechen      Aussprache und den Akzent. Deshalb beginnt ja auch in\n     keine Sprache richtig gut. Deshalb halte ich es nicht für   der Schule der Sprachunterricht schon so früh. Ich mei-\n     einen Vorteil.                                              ne, wenn möglich, sollten alle Kinder mit mindestens\n     Jana, 35 Jahre, Rosenheim                                   zwei Sprachen aufwachsen.\n                                                                 Annett, 38 Jahre, Zürich\n     ED Wenn ich richtig informiert bin, sagt die Wissen-\n     schaft, dass durch das frühe Sprachenlernen das Gehirn      fZJ In der Schule sind die Fremdsprachen für mich die\n     trainiert wird. Das kann ich mir gut vorstellen, denn       schwersten Fächer. Ich habe da schlechte Noten, obwohl\n     schliesslich schaltet das Gehirn immer zwischen zwei        ich mich wirklich anstrenge. Wenn zu Hause dann meh-\n     Sprachen hin und her. Ausserdem bekommt man ja durch        rere Sprachen gesprochen werden, ist das doch kompli-\n     eine andere Sprache auch das Wissen über eine andere        ziert. Ein Satz auf Deutsch und ein Satz in einer anderen\n     Kultur. Man blickt also sozusagen auch in eine zweite       Sprache. Da kommt es garantiert zu Missverständnissen.\n     Welt. Das kann doch nur nützen und den Menschen             Lude, 16 Jahre, Köln\n     positiv formen.\n     Klaus, 48 Jahre, Basel                                      fl3 Diese Frage wird überbewertet. Als junger Mensch\n                                                                 kann man zu jeder Zeit Sprachen lernen. Da kann man\n     fII Ich kenne ein zweisprachiges Mädchen, sie geht in       sich alles besser merken. Ist doch egal, wann man die\n     meine Klasse. Sie spricht Deutsch und Spanisch. Leider      zweite Sprache lernt. Als Anfang muss man erstmal\n     kann ich nicht beurteilen, wie gut ihr Spanisch ist, aber   eine gute Basis in der Muttersprache haben und nur die\n     mit Deutsch hat sie keine Probleme. Ist doch eine gute      lernen. Das ist wichtig und so machen es die meisten\n     Chance, noch eine Sprache zu können!                        Menschen. Später kann man dann noch andere Sprachen\n     Patrizia, 17 Jahre, Uelzen                                  lernen.\n                                                                 Herbert, 62 Jahre, Graz\n     f?l Hier in Österreich hört man oft viele Sprachen.\n     Mich stört das eigentlich. Auf jeden Fall sollten die       mJ Ein Kind, dessen Eltern aus zwei Ländern kommen,\n     Leute, die hier wohnen, alle Deutsch sprechen. Wenn         muss ja auch mit den Verwandten von beiden Seiten\n     man nicht gerade Übersetzer von Beruf ist, braucht man      sprechen können. Wie soll das denn klappen, wenn es\n     keine andere Sprache zu beherrschen. Nein, das finde        nur die eine Sprache spricht? Nein, nur die eine Spra-\n     ich eher unpraktisch .                                      che zu können wäre für das Kind von Nachteil. Ein Teil\n     Kevin, 23 Jahre, Wien                                       seiner Identität ginge ja verloren.\n                                                                 Man·a, 22 Jahre, Potsdam",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Kevin",
               "Ja",
               "Nein",
               0,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Annett",
               "Ja",
               "Nein",
               0,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Klaus",
               "Ja",
               "Nein",
               1,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Patrizia",
               "Ja",
               "Nein",
               0,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Maria",
               "Ja",
               "Nein",
               1,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Lucie",
               "Ja",
               "Nein",
               1,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Herbert",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Hausordnung für Jugendherbergen in Österreich",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Hausordnung für Jugendherbergen Ankunft Wenn Sie angemeldet sind, können Sie Ihre Ankunftszeit mit der Herbergsleitung vereinbaren. zugesagte Plätze werden bis 18 Uhr frei gehalten, danach können sie an andere Gäste vergeben werden. Wenn Sie nicht angemeldet sind, können Sie telefonisch oder direkt in der Jugendherberge erfahren, ob es freie Plätze gibt. Wer in einer Jugendherberge übernachten möchte, muss Mitglied des Österreichischen Jugendherbergsverbandes oder eines anderen nationalen Jugendherbergsverbandes sein. Ausländische Gäste ohne Mitgliedskarte müssen eine „Internationale Gastkarte\" erwerben. Aufenthalt Die Unterbringung erfolgt in Mehrbettzimmern und in der Regel nach Geschlecht getrennt. Familien können nach Anmeldung in einem Zimmer gemeinsam untergebracht werden, wenn eins frei ist. Wir bitten Sie während Ihres Aufenthaltes um Mithilfe. Dazu gehört z.B., dass Sie die von Ihnen genutzten Einrichtungen, Räume und Gegenstände in Ordnung halten und beim Tischdienst helfen.\n\nDie Jugendherbergen haben sich dem Umwelt- und Naturschutz verpflichtet. Darum bitten wir Sie, Abfall getrennt zu sammeln oder ganz zu vermeiden und mit Energie und Wasser sparsam umzugehen. In Schlafräumen dürfen Speisen weder zubereitet noch gegessen werden. Die Benutzung von elektrischen Geräten für die Zubereitung von Speisen und heißen Getränken ist nicht gestattet. Rauchen ist in der Jugendherberge nicht gestattet. Der Konsum von mitgebrachten alkoholischen Getränken ist in der Jugendherberge und auf ihrem Gelände nicht erlaubt. Alkoholisierte Gäste können des Hauses verwiesen werden. Tiere dürfen grundsätzlich nicht mitgebracht werden. Jugendherbergen sind in der Regel bis 22 Uhr geöffnet. Die Nachtruhe beginnt um 22 Uhr und endet um7Uhr. Abreise Die Schlafräume müssen bis 10 Uhr geräumt sein. Nach Absprache mit der Herbergsleitung sind Ausnahmen möglich.",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In den Jugendherbergen…",
+              "gibt es keine Einzelzimmer.",
+              "schlafen Familien immer in einem Raum.",
+              "darf man keinen Abfall lassen.",
               0,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Et!J Wenn man sich für einen Herbergsplatz angemeldet hat,…",
+              "erhält man eine Mitgliedskarte.",
+              "kann man kommen, wann man will.",
+              "muss man bis 18 Uhr in der Herberge ankommen.",
               2,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Gäste sollten…",
+              "ihre Zimmer aufräumen.",
+              "am Tag nicht in der Jugendherberge schlafen.",
+              "ihr Zimmer am Abreisetag um 7 Uhr verlassen.",
               0,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "E1!J In den Schlafräumen…",
+              "sind alle elektrischen Geräte verboten.",
+              "ist Rauchen nicht erlaubt.",
+              "darf gegessen werden.",
               1,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Sie hören Informationen über Abflugzeiten.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Die Maschine aus London …",
       [
-        "a",
-        "b",
-        "c"
+        "fliegt später ab.",
+        "kommt früher an.",
+        "kommt später an."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Sie hören Ratschläge für Ihre Gesundheit.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "Wer besucht häufiger eine Arztpraxis?",
       [
-        "a",
-        "b",
-        "c"
+        "Deutsche.",
+        "Japaner.",
+        "Ungarn."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Sie hören Kinotipps.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      ". Am Freitag läuft der Film…",
       [
-        "a",
-        "b",
-        "c"
+        "einmal.",
+        "zweimal.",
+        "dreimal."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Die Praxis ist jetzt nicht geöffnet.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Wann ist der Besuch in der Praxis von Dr. Mannheim möglich?",
       [
-        "a",
-        "b",
-        "c"
+        "Nach telefonischer Anmeldung.",
+        "Am Vormittag.",
+        "Am Freitag und am Samstag."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie hören eine Werbung für Flugreisen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Was kostet ein Ticket für fünf Personen?",
       [
-        "a",
-        "b",
-        "c"
+        "27 Euro.",
+        "12 Euro.",
+        "17 Euro."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Das Stadion liegt…",
       [
-        "a",
-        "b",
-        "c"
+        "auf einem Hügel.",
+        "in der Nähe von Innsbruck.",
+        "in Hamburg."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Im Stadion Bergisel finden … statt.",
       [
-        "a",
-        "b",
-        "c"
+        "Winterspiele",
+        "Videospiele",
+        "Fußballspiele"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Wie viele Sportler nahmen an der Jugendolympiade teil?",
       [
-        "a",
-        "b",
-        "c"
+        "Über 2000.",
+        "Weniger als 1900.",
+        "Ungefähr 67."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "III Die Fahrt hoch auf den Turm dauert …",
       [
-        "a",
-        "b",
-        "c"
+        "zwei Minuten.",
+        "vierzehn Minuten.",
+        "zweiunddreißig Minuten. ·"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "[E Wo befindet sich das Cafe?",
       [
-        "a",
-        "b",
-        "c"
+        "Auf der Bergterrasse.",
+        "Links vom Turm.",
+        "Auf Ebene zwei."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "[D Am Wochenende ist Timm auf eine Party eingeladen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Timm hatte immer schon Schwierigkeiten in Mathe.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "Leo will seinem Bruder nicht helfen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "E1!J In Luzern gibt es nur teure Nachhilfeinstitute.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "m!J Timm kann nicht mit den öffentlichen Verkehrsmitteln fahren.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "fJI Philipp will Geld für die Nachhilfe haben.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Philipp wird Timm Nachhilfeunterricht geben.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "In der Stadt gibt es nicht viele Wohnungen für Studenten.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ Viele Studenten möchten am Projekt „Wohnen für Hilfe\" teilnehmen.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "fJa Die Apartments der Studenten sind alle gleich.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Die Studenten übernehmen verschiedene Aufgaben im Heim.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Die Studenten helfen etwa acht Stunden pro Monat im Heim.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Der Kontakt mit den Heimbewohnern ist für die Studenten eine schöne Erfahrung.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Informationen allein reichen für die Tätigkeit im Altersheim nicht aus.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Die älteren Bewohner des Altenheims freuen sich über das Zusammenleben mit den jungen Leuten.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalist",
+        "Anna Lorenz",
+        "Kim Köhler"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie nehmen an einer Besichtigung des Stadions Bergisel teil.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie sind an einer Bushaltestelle in einem Dorf bei Luzern und hören, wie sich ein Jugendlicher mit einem Mann über seine Schulprobleme unterhält.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Ein Journalist diskutiert mit Anna Lorenz, der Leiterin des Seniorenheims „Abendruhe\" und der 22-jährigen Studentin Kirn Köh ler über das Modell Generationen-WG.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "0\nl ~' I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal . Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie sind an einer Bushaltestelle in einem Dorf bei Luzern und hören, wie sich ein Jugendlicher mit\n     einem Mann über seine Schulprobleme unterhält.\n\n\n\n     [D Am Wochenende ist Timm auf eine Party eingeladen.                      (   Richtig   l ( Falsch\n\n     m   Timm hatte immer schon Schwierigkeiten in Mathe.                          Richtig   l [ Falsch\n\n     E!lJ Leo will seinem Bruder nicht helfen.                                 [   Richtig   l [ Falsch\n\n     E1!J In Luzern gibt es nur teure Nachhilfeinstitute.                      (   Richtig   l ( Falsch\n\n     m!J Timm kann nicht mit den öffentlichen Verkehrsmitteln fahren .         [   Richtig   ) [   Falsch\n\n\n\n     fJI Philipp will Geld für die Nachhilfe haben.                            [   Richtig   ) [   Falsch\n\n\n\n     fl Philipp wird Timm Nachhilfeunterricht geben.                           [   Richtig   ) [   Falsch\n\n\n\n\n8    Zertifikat Bl neu",
     "12": "~Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n    Aufgaben.\n    Ordnen Sie die Aussagen zu: Wer sagt was?\n    Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Ein Journalist diskutiert mit Anna Lorenz, der Leiterin des Seniorenheims „Abendruhe\" und der\n    22-jährigen Studentin Kirn Köh ler über das Modell Generationen-WG.\n\n\n\n                                                                               Anna          Kirn\n                                                               Journalist     Lorenz        Köhler\n    Beispiel\n    l!JJunge und Alte können gut zusammenleben .\n                                                                  ill           lli)          0\n\n    IJ In der Stadt gibt es nicht viele Wohnungen für             0             lli)          0\n          Studenten.\n\n\n    fZJ Viele Studenten möchten am Projekt „Wohnen für            0             lli)          0\n          Hilfe\" teilnehmen .\n\n\n    fJa Die Apartments der Studenten sind alle gleich .           0             lli)          0\n\n    fD Die Studenten übernehmen verschiedene Aufgaben             0             lli)          0\n          im Heim.\n\n\n    fl Die Studenten helfen etwa acht Stunden pro Monat           0             lli)          0\n          im Heim.\n\n\n    fil Der Kontakt mit den Heimbewohnern ist für die             0             lli)          0\n          Studenten eine schöne Erfahrung.\n\n\n    fE Informationen allein reichen für die Tätigkeit im          0             lli)          0\n          Altersheim nicht aus.\n\n\n    EID Die älteren Bewohner des Altenheims freuen sich           0             lli)          0\n          über das Zusammenleben mit den jungen Leuten .\n\n\n\n\n                                                                                       Zertifikat Bl neu   0"
   },
-  "pdfFile": null
+  "pdfFile": null,
+  "nativeSourceLayout": true
 }

@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Claudia",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Benutzungsordnung für das CORPUS FITNESS STUDIO",
   "writingGuestLabel": "Alexander",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Unser Urlaub",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Betreff:[ unser Urlaub Hallo Gerd, wir sind seit gestern gesund und erholt aus dem Urlaub in Kärnten zurück. Und da du mich gebeten hattest, dir von unserem „Urlaub auf dem Bauernhof\" zu berichten, will ich dies auch gleich tun. Es war einmalig!! Der Bauernhof, den wir ausgewählt hatten, liegt auf einer Höhe von 1050 m. Fahrzeugverkehr gibt es da so gut wie gar keinen, dadurch hatten die Kinder eine sehr große Bewegungsfreiheit. Ich beschreibe dir am besten mal, wie ein typischer Urlaubstag ablief. In der Früh gab es ein Buffet mit Biolebensmitteln. Der Hof wird nämlich als Biobauernhof geführt. Fast alles stammt aus eigener Herstellung, z.B. Schinken, Zwetschkenmarmelade, frische Semmeln usw. Vormittags konnte man dann vieles unternehmen. Der Hof verfügt über ein beheiztes Schwimmbad mit Liegewiese. Ich und Lena haben uns richtig auf die faule Haut gelegt, aber die Kinder sind viel lieber zum hauseigenen Forellenteich und haben geangelt. Wenn sie Anglerglück hatten, wurden die Forellen dann zu Mittag für uns zubereitet. Die Kinder waren auch oft im Stall bei den Tieren. Sie durften sogar einmal bei der Geburt eines Kalbes dabei sein. Und sie haben gelernt, wie man eine Kuh melkt. Wenn wir Eltern genug „gefaulenzt\" hatten, haben wir zu viert die Wanderwege genutzt. Dabei haben wir manchmal Schwammerln gesammelt und sie dann selbst in der Küche gekocht. Ab und zu haben wir auch Ausflüge unternommen. Einmal sind wir zum Wörthersee baden gefahren. Die Seen in dieser Gegend gehören zu den wärmsten Europas. Ein anderes Mal waren wir auf der Burg Hochosterwitz mit ihren 14 (!) Burgtoren. Mittags haben wir meistens nur etwas Kleines gegessen, aber abends gab es dann ein 3-Gänge-Menü. Bei gutem Wetter war einmal die Woche draußen Grillabend. Wenn wir dann auf unser Zimmer sind, war schnell Ruhe. Wer konnte, hat höchstens noch ein bisschen gelesen. Die Zimmer haben keinen Fernseher und kein Radio. Doch wir brauchten beides nicht. Die zwei Wochen waren sehr erholsam, aber zu schnell vorbei. Ich sag dir, Gerd, einen besseren Familienurlaub kann ich mir wirklich nicht vorstellen. Im nächsten Jahr wollen wir deshalb wieder hin. Ich hoffe, ihr seid dann auch dabei. Wär das nicht was? Überlegt es euch!! Dieter",
+          "example": "Gerd wcir im Urlaub in Kärnten.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Es gab kaum Verkehr in der Nähe des Bauernhofs.",
               "Richtig",
               "Falsch",
               0,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "Die Speisen für das Frühstück wurden von den Gästen hergestellt.",
               "Richtig",
               "Falsch",
               1,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "Das Schwimmbad durfte nur von Erwachsenen benutzt werden.",
               "Richtig",
               "Falsch",
               1,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Die Kinder beschäftigten sich häufig mit den Tieren.",
               "Richtig",
               "Falsch",
               0,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Die Familie hat manchmal Ausflüge gemacht.",
               "Richtig",
               "Falsch",
               0,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "Nach dem Abendessen haben die Kinder lieber gelesen, statt fernzusehen.",
               "Richtig",
               "Falsch",
               1,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Im Labyrinth der Buchstaben",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Im Labyrinth der Buchstaben Vier Millionen Menschen in Deutschland können diesen Text nicht richtig lesen, weil sie Analphabeten sind. Sie sind arm, isoliert und von anderen abhängig. Wirtschaftliche Schäden in Milliardenhöhe sind die Folgen. Denn wer nicht lesen und schreiben kann, ist eher arbeitslos. Er zahlt also keine Steuern und bezieht Sozialleistungen. Wenn Analphabeten einen Job finden, dann meist einen schlecht bezahlten. Doch das Angebot in diesem Bereich wird immer kleiner. Einfache Arbeitsplätze werden wegrationalisiert und mit Robotern besetzt. Schreiben und Lesen ist mittlerweile auch bei einfachen Jobs nötig. Formulare müssen ausgefüllt, Rechnungen geschrieben, Arbeitsabläufe dokumentiert und Sicherheitsoder Arbeitsanweisungen gelesen werden.\n\nWer es schafft, trotz der Lese- und Schreibschwäche das Internet zu benutzen, kann dort spezielle Lern-Seiten besuchen. Etwa 250000 Menschen nutzen ein Online-Lernportal des Deutschen Volkshochschul-Verbandes, wo sie sich per Bild und Ton die Buchstaben erschließen können. Für Fortgeschrittene gibt es ein soziales Netzwerk namens „Alpha VZ\". Hier können Analphabeten ähnlich wie auf Facebook Kontakt knüpfen. Mehr als 3 000 Lese- und Schreibkurse pro Jahr bieten zudem die Volkshochschulen an. Doch zu wenige Analphabeten nehmen daran teil. Auch wegen des Geldes: Zwei Unterrichtsstunden kosten bis zu fünf Euro das ist für viele der oft arbeitslosen Analphabeten zu teuer. aus einer deutschen Zeitung",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es um…",
+              "die Situation von Analphabeten.",
+              "die Kurse der Volkshochschule.",
+              "die Gründe für Analphabetismus.",
               0,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Analphabeten…",
+              "werden immer schlecht bezahlt.",
+              "müssen die Arbeit von Robotern machen.",
+              "finden nicht so leicht einen Arbeitsplatz.",
               2,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Im Internet …",
+              "kann man auch als Analphabet bequem surfen.",
+              "gibt es 250.000 Menschen, die nicht lesen können.",
+              "gibt es die Möglichkeit, lesen und schreiben zu lernen.",
               2,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "Im Netzwerk „Alpha VZ\"… · kann man lesen lernen. · kann man sich über Facebook informieren. · lernen sich Analphabeten kennen."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Kino-Ninjas",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Kino-Ninjas Viele Cineasten haben unter rücksichtslosen Kinogängern zu leiden, die sich während Filmvorführungen ständig lauthals unterhalten, ungefragt Szenen kommentieren - oder gar Pointen vorsagen - und ständig SMS checken und beantworten. Das Prince Charles Cinema am Leicester Square in London hat jetzt eine eigenwillige Maßnahme gegen diese Kino-Ruhestörer eingeführt, die nicht nur filmreif klingt, sondern ein wahrer Segen für leidgeplagte Filmfans sein dürfte: Freiwillige verkleiden sich als Kino- Ninjas\" in hautengen, pechschwarzen 11 Ganzkörperanzügen und beobachten die Zuschauer während der Vorführungen. Im Dunkel des Kinosaals sind sie praktisch unsichtbar - doch fallen ihnen\n\nStörenfriede auf, schleichen sich die Ninjas blitzschnell durch die Sitzreihen und weisen die Missetäter zurecht - allerdings sprechen sie nur. Von Wurfsternen oder Handkantenschlägen echter Ninjas machen die Kinowächter nicht Gebrauch. Die Idee für diese ungewöhnliche Taskforce - bei der ehrenamtliche Kinobesucher im Austausch für freien Eintritt aktiv werden - hatte Gregor Lawson, Mitbegründer von „Morphsuits\", dem Hersteller der hautengen Ninja- 11Arbeitskleidung\". Er ärgerte sich immer wieder über telefonierende Gäste und SMS-junkies im Kino. Als er selbst aber einmal einen Anruf im Kino annahm, warnten ihn zwei Kinogäste aus der Schweiz leise, doch endlich ruhig zu sein. Er bekam erst Angst, gab den Leuten dann aber recht. Und so erfand er die Kino-Ninjas. aus einer deutschen Zeitung",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es um…",
+              "einen neuen japanischen Film.",
+              "eine Aktion in einem englischen Kino.",
+              "einen Sicherheitsservice in Kinos.",
               1,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Kino-Ninjas …",
+              "bekommen für ihre Arbeit Freikarten für das Kino.",
+              "wollen Kinobesucher erschrecken.",
+              "schicken störenden Besuchern eine SMS.",
               0,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Gregor Lawson …",
+              "spricht oft am Handy, wenn er im Kino ist.",
+              "ist auch ein Kino-Ninja.",
+              "bekam seine Idee durch einen eigenen Kinobesuch.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Weihnachten ist nahe. Deshalb möchten einige Ihrer Freundinnen und Freunde ihren Verwandten eine Freude machen und suchen nach passenden Möglichkeiten. Anzeige Beispiel l!J Torstens Onkel geht gern in Konzerte, doch hat er leider nur an Wochenenden Zeit, W weil er in der Woche bis spät arbeitet.",
+          "example": "Torstens Onkel geht gern in Konzerte, doch hat er leider nur an Wochenenden Zeit, weil er in der Woche bis spät arbeitet.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "Wir laden herzlich ein zu unserem\n\n                      Adventsball\n                       am 15. Dezember\n                  in die Stadthalle Allstetten\n             Beginn: 19.3 0 Uhr/ Einlass: 18.45 Uhr\n       Program m, Show der Landesmeister Markus und Monika Lenz\n                     in Senioren II A Standard u.v.m.\n                  Tanzkapelle Zell, Bewirtung, Tombola\n         Kartenvorverkau f m. Platzreservierung : ab 20. November\n           9-12 Uhr, Kasse, Haupteingang Stadthalle Allstetten\n                      we itere In formationen unter\n                         Tel. 07443 - 8957\n\n\n\n\ne\n                    Tanzsportclub Allstetten e. \\/.\n\nTeil 3\n\n\n                                                                                                                Rundflug mit dem Heissluftballon\n  BACH                                                                                                          Nach dem interessa nten Aufbau der\n\n\n  CHOR                                                                                                          Ballon-Technik wird in landschaftli ch\n                                                                                                                reizvo ll er Umgebung gestartet und\n                                                                                                                man erlebt das wunderbare Schwebe n\n  Sonntag, 15 . Dezember, 11 .00 Uhr\n                                                                                                                über Wä lder und Felder. Flüsse und\n  Philharm o nie\n                                                                                                                Seen . Nur hin und wieder unterbricht\n                      Weihnachts-Oratorium 1-111                                                                das Fauchen des Brenners die Stil le -\n                          Johann Sebastian Bach                                                                 das ist nötig, um die Höhe zu halten\n                                                                                                                oder sich noch ein klein wen ig mehr\n     Silke Ruperl, Sopran / Morio Grolhe, All / Kur! Enzensberger. Tenor /\n               Michael Wohl, Boss / Boch-Chor / Boch-Orchesler\n                                                                                                                der Sonne zu nähern.\n\n      Karten bei MUSICA Konzertagentur Tel. 819556 oder an der Abendkasse                  ~ Erlebnisgeschenke\n\n                                                                                                                              Das goldene\n                                                                                                                              Kreativbuch zu\n                                                                                                                              Weihnachten\n                                                                                                                             Zum Weihnachtsfest\n                                                                                                                             selbst etwas basteln!\n                                                                                                              Ob allein oder mit der ganzen Fami·\n                                                                                                              lie - genießen Sie Ihr handwerkliches\n                                                                                                              Geschick. Mit diesem Buch bekommen\n                                                                                                              Sie schöne Inspirationen für Gesehen·\n                                                                                                              ke und auch Weihnachtsschmuck.\n\n                                                                                                             Jetzt auf @ bücher.de\n                                                                                                             bestellen\n\n                                                                                                                  „KiVtdev- taVt;z.eVt Püv- KiVldev-\"\n                                                                                                                    Der Nussknacker\n                                                                                                                        in der Deutschen Oper Berlin\n                                                                                                                                Das Weihnachtsballett\n                                                                                                                 mit Musik von Pjotr. I. Tschaikowskij.\n                                                                                                   Wann: 25., 26., 27. November, sowie\n                                                                                                          06., 09., 18., 22 . Dezember\n                                                                                                   Wo: Foyer der Deutschen Oper Berlin\n                                                                                                   Eintritt: Erwachsene 15 Euro, Kinder 8,60 Euro\n                         gemeinnützigen Arbeit des CVJM München e.V.                               Jetzt Tickets bestellen bei berlin·tickets.de oder\n                         zugute.                                                                   telefonisch unter 0180·300 5894\n\n\n\n                   Reclams Weihnachtsbuch                                                                        Harlem Gospel Chor\n                  Hrsg.: Stephan Koranyi\n                                                                                                                Di, 17.12. und Mi, 18.12.\n                   Ill.: Jochen Koch\n                                                                                                                in der Apostel-Paulus-Kirche\n  Der Klassiker unter den Weihnachtsbüchern. Schöne Erzöhlungen zum lesen und Vorlesen,   Der Harlem Gospel Chor präsentiert die schönsten Spirituals\n  Gedichte aus ollen Zeiten und vielen Ländern, die bekanntesten Lieder zum Mitsingen,    und Gospels. In einer mitreißenden Bühnenshow und in an-\n  eine kleine Geschichte unseres Weihnachtsfestes, olle einschlögigen Bibelstellen.       dachtsvoller Atmosphäre erleben Sie ein musikalisches Fest.\n  Verlag: Philipp Reclam jun. Stuttgart\n\n\n\n\n                                                                                                                                                          e\n  erhältl ich im Buchhandel und unter www.reclam.de\n                                                                                          Reservieren Sie Ihre Platzkarte bei ticketline.de.",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Max' Schwester hat zwei Kinder. Sie ist sehr kreativ und macht die Weihnachtsgeschenke 0 für ihre Kleinen und ihre Freunde am liebsten selbst in Handarbeit.",
               "f",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Janas Eltern besuchen eine Tanzschule und lieben dieses neue Hobby sehr.",
               "a",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Christina und Paul wollen ihrem Sohn etwas Besonderes schenken. Der Traumberuf des Zwölfjährigen ist Pilot.",
               "d",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Sabine und Marei gehen gern zusammen einkaufen. Dieses Jahr möchten sie für ihre Familie neuen Weihnachtsschmuck für den Tannenbaum kaufen.",
               "0",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Oskar geht jedes Jahr mit seiner Nichte in ein Weihnachtskonzert. Dieses Mal soll es aber keine klassische Weihnachtsmusik sein.",
               "j",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Bernd möchte seine Frau zu einem Festessen zu zweit einladen, denn sie haben sich in der Adventszeit kennengelernt.",
               "e",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Luzies Großvater geht nicht gern aus. Er sitzt am liebsten in seinem Schaukelstuhl, trinkt sein Bier und liest.",
               "i",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für Facebook?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für Facebook?",
+          "example": "Claudia",
+          "comments": [],
+          "commentSource": "Beispiel Ich kann mir kaum vorstellen, wie das            fl Für mich ist absolut unverständlich, dass die Men-\n     Leben ohne Facebook sein würde. Wie könnte man            schen in sozialen Medien wie Facebook über alles Pri-\n     ohne Facebook so kostengünstig und direkt mit allen       vate schreiben, ohne sich Gedanken zu machen . Dabei\n     Freunden auf der Welt kommunizieren? Ich meine, diese     ist doch bekannt, dass es keine richtige Absicherung der\n     Erfindung ist genial. Facebook ermöglicht es uns, trotz   Daten gibt! Wer möchte schon, dass der neue Arbeitge-\n     zeitlicher und räumlicher Distanz Nähe zu haben und       ber die Fotos von der Abifeier sehen kann, auf der man\n     das zum Nulltarif.                                        zu viel getrunken hatte??\n     Claudia, 19, Bremerhaven                                  Antonio, 27, Rostock\n\n     f1!J Ich beobachte, dass immer mehr meiner Bekannten fZJ Früher hatte man Freundebücher, heute gibt es\n     momentane Unternehmungen zeitnah bei Facebook be-         Facebook. Es ist doch klar, dass sich die Technologie\n     kannt machen, z.B. durch ein Foto von dem Koffer, den     weiterentwickelt und man da mitmachen will. Das heißt\n     man gerade für den Urlaub gepackt hat. Sie glauben,       noch lange nicht, dass ich jeden Tag viele Stunden am PC\n     dass der Wert der Reise durch diese Bekanntmachungen      sitze und ständig über Facebook kommuniziere und nie in\n     steigt. Doch das führt dazu, dass sie den Urlaub selbst   der Realität Freunde treffe. Jedenfalls möchte ich nicht\n     kaum wirklich erleben, sondern als Event für ihr Profil   altmodisch und langweilig sein, ich gehe mit der Zeit!\n     sehen. Facebook schafft eine falsche Realität und Wahr-   Nicki, 35, Krems\n     nehmung!\n     Sebastian, 42, Bern                                       m   Wenn ich zu Hause bin, habe ich meinen i-Pad an\n                                                               und kann jederzeit über Facebook sehen , was meine\n     fD Facebook hat von allem etwas: Kommunikation ,          Freundinnen machen. Für mich ist das wichtig. Meine\n     Information, Klatsch. Es ist einfach und überschaubar.    Eltern würden mir nie erlauben, die gleiche Zeit am\n     Man kann dadurch ständig gut informiert sein und das      Telefon zu verbringen, und ich könnte auch immer nur\n     ist ja heute von großer Wichtigkeit. Menschen, die da     mit einer Person sprechen . Über Facebook habe ich die\n     nicht mitmachen, sind im Nachteil, weil sie alles mit     ideale Lösung gefunden und kann auch von zu Hause\n     Verspätung erfahren und nicht wissen, was los ist.        bei und mit meinen Freundinnen sein.\n     Rahe/, 21, Klagenfurt                                     Olivia, 16, Wuppertal\n\n     fa Als Vater kann ich mir die Attraktivität von Face-     fD Vor längerer Zeit, als ich das erste Mal von Face-\n     book nur dadurch erklären, dass auf die Jugendlichen      book hörte, fand ich es idiotisch, dabei mitzumachen.\n     ein Gruppendruck ausgeübt wird. Jeder will dazugehören    Dann sagten mir Freunde, dass man über Facebook auch\n     und macht deshalb mit. Dabei erzieht Facebook eine        alte Freundschaften wiederbeleben und Mitschüler von\n     Generation von Menschen, die weder richtig kommu-         früher finden kann. Ich habe mir dann auch ein Profil\n     nizieren noch zwischen wichtigen und unwichtigen          eingerichtet und seitdem schon fünf Freundinnen aus\n     Informationen unterscheiden können.                       der Schulzeit wieder gefunden!\n     Patrick, 48, Lausanne                                     Giesela, 44, Halle",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Sebastian",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Rahel",
               "Ja",
               "Nein",
               0,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Patrick",
               "Ja",
               "Nein",
               1,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Antonia",
               "Ja",
               "Nein",
               1,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Nicki",
               "Ja",
               "Nein",
               0,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Olivia",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Giesela",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Benutzungsordnung für das CORPUS FITNESS STUDIO",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Benutzungsordnung für das CORPUS FITNESS STUDIO or Trainingsbeginn sind Einzel- sowie Mo- V natskarten den Trainern vorzuzeigen. Siegelten nur am Tag der Einlösung oder Entwertung beziehungsweise innerhalb des angegebenen Gültigkeitszeitraumes. Nutzungsentgelte werden grundsätzlich nicht zurückerstattet. Auch wird für verlorene Eintrittsausweise kein Ersatz geleistet. ämtliche Geräte und Einrichtungen sind S pfleglich zu behandeln. Bei missbräuchlicher Benutzung, schuldhafter Verunreinigung oder allgemeinen Beschädigungen jeglicher Art, haftet der Verursacher für die entstandenen Schä- B den. Um einen reibungslosen Trainingsbetrieb zu gewährleisten, sind die Trainingsgeräte nach Beendigung der Benutzung sofort wieder frei zu machen und die Griffflächen mit Desinfektionsmittel gründlich zu reinigen. D er Trainingsbereich ist nur mit festen sauberen Sportschuhen zu benutzen. Das Training ohne jegliches Schuhwerk ist aus Sicherheitsund Hygienegründen nicht gestattet.\n\nas Training ist in Sportkleidung durchzuführen. Die Trainingskleidung soll den Hautkontakt mit den Polstern verhindern. Es wird aus hygienischen Gründen vorausgesetzt, dass stark verschwitzte T-Shirts o.Ä. gewechselt werden. as Training darf nur mit einem ausreichend D großen Handtuch durchgeführt werden. Handtücher können am lnfoCenter gemietet werden. itte beachten Sie, dass die Benutzung des CORPUS FITNESS STUDIO auf eigene Gefahr erfolgt. Auch haftet der Verein nicht für Wertsachen, Bargeld und Vermögensschäden. Gleiches gilt für die Zerstörung, Beschädigung und das Abhandenkommen von mitgebrachten Gegenständen. S ollten Sie mit dem Auto zu uns kommen, erfolgt die Benutzung der Stellplätze vor dem Studio auf eigene Gefahr. Der Verein haftet nicht für Sach- oder Vermögensschäden an den auf den Stellplätzen abgestellten Fahrzeugen.",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Im Trainingsbereich …",
+              "darf man auch ohne Schuhe trainieren.",
+              "muss man die Griffe der Geräte nach der Benutzung sauber machen.",
+              "gibt es an jedem Gerät ein großes Handtuch.",
               1,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Benutzer müssen …",
+              "selbst auf ihre Sachen aufpassen.",
+              "ihr Auto auf den Stellplätzen parken.",
+              "nicht alle gefährlichen Trainingsgeräte benutzen.",
               0,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Vor dem Training…",
+              "werden die Karten kontrolliert.",
+              "kann der Verlust von Eintrittsausweisen gemeldet werden.",
+              "geben die Trainer den Benutzern eine Monatskarte.",
               0,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Für die Sportkleidung gilt:",
+              "Man darf nicht ohne Sportkleidung trainieren.",
+              "T-Shirts muss man immer nach dem Training wechseln.",
+              "Man soll keine Haut sehen können.",
               0,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "In der Lebensmittelabteilung kann man etwas essen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Was ist heute im Angebot?",
       [
-        "a",
-        "b",
-        "c"
+        "Wurst.",
+        "Gemüse.",
+        "Obst."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Es gibt Nokia-Handys im Angebot.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "Wo hat man das Mobiltelefon gefunden?",
       [
-        "a",
-        "b",
-        "c"
+        "Im Aufzug.",
+        "An der Sammelkasse.",
+        "Im 3. Stock."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Sie erfahren, wie das Wetter in Deutschland wird.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      "Die Temperatur in Deutschland wird höchstens…",
       [
-        "a",
-        "b",
-        "c"
+        "12° C.",
+        "15° C.",
+        "17° C."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Jonas kann nicht zum Eislaufen kommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Wie soll Kathrin gehen?",
       [
-        "a",
-        "b",
-        "c"
+        "Links und rechts.",
+        "Geradeaus und links.",
+        "Geradeaus und rechts."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "IJI Es gibt eine Veranstaltung in Griechenland.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Wenn es regnet, …",
       [
-        "a",
-        "b",
-        "c"
+        "findet das Konzert nicht statt.",
+        "findet das Konzert an einem anderen Ort statt.",
+        "findet das Konzert an einem anderen Tag statt."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Wo werden die Autos produziert?",
       [
-        "a",
-        "b",
-        "c"
+        "In Stuttgart.",
+        "In Untertürkheim.",
+        "In Bremen."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "[E Auf der Automobilführung erfährt man etwas über…",
       [
-        "a",
-        "b",
-        "c"
+        "die Geschichte der Firma.",
+        "die spezielle Architektur des Museums.",
+        "die Endmontage der Autos."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Wie viele Autos sind im Museum ausgestellt?",
       [
-        "a",
-        "b",
-        "c"
+        "116.",
+        "120.",
+        "160."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "llJ Wie viele Möglichkeiten gibt es für den Rundgang?",
       [
-        "a",
-        "b",
-        "c"
+        "Neun.",
+        "Zwei.",
+        "Fünf."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "Bis um wie viel Uhr kann man etwas Warmes essen?",
       [
-        "a",
-        "b",
-        "c"
+        "Bis um 18.30 Uhr.",
+        "Bis um 19.00 Uhr.",
+        "Bis um 18.00 Uhr."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "Ben fährt zum Basketballtraining.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Das T-Shirt ist aus Wien.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "Eva würde ihre Schwester gern öfter sehen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "Ben und sein Bruder verstehen sich gut.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "fZ!] Ben muss morgens um halb sechs aufstehen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "fJI Bens Bruder findet eigentlich Autos interessanter als Motorräder.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Als Lehrling verdient Bens Bruder nicht viel Geld.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "Efl In der Schule hat Gewalt zugenommen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ Fehlende Kontrolle von der Familie kann zu Gewalt führen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "Ausländerkinder machen Probleme.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Durch die richtige Erziehung kann man mehr erreichen als durch Gesetze.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Sport kann sicher gegen Gewalt helfen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Das Gesetz unterscheidet zwischen verschiedenen alkoholischen Getränken.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Durch ein Verbot kann etwas noch attraktiver werden.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "In der Schule sollten Kinder lernen, mit Konflikten umzugehen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Frau Steiner",
+        "Frau Gerber"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie besuchen das Mercedes-Benz-Museum und bekommen einige Informationen zu Beginn der Führung.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie sind an einer Straßenbahnhaltestelle und hören, wie sich zwei Jugendliche über ihre Geschwister unterhalten.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Der Moderator der Radiosendung „All dä Guuggär\" diskutiert mit Frau Gerber, Mutter von zwei pubertierenden Kindern, und Frau Steiner, Direktorin einer internationalen Sekundarschule, über das Thema „Jugendgewalt\".",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "l ~ I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wäh len Sie: Sind d ie Aussagen richti g oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie sind an einer Straßenbahnhaltestelle und hören , wie sich zwei Jugendliche über ihre\n     Geschwister unterhalten.\n\n\n\n     m   Ben fährt zum Basketballtraining.                                     (   Richtig   l ( Falsch\n\n     m   Das T-Shirt ist aus Wien.                                             [   Richtig   l ( Falsch\n\n     IIJ Eva würde ihre Schwester gern öfter sehen .                           [   Richtig   l [ Falsch\n\n     El!J Ben und sein Bruder verstehen sich gut.                              (   Richtig   l ( Falsch\n\n     fZ!] Ben muss morgens um halb sechs aufstehen.                                Richtig   l ( Falsch\n\n     fJI Bens Bruder findet eigentlich Autos interessanter als Motorräder.     (   Richtig   l    Falsch\n\n\n\n     flJ Als Lehrling verdient Bens Bruder nicht viel Geld .                   (   Richtig   l [ Falsch\n\n\n\n\ne    Zertifikat 81 neu",
     "12": "fi   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n     Aufgaben.\n     Ord nen Sie die Aussagen zu: Wer sagt was?\n     Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Der Moderator der Radiosendung „All dä Guuggär\" diskutiert mit Frau Gerber, Mutter von zwei pu-\n     bertierenden Kindern , und Frau Steiner, Direktorin einer internationalen Sekundarschule, über das\n     Thema „Jugendgewalt\".\n\n\n\n                                                                Moderator     Frau Steiner Frau Gerber\n     Beispiel\n     l!J Es kann leicht zum Streit unter Jugendlichen               0             lil            0\n         kommen.\n\n\n     Efl In der Schule hat Gewalt zugenommen.                       0             (fil           0\n\n     fZJ Fehlende Kontrolle von der Familie kann zu Gewalt          0             (fil          0\n         führen.\n\n\n     fD Ausländerkinder machen Probleme.                            0             (fil          0\n\n     fIJ Durch die richtige Erziehung kann man mehr errei-          0             (fil          0\n         chen als durch Gesetze.\n\n\n     fi Sport kann sicher gegen Gewalt helfen.                      0             (fil          0\n\n     fIJ Das Gesetz unterscheidet zwischen verschiedenen            0             (fil          0\n         alkoholischen Getränken.\n\n\n     fE Durch ein Verbot kann etwas noch attraktiver                0             (fil          0\n         werden.\n\n\n     EID In der Schule sollten Kinder lernen , mit Konflikten       0             (fil          0\n         umzugehen .\n\n\n\n\n                                                                                         Zertifikat Bl neu   e"
   },
-  "pdfFile": "9. Modelsatz.pdf"
+  "pdfFile": "9. Modelsatz.pdf",
+  "nativeSourceLayout": true
 }

@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Lorenz",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Prüfungsordnung",
   "writingGuestLabel": "Fabian",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Neues Haustier",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Hallo Marie, ich schreibe dir dieses E-Mail noch schnell vorm Schlafengehen, weil ich dir unbedingt von unserem neuen Haustier erzählen will. Seit vorgestern haben wir nämlich ein Kätzchen. Genauer gesagt ist es ein junger Kater, Felix. Im Anhang findest du ein Foto. Da kannst du ihn bewundern. Ist er nicht süss? Du fragst dich sicherlich, wie es dazu gekommen ist. Nun, ich fuhr mit dem Velo heim, da hörte ich es in den Büschen vor unserem Haus laut miauen. Ich bin abgestiegen, musste aber sehr geduldig sein, bis das Tierchen mir vertraute und sein Versteck verliess. Das Arme war ganz ausgehungert, schien jedoch ansonsten gesund zu sein. Was sollte ich tun? Ich habe das Kätzchen einfach mitgenommen. Ich konnte es doch nicht verhungern lassen! Und ausserdem ist es zurzeit hier in Zürich ziemlich kühl. Unser Dackel Muckel war natürlich nicht sehr erfreut über meine Entscheidung. Du weisst, wie Hunde, besonders die kleinwüchsigen, nun mal so sind. Er hat anfangs gebellt und Felix ordentlich Angst gemacht. Und selbstverständlich hat er an dem Kätzchen rumgeschnuppert. Als er aber merkte, dass der Neuankömmling nicht aggressiv, sondern verschmust und verspielt ist, hat er sich beruhigt. Und jetzt, während ich dir schreibe, schläft Felix, satt und zufrieden, neben meinem Pult auf Muckels Bauch. Ich hätte nie gedacht, dass Hund und Katze sich so schnell vertragen können. Ich würde Felix gerne behalten, aber ich weiss nicht, ob das geht. Eine Katze ist zwar ein sehr selbstständiges Tier und nimmt nicht viel Zeit in Anspruch. Das wäre also für mich zu schaffen. Aber werden die Nachbarn zwei Tiere in der Wohnung dulden? Auch habe ich gehört, dass Katzen nicht gerne verreisen. Mit Muckel hatten wir keine Probleme, den nehmen wir in den Ferien immer mit. Geht das aber auch mit einem Kater? Und wenn nicht - wer passt auf Felix auf, wenn wir weg sind? Morgen bringen wir Felix zum Tierarzt und werden ihn um Rat bitten. Doch du hattest auch eine Weile lang eine Katze. Was meinst du denn dazu? Sollte ich vielleicht doch lieber eine Annonce in die Zeitung setzen und ein anderes Zuhause für Felix finden? Bitte antworte mir schnell. Jan",
+          "example": "Jan schreibt Marie immer, bevor er ins Bett geht.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Das Kätzchen fand Jan in der Nähe seines Hauses.",
               "Richtig",
               "Falsch",
               0,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "Das Tier hatte lange nichts gegessen.",
               "Richtig",
               "Falsch",
               0,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "Jans Hund fürchtete sich anfangs vor dem Kätzchen.",
               "Richtig",
               "Falsch",
               1,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Jan hat eigentlich genug Zeit für die Tiere.",
               "Richtig",
               "Falsch",
               0,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Jan möchte dem Tierarzt raten, dass er in den Ferien auf Felix und Muckel aufpasst.",
               "Richtig",
               "Falsch",
               1,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "Jan könnte eine Anzeige in der Zeitung aufgeben.",
               "Richtig",
               "Falsch",
               0,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Deutsche mögen keine E-Books?",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Deutsche mögen gedruckte Bücher lieber Mit dem E-Book ist es ein bisschen wie mit dem Bezahlfernsehen in Deutschland, das schon Mitte der Neunzigerjahre angeblich großen Erfolg haben sollte - aber auf den man bis heute vergeblich wartet. Dennoch hat sich auf dem noch recht überschaubaren deutschen Markt der elektronischen Bücher einiges getan. Erwähnenswert ist der im Internethändler Amazon.de eröffnete deutsche „Kindle\"-Laden. Die Bezeichnung steht bei diesem Unternehmen synonym für die Zukunft des Buches. Der Name „Kindle\" steht für die E-Book-Reader von Amazon, also die Lesegeräte für elektronische Bücher, ebenso wie das haus-\n\neigene E-Book-Sortiment, die sogenannte „Kindle-Edition\". Allerdings sind die E-Book-Verkaufszahlen hierzulande noch nicht besonders hoch. Ob es daran liegt, dass die meisten digitalen Bücher in Deutschland in vielen Fällen fast genauso teuer sind wie das gedruckte Buch? Immer mehr deutsche Buchtitel erscheinen mittlerweile auch gleich als E- Book. Doch viele Leser sträuben sich noch gegen die Innovation. Das Thema E- Books ist auch für die Autoren nicht unwichtig, denn sie müssen sich überlegen, wie sie auch bei diesem elektronischen Medium ihren Anteil verdienen können. Es ist nämlich längst nicht immer garantiert, dass sie an E-Books extra verdienen. Bei einigen Verlagen ist es üblich, dass die E-Book-Rechte zusätzlich bezahlt werden, aber andere Verlage haben dagegen noch keine einheitliche Regelung mit ihren Autoren gefunden. aus einer deutschen Zeitung",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es darum,…",
+              "wie sich E-Books in Deutschland entwickeln.",
+              "welche Bücher auch als E-Books erscheinen.",
+              "welche Verlage E-Books anbieten.",
               0,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "E-Books…",
+              "sind in Deutschland nicht sehr beliebt.",
+              "entwickeln sich wie das Fernsehen.",
+              "sind teurer als gedruckte Bücher.",
               0,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "„Kindle-Edition\" heißt…",
+              "ein günstiges Angebot des Internetbuchhändlers Amazon.",
+              "das Lesegerät im Internet.",
+              "das Angebot an E-Books von Amazon.",
               2,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "Die Autoren … · verdienen nicht automatisch am Verkauf von E-Books. · müssen neue Preise für E-Books festlegen. · sind nicht mit der Politik der Verlage einverstanden."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Müde Jugendliche",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Müde Jugendliebe Jugendliche essen nach Erkenntnis von US-Forschem ungesünder, wenn sie nicht genug schlafen. Eine fortlaufende Studie an amerikanischen Teenagern im Alter von 16 bis 19 Jahren verrät, dass die Knabberei und der Griff zu Fettigem bei Schlafmangel zunimmt. Ein derartiges Verhalten hat natürlich Auswirkungen auf die Gesundheit der Jugendlichen. Damit steigt ihr Risiko zu Fettleibigkeit und langfristig zu Herz- und Kreislaufstörungen, warnen die Experten. Betroffen von dem Effekt sind junge Leute, die unter der Woche weniger als acht Stunden pro Nacht schlafen, denn das gilt allgemein als Schlafmangel. Wer jedoch acht Stunden oder mehr schläft, gibt seinem Körper genügend Zeit, um sich von den Anstrengungen des Tages zu erholen. Überrascht stellten die Forscher auch fest, dass vor allem Mädchen ihre Essgewohnheiten ändern, wenn sie wegen der Schularbeiten oder einer Fernsehsendung nicht so früh ins Bett gehen. Der Grund könnte sein, dass heranwachsende Frauen mehr zu „emotionalem Essen\" neigen als junge Männer. Statistisch wirkte sich der Effekt der kürzeren Nächte an den 240 Studienteilnehmern mit einem Plus an Fett-Kalorien von 2,2 Prozent aus. Das klingt zwar nicht nach viel, könnte aber auf Dauer durchaus zu Fettpolstern führen, heißt es. aus einer deutschen Zeitung",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Er!J In diesem Text geht es darum,…",
+              "was Jugendliche gern am Abend essen.",
+              "wie sich die Essgewohnheiten von Jugendlichen bei zu wenig Schlaf ändern.",
+              "aus welchem Grund Jugendliche sich gern schlecht ernähren.",
               1,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Mädchen…",
+              "verändern ihre Essgewohnheiten häufiger als Jungen, wenn sie spät schlafen.",
+              "werden schneller dick als Jungen.",
+              "bleiben abends oft zu lange wach.",
               0,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Fettige Nahrungsmittel…",
+              "können dazu führen, dass man zu wenig schläft.",
+              "verhindern, dass man Herzprobleme bekommt.",
+              "erhöhen das Risiko für gesundheitliche Probleme.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Viele Ihrer Bekannten möchten den Valentinstag mit ihrer/ihrem Liebsten feiern und suchen nach passenden Möglichkeiten. Anzeige Beispiel l!J Max liebt Klaviermusik. Paula, seine Freundin, sucht nach einem passenden Angebot (]] für das gemeinsame Valentinsdinner.",
+          "example": "Max liebt Klaviermusik. Paula, seine Freundin, sucht nach einem passenden Angebot für das gemeinsame Valentinsdinner.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "bt--~~~~~~~~~~~~~~~~~~\n\n\n                                                          Valentinskonzert\n                                                          Klassik für Liebende\n                                                          14. Februar, 19 .00\n                                                          Weißer Saa l, Neues Sch loss, Dresden\n                                                          „La ci darem Ja mano\" und viele andere der schönsten Liebesarien\n                                                          und -duette aus Opern von Mozart, Puccini und Verdi.\n                                                          Buchbar auch als „Schlosskonzert-D inner\" mit einem Dreiga ng-\n                                                          Menü vor oder nach dem Konzert im H otel am Schlossga rten.\n                                                          Buchen Sie jetzt:\n                                                          www.kultur_erleben.de\n\nTeil 3)                                                                                                                               @\n     2:,          -·l   ,1(1r\" ~ /} /J!L'.~ousinenservice in St. Va lentin\n          .fl,Ll~ 1Jl.~2J                   0STERREICH\n                                                                                         d~--:-:-~~~~ie:~~\n                                                                                          Schokoladenköstlichkeiten\n                                                                                            im Cafe Platzer zum\n          1\n              .          ,-                 LIMOUSINE CENTER                                Valentinstag\n                                     A-5233 St. Valentin · Tel : 0670/123901                Heuer offeriert Pierre Reboul zum Valentinstag\n                                                                 www.limo.at                „Valentins Schokoladen-Herzen\" und eine\n  Mit Stil ans Ziel zu jedem Anlass                                                         „Valentins Schokoladenkugel\" für magische\n  Bei uns sind Sie an der richtigen Adresse, wenn Sie etwas                                 Momente ä deux.\n  Besonderes suchen                                                                         Exquisit verpackt zum Mitnehmen\n  • zur Traumhochzeit ein Auto für Brautpaar, Eltern u. Trauzeugen                          zu € 24,- / Stk. inkl. MwSt.\n  • für die Jubiläums- oder Geburtstagsüberraschung\n  • als Einstieg zu einem romantischen Hochzeitsantrag oder einem\n    unvergesslichen Valentinstag                                                            M'CI~ PLATZER\n  • für die Fahrt zu einem Musical, Theater oder Konzert                                    Wien, Hoher Markt 56\n  • für Film- und Fotoaufnahmen                                                             telefon . Bestellungen: (01 )533 47 52\n\n                                                                                    1='P~ro-fr.t:--:-~--=--te_r_e_\"'--=s--=--te~~~\ne ,_________\n                                                                                f\n                                                    Valentin\n                         /Jim Parkhotel Oderlin Badenw eiler                        vol<\\ ul<\\serel<\\ 9ül<\\s~t9el<\\ Al<\\9ebo~el<\\\n                                                                                    <AM v'o.lel<\\~tl<\\s...iochel<\\el<\\d.e\n                        (,       Genießen Sie mit Ihrem/Ihrer Liebsten              Neu...io.9el<\\ ul<\\d. Gebro.uch~...io.9el<\\ Mt~\n                                                  den Tag der Verliebten            ...iel<\\t9el<\\ KtloMe~erl<\\ z.u Top-'Pretsel<\\\n                                                  bei einem roman tischen           Nur <AM vo.lel<\\Hl<\\s...iochel<\\el<\\d.e 11.\n                                                       5-Gänge-Menü im              ul<\\d. 12. ~ebruo.r\n                                                         Parkhotel Oderlin          13et 'Probefo.hr~el<\\ er...io.r~e~ Ste ul<\\d.\n                                                 vom 14. bis 28. Februar            Ihre o.l<\\d.ere Herz.el<\\shö.lf~e etl<\\e\n                                                    EUR 64,- pro Person             besol<\\d.ere i.iberro.schul<\\9!\n                                inkl. Aperitif und begleitenden Weinen              Autohaus Mahlmann-Kucera\n                              Reservierungen unter Tel.: 09642-8370                 Haxer Straße 1 89379 Müllheim\n                        info@hotel-oderlin.de  www.hotel-oderlin.de                 Vereinbaren Sie eine kostenlose Probefahrt\n                                                                                    unter 02631-3298\n\n\n                                                                                       h >-------------------~\n\n                                                                                          14. ~ebruar~\n                                                                                          ~~~=::.~~~~~geöffo~\n                                                                                          Valentinskarte und Versand innerhalb\n                                                                                          von Neuenburg inkl.\n\n                                                                                          Mähringer Blumenstube\n                                                                                          Inh. c. Kerner (Floristmeister)\n                                                                                          8989S Neuenburg - Münsterstr. 2\n                                                                                          Telefon+ Fax 05601-299695\n\n\n\n\n                                                                               ührrtes~ Stb\n                        Liebesmenüs\n                        Rezepte und Getränke-Tipps\n                        zum Valentinstag                                                                                Ihre(n) Liebste(n)\n                                                                                                   mit einem Blumengruss zum Valentinstag!\n                        von Katja Lange\n                        Mit den besten Rezepten für einen\n                                                                               Wir versenden Ihre Blumengrüsse nach ganz Europa.\n                        romantischen Abend zu zweit\n\n  Alles von leckeren Appetithäppchen bis zu köstlichen                                    ,~ Meyer & Söhne\n  Nachspeisen - einfach und paradiesisch gut                                                 Blumengeschäft & Gärtnerei\n fetzt bestellen bei: www.wenzel.~_:__                                                       Hörnlistrasse 56 · Telefon +41(0)61 868 6999",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Maja möchte ihren Mann zu einem speziellen Valentinsmenü einladen, nur kommt er leider erst am 20.2. von einer beruflichen Auslandsreise zurück.",
               "e",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Christoph möchte seine Freundin mit roten Rosen zum Frühstück überraschen. Er muss aber schon um halb neun im Büro sein.",
               "h",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Herr Seidel möchte seine Frau zu einem Valentinskonzert mit deutschen Liebesliedern einladen.",
               "0",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Florian und Eleni trinken keinen Alkohol und wollen deshalb beim Valentinsdinner die alkoholischen Getränke nicht mitbezahlen.",
               "a",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Herr Martens liebt es, sich Autos anzuschauen und auszuprobieren. Frau Martens sucht nach einer Valentinsüberraschung, die möglichst umsonst sein sollte.",
               "f",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Karsten möchte ein romantisches Essen für seine Freundin kochen. Er sucht aber noch nach einer guten Idee für ein Dessert, vielleicht etwas mit Schokolade.",
               "i",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Lutz ist am Valentinstag auf einer Konferenz in Madrid. Sonja möchte ihm Blumen schicken.",
               "j",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wähl en Sie: Ist die Person für Biolebensmittel?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wähl en Sie: Ist die Person für Biolebensmittel?",
+          "example": "Lorenz",
+          "comments": [],
+          "commentSource": "Beispiel Das ist etwas für Wohlhabende, die so viel        IJ Wieder so eine Modewelle, die einem aufgezwungen\n     Geld für Lebensmittel ausgeben können, wie sie wol-        wird und die nichts bringt. Nur Landwirte, die auf dieser\n     len. Es mag ja sein, dass Bio-Essen gesünder ist, aber     Bio-Welle reiten, machen Gewinn . Wer weiß denn, ob sie\n     solange es viel teurer als die anderen Lebensmittel ist,   ihre Felder wirklich frei von Chemikalien halten und alle\n     kann man darüber gar nicht diskutieren . Zurzeit bin ich   Regeln beachten?? Da gibt es ja keine Garantie. Gerade\n     deshalb nicht dafür.                                       gab es doch so einen Skandal, bei dem Biolebensmittel\n     Lorenz, 31 , Berlin                                        vom Biobauernhof Krankheiten hervorgerufen haben. So\n                                                                etwas mache ich nicht mit.\n     fl!J Wenn ich das Wort schon höre, stelle ich mir diese    Ingo, 19, Lübeck\n     langweiligen, depressiven Menschen vor, die nie mit der\n     Mode gehen, nur biologische Nahrungsmittel kaufen und      fZJ Sogar in den normalen Supermärkten gibt es jetzt\n     essen und überhaupt das Leben nicht geniessen können.      schon Bio-Waren. Bio-Gemüse, Bio-Obst, Bio-Fleisch\n     Wozu das Ganze? Es reicht, wenn man qualitativ gute        usw. Wenn das wirklich so viel besser für uns und die\n     Lebensmittel kauft. Man sollte sich an die bekannten       Umwelt ist, warum ist dann nicht allgemein alles „Bio\"?\n     Marken halten und immer in Fachgeschäften einkaufen.       Das wäre doch am besten. Natürlich möchte ich dann ,\n     Das garantiert gute Ernährung.                             dass alle Lebensmittel von der Qualität her biologisch\n     Lena, 42, Aarau                                            sind.\n                                                                Oskar, 14, Würzburg\n     fD Ich mache gerade eine Ausbildung als Köchin .\n     Deshalb muss ich mich mit Lebensmitteln, Haltbarkeit,      f1'i Ich muss sagen, bei Paradeisern oder Erdäpfeln\n     Verträglichkeit und Qualität schon von Berufs wegen        kann man den Unterschied schon spüren. Biologisches\n     auseinandersetzen. Unter den Fachleuten gibt es einen      Obst und Gemüse ist zwar oft kleiner und unansehnli-\n     Streit, ob die Bioprodukte wirklich besser schmecken.      cher als herkömmliches, aber der Geschmack ist doch\n     Da gehen die Meinungen auseinander. Ich begrüße, dass      das, was uns interessiert. Ich habe es satt, diese ge-\n     es biologische Lebensmittel gibt, und benutze sie gern     schmacklosen Dinge zu essen . Bei biologischem Gemüse\n     für meine Gerichte.                                        schmeckt man noch, was man isst!\n     Svenja, 20, Neuss                                          Marius, 22, Kramsach\n\n     f! Kann jemand beweisen, dass Menschen, die nur            fa So etwas kam mir immer unwichtig vor, aber neu-\n     Biolebensmittel essen, wirklich eine bessere Gesundheit    lich war ich mal in so einem Restaurant, da waren alle\n     haben als die anderen? So etwas sollte erstmal unter-      Speisen aus biologischem oder organischem Anbau. Hat\n     sucht werden, danach kann man ja immer noch überle-        ganz anders geschmeckt als sonst, aber nicht schlecht.\n     gen, was man selbst will. Ansonsten verstehe ich nicht,    Es ist gut, dass man wählen kann und so zwischen ver-\n     warum ich so viel Geld für Essen zahlen soll.              schiedenen Geschmacksvarianten variieren kann.\n     Cilia, 26, Tübingen                                        Nick, 16, Sölden",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Lena",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Svenja",
               "Ja",
               "Nein",
               0,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Cilia",
               "Ja",
               "Nein",
               1,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Ingo",
               "Ja",
               "Nein",
               1,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Oskar",
               "Ja",
               "Nein",
               0,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Marius",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Nick",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Prüfungsordnung",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Prüfungsordnung Feststellung der Identität 1. Vor dem Einlass in den Prüfungsraum müssen alle Prüfungsteilnehmer und -teilnehmerinnen einen Ausweis vorlegen, sodass die Namen und persönlichen Angaben mit der Liste der Anmeldungen zur Prüfung abgeglichen werden können. Die Identität muss zweifelsfrei festgestellt werden. 2. Während der Prüfung muss der Ausweis für den Lehrer jederzeit einsehbar am Platz des Teilnehmers oder der Teilnehmerin liegen. Prüfungsunterlagen Auf keinen Fall dürfen Aufgabenhefte von Teilnehmern und Teilnehmerinnen aus dem Prüfungsraum entfernt werden. Bevor die Teilnehmergruppe den Prüfungsraum verlässt, müssen daher alle Unterlagen auf Vollständigkeit überprüft werden. Unerlaubte Hilfsmittel 1. Während der Prüfung dürfen sich keine unerlaubten Hilfsmittel im Verfügungsbereich der Teilnehmer und Teilnehmerinnen befinden. Auf den Tischen sind lediglich Aufgabenhefte, Antwortbogen, Stifte und Notizpapier (ausschließlich, wenn es mit dem Stempel des Prüfungszentrums versehen ist) zulässig. 2. Als unerlaubte Hilfsmittel gelten u.a. persönliche Aufzeichnungen, Druckerzeugnisse wie Wörterbücher sowie Geräte, die zur Speicherung oder Übermittlung von Informationen geeignet sind (elektronische Kalender, Mobiltelefone, Kameras u. Ä.) Täuschung 1. Wer bei der Prüfung unerlaubte Hilfsmittel verwendet oder anderen gewä hrt, von anderen Teilnehmern abschreibt oder abzuschreiben versucht, wird sofort von der Prüfung ausgeschlossen. In diesem Fall werden die Prüfungsleistungen nicht bewertet. Jeder Täuschungsversuch ist zu protokollieren. Der Ausschluss von der Prüfung ist unter Angabe der Gründe, die zum Ausschluss geführt haben, ausführlich vom Lehrer auf dem Prüfungsprotokoll zu vermerken. 2. Stellt sich erst nach Beendigung der Prüfung heraus, dass es zur Verwendung unerlaubter Hilfsmittel, zu einer Täuschung oder zu einer anderen Störung des Prüfungsablaufs gekommen ist, so wird die jeweilige Prüfungsleistung nachträglich für ungültig erklärt.",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Der Ausweis eines Prüfungsteilnehmers…",
+              "muss während der Prüfung kontrolliert werden.",
+              "liegt während der Prüfung auf dem Lehrertisch.",
+              "wird vor Prüfungsbeginn kontrolliert.",
               2,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Für die Aufgabenhefte gilt:",
+              "Sie gehören zu den unerlaubten Hilfsmitteln.",
+              "Die Teilnehmergruppe muss sie überprüfen und dann mitnehmen.",
+              "Sie müssen im Prüfungsraum bleiben.",
               2,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Im] Wenn man bei der Prüfung unerlaubte Hilfsmittel benutzt,…",
+              "muss man sofort den Prüfungsraum verlassen.",
+              "bekommt man keine Note.",
+              "muss man es schriftlich begründen.",
               1,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Unerlaubte Hilfsmittel…",
+              "sind zum Beispiel Handys.",
+              "dürfen nur auf den Tischen liegen.",
+              "bringt jeder Prüfungsteilnehmer mit.",
               0,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Die Sendung macht Werbung für einen Modekatalog.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Wer den Katalog bestellt, …",
       [
-        "a",
-        "b",
-        "c"
+        "bekommt eine Rechnung.",
+        "bezahlt mit Kreditkarte.",
+        "braucht nichts zu bezahlen."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Frau Heinrich soll heute in die Praxis kommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "Frau Heinrich soll …",
       [
-        "a",
-        "b",
-        "c"
+        "zum Orthopäden gehen.",
+        "noch heute zurückrufen.",
+        "ins Krankenhaus kommen."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Es wurden Autos gestohlen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      ". Wie kam der Täter in die Autos?",
       [
-        "a",
-        "b",
-        "c"
+        "Durch die Tür.",
+        "Durch das Fenster.",
+        "Durch den Kofferraum."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Eine Firma möchte einen Test zum Hören machen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Wer an der Studie teilnimmt,…",
       [
-        "a",
-        "b",
-        "c"
+        "braucht nichts zu bezahlen.",
+        "muss etwas kaufen.",
+        "muss 75 Jahre alt sein."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie hören Ernährungstipps für Kinder.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Wo haben Kinder mehr Übergewicht?",
       [
-        "a",
-        "b",
-        "c"
+        "In Südeuropa.",
+        "In Nordeuropa.",
+        "In Deutschland."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Seit wann gibt es die Emmentaler Käserei?",
       [
-        "a",
-        "b",
-        "c"
+        "Seit1978.",
+        "Seit 1700.",
+        "Seit1985."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Wo kann man selbst Käse machen?",
       [
-        "a",
-        "b",
-        "c"
+        "In der Dorfkäserei.",
+        "In der ersten Station.",
+        "Im zweiten Gebäude."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Familienfeste feiert man …",
       [
-        "a",
-        "b",
-        "c"
+        "im Gasthof.",
+        "im Restaurant.",
+        "in der Käserei."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "!J Was gibt es zurzeit für die Kinder?",
       [
-        "a",
-        "b",
-        "c"
+        "Einen Zoo.",
+        "Ein spezielles Restaurant.",
+        "Eine Märchentante."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "In wie vielen Geschäften können die Besucher einkaufen?",
       [
-        "a",
-        "b",
-        "c"
+        "In zwei Geschäften.",
+        "In drei Geschäften.",
+        "In vier Geschäften."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "Nils ist der Sohn von Herrn Krüger.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Der Umwelttag war dieses Jahr nur für Schüler und Lehrer.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "Nils möchte ein neues, umweltfreundlicheres Motorrad haben.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "ßlJ Am Nachmittag haben nicht viele Schüler mitgemacht.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "Am Morgen haben die Schüler mit Kindern gespielt.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "Frau Nowak hat Fotos vom Umwelttag gemacht.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "f! Ein Radioreporter hat mit Nils gesprochen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "f!J An vielen Schulen erhalten Mädchen für die gleiche sportliche Leistung eine höhere Note als Buben.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ Zwölfjährige Mädchen sind körperlich nicht schwächer als Buben im gleichen Alter.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "Sich bei der Schulbehörde zu beschweren, ist nicht kompliziert.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Die Situation mit den Sportnoten an Daniels Schule hat sich nicht verändert.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Es ist oft schwierig, theoretisches Wissen in der Praxis anzuwenden.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "!J Auch die Universitäten bemühen sich, die Situation mit den Sportnoten zu verbessern.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Es sollte in der Schule keine Noten geben.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Die meisten Schüler sind dafür, dass Sport Pflichtfach bleibt.",
       [
-        "a",
-        "b",
-        "c"
+        "Daniel",
+        "Frau Binder",
+        "Herr Professor Fuchs"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie nehmen an einer Führung in der Emmentaler Käserei teil.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie warten an einer Bushaltestelle auf den Bus und hören, wie sich ein Mann und eine Frau über den Umwelttag an einer Schule unterhalten.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Die Moderatorin der Radiosendung „Treffpunkt Salzburg\" diskutiert mit dem Schüler Daniel, der Sportlehrerin Anna Binder und Herrn Professor Fuchs zum Thema „Noten im Sportunterricht\".",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "Teil\n\nl ~ I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal . Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie warten an einer Bushaltestelle auf den Bus und hören, wie sich ein Mann und eine Frau über\n     den Umwelttag an einer Schule unterhalten.\n\n\n\n     Im Nils ist der Sohn von Herrn Krüger.                                  (   Richtig   l ( Falsch\n\n     m   Der Umwelttag war dieses Jahr nur für Schüler und Lehrer.           (   Richtig   l ( Falsch\n\n     IIJ Nils möchte ein neues, umweltfreundlicheres Motorrad haben.         (   Richtig   l ( Falsch\n\n     ßlJ Am Nachmittag haben nicht viele Schüler mitgemacht.                 [   Richtig   l ( Falsch\n\n     fZ!l Am Morgen haben die Schüler mit Kindern gespielt.                  [   Richtig   l [ Falsch\n\n     fD Frau Nowak hat Fotos vom Umwelttag gemacht.                          (   Richtig   l ( Falsch\n\n     f! Ein Radioreporter hat mit Nils gesprochen.                               Richtig   l ( Falsch\n\n\n\n\ne    Zertifikat Bl neu",
     "12": "@\nIJ   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n     Aufgaben.\n     Ordnen Sie die Aussagen zu: Wer sagt was?\n     Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Die Moderatorin der Radiosendung „Treffpunkt Salzburg\" diskutiert mit dem Schüler Daniel, der\n     Sportlehrerin Anna Binder und Herrn Professor Fuchs zum Thema „Noten im Sportunterricht\".\n\n\n\n                                                                             Daniel       Frau Binder     Herr Profes-\n                                                                                                           sor Fuchs\n     Beispiel\n     l!J Studenten, die Sportlehrer werden wollen, müssen                      0               (fil             ~\n         ein Praktikum machen.\n\n\n     f!J An vielen Schulen erhalten Mädchen für die gleiche                    0               (fil             0\n                                                             1\n         sportliche Leistung eine höhere Note als Buben .\n\n\n     fZJ Zwölfjährige Mädchen sind körperlich nicht                            0               (fil             0\n         schwächer als Buben im gleichen Alter.\n\n\n     f11 Sich bei der Schulbehörde zu beschweren, ist nicht                    0               (fil             0\n         kompliziert.\n\n\n     fIJ Die Situation mit den Sportnoten an Daniels Schule                    0               (fil             0\n         hat sich nicht verändert.\n\n\n     fla Es ist oft schwierig, theoretisches Wissen in der                     0               (fil             0\n         Praxis anzuwenden.\n\n\n     !J Auch die Universitäten bemühen sich, die Situation                     0               (fil             0\n         mit den Sportnoten zu verbessern.\n\n\n     fE Es sollte in der Schule keine Noten geben.                             0               (fil             0\n\n     Em Die meisten Schüler sind dafür, dass Sport                             0               (fil             0\n         Pflichtfach bleibt.\n\n\n                                                                 1\n                                                                     der Bub= der Junge (österreichische Standardvariante)\n\n\n\n\n                                                                                                        Zertifikat Bl neu    8"
   },
-  "pdfFile": "11. Modelsatz.pdf"
+  "pdfFile": "11. Modelsatz.pdf",
+  "nativeSourceLayout": true
 }

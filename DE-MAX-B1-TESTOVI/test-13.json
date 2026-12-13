@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Hartmuth",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Garantieleistung / Garantiebedingungen",
   "writingGuestLabel": "Manuel",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Nachbarschaftsstreit",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Guten Abend, Nachbarschaftsstreit kannte ich bis vor wenigen Monaten nicht. In der Wohnung gegenüber wohnten nette, ruhige Mieter. Die neuen Mieter, ein Paar, haben mir direkt beim ersten Treffen im Flur vorschreiben wollen, wann ich meiner Pflicht zur Treppenreinigung nachkommen müsse! Ich wohne seit 1984 dort und putze regelmäßig alle vierzehn Tage. Da die Waschmaschine in der allgemeinen Waschküche nur über einen Zähler läuft, behaupteten sie, ich würde vielleicht auf ihre Kosten waschen, wenn ich öfters die Maschine nutze. Außerdem hätten sie dort, wo sie vorher wohnten, immer ein gutes Verhältnis zu den anderen Bewohnern gehabt. Nach dem Einzug klopfte und klingelte die Frau immer und immer wieder an meiner Tür, sie würde samstags putzen und ich müsste das auch tun. Einige Tage später stand im gemeinsam genutzten Flur ein Schrank, der so breit war, dass ich kaum vorbeikam, zumal ich gehbehindert bin. Ich habe mehr als eine Woche abgewartet, weil ich dachte, dass sie das Möbelstück noch reinstellen würden. Als dies nicht geschah, klingelte ich bei den Nachbarn und erklärte, dass ich gerne vorher gefragt worden wäre wegen der Möbelaufstellung. Der Mann schrie mich daraufhin an:,-:Wer sind Sie überhaupt? Der Schrank bleibt stehen.\" Zweimal musste der Vermieter schriftlich auffordern, das Möbelstück zu entfernen. Tagelang wurde in der Wohnung gegenüber selbst in den Ruhezeiten gehämmert, gebohrt und gegen die Wand - offenbar mit Fäusten geklopft. Oft standen sie vor meiner Wohnungstür und sprachen laut mit derben, beleidigenden Worten. Jeden Tag wird die Wohnungstür mehrfach heftig zugeschlagen, auch bzw. gerade nach 23.00 Uhr. Ich bin - da nicht gesund - inzwischen mit den Nerven fertig, bekomme Herzrasen, schon wenn ich die Nachbarn kommen oder gehen höre. Was kann ich tun? Ich kann mich doch nicht noch kränker terrorisieren lassen, als ich schon bin. Kann mir jemand einen guten Rat geben? Herzliche Grüße Jutta",
+          "example": "Jutta hat die neuen Mieter vor vierzehn Tagen getroffen.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Die Treppe wird von den Hausbewohnern geputzt.",
               "Richtig",
               "Falsch",
               0,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "Im Haus gibt es eine Waschmaschine für alle.",
               "Richtig",
               "Falsch",
               0,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "Jutta kann nicht gut gehen.",
               "Richtig",
               "Falsch",
               0,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Nach einer Woche stellte der Vermieter den Schrank wieder in die Wohnung.",
               "Richtig",
               "Falsch",
               1,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Die neuen Mieter machen oft Lärm, aber nicht in den Ruhezeiten.",
               "Richtig",
               "Falsch",
               1,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "[I Jutta hat weder Probleme mit den Nerven noch mit dem Herzen.",
               "Richtig",
               "Falsch",
               1,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Leben nach der inneren Uhr",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Leben!!eilen die innere Uhr langsam beginnt die Forschung zu verstehen, welche schädlichen Folgen das Leben gegen die innere Uhr hat. Schichtarbeit ist besonders gefährlich. Eine „innere Uhr\" haben dann wird auch an der inneren viele Lebewesen, wissen Chro- Uhr gedreht. nobiologen wie Till Roenneberg, „In modernen Gesellschaften leder seit Jahrzehnten zu dem The- ben wir selten im Einklang mit ma forscht. Sie bestimmt, wann unserer inneren Uhr. Einige von Pflanzen ihre Blätter auf- und uns durchqueren auf Reisen in zuklappen, ob einzellige Mee- kürzester Zeit mehrere Zeitzoresalgen sich Richtung Meeres- nen, andere wiederum - etwa 20 boden oder Wasseroberfläche Prozent der arbeitenden Bevölbewegen oder wie und wann kerung in industrialisierten Län- Menschen schlafen. dern - arbeiten nach Schichtplä- Außerdem stellt sie die menschliche Körpertemperatur ein und steuert Hormone. Sie legt auch\n\nfest, welche Tageszeiten jeder für Sport, Sex oder Mahlzeiten bevorzugt. Am stärksten wird dieser innere Rhythmus durch die Sonnenzeit beeinflusst, den Wechsel zwischen Hell und Dunkel. Allerdings steht die Innenzeit eines Menschen häufig in Spannung zur„sozialen'; von der Gesellschaft gemachten Zeit. Roenneberg hält darum auch nicht viel von der regelmäßigen Umstellung zwischen Winter- und Sommerzeit - denn nen:' Viele Menschen leiden unter einer Art von „sozialem Jetlag'; beschreibt Roenneberg. aus einer deutschen Broschüre",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es darum, …",
+              "wie die „innere Uhr\" eingestellt ist.",
+              "welche Rolle die „innere Uhr\" für die Menschen spielt.",
+              "was die „innere Uhr\" für die Tiere bedeutet.",
               1,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die „innere Uhr\" …",
+              "beeinflusst, wie warm ein Mensch ist.",
+              "hat keinen Einfluss auf den Schlaf.",
+              "legt fest, welchen Sport ein Mensch macht.",
               0,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die moderne Art zu leben …",
+              "verändert die Ess- und Schlafgewohnheiten.",
+              "passt zur „inneren Uhr\" des Menschen.",
+              "verhindert oft, dass Menschen nach ihrer „inneren Uhr\" leben können.",
               2,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "Till Roenneberg… · forscht schon lange über die „innere Uhr\". · ist Meeresbiologe. · findet die Zeitumstellung im Winter und im Sommer gut."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Antike Teddybären",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Antike Teddybären bringen ein Vermögen ein Ein Teddybär - es gibt wohl kaum jemanden, der als Kind keinen allem von der Firma Steiff, sind hatte. Der Bär geht mit ins Bett, bei Sammlern am beliebtesten. auf Reisen - einfach überallhin. Für besonders seltene Stücke Das Plüschtier dient als guter Freund oder Einschlafhilfe und tröstet das Kind, wenn es traurig ter der Steiff-Teddys zu erkenist. Das ist spätestens mit Beginn nen, kann das Firmenzeichen, der Pubertät, also mit 13, 14 Jah- der Knopf im Ohr, genau unren vorbei. Oftmals verschwin- tersucht werden. Häufig sind den die alten Kuscheltiere dann allerdings Markenzeichen dieauf Dachböden oder in Kellern, wo ser Art verloren gegangen. Dann sie vergessen werden. Dabei sind viele dieser Tiere inzwischen sehr selten und sind viel Geld wert. Als historisch wertvoll gelten Bären, die mindestens aus der Zeit vor 1970 stammen. Ihr Wert hängt davon ab, wie alt und gut erhalten sie sind und wie viele Exemplare davon noch\n\nexistieren. Markenteddybären, vor sind Liebhaber bereit, viele Tausend Euro zu zahlen. Um das Almuss das Alter anders bestimmt werden, z.B. durch die Art und den Sitz der Nähte, die Augen oder das Gewicht des Teddys. Hier sollte dann ein Fachmann befragt werden, um zu bestimmen, ob es sich bei dem Teddybären wirklich um einen kleinen oder auch größeren Schatz handelt. aus einer deutschen Zeitung",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "ll!] In diesem Text geht es darum, …",
+              "dass alte Teddys bei Kindern beliebt sind.",
+              "dass alte Teddys sehr teuer sein können.",
+              "dass die Firma Steift die besten Teddys produziert.",
               1,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "OJ Teddybären …",
+              "sind für Kinder sehr wichtig.",
+              "werden von Jugendlichen in den Müll geworfen.",
+              "interessieren auch Jugendliche.",
               0,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Das Alter eines Teddys …",
+              "kann durch sein Ohr herausgefunden werden.",
+              "kann man nur am Firmenzeichen feststellen.",
+              "lässt sich auch an seinen Augen erkennen.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Schüler und Lehrer aus Ihrem Bekanntenkreis suchen nach interessanten Angeboten für Klassenfahrten im April oder Mai. Anzeige Beispiel liJ Frau Klein sucht für ihre 6. Klasse ein Angebot, das ein interessantes Umweltthema GJ hat und hilft, die Beziehungen unter den Schülern zu verbessern.",
+          "example": "Frau Klein sucht für ihre 6. Klasse ein Angebot, das ein interessantes Umweltthema hat und hilft, die Beziehungen unter den Schülern zu verbessern.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "~~~-..,...,..,,...,..---~~---.     \"   '   .           .        .\n                                        CHF 234,00 ·\n      Athen - Flugreise               ·   pro Person\n\n      5 Tage - die beliebteste Klassenreise\n                                                   '   '   '-   .            London\n                                                                             Busreise - 5 Tage\n      in Griechenland\n      - Hin - und Rückflug (Steuern und Gebühren inkl.)                      - Überna chtung in Mehrbettzimmern\n                                                                               inkl. Frühstücksbüfett\n      - Bustransfer Flughafen - Hotel - Flughafen\n                                                                             - 3-stündige Stadtrundfahrt\n      - 4 x Übernachtung in einem Jugendhotel im\n        Zentrum von Athen inkl. Frühstück                                    - Bus vor Ort inkl. 200 Freikilometer\n                                                                               für Ausflüg e\n\n\n\n\n                                                                             -·\n                                                                             nur November bi s Februar\n                                                                               „,~\n                           www.schulreisen-service.ch                              www.klassenfahrtensuper.de\n                                  Beratung & Buchung:\n\n\n\ne                           \"      +41(0)31 332 35 41                              Beratung & Buchung: (0246-9823-400)\n\nireil 3\n                                                                                                                                                 @\n                                                                                                 Möhnesee\n                                                                                                 Stausee in landschaftlich\n                                                                                                 reizvoller Umgebung\n                                                                                                 - 5 Tage - besonders beliebt bei\n                                                                                                   d en Kla ssen 4-7\n                                                                                                 - tolles Aktiv-Programm\n                                                                                                 - 4 x Überna chtung in 4-Personen-Hütte, inkl. Vollpension\n                                                                                                 - täglich Windsurfen, Kanufah ren, Ballspiele\n\n\n\n\n                                                                                                           -·\n                                                                                                 - Waldwa nderun g m itTierbeoba chtung, Grillabend\n\n                                                                                                                il,_\n                                                                                                       /          www.klassenfahrtensuper.de\n                                                                                                                  Beratung & Buchung: (0246-9823-400)\n\n\n                    Prima Klima-\n                  ~ Klassenfahrt\n                        geeignet für: 5.-10. Klasse · Aufenthalt: 5 Tage\n                        Eine Woche ganz fürs Klima - ob ökologisch\n                        oder sozial: Beobachtungen und Experimente zum\n                        ökologischen Klima • Übungen und Spiele für ein\n                        besseres soziales Klima unter den Schülern\n                        - 4 Übernachtungen mit Vollpension\n\n\n\n\n                                          -·\n                        - Hin- und Rückfahrt im modernen Reisebus\n                                                                                                - günstige Restaurants ... und vieles mehr\n                                          il,_                                                  nur€ 99,- pro Person\n                                      /        www.klassenfahrtensuper.de                                         Info & Buchung:\n                                               Beratung & Buchung: (0246-9823-400)                      www.primaklassenreisen.at                     ~~\n\n                        Rundreise in\n                                                                                                        Berlin\n                  ~ Griechenland                                                                        Flugreise - 5 Tage\n'l~ra!R~'°fN·.~         4-tägige Klassenfahrt                                                 - Hin- und Rückflug\n                        in modernem Reisebus                                                    {Steuern & Gebühren inkl.)\n                                                                                              - 4 x übernachten plus Frühstücksbüffet\n                        Thessaloniki - Vergina -\n                                                                                              - Kleingruppentickets für öffentl. Verkehrs-\n                        Pindosgebirge - Thessaloniki\n                                                                                                mittel (5 Tage)\n                        3 x Übernachtung/Frühstück in                                         - 3-stündige Stadtführung\n\n\n\n\n            t1     .~ „\n                        Mehrbettzimmern\n                   .., il,_\n                 . · -f)  www.klassenfahrtensuper.de\n                             \\ Beratung & Buchung: (0246-9823-400)\n                                                                                  '[ \" '.!\n\n                                                                                     '\n                                                                                                        -·,-\n                                                                                         ~~~~ - Anmeldung zu Führung in\n\n\n\n                                                                                  . r.:L,;-n ·„-\n                                                                                           '-     ·\n                                                                                                            iJ      Pergamonmu seum\n\n                                                                                                                  www.klassenfahrtensuper.de\n                                                                                                                  Beratung & Buchung: (0246-9823-400)\n\n                                                                            [[)1-----~\n                        Klassenfahrt ins Skigebiet           .;\n                                                                  „                                                                 CHF 177,00\n                                                                              Marthalen im Züricher                                   pro Person\n                                                                  1::11.,     Weinland - Busreise\n                                                                      t\n                                                                             - besonders beliebt bei den Klassen 4-7\n                        Das Skiparadies für Kinder                           - Bauernhof als Unterkunft mit tollen Projekten\n                        - 4 x Übernachtung mit Vollpension                   - Themenkreise: Lebensmittelproduktion,\n                        - 4-Tage-Skipass                                       Weinberge, Feld und Garten, Tiere\n                        - Kinderskikurse für Anfänger und\n                                                                             (Reise, 4 x übernachten, Vollpension, Projekt-\n                          Fortgeschrittene\n                                                                             betreuung inkl.)\n                        - von Oktober bis März\n                         il,_                                                 ~\n                        -f) www.klassenfahrtensuper.de\n                                                                                                                www.schulreisen-service.ch ~·\n                        ·       Beratung & Buchung: (0246-9823-400)                                        ·;    ·': ··:·. Beratung & Buchung: -\n\n\n\n                                                                                                                                                              8\n                                                                                                                           . +41(0)31 332 35 41",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Tim und Melina helfen ihrer Lehrerin bei der Organisation der Klassenfahrt. Sie suchen ein Angebot für London.",
               "0",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Die Schüler der Neugriechischklasse am Einstein-Gymnasium waren letztes Jahr in Athen und möchten dieses Mal einen anderen Teil von Griechenland kennenlernen.",
               "g",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Benno Pohl möchte dieses Jahr mit seiner 5. Klasse eine Klassenfahrt machen, die den Kindern die Möglichkeit gibt, sportlich aktiv zu sein.",
               "d",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Frau Keller ist Lehrerin in Zürich. Sie findet, dass eine Klassenfahrt eine gute Gelegenheit ist, damit die Kinder das Leben auf dem Land kennenlernen.",
               "j",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Die Schüler der letzten Klasse des Keppler-Gymnasiums Linz haben beschlossen, nach Berlin zu fahren. Eine Flugreise ist aber für alle zu teuer.",
               "c",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Herr Moser unterrichtet Alte Geschichte und möchte dieses Jahr mit seinen Schülern nach Griechenland. Er sucht ein Angebot für Flug und Unterkunft.",
               "a",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Die Schüler der Glattal-Schule in Zürich möchten nach Berlin fahren. Wegen der Entfernung kommt aber eine Bahnreise für sie nicht in Frage.",
               "h",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine Geldstrafe wegen Schulschwänzen1? 1 schwänzen = trotz Schulpflicht nicht zur Schule gehen",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine Geldstrafe wegen Schulschwänzen1? 1 schwänzen = trotz Schulpflicht nicht zur Schule gehen",
+          "example": "Hartmuth",
+          "comments": [],
+          "commentSource": "Beispiel Warum nur€ 440,- Strafe? Heißt es nicht            f1] Hat jemand eine Vorstellung, wie viel 75.000\n     Schulpflicht? Bekanntlich ist Pflicht doch verpflichtend,   nichtstuende junge Menschen unser Sozialsystem kos-\n     etwas, was man machen muss! Wer der Pflicht nicht nach-     ten? Schon allein aus diesem Grund sind solche Strafen\n     kommt, muss bestraft werden - ohne Wenn und Aber!           absolut gerechtfertigt. Ich wäre da nicht so zimperlich\n     Hartmuth, 41, Cham                                          mit den Herrschaften Schulschwänzern und deren Eltern .\n                                                                 Konrad, 33, Interlaken\n     f1!] Das kann nicht möglich sein, weil Kinder unter\n     14 Jahren generell nicht vom Staat bestraft werden          fZJ Das kann doch wohl nicht ernst gemeint sein. Ein\n     können . Den Eltern wird man nachweisen und beweisen        Schüler muss doch ab und zu mal schwänzen, sonst fin-\n     müssen, dass sie die Kinder nicht gezwungen haben,          den alle ihn langweilig. Ich verstehe nicht, warum sich\n     in die Schule zu gehen. Das ist alles sehr kompliziert.     da die Politiker mit ihren Gesetzen einmischen müssen.\n     Ich meine, eine Strafe muss einfach und direkt sein, in     Das geht sie doch gar nichts an. Das ist ein Thema für\n     diesem Fall bringen Geldstrafen gar nichts.                 die Lehrer, die Schüler und die Eltern, nicht für die\n     Steffi, 52, Schwyz                                          Gesetzgeber.\n                                                                 Zwantje, 16, Leipzig\n     fD Grundsätzlich geht es hier um die ersten neun\n     Schuljahre. Sie fallen unter die Schulpflicht, welche von   fIJ Das ist eine Maßnahme, die alle aufwecken wird.\n     Maria Theresia eingeführt wurde. Ob sich jemand durch       Wir können doch als Gesellschaft nicht zusehen, wie\n     Schulschwänzen die Matura verbaut, ist seine Sache,         wichtige Regeln missachtet werden. Ich bin sicher, dass\n     aber für diese Schüler gleich eine Strafe zu verlangen,     die Schüler dann von zu Hause auch Druck bekommen,\n     finde ich auch wieder zu extrem. Könnte es da nicht         immer in die Schule zu gehen. Wenn junge Leute schon\n     eine bessere Methode geben? Sollte man die Schüler          in der Schule anfangen, sich nicht an Regeln zu hal-\n     nicht lieber mehr motivieren statt bestrafen?               ten, werden sie später auch zu einem Problem für die\n     Robert, 20, Gmunden                                         Gesellschaft, deshalb ist es richtig, früh etwas dagegen\n                                                                 zu unternehmen.\n     f1J   Warum sollen die Eltern bestraft werden, wenn die     Christian, 29, Rotenburg\n     Jugendlichen hinter ihrem Rücken schwänzen?? Ich\n     selbst habe in der 7. und 8. Klasse Gymnasium auch          fD In meiner Schule gibt es Leute, die es mit dem\n     sehr oft geschwänzt und die Matura trotzdem geschafft.      Schwänzen wirklich übertreiben. Die driften total ab.\n     Geldstrafen gegen die Eltern bringen gar nichts. Die        Keiner kann die mehr kontrollieren, die Eltern nicht, die\n     Jugendlichen sollten selbst mit „Hilfsdiensten\" bestraft    Lehrer nicht, keiner. Ich kann mir aber vorstellen, dass\n     werden: z. B. Straßenkehren oder Parks sauber machen .      so eine Strafe sie zum Nachdenken zwingen würde. Das\n     Das würde in meinen Augen mehr Wirkung haben als            wäre doch gut, denn dann würden sie vielleicht den Weg\n     alles andere!                                               zurück in die Schule finden.\n\n\n\ne\n     Martina, 35, Villach                                        Oie, 17, Dortmund",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Steffi",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Robert",
               "Ja",
               "Nein",
               1,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Martina",
               "Ja",
               "Nein",
               1,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Konrad",
               "Ja",
               "Nein",
               0,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Zwantje",
               "Ja",
               "Nein",
               1,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Christian",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Ole",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Garantieleistung / Garantiebedingungen",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Garantieleistung/ Garantiebedingungen Nachstehende Regelungen gelten für von uns gelieferte PC-Systeme: 1) Wird das Gerät in der von Ihnen ausgewählten Garantiezeit (36 oder 60 Monaten) ab Kaufdatum aufgrund von Fabrikations- oder Materialfehlern schadhaft, so beheben wir diesen Fehler ohne Berechnung gemäß den nachfolgenden Bedingungen. Die Beseitigung des Fehlers erfolgt nach Wahl 2) des Käufers durch Reparatur oder Umtausch. Alte Teile und Geräte gehen in unser Eigentum über. Das Gerät wird zum Zwecke der Fehlerbeseiti- 3) gung durch ein von uns beauftragtes Transportunternehmen kostenfrei abgeholt. Das System muss versandbereit verpackt bereitstehen. Bei fehlendem Verpackungsmaterial stellen wir dies zur Verfügung. Die Abholung erfolgt werktags (Mo.-Fr.) zwischen 8.00 Uhr und 18.00 Uhr. Die Garantie gilt nicht für: 5) 4) a) Schäden und Verluste, die durch das Gerät oder seinen Gebrauch entstehen, sowie Schäden, die\n\nauf lokale Verhältnisse, wie Fehler in der Installation, Brand, Blitzschlag, äußere Gewalteinwirkung, Flüssigkeit, Tabakrauch, Ablagen bildende Gase (z. B. Kunstnebel, Insektenspray) etc. zurückzuführen sind, b) Schäden durch Eingriffe von Personen, die von uns hierzu nicht ermächtigt sind, c) Schäden durch Betreiben des Prozessors oder anderer Computer-Bauteile (Hardware-Komponenten) in einer höheren Taktfrequenz, als vom Hersteller spezifiziert (Übertakten), d) Schäden durch Nichtbeachtung der Bedienungsanleitung, z. B. Anschluss an eine falsche Netzspannung oder Stromart, Schäden durch fahrlässige Behandlung oder Missbrauch, e) Geräte, die gewerblich genutzt werden. Tritt ein Fehler auf, wenden Sie sich bitte innerhalb der Frist von 36/60 Monaten ab Kaufdatum an uns: 05346 8738024 oder info@pc-service.com Garantie gültig in: Deutschland, Österreich",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Garantie gilt nicht, wenn…",
+              "man den Verlust des PCs zu spät bei der Firma meldet.",
+              "der Schaden entstanden ist, weil man sich nicht an die Bedienungsanleitung gehalten hat.",
+              "der PC älter als ein Jahr ist.",
               1,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Geräte mit Fehlern…",
+              "werden umsonst zur Reparatur abgeholt.",
+              "müssen vom Käufer zum Verkaufsort gebracht werden.",
+              "können zu bestimmten Zeiten am Verkaufsort abgegeben werden.",
               0,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Wenn ein Fehler entsteht,…",
+              "haben Kunden überall auf der Welt ein Recht auf die Garantieleistungen.",
+              "kann man bei der Firma anrufen oder eine E-Mail schreiben.",
+              "muss man sich innerhalb von 30 Tagen bei der Firma melden.",
               1,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die Garantiezeit…",
+              "beträgt je nach Preis des PCs 36 oder 60 Monate.",
+              "gilt für alle Schäden des gekauften Geräts.",
+              "kann der Käufer auswählen.",
               2,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Sie hören ein Gesundheitsmagazin.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Die Teilnehmer des Testversuches waren…",
       [
-        "a",
-        "b",
-        "c"
+        "über 90 Jahre alt.",
+        "nicht älter als 83 Jahre.",
+        "1OJahre alt."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Im Theater gibt es jeden Tag eine Vorstellung.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "An welchem Tag gibt es eine Vorstellung am Nachmittag?",
       [
-        "a",
-        "b",
-        "c"
+        "Am Freitag.",
+        "Am Samstag.",
+        "Am Sonntag."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Elise und Clara wollen zusammen verreisen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      "Welche Unterkunft findet Clara am günstigsten?",
       [
-        "a",
-        "b",
-        "c"
+        "Ein Appartement.",
+        "Eine Ferienwohnung.",
+        "Ein Ferienhaus."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Das Wetter wird am Wochenende schlechter.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Vorausgesagt werden…",
       [
-        "a",
-        "b",
-        "c"
+        "dichte Wolken.",
+        "starke Schneefälle.",
+        "Temperaturen über 5 Grad."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie erfahren, wie viele Stunden der Mond scheint.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Heute…",
       [
-        "a",
-        "b",
-        "c"
+        "hat man den ganzen Tag gute Laune.",
+        "macht der Beruf keine Mühe.",
+        "soll man vorsichtig Sport treiben."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Der Freizeitpark liegt in…",
       [
-        "a",
-        "b",
-        "c"
+        "Heidelberg.",
+        "Lüneburg.",
+        "Norddeutschland."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Für wie viele Attraktionen kann man die Jahreskarte benutzen?",
       [
-        "a",
-        "b",
-        "c"
+        "Für zehn.",
+        "Für zwölf.",
+        "Für fünfzehn."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Wie alt müssen Kinder mindestens sein, wenn sie in den kleinen Schiffen mitfahren wollen?",
       [
-        "a",
-        "b",
-        "c"
+        "Eineinhalb Jahre.",
+        "Vier Jahre.",
+        "Acht Jahre."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "Hunde…",
       [
-        "a",
-        "b",
-        "c"
+        "sind in den Fahrkabinen nicht erlaubt.",
+        "bekommen einen speziellen Führer.",
+        "müssen in speziellen Shops warten'."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "Wie schnell fährt die Bobbahn?",
       [
-        "a",
-        "b",
-        "c"
+        "27 Stundenkilometer.",
+        "166 Stundenkilometer.",
+        "50 Stundenkilometer."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "Emma und Julian sind im selben Sportverein.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Emma ist von ihrer Ausbildung enttäuscht.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "Emma war in der Schule keine gute Schülerin.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "Julian hat beim Abitur keine guten Noten bekommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "flD Das Abitur ist leichter geworden.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "Julian hat dieses Jahr keinen Studienplatz in Medizin bekommen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Julian will erst später ein Praktikum in einem Krankenhaus machen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "Frauen sind an der Lösung praktischer Probleme mehr interessiert als Männer.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ „Bio-Abo\" hilft Frauen, Zeit zu sparen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "Für die meisten Menschen sind Biolebensmittel noch kein wichtiges Thema.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Bioprodukte sind billiger geworden.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Bestimmte Gemüsearten aus der Region Bern sind vielen unbekannt.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Wer etwas für die Umwelt tun möchte, sollte regionale Produkte konsumieren.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Dass es eine Konkurrenz gibt, ist positiv.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Kleine Firmen sind für die Umwelt besser.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Flavia",
+        "Christina"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie hören Informationen zu Beginn Ihres Besuches im Freizeitpark Heide-Park.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie sind an einer Bushaltestelle und hören, wie sich ein junger Mann und eine junge Frau über Beruf und Studium unterhalten.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Der Moderator der Radiosendung „Umwelt live\" diskutiert mit Flavia und Christina zum Thema „Biolebensmittel direkt vom Bauern\".",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "@                                                                                                 Teil\n\nl ~ I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie sind an einer Bushaltestelle und hören, wie sich ein junger Mann und eine junge Frau über Beruf\n     und Studium unterhalten.\n\n\n\n     m   Emma und Julian sind im selben Sportverein .                         (   Richtig   ) (   Falsch\n\n\n\n     m   Emma ist von ihrer Ausbildung enttäuscht.                            (   Richtig   ) (   Falsch\n\n\n\n     IIJ Emma war in der Schule keine gute Schülerin.                             Richtig   ) (   Falsch\n\n\n\n     Im Julian hat beim Abitur keine guten Noten bekommen.                    [   Richtig   ) (   Falsch\n\n\n\n     flD Das Abitur ist leichter geworden.                                    [   Richtig   ) (   Falsch\n\n\n\n     fD Julian hat dieses Jahr keinen Studienplatz in Medizin bekommen .      (   Richtig   ) [   Falsch\n\n\n\n     fa Julian will erst später ein Praktikum in einem Krankenhaus machen.    (   Richtig   ) [   Falsch\n\n\n\n\n8    Zertifikat B1 neu",
     "12": "@\nli   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n     Aufgaben.\n     Ordnen Sie die Aussagen zu: Wer sagt was?\n     Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Der Moderator der Radiosendung „Umwelt live\" diskutiert mit Flavia und Christina zum Thema\n     „Biolebensmittel direkt vom Bauern\".\n\n\n\n                                                              Moderator       Flavia       Christina\n     Beispiel\n     l!J yon kleineren Umweltinitiativen erfährt die              ~            (fil           0\n         Offentlichkeit selten.\n\n\n     fIJ Frauen sind an der Lösung praktischer Probleme           0            (fil           0\n         mehr interessiert als Männer.\n\n\n     fZJ „Bio-Abo\" hilft Frauen, Zeit zu sparen .                 0            (fil           0\n\n     fD Für die meisten Menschen sind Biolebensmittel             0            (fil           0\n         noch kein wichtiges Thema.\n\n\n     fla Bioprodukte sind billiger geworden.                      0            (fil           0\n\n     fi Bestimmte Gemüsearten aus der Region Bern sind            0            (fil           0\n         vielen unbekannt.\n\n\n     fIJ Wer etwas für die Umwelt tun möchte, sollte regio-       0            (fil           0\n         nale Produkte konsumieren.\n\n\n     fil Dass es eine Konkurrenz gibt, ist positiv.               0            (fil           0\n\n     EI!J Kleine Firmen sind für die Umwelt besser.               0             (fil          0\n\n\n\n\n                                                                                       Zertifikat Bl neu   e"
   },
-  "pdfFile": "12. Modelsatz.pdf"
+  "pdfFile": "12. Modelsatz.pdf",
+  "nativeSourceLayout": true
 }

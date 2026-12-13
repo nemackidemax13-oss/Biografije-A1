@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Achim",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Informationen zu Workcamps",
   "writingGuestLabel": "Manuel",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Gruß aus Frankfurt",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Betreff :! Gruß aus Frankfurt Hallo, Florian, wie geht es euch allen daheim? Tut mir leid, dass ich mich jetzt erst melde, aber ich hatte letztens richtig viel um die Ohren. Mit der Einschreibung an der Uni hat alles geklappt, mein erstes Wintersemester hat vor drei Wochen begonnen und ich bin nun täglich ca. 5 Stunden an der Uni. Der eigentliche Grund aber, weswegen ich 'ne Weile nichts von mir habe hören lassen, ist ein anderer: die Wohnungssuche. Ich hatte keine Ahnung, wie stressig das sein kann. Ich dachte, dass ich in einer Großstadt wie Frankfurt ziemlich schnell was finden würde. In ein Studentenheim wollte ich von vornherein nicht. Mein Fehler!?! Auf jeden Fall hab ich mich erst mal nach einer möblierten 1-Zimmer-Wohnung umgeschaut. Aber die Mietpreise sind horrend!!! Wie ich festgestellt habe, suchen nämlich nicht nur Studenten nach solchen Wohnungen, sondern auch Bankkaufleute und so. Frankfurt ist ja die Bankmetropole von Europa - Mainhattan, wie es so schön heißt. Nach unheimlich langem Suchen hab ich schließlich ein Zimmer in einer Wohngemeinschaft gefunden - natürlich nicht möbliert, aber wenigstens ist die Miete bezahlbar. Ich habe mir die allernotwendigsten Möbel angeschafft, gebraucht, versteht sich, doch in gutem Zustand. Jetzt fehlt mir nur noch ein Schrank. Außer mir wohnen noch drei Studenten in der WG. Jeder hat sein Zimmer und wir teilen uns Küche, Bad und einen kleinen Abstellraum. Ich wohne erst zehn Tage hier, aber wir vier verstehen uns schon sehr gut. Und mit Küchen- und Putzdienst scheint es auch zu klappen, obwohl ich anfangs ein wenig skeptisch war. Die Wohnung liegt in einem Altbau: hohe Wände, große Fenster, Holzfußboden … echt super. Mein Zimmer blickt auf den Hinterhof, ist also ruhig und hell. Ich fühle mich fürs Erste sehr wohl hier und kann mich endlich voll und ganz meinem Studium widmen. Du kannst mich auch jederzeit besuchen, aber bring unbedingt deinen Schlafsack mit. Lass mich wissen, wann du kommst. Grüß den Rest der Clique von mir! Lutz",
+          "example": "Lutz hatte in letzter Zeit viel zu tun.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "Lutz ist Studienanfänger.",
               "Richtig",
               "Falsch",
               0,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "In Frankfurt ist die Wohnungssuche in der Regel eine einfache Sache.",
               "Richtig",
               "Falsch",
               1,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "Lutz' Zimmer ist noch nicht ganz eingerichtet.",
               "Richtig",
               "Falsch",
               0,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Bisher hatte Lutz keine Probleme mit seinen Mitbewohnern.",
               "Richtig",
               "Falsch",
               0,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Der einzige Nachteil der Wohnung ist, dass sie alt ist.",
               "Richtig",
               "Falsch",
               1,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              ". Florian kann bei Lutz in der WG übernachten, wann immer er will.",
               "Richtig",
               "Falsch",
               0,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Mit dem Handyticket durch Berlin",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Mit dem Handyticket durch Berlin Kunden der Berliner Verkehrsbetriebe (BVG) können ihre Bus- und Bahnfahrten ab sofort bargeldlos mit dem Handy bezahlen. Das System unter dem Namen „Touch & Travel\" lief erst als Pilotprojekt und gilt nun für das ganze Gebiet der BVG. Es funktioniert ganz einfach: Man braucht nur ein Handy mit der Möglichkeit, von dort Geld zu bezahlen, und schon kann man bei „Touch & Travel\" mitmachen. Vor der Abfahrt mit dem Bus oder einem anderen Verkehrsmittel der BVG meldet man sich an der Haltestelle durch ein Funksignal als Fahrgast an, man steigt ein und fährt an sein Ziel. Dort meldet man sich wieder ab. Später\n\nkommt eine Rechnung über den Betrag der Fahrkarte. Experten für Verkehrsprobleme gehen davon aus, dass durch dieses neue System Bus- und Bahnfahrten besonders für jüngere Menschen attraktiver werden. Sie hoffen, dass die Menschen ihr Auto auch mal stehen lassen, denn die lästige Sucherei nach einem Fahrkartenautomaten und Kleingeld für die Fahrkarte fällt nun weg. Wer sich mit dem Streckensystem und den verschiedenen Tarifen nicht auskennt, braucht sich auch nicht mehr den Kopf zu zerbrechen, denn „Touch & Travel\" rechnet automatisch aus, wie teuer die Fahrt ist. aus einer deutschen Zeitung",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es um…",
+              "die Fahrkosten bei der BVG.",
+              "die Möglichkeit, Fahrkarten mit dem Handy zu bezahlen.",
+              "die Verkehrsprobleme durch Busse und Bahnen.",
               1,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "„Touch & Travel\" …",
+              "gilt auf allen Strecken der BVG.",
+              "muss man vor der ersten Fahrt über den Computer anmelden.",
+              "heißt eine neue Strecke bei der BVG.",
               0,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Junge Menschen …",
+              "finden das System „Touch & Travel\" sehr praktisch.",
+              "kennen das Streckensystem der BVG nicht gut.",
+              "sollen mit dem System „Touch & Travel\" zu Kunden werden.",
               2,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "Verkehrsexperten… · suchen nach Fahrkartenautomaten. · vereinfachen das Streckensystem der BVG. · hoffen auf mehr Menschen, die die Busse und Bahnen benutzen."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Arbeiten im Urlaub",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Die Deutschen wollen Urlaub nehmen, um ungestört arbeiten zu können. Diesen Eindruck bekommt man bei den Ergebnissen einer aktuellen Umfrage unter Beschäftigten. Demnach arbeiten ungefähr sechs von zehn kaum Unterschiede Berufstätigen auch bezüglich der Anim Urlaub, viele sogar jeden Tag. Und das obwohl Arbeiten zahl der Urlaubsar- 71 Prozent dieser Menschen ihre Arim Urlaub? jünger, desto mehr. beit als anstren- die in der freien gend empfinden. Erstaunlicherweise zeigen auch die meisten Lebenspartner Verständnis für dieses Verhalten. Nur 22 Prozent der Berufstätigen in einer Partnerschaft bekommen deshalb Streit. Teilweise kommt der Druck zur,,freiwilligen\" Arbeit von der Firmenleitung. Von fast jedem vierten Angestellten erwartet der Arbeitgeber, dass er auch im Urlaub erreichbar ist. Außerdem geben\n\nüber die Hälfte der Berufstätigen hierzulande an, dass sie in ihrer Freizeit von Kollegen oder von ihrem Chef kontaktiert werden. Zwischen Männern und Frauen gibt es beiter. Beim Alter hingegen gilt: je Der Anteil derer, Zeit arbeiten, nimmt mit höherem Alter also ab. Warum arbeiten so viele Menschen im Urlaub, in dem man sich eigentlich erholen sollte? Die meisten geben als Grund das Verantwortungsgefühl an oder „weil sonst die Arbeit nicht fertig wird\". Nur 28 % begründen ihr Verhalten damit, dass ihnen ihre Arbeit Spaß mache. aus einer deutschen Zeitung",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "rI!J In diesem Text geht es darum, …",
+              "dass viele Deutsche in den Ferien arbeiten.",
+              "dass Angestellte zu wenig Urlaub haben.",
+              "dass die Arbeitsbedingungen in Deutschland sehr hart sind.",
               0,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Junge Berufstätige …",
+              "müssen sich nicht so sehr von ihrer Arbeit erholen wie ältere.",
+              "arbeiten öfter im Urlaub als ältere.",
+              "haben mehr Verantwortungsgefühl als ältere.",
               1,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Viele Deutsche arbeiten im Urlaub, …",
+              "weil ihre Lebenspartner es gut finden.",
+              "damit sie mehr verdienen.",
+              "weil sie etwas fertig machen wollen.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Viele Ihrer Bekannten haben einen Garten und suchen immer nach Möglichkeiten, ihn besser zu pflegen oder noch mehr Freude an ihm zu haben. Anzeige Beispiel l!I Familie Schwarz ist glücklich über ihr neues Haus mit Garten. Aber die Bäume sind W noch sehr klein und die Kinder haben nichts zum Klettern.",
+          "example": "Familie Schwarz ist glücklich über ihr neues Haus mit Garten. Aber die Bäume sind noch sehr klein und die Kinder haben nichts zum Klettern.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "Der Sommer ist die bunteste Jahreszeit,\n       im Sommer blüht der ganze Garten, der ganze Balkon, der ganze Innenhof.\n       Schnappen Sie sich eine Kamera und machen Sie Fotos von Ihrem Blumen-\n       paradies.\n       Schicken Sie die beiden besten Fotos zusammen mit Ihren Kontaktdaten\n       bis zum 30. August an info@daszittymagazin.at oder per Post an: „Das Zitty\n       Magazin\", Alte Gasse 10, 2700 Wien Neustadt.\n       Als Preise für die schönsten Blumenparadiese winken Gutscheine von 20,-\n       EUR bis 150,- EUR für Ih re Einkäufe bei der Gärtnerei Zimmermann, dem\n       Sponsoren des Wettbewerbs.\n\neil 3                                                                                                                           @\n0                                                                 d\n    oBSTBAU                                                           Seriöse, ruh . Dame (Mitte 50) mit kl. Hund (15\n                                                                      Jahre alt) sucht zum 1.8. o. früher ruhige 2-Zi-\n    FRÜCHTEHOF                                                        Wohnung, ca. 50m2 , mit Balk„ Terrasse o. kl. Gar-\n                                                                      ten , bis ca. 400 €warm, bevorzugt ländlich. Gerne\n                        knackfrisch geniessen                         Übernahme v. Gartenpflege \"Zr 0352179097766\n\n                            Birnen, Äpfel\n\n    Sepp Fassbind\n                           Verkauf ab Hof:\n                                                                  ~u~er crrü~lin3san3e6et\n    Am Stutz 27\n                          Mo-Fr 15-19 Uhr                         Spielgerüst mit Kletternetz, Reckstange, Kletterseil und Strickleiter\n    8254 Siebnen\n    Tel. 055 660 1776           Sa9~                              20% reduziert nur EUR 299,00\n                                                                  für Kinder bis zum Alter von 14 Jahren geeignet\n    www.fruechtehof.ch\n\n                                                                                     Ihr Spezialist für:\n\n                                                                                     Kinderspielanlagen •Schaukeln und Türme• Au_fblasartikel\n\n    Neuerbau .de\n    Alles fürs Heimwerken, Reparieren, Basteln!\n                                                                 www.gartenabenteuer.de\n                                                                                                    Unser Geschält: Altfeldstr. 3\n                                                                                                                    85723 Gündingen\n\n\n    Besuchen Sie uns in unserem neuen Baumarkt-Center\n    Am Neuen Ring 30- auch samstags 9.00-20.00 Uhr\n                                                             ~Repariere und pflege Gartenmöbel im Raum Linz,\n                                                               auch Antiquitäten, günstige Preise, Anfahrt inkl„ auch\n    Neue Spezialabteilung: Gartenmöbel (Kunststoff, Holz,\n                                                               Wochenende, Tel. 0732 783245, E-Mail garmo@grnx.at\n    Eisen, Rattan) selbst reparieren\n    Alles, was Sie brauchen - alles, was Sie wissen müssen\n                www.neuerbau.de\n\nhi--~~~~~~~~~~~~~~~~~~\n\n\n\n\n- Ab ins Grüne!\n    Basteln Sie schöne Dekoration für den Garten, bauen Sie\n    individuel le Gartenmöbel oder konstruieren Sie praktisches\n                                                                          Wir\n                                                                          schneiden Obstbäume\n                                                                          fällen Bäume\n    Gartenzubehör? Das alles können Sie dokumentieren und\n    als Anleitung bei unserem neuen Gartenwettbewerb mit-\n    machen lassen.\n                                                                          günstig - schnell - professionell\n    Schreiben Sie eine Anleitung (am besten mit Fotos) und\n    zeigen Sie den anderen, wie es geht.\n                                                                             lil\"'!U\"T1\n                                                                                           mro@ftffii·B\n    Tolle Preise zu gewinnen!                                             www.gartenarbeiter.de\n    Teilnahme kostenlos.                                                  E-Mail: info@gartenarbeiter.de\n    Einsendeschluss: 25.5. - an: expli-mitmachen@expli.de                 Tel.: 0251-172885 (zum Ortstarif)\n\n\n\n                                                                 Showgarten - Pflanzen - Floristik - Garten-\n           Giardirfa                                            möbel - Kulinarisches - Dekoration - Kunst -\n                                                                     Accessoires - Düfte - Gartentechnik -\n                      Leben im Garten                                                 Bade- und Wasserwelt\n                      12. bis 16. März 20 14                                                   Über l 00 Aussteller\n                            Messe Zü rich\n\n\n\n                                                                                                                                                e\n                          www.g iardin a.ch                                       Gartenseminare und Vorträge",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Charlotte und Jan Kaiser suchen einen Schüler oder Studenten, der ihren Garten pflegt, D wenn sie in Urlaub sind.",
               "0",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Hanna Gruber hat alte Gartenmöbel aus Eisen; sie möchte sie reparieren lassen.",
               "g",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Benjamin Koch findet es nicht lustig, wenn seine Freunde Witze über seine selbst gebauten Gartenmöbel machen. Jetzt will er ihnen zeigen, dass er damit auch einen Preis gewinnen kann.",
               "h",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Fabian Kunz sucht jemanden, der seine Apfelbäume schneidet, damit seine Apfelernte nächstes Jahr besser wird.",
               "i",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Der junge Mann, der im 1. Stock gewohnt und sich auch um den Garten gekümmert hat, ist ausgezogen. Frau Jansen, der das Haus gehört, sucht wieder nach einer ähnlichen Lösung.",
               "d",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "In Rafaels und Janas Garten sind viele Bäume kaputt. Doch bevor sie neue Bäume kaufen, möchten sie einen Experten fragen.",
               "b",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Für das Hochzeitsfest ihrer Tochter möchten Anna und Hans Moser ihren Garten besonders schön dekorieren und suchen nach Ideen.",
               "j",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wäh len Sie: Ist die Person für den Hundeführerschein?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wäh len Sie: Ist die Person für den Hundeführerschein?",
+          "example": "Achim",
+          "comments": [],
+          "commentSource": "Beispiel Der richtige Schritt wäre schon, das Können        f!J Das ist doch nicht zu fassen, was sich die Bürokra-\n     der Hundebesitzer zu überprüfen. Wie soll das aber          ten für die Hundebesitzer überlegen! So einen dummen\n     stattfinden? Das würde doch ausreichendes Personal und      Vorschlag habe ich schon lange nicht mehr gehört.\n     Geld kosten und das will der Staat doch nicht ausgeben.     Stellen Sie sich mal vor, wie auf einer Promenade ein\n     Ich nehme an , es wird nicht funktionieren, obwohl ich      Polizist jemanden anhält und kontrollieren will, ob er\n     die Idee als solche nur unterstützen kann.                  diesen Führerschein hat. Unglaublich!!\n     Achim, 55, Interlaken                                       Regula, 43, Appenzell\n\n     fl!] Jeder Hund muss in jeder Situation vom Besitzer        EZJ Mit noch einer Regelung, die niemand ernst nimmt,\n     kontrollierbar sein. Nicht dass die 80-jährige Oma vom      macht der Staat sich nur noch lächerlicher. Wer wird\n     3-jährigen Schäferhund durch die Gegend gezogen wird.       dann diesen Hundeführerschein kontrollieren? So viele\n     Aber so weit sind wir noch nicht. Deshalb finde ich den     Polizisten gibt es doch nirgendwo, dass so etwas mög-\n     Hundeführerschein unrealistisch. Das kommt mir doch         lich wäre. Ich glaube, hier wollte sich nur wieder ein\n     etwas zu extrem vor.                                        Politiker wichtigmachen, der keine Ahnung hat.\n     Maren, 21, Husum                                            Hans, 16, Ratingen\n\n     EIJ Wie wäre es, wenn wir unseren Kindern beibringen, fla Für die Hunde lohnt sich das sicher, da die Qualität\n     dass nicht jeder Hund gefährlich ist? Heute wechseln        ihrer Besitzer zunehmen würde. Natürlich wären es dann\n     Leute schon panisch die Strassenseite, wenn ich ihnen       sicherli ch einige Hundebesitzer weniger, denn ich kann\n     mit meinem (Nichtkampf-)Hund an lockerer Leine              mir gut vorstellen, dass nicht alle die Prüfung schaffen,\n     entgegenkomme. Dabei interessiert sich meiner weder         so wie beim Autofahren. Ja, ich se he das als Hunde-\n     für andere Hunde noch für andere Menschen. Aber die         schutz.\n     Zeitungsberichte haben alle Leute hysterisch gemacht.       Konstantin, 19, Bregenz\n     Leider haben gerade die Kleinhundebesitzer ihre Vier-\n     beiner meistens nicht im Griff und daran wird auch ein      fD Dieser Hundeführerschein sollte schon seit Jah-\n     Hundeführerschein nichts ändern und wir Normalhunde-        ren da sein, denn es gibt einfach zu viele Menschen,\n     besitzer müssen dann darunter leiden .                      die persönliche Probleme mithilfe eines Hundes lösen\n     Janina, 40, Zug                                             möchten: Hund als Kindersatz, als Waffe, als Ersatz für\n                                                                 menschliche Kontakte. Besonders den Hunden wäre\n     f1J Ich habe selbst einen Hund und erlebe es immer          damit geholfen, wenn ihre Besitzer sich ernsthaft mit\n     wieder, wie auch die kleinen und mittelgroßen Hunde         ihnen beschäftigen und sie nicht artfremd leben müss-\n     sich Menschen und anderen Hunden gegenüber unmög-           ten. Allein, dass den Besitzern klar werden würde, dass\n     lich verhalten oder sogar beißen. Dafür sollte man die      ein Hund grundsätzlich draußen leben sollte, könnte\n     Besitzer knallhart bestrafen und auch hohe Bußgelder        dazu führen, dass einige sich lieber ein Meerschwein-\n     kassieren. Es muss richtig wehtun im Portemonnaie,          chen anschaffen.\n     erst dann lernen es die Leute. Leider wird viel zu wenig    Andreas, 22, Berlin\n     kontrolliert. Der Hundeführerschein ist da genau richtig,\n     aber er muss dann auch für alle gelten, ohne Ausnahme.\n\n\n\ne\n     Nadja, 30, Brandenburg",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Maren",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Janina",
               "Ja",
               "Nein",
               1,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Nadja",
               "Ja",
               "Nein",
               0,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Regula",
               "Ja",
               "Nein",
               1,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Hans",
               "Ja",
               "Nein",
               1,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Konstantin",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Andreas",
               "Ja",
               "Nein",
               0,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Informationen zu Workcamps",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Anpacken ••. Erst-Info für Neugierige Service Civil International (SCI) organisiert internationale Freiwilligeneinsätze im Rahmen von Workcamps. Wann? Von Juni bis Oktober, einige im Frühling oder Winter Wie lange? Zwei, drei oder vier Wochen Wo? In fast allen Ländern Europas, in Nordamerika, Japan, Mongolei, Südkorea und Australien. Außerdem in vielen Ländern der „Dritten Welt\". Für wen? Jede/r kann mitmachen: ab 16 Jahren im Inland (Deutschland), ab 18 Jahren im Ausland (Afrika, Asien und Lateinamerika ab 21). Eine Altersbegrenzung nach oben gibt es nur in Einzelfällen. Mit wem? Zusammen mit zehn bis zwanzig anderen Freiwilligen aus den unterschiedlichsten Ländern. Auch in Camps in Deutschland sind die Gruppen\n\ninternational. Campsprache ist in der Regel Englisch. Grundkenntnisse reichen aus. Was soll ich im Camp tun? Für ein gemeinnütziges Projekt arbeitest du unentgeltlich fünf bis sechs Stunden am Tag. Als Freiwillige/r solltest du engagiert sein aber niemand erwartet Profis. Was darf ich erwarten? Im Studienteil des Camps bietet dir das Projekt, dich mit seiner Arbeit, seinem politischen und sozialen Umfeld thematisch auseinanderzusetzen. Im Arbeitsteil wirst du angeleitet. Deine Campgruppe erhält eine meist einfache Unterkunft mit Selbstversorgerküche. In vielen Camps stehen dir und den anderen Freiwilligen SCI-Campleiter/innen zur Seite. Wie viel (kostet das alles)? Die Vermittlung in ein lnlandcamp kostet 82 €, in ein Auslandscamp 110 €. Deine An- und Rückreise organisierst und finanzierst du selbst. Für manche Länder musst du ein gebührenpflichtiges Visum beantragen. Unterkunft und Verpflegung vor Ort sind frei. Spezielle Bedingungen gibt es für Afrika, Asien und Lateinamerika. Bitte das entsprechende Info anfordern!",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In den Camps…",
+              "dürfen Freiwillige, die älter als 21 sind, nicht mitmachen.",
+              "arbeiten meistens Freiwillige aus demselben Land zusammen.",
+              "findet die Kommunikation unter den Freiwilligen normalerweise auf Englisch statt.",
               2,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Der Freiwilligendienst…",
+              "ist zu allen Jahreszeiten möglich.",
+              "dauert mindestens einen Monat.",
+              "ist eine Sache für Profis.",
               0,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "G!J Die Freiwilligen sollten…",
+              "sich um eine Unterkunft kümmern.",
+              "sich auch theoretisch mit dem Thema des Projekts beschäftigen.",
+              "unbedingt den Campleitern helfen.",
               1,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Selbst bezahlen muss man…",
+              "vielleicht für ein Visum.",
+              "auf jeden Fall für die Organisation der Reise.",
+              "seine Hinreise nur, wenn man ins Ausland fährt.",
               0,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Sie hören eine Information einer Berufsschule.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Für die Anmeldung braucht man …",
       [
-        "a",
-        "b",
-        "c"
+        "einen Pass.",
+        "das Zeugnis der Grundschule.",
+        "ein Foto."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Sie hören eine Unfallmeldung.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "Wer soll sich bei der Polizei melden?",
       [
-        "a",
-        "b",
-        "c"
+        "Die Frau, die das Auto fuhr.",
+        "Der Junge, der die Straße überquerte.",
+        "Personen, die den Unfall gesehen haben."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Der Zug kommt jetzt an.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      "Der Zug …",
       [
-        "a",
-        "b",
-        "c"
+        "kommt aus Heilbronn.",
+        "fährt nach Heilbronn.",
+        "kommt aus Eberberg."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Die Sendung ist von und für Kinder.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Eine Viertel Million Tafeln Schokolade …",
       [
-        "a",
-        "b",
-        "c"
+        "wurde von Kindern gegessen.",
+        "haben die Händler bestellt.",
+        "sind in vier Wochen verkauft worden."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie hören ein Quiz für Kinder.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "In die Kunsthalle Bremen wird eingeladen, wer …",
       [
-        "a",
-        "b",
-        "c"
+        "seine Meinung über die Testversion des Spiels schreibt.",
+        "die besten Tipps zur Verbesserung des Spiels gibt.",
+        "den Fragebogen zum Spiel ausfüllt."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Wer hat den Umwelttag vorbereitet?",
       [
-        "a",
-        "b",
-        "c"
+        "Die Lehrer und Lehrerinnen.",
+        "Schüler aus den Klassen 8 und 9.",
+        "Schüler und Lehrer."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Zu den Themen des Umwelttages gehören auch …",
       [
-        "a",
-        "b",
-        "c"
+        "Heizung und Ernährung.",
+        "Recycling und Müll.",
+        "Strom und Elektroautos."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Wie viele Menschen in Deutschland haben ein Auto?",
       [
-        "a",
-        "b",
-        "c"
+        "Ein großer Teil.",
+        "Jeder Dritte.",
+        "Die Hälfte."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "Wie soll das Pausenbrot eingepackt sein?",
       [
-        "a",
-        "b",
-        "c"
+        "In Butterbrotpapier.",
+        "In einer Butterbrotdose.",
+        "In Plastikfolie."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "[E Wer den PC nicht mehr benutzt, soll …",
       [
-        "a",
-        "b",
-        "c"
+        "die Fernbedienung ausmachen.",
+        "auf Wartebetrieb stellen.",
+        "den Stecker ziehen."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "E!iJ Frau Pichler hat in einem Buchladen gearbeitet.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Simon und Frau Pichler waren Kollegen.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "Frau Pichler war froh, als sie in Rente gehen konnte.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "Zu den Vereinstreffen können nur Mitglieder kommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "Simon hat Frau Pichler vor einigen Tagen angerufen, aber nicht erreicht.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "Der Buchladen will regelmäßig Büchernachmittage für Kinder organisieren.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Frau Pichler will auf keinen Fall bei den Kindernachmittagen mitmachen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "Die „Kindernothilfe\" hilft Kindern auf der ganzen Welt.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ Millionen Kinder sind gezwungen zu arbeiten.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "In Indien werden Bälle produziert.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "In der Klasse sollten die Kinder einen Ball nähen.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "An einem Tag müssen zwei Bälle fertig werden.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Der Basar war ein voller Erfolg.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "Wer etwas gegen Kinderarbeit tun will, sollte Produkte mit dem Zeichen „Fairtrade\" kaufen.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Manche Kinder können trotz Arbeit eine Schule besuchen.",
       [
-        "a",
-        "b",
-        "c"
+        "Journalistin",
+        "Eva Fink",
+        "Paul Egger"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie nehmen an einem Schüler-Vortrag zum Tag der Umwelt teil.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie sind an einer Straßenbahnhaltestelle und hören, wie sich eine ältere Frau mit einem jungen Mann über ihr Leben als Rentnerin unterhält.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Eine Journalistin diskutiert mit der Volksschullehrerin Eva Fink und mit Paul Egger vom Verein „Kindernothilfe\" über das Thema „Kinderarbeit\".",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "1e1 Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wäh len Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie sind an einer Straßenbahnhaltestelle und hören , wie sich eine ältere Frau mit einem jungen\n     Mann über ihr Leben als Rentnerin unterhält.\n\n\n\n     E!iJ Frau Pichler hat in einem Buchladen gearbeitet.                      (   Richtig   l ( Falsch\n\n    m    Simon und Frau Pichler waren Kollegen .                               (   Richtig   l ( Falsch\n\n    IIJ Frau Pichler war froh , als sie in Rente gehen konnte.                 (   Richtig   l [ Falsch\n\n    EI!] Zu den Vereinstreffen können nur Mitglieder kommen.                   [   Richtig   l ( Falsch\n\n    fE Simon hat Frau Pichler vor einigen Tagen angerufen , aber nicht         (   Richtig   l [ Falsch\n         erreicht.\n\n    ED Der Buchladen will regelmäßig Büchernachmittage für Kinder              [   Richtig   l ( Falsch\n         organisieren .\n\n    fl Frau Pichler will auf keinen Fall bei den Kindernachmittagen            [   Richtig   l ( Falsch\n         mitmachen.\n\n\n\n\n8   Zertifikat Bl neu",
     "12": "@\nl'.J   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n       Aufgaben.\n       Ordnen Sie die Aussagen zu: Wer sagt was?\n       Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n       Eine Journalistin diskutiert mit der Volksschullehrerin Eva Fink und mit Paul Egger vom Verein\n       „Kindernothilfe\" über das Thema „Kinderarbeit\".\n\n\n\n                                                                  Journalistin     E. Fink       P Egger\n       Beispiel\n       l!J In der Sendung geht es um ein trauriges Thema.              ~             (fil           0\n\n       f1l Die „Kindernothilfe\" hilft Kindern auf der ganzen           0             (fil           0\n           Welt.\n\n\n       fZJ Millionen Kinder sind gezwungen zu arbeiten.                0             (fil           0\n\n       fD In Indien werden Bälle produziert.                           0             (fil           0\n\n       fD In der Klasse sollten die Kinder einen Ball nähen.           0             (fil           0\n\n       fl An einem Tag müssen zwei Bälle fertig werden.                0             (fil           0\n\n       fIJ Der Basar war ein voller Erfolg.                            0             (fil           0\n\n       fil Wer etwas gegen Kinderarbeit tun will, sollte               0             (fil           0\n           Produkte mit dem Zeichen „Fairtrade\" kaufen.\n\n\n       Elll Manche Kinder können trotz Arbeit eine Schule              0             (fil           0\n           besuchen.\n\n\n\n\n                                                                                             Zertifikat Bl neu   8"
   },
-  "pdfFile": "10. Modelsatz 10.pdf"
+  "pdfFile": "10. Modelsatz 10.pdf",
+  "nativeSourceLayout": true
 }

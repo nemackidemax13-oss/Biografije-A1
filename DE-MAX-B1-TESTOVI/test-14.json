@@ -11,9 +11,9 @@
   "audioFallbackBase": "",
   "audioFallbackExtension": ".mp3",
   "adExample": "",
-  "commentExampleName": "",
+  "commentExampleName": "Jakob",
   "commentExampleAnswer": "",
-  "partFiveLabel": "Original",
+  "partFiveLabel": "Fenchelhonig gegen Husten und Heiserkeit",
   "writingGuestLabel": "Philipp",
   "DATA": [
     {
@@ -23,16 +23,14 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 1–6",
+          "title": "Werbetricks",
           "sub": "",
-          "paper": [
-            1,
-            2
-          ],
+          "body": "Ich möchte auch von meiner Erfahrung mit Werbetricks berichten. Meine Freundin und ich haben uns schon immer für eine ausgewogene Ernährungsweise interessiert. Deswegen aßen wir zum Frühstück gern und oft Getreideflocken der Marke „Fit\" mit Milch oder Joghurt. Ab und zu gab es sie bei uns sogar zu Abend. Nicht nur versprachen sie dem Werbetext zufolge einen hohen Anteil an Vollkorn, sondern auch „einen leichten Genuss für die Linie'; da wenig Fett und Zucker darin enthalten seien. Gutgläubig, wie wir nun mal waren, konsumierten wir umso mehr von dem Produkt und meinten, etwas Gutes für unseren Körper zu tun. Und außerdem schmecken die „Fit\"-Flocken verdammt gut! Nach einiger Zeit stellten wir allerdings fest, dass wir beide zugenommen hatten. Wir führten dies anfangs auf einen Mangel an Bewegung zurück. Meine Partnerin und ich sind nämlich beide voll berufstätig und verbringen viele Stunden im Büro. Wir nahmen uns also vor, an Wochenenden mehr Sport zu treiben. Doch das führte auf die Dauer nicht zum erwünschten Ergebnis. Wir waren zwar körperlich fitter, aber abgenommen hatte keiner von uns. Da stieß ich zufällig im Internet auf eine Website zum Thema Werbetricks. Und siehe da: Unsere so „ gesunden\" „ Fit\"-Cerealien waren dort ein Paradebeispiel dafür, wie durch falsche Informationen die Konsumenten zum Kauf eines Produkts verlockt werden. Ich erfuhr, dass die meisten Cornflakes viel zu viel Zucker enthalten. Bei der Marke unserer Wahl waren es ganze 30 %. Ich holte schnell die „Fit\"-Packung aus der Küche und las tatsächlich : 35 Gramm Zucker pro 100 Gramm. Und die tägliche Verzehrsempfehlung: 40 Gramm!! Wer wird davon eigentlich satt? Ich könnte den Vormittag danach ohne Magenknurren nicht überstehen. Wir haben immer mindestens die doppelte Menge gegessen. Und was das Vollkorn betrifft, ist auch alles Schwindel. 20 Prozent Vollkornanteil sind noch lange kein echtes Vollkornprodukt. In Vollkornbrot beispielsweise müssen mindestens 90 Prozent Vollkorn stecken. Kein Wunder also, dass wir zugenommen haben, obwohl wir dachten, uns leicht und gesund zu ernähren. Seitdem essen wir zum Frühstück eine Scheibe Vollkornbrot mit Margarine, Frischkäse und Marmelade. Das kommt auf deutlich weniger Zucker pro 100 Gramm. Trotz Marmelade. Und wir haben auch schon etwas abgenommen. Bernd Geißner",
+          "example": "Bernd und seine Freundin aßen ab und zu zum Frühstück „Fit\"-Flocken.",
           "qs": [
             [
               1,
-              "Antwort laut Original",
+              "„Fit\"-Flocken hielt Bernd für gesund.",
               "Richtig",
               "Falsch",
               0,
@@ -40,7 +38,7 @@
             ],
             [
               2,
-              "Antwort laut Original",
+              "Obwohl Bernd viele Stunden arbeitete, fand er täglich Zeit für Fitness-Übungen.",
               "Richtig",
               "Falsch",
               1,
@@ -48,7 +46,7 @@
             ],
             [
               3,
-              "Antwort laut Original",
+              "Die „Fit\"-Flocken werden fast ausschließlich aus Zucker hergestellt.",
               "Richtig",
               "Falsch",
               1,
@@ -56,7 +54,7 @@
             ],
             [
               4,
-              "Antwort laut Original",
+              "Auf der „Fit\"-Packung stehen nur Lügen.",
               "Richtig",
               "Falsch",
               1,
@@ -64,7 +62,7 @@
             ],
             [
               5,
-              "Antwort laut Original",
+              "Bernd nahm zu, da er zu viel von den Flocken aß.",
               "Richtig",
               "Falsch",
               0,
@@ -72,7 +70,7 @@
             ],
             [
               6,
-              "Antwort laut Original",
+              "Die „Fit\"-Flocken sind eigentlich kein Vollkornprodukt.",
               "Richtig",
               "Falsch",
               0,
@@ -89,72 +87,69 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 7–9",
+          "title": "Velo-Abenteuer",
           "sub": "",
-          "paper": [
-            3
-          ],
+          "body": "Velo 1-Abenteuer Beim Stichwort,,Alpentransit\" denken die meisten an Verkehrspolitik und Staus. Nicht so die Mountainbiker. Für sie sind die Alpen eine willkommene Gelegenheit, die eigenen Grenzen auszuprobieren; eins der letzten grossen Gebiete im sonst weitgehend erschlossenen Europa. Von Wien bis Nizza sind die Alpen nicht nur eine Klima- und Wasserscheide. Abseits grosser Ballungsräume und Autobahnen geht hier alles einen etwas ruhigeren Gang. Die Alpen bieten für jeden Geschmack passende Routen, das reicht von der vier Meter breiten Schotterstrasse bis zu Feld- und Alpwegen oberhalb der Baumgrenze. Landschaftlich wie historisch lohnen sich besonders die Dolomiten. Wer innert fünf Tagen von Innsbruck zum italienischen Ski- ' Velo = Schweizer Standard für „ Fahrrad\" aus einer Schweizer Zeitung\n\nort Cortina d' Ampezzo radelt, bekommt unterwegs eine Menge geboten. Dabei wird das unbestrittene Highlight zum Schluss serviert, quasi als Dessert mit hohem Erinnerungswert. Doch schön der Reihe nach: Zuerst fährt man oberhalb der Brenner-Autobahn und hat einen herrlichen Panoramablick, vorbei an Apfelplantagen. Das erste Highlight ist ein Bergweg an der Steilwand des Kreuzkofels entlang, direkt an der Baumgrenze mit Ausblick auf weitere Dolomitenberge. Am Ende der Tour erreicht man den Fanes-Kessel, das absolute Highlight. Dort gibt es rundum steile Bergflanken, unten einige Bergseen, gespeist von Wasserfällen, und natürlich auch Berghütten, in denen man sich bei Apfelschorle und leckerer Pasta Napoli stärken kann. Einfach unvergesslich!",
           "qs": [
             [
               7,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es um …",
+              "Umweltprobleme in den Alpen.",
+              "Velofahren in der Schweiz.",
+              "Velo-Touren in den Alpen.",
               2,
               "Originalschlüssel"
             ],
             [
               8,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Auf der Tour von Innsbruck nach Cortina d 'Ampezzo …",
+              "gibt es schöne Desserts.",
+              "kann man viel sehen.",
+              "reisen die Mountainbiker sehr gern.",
               1,
               "Originalschlüssel"
             ],
             [
               9,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In den Berghütten des Fanes-Kessels …",
+              "gibt es nur Getränke.",
+              "kann man schlafen.",
+              "kann man lecker essen.",
               2,
               "Originalschlüssel"
             ]
-          ]
+          ],
+          "example": "In den Alpen … · gibt es viele unterschiedliche Reisewege. · sind oberhalb der Baumgrenze keine Wege. · gibt es Essen für jeden Geschmack."
         },
         {
-          "title": "Aufgaben 10–12",
+          "title": "Eine virtuelle Reise",
           "sub": "",
-          "paper": [
-            4
-          ],
+          "body": "Eine virtuelle Reise E ine Reise um die Welt, zu bedeutenden Orten, Bauwerken oder Denkmälern muss heute nicht anstrengend oder teuer sein. Waren Sie schon auf dem Schiefen Turm von Pisa? Nein. Zu viele Touristen in der Warteschlange? Zu teuer? Keine Zeit? Oder nicht mehr gut zu M Fuß? Alles kein Problem. Der Digitalisierung sei Dank. W enn man nicht zu den Denkmälern kommt, dann kommen diese eben zu Ihnen. Eine Weltreise kann einfach am iPad oder am Computer erfolgen. Bücher, Denkmäler oder Museumsbesuche sind als virtuelle Touren im Internet verfügbar. Ein Rundgang durch den Pariser Louvre ist somit ebenso von Gregor Kucera aus der Wiener Zeitung vom 30.09.2012\n\nmöglich wie ein Flug um die Spitze der Freiheitsstatue oder ein Rundgang durch den Grand Canyon. ittlerweile sind virtuelle Reisen zu Denkmälern quer durch Kontinente und rund um die Welt kein Problem mehr. Auch zahlreiche Anwendungen für Smartphone - sogenannte Apps - konservieren die Kunstschätze der Welt für die nächsten Generationen. In der Österreichischen Nationalbibliothek werden die bedeutenden Werke digitalisiert und auch Google macht seit Jahren mehr oder weniger bekannte, aber auf jeden Fall erhaltenswerte Schriften aus Museen, Bibliotheken und Büchereien der digitalen Welt zugänglich.",
           "qs": [
             [
               10,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "In diesem Text geht es um …",
+              "viele Möglichkeiten, eine Reise zu machen.",
+              "eine neue Art, Sehenswürdigkeiten kennenzulernen.",
+              "österreichische Denkmäler.",
               1,
               "Originalschlüssel"
             ],
             [
               11,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "[D Google …",
+              "sorgt dafür, dass Internetnutzer Schriften aus Museen sehen und lesen können.",
+              "arbeitet mit der Österreichischen Nationalbibliothek zusammen.",
+              "sammelt bekannte Werke aus Museen.",
               0,
               "Originalschlüssel"
             ],
             [
               12,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Weite Reisen…",
+              "kosten immer viel Geld.",
+              "werden von vielen Touristen unternommen.",
+              "können müde machen.",
               2,
               "Originalschlüssel"
             ]
@@ -169,106 +164,104 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 13–19",
-          "sub": "",
-          "paper": [
-            5,
-            6
+          "title": "Anzeigen a–j",
+          "sub": "Die meisten Ihrer Bekannten haben ein Auto. Aber ein Auto ist nicht nur praktisch, sondern es macht auch Arbeit und manchmal hat man auch Probleme. Ihre Bekannten suchen nach Lösungen. Anzeige Beispiel l!I Gerlinde muss nach Wien. Auf ihrem Programm stehen zahlreiche Geschäftstermine. Ch] Mit dem eigenen Auto und dauernder Parkplatzsuche schafft sie das nie.",
+          "example": "Gerlinde muss nach Wien. Auf ihrem Programm stehen zahlreiche Geschäftstermine. Ch] Mit dem eigenen Auto und dauernder Parkplatzsuche schafft sie das nie.",
+          "ads": [
+            [
+              "a",
+              "Anzeige a",
+              ""
+            ],
+            [
+              "b",
+              "Anzeige b",
+              ""
+            ],
+            [
+              "c",
+              "Anzeige c",
+              ""
+            ],
+            [
+              "d",
+              "Anzeige d",
+              ""
+            ],
+            [
+              "e",
+              "Anzeige e",
+              ""
+            ],
+            [
+              "f",
+              "Anzeige f",
+              ""
+            ],
+            [
+              "g",
+              "Anzeige g",
+              ""
+            ],
+            [
+              "h",
+              "Anzeige h",
+              ""
+            ],
+            [
+              "i",
+              "Anzeige i",
+              ""
+            ],
+            [
+              "j",
+              "Anzeige j",
+              ""
+            ]
           ],
+          "adSource": "Zusa mmen mit der Volkshochschule\n                            Ulm bieten w ir ex klusiv Pannenkur-\n                            se für Frauen an. Di e Anm eldung für\n                            diese Fortb ildung ist kostenlos und\n                            nur über die VH Ulm mögli ch!\n                            Nächster Termin : 15. Oktober\n                                                                              ~   Nach 10 Autowäschen in einem\n                            Wir schre iben SERVICE groß:                          CleanestCar-Autopflege-Center\n                            Reparaturen, jährl iche Hauptu nter-                  bekommen Sie bei uns eine\n                            suchu ng, Pannen- und Unfa ll hilfe -                 Luxus-Autowäsche inkl. Wachs.\n       ~                    al les zu fa iren Preisen                             Farbauffrischung und Feigen-\n                                                                                  reinigung zum HALBEN PREIS.\n\n      f Hoffma?iA\\                                                                Bei allen CleanestCar-Auto-\n                                                                                  pflege-Center, bis zum 30. 12.\n      Au to-Profi Hoffmann · Lindenburgstr. 89 · 12980 Breitenau\n\n\n\n\ne\n            Tel.: 01278 32 17 · www.auto_profi _hoffmann.de                       www.cleanestcar.de\n\niTeil 3\n\n c   !--~~~~~~~~~~~~~~~~~~~~\n                                                                                                                                          @\n                                                                                                                   Bergerstr. 17 78934 Saalfeld\n     Umweltbewusst fahren - zu fairen Preisen                                  Autohaus                      ~     Telefon (06510) 17 78-0\n     autoscout24 - Österreichs größter Automarkt                              @           Hellmer                  www.autohaus-hellmer.de\n     jetzt auc h in Klosterneuburg                                                                                 info@autohaus-hellmer.de\n     Große Ausw ahl an gebrau chten Elektroautos                              Ihr Markgräfler Autopartner\n     Super-Sonderangebot zur Eröffnung:\n                                                                              Mobilitätsgarantie\n                                        ---~\n              10%oufalle ~                                                    bis zum 1.5. nur 89,- Euro (pro Jahr inkl. jährl iche\n                                 /.\n\n                                                     .. . , /\n                E·Autos                                                       Hauptuntersuchung)\n                                                                              Mobilitätsgarantie - 365 Tage im Jahr, 24 Stunden am Tag:\n                                                                              - Pannenhilfe dahei m und unterwegs\n                                                                              - Bergen und Abschleppen bei Unfä llen\n                                                                              - Ersatzwagen b is zu 3 Tagen oder Hotelübernachtung für Sie\n     www.au loscoul.o l                                                         und Ihre M itfahrer\n\n\n\n[!]\n      Autowaschen für einen guten Zweck                                                                             ~\n      Na, was machen Sie so                                                                      ~c:::11c~:r't; mo&;r\n                                                                Unfallinstandsetzung\n      regelmäßig am Samstag?\n                                                                                                 ~\n                                                                im eig enen Haus\n\n      Ab mit dem Auto in die Waschanlage?                       Der abso lute\n                                                                Allround-Service:              Auto- und Motorrad-Service -\n      Im April können Sie das jeden Samstag                                                    alle gängigen Marken\n                                                                - alle Reparaturen\n      bei Car Wash Royal am Klusenweg 10 in                                                    eckert mobil\n                                                                - nur Original- Ersa tzteile\n      Schwerte auch tun und dazu noch einen                                                    Eindhovener Stra ße 77\n                                                                - gesamte Unfa ll abwick-\n      guten Zweck unterstützen.                                                                417 5 Aachen\n                                                                  lung inkl. Fahrzeug-\n      Von jeder Fahrzeugwäsche gehen 4,- €                        abholung am Unfallort\n                                                                                               Tel.: 021 62/10209 51\n      in die Spendenkasse, sodass mit einer                       und Regelung aller           E-Mail: info @eckertm obil.dell . u~-~~I\n      schönen Summe gerechnet werden darf,                        Formalien mit der                                                   ~ · --.. · -~·\n      di~ anschließend an die Jugendfeuerwehr                     Versicherung\n      Schwerte übergeben werden kann.\n\n\n[!)  -~~~~~~~~~~~~~~~~~\n\n\n     Allein ist langweilig und teuer!\n     Suche tägl. Mitfahrgelegenheit Kloster-\n     neuburg - Wien-Zentrum, Büroarbeits-\n     zeiten. Selbstverständlich nicht umsonst,\n     übernehme meinen Teil der Benzinkosten.\n     Kontakt: Maximilian 0650-8977234\n\n\n i                                                     j~\n     Sicherfahren lerne~IJ:t:\"~,\n     Umweltschonend    ~,._~,.                                                     Besuchen Sie den Auto Salon Genf -\n     und energiesparend fahren lernen                       ~                      Dieses Jahr im Blickpunkt:\n     Fahrschule Peter Rüegg - Ausbildung in allen Klassen                          Das E-Auto: neue Modelle - neue Technologien -\n     Nächster Ferienlehrgang in den Sommerferien vom                               bessere Leistungen\n     15.01.-21.0?. Jederzeit sind Intensivkurse möglich.               Buchen Sie jetzt:\n     Nicht für Jungfohrer. ~eRili!J                                    2 Wochenend-Eintrittskarten, 1 Übernachtung\n     Informationen: _JS°e            ew                         ---~-i (Doppelzimmer, 4-Stern e-H ot el am Messegelände,\n                     FAHRSCHULE                                        inkl. Frühstücksbuffet)\n                          Peter Rüegg                                  nur CHF 320 (bei Buchung bi s zum 15. 3. )\n                                                                                                 ..::::::                  ........\n               Servicebüro: Dammstrasse 45, Zürich\n                                                                                                       Reiseagentur Genevi\"\"\n          Mo.-Fr. 14:00-18:00 Uhr, Handy: 079-6135691                                           Quai du Valai s 15 - 1305 Genf\n                 oder: www.fahrschule·rueegg.ch                                      Telefon: 058 451 49 32 E-Mail: info @ch-trave l. ch",
           "qs": [
             [
               13,
-              "Antwort laut Original",
+              "Ehepaar Jansen bringt sein Auto zum Waschen regelmäßig in eine Autowaschanlage. Es sucht aber immer nach Möglichkeiten, dabei auch etwas Gutes für andere zu tun.",
               "e",
               "Originalschlüssel"
             ],
             [
               14,
-              "Antwort laut Original",
+              "Benno hat seit Kurzem den Führerschein, möchte aber noch mehr über sicheres und energiesparendes Fahren lernen.",
               "0",
               "Originalschlüssel"
             ],
             [
               15,
-              "Antwort laut Original",
+              "Frau Wyss ist mit ihrem alten Elektro-Auto nicht mehr zufrieden und möchte sich über die neuesten E-Modelle der verschiedenen Automarken informieren.",
               "j",
               "Originalschlüssel"
             ],
             [
               16,
-              "Antwort laut Original",
+              "Herr Wieser ist gehbehindert und fährt deshalb immer mit dem Auto ins Büro. Aber die Strecke von Klosterneuburg bis ins Zentrum von Wien ist lang und Benzin wird immer teurer.",
               "g",
               "Originalschlüssel"
             ],
             [
               17,
-              "Antwort laut Original",
+              "Melissa hat seit drei Monaten einen Führerschein und findet es nicht gut, dass sie noch nicht einmal einen Reifen wechseln kann.",
               "a",
               "Originalschlüssel"
             ],
             [
               18,
-              "Antwort laut Original",
+              "Bei ihrem letzten Unfall war Frau Schulte zwei Tage ohne Auto, was ihr bei ihrer Arbeit als Versicherungsvertreterin viele Probleme verursacht hat.",
               "d",
               "Originalschlüssel"
             ],
             [
               19,
-              "Antwort laut Original",
+              "Herr Nowak hatte leider schon wieder einen Unfall. Das letzte Mal hat er sich sehr über die Werkstatt und die Versicherungsvertreter geärgert.",
               "f",
               "Originalschlüssel"
-            ]
-          ],
-          "ads": [
-            [
-              "a",
-              "a",
-              ""
-            ],
-            [
-              "b",
-              "b",
-              ""
-            ],
-            [
-              "c",
-              "c",
-              ""
-            ],
-            [
-              "d",
-              "d",
-              ""
-            ],
-            [
-              "e",
-              "e",
-              ""
-            ],
-            [
-              "f",
-              "f",
-              ""
-            ],
-            [
-              "g",
-              "g",
-              ""
-            ],
-            [
-              "h",
-              "h",
-              ""
-            ],
-            [
-              "i",
-              "i",
-              ""
-            ],
-            [
-              "j",
-              "j",
-              ""
             ]
           ]
         }
@@ -278,18 +271,18 @@
       "title": "Teil 4",
       "time": 15,
       "kind": "Ja / Nein",
-      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot?",
       "articles": [
         {
-          "title": "Aufgaben 20–26",
-          "sub": "",
-          "paper": [
-            7
-          ],
+          "title": "Leserbriefe",
+          "sub": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für ein Verbot?",
+          "example": "Jakob",
+          "comments": [],
+          "commentSource": "Beispiel Ich frage mic h oft, ob Graffiti Kunst ist oder    fJl Die Frage erübrigt sich. Stellt euch doch ma l vor,\n     nicht. Manchmal machen die Sprayer richtig schöne           wie monoton unsere Städte wären. Mic h nervt das\n     Bilder oder Comics, das gefällt bestimmt jedem. Jedoch      Geordnete und übermässig Saubere. Man muss doch\n     einfach nur Farbe hinzuschmie ren, finde ich doof. Aber     mal etwas anderes sehen können. Wenn ich mir Fotos\n     wenn ich das entscheiden müsste, würde ich es doch          von früher anschaue, bevor es Graffiti gab, finde ich\n     nicht verbieten .                                           die Stadt unvorstellbar langweilig und nichtssagend. So\n     Jakob, 16, Neuruppin                                        kann unsere Welt nicht sein!\n                                                                 Torben, 18, Luzern\n     fE Meine ältere Schwester hat schon mal mit Freun-\n     den gesprayt. Die sind da am Sonntagmargen zu einem         fl Ich weiß nur, dass diese Farben ungesund sind.\n     Industriege lände gegangen . Ich war am nächsten Tag        Einmal habe ich sogar gelesen, dass man beim Spray-\n     auch da, aber mir hat ihr Kunstwerk nicht gefa llen, weil   en eine Gesichtsmaske tragen soll, um die giftigen\n     es nicht so gut war. Als unsere Eltern das hörten, sind     Dämpfe nicht einzuatmen . Das kann nicht zugelassen\n     sie ausgerastet. Sie waren richtig böse und haben meine     werden . Sogar junge Leute müssen das verstehen. Oder\n     Schwester auch bestraft. Aber trotzdem, ich finde so        kann man dabei zusehen, wie sie sich ihre Gesundheit\n     etwas allgemein sehr cool.                                  zerstören?\n     Anton, 14, Wolfratshausen                                   Inge, 52, Bonn\n\n     ED Ich mag es gern, wenn alles gepflegt und schön           fl3 Graffiti ist übera ll. Wir Älteren wurden nie gefragt,\n     ist. Wenn überall Graffiti sind, sieht es unordentlich      ob wir das wollen oder nicht. So ka nn doch eine De-\n     und chaotisch aus - schrecklich! Mich stört das. Wie        mokratie nicht funktionieren. Da haben die Lehrer und\n     soll man diesen Anblick nur tagein, tagaus ertragen?        Eltern versagt. Es zeigt geradezu, dass die Erziehungs-\n     Kommen Sie mal zu mir, in meine Straße, und sehen Sie       berechtigten einfach alles durchgehen lassen. Ihnen\n     es sich an , dann verstehen Sie sofort, was ich meine.      allen so llte ein Denkzettel verpasst werden . Die richtige\n     Ernst, 48, Heidelberg                                       Maßnahme wäre, streng durchzugreifen .\n                                                                 Gabriele, 40, Hannover\n     f1J Was ich zu Graffiti meine? Schwer zu sagen. Es gab\n     ja früher schon Fassadenmalereien an großen Mietshäu-       fD Kaum hat sich ma l jemand etwas Aufregendes aus-\n     sern in der Stadt, aber das war nicht ganz so unruhig       gedacht, schon müssen alle darüber schimpfen. Das ist\n     und natürlich hatte es jemand gegen Geld gemacht.           immer so. Es war genauso mit Piercing, Tattoo und allen\n     Graffiti hat immer etwas Illegales und ich denke auch,      Dingen, die Jugendlichen gefa llen. Haben junge Leute\n     es wäre besser, so etwas nicht zu dulden . Schließlich      in unserer Gesellschaft nie etwas zu sagen, können sie\n     soll nicht jeder machen können , was er will, dann hät-     sich nicht frei ausdrücken? Ich lehne eine solche Bevor-\n     ten wir hier ein Chaos.                                     mundung schlichtweg ab.\n     Conni, 37, Regensburg                                       Mora, 22, Flensburg\n\n\n\n\ne   Zert ifikat Bl neu",
           "qs": [
             [
               20,
-              "Antwort laut Original",
+              "Anton",
               "Ja",
               "Nein",
               1,
@@ -297,7 +290,7 @@
             ],
             [
               21,
-              "Antwort laut Original",
+              "Ernst",
               "Ja",
               "Nein",
               0,
@@ -305,7 +298,7 @@
             ],
             [
               22,
-              "Antwort laut Original",
+              "Conni",
               "Ja",
               "Nein",
               0,
@@ -313,7 +306,7 @@
             ],
             [
               23,
-              "Antwort laut Original",
+              "Torben",
               "Ja",
               "Nein",
               1,
@@ -321,7 +314,7 @@
             ],
             [
               24,
-              "Antwort laut Original",
+              "Inge",
               "Ja",
               "Nein",
               0,
@@ -329,7 +322,7 @@
             ],
             [
               25,
-              "Antwort laut Original",
+              "Gabriele",
               "Ja",
               "Nein",
               0,
@@ -337,7 +330,7 @@
             ],
             [
               26,
-              "Antwort laut Original",
+              "Mara",
               "Ja",
               "Nein",
               1,
@@ -354,45 +347,43 @@
       "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
       "articles": [
         {
-          "title": "Aufgaben 27–30",
+          "title": "Fenchelhonig gegen Husten und Heiserkeit",
           "sub": "",
-          "paper": [
-            8
-          ],
+          "body": "Packungsbeilage - Gebrauchsinformation: Information für den Anwender Fenchelhonig gegen Husten und Heiserkeit Für Kinder ab 1 Jahr Wirkstoff: 100 g Sirup enthalten SO mg bitteres Fenchelöl WAS IST FENCHELHONIG GEGEN HUSTEN UND HEISERKEIT? Fenchelhonig gegen Husten und Heiserkeit ist ein pflanzlicher Sirup mit angenehmem Geschmack gegen Erkältungskrankheiten der oberen Atemwege mit zähflüssigem Schleim bei Kindern. WIE IST FENCHELHONIG GEGEN HUSTEN UND HEISERKEIT EINZUNEHMEN? Falls vom Arzt nicht anders verordnet, ist die übliche Dosis: Kinder ab einem Jahr bekommen 2- bis 3-mal täglich je einen Messlöffel (5 ml / 6,5 g) [entsprechend 3,25 mg Fenchelöl] Fenchelhonig gegen Husten und Heiserkeit in Wasser, Tee oder pur. WELCHE NEBENWIRKUNGEN SIND MÖGLICH? Wie alle Arzneimittel kann Fenchelhonig gegen Husten und Heiserkeit Nebenwirkungen haben, die aber nicht bei jedem auftreten müssen.\n\nSehr selten können allergische Reaktionen der Haut und der Atemwege auftreten. Der häufige und dauernde Gebrauch von Fenchelhonig gegen Husten und Heiserkeit kann schädlich für die Zähne sein (Karies). HINWEISE ZUR AUFBEWAHRUNG VON FENCHELHONIG GEGEN HUSTEN UND HEISERKEIT ·Nicht über 30°C lagern; bei höheren Temperaturen im Kühlschrank aufbewahren •Sie dürfen den Sirup nach dem auf dem Etikett angegebenen Verfallsdatum nicht mehr verwenden. Das Verfallsdatum bezieht sich auf den letzten Tag des Monats. ·Nach Öffnen der Flasche ist das Medikament bei Beachtung der Aufbewahrungsbedingungen 6 Monate haltbar. Wie alle Medikamente ist F~nchelhonig gegen ' Husten und Heiserkeit kindersicher aufzubewahren.",
           "qs": [
             [
               27,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Mögliche Nebenwirkungen:",
+              "Fenchelhonig zeigt keine Nebenwirkungen.",
+              "Es kann zu Zahnschäden kommen.",
+              "Bei Allergikern kommt es häufig für kurze Zeit zu Hautreaktionen.",
               1,
               "Originalschlüssel"
             ],
             [
               28,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Kinder können Fenchelhonig nehmen, …",
+              "obwohl er sehr bitter schmeckt.",
+              "obwohl das Medikament nur künstliche Wirkstoffe enthält.",
+              "wenn sie mindestens zwölf Monate alt sind.",
               2,
               "Originalschlüssel"
             ],
             [
               29,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Man muss wissen, dass…",
+              "der Sirup nach dem Öffnen noch ein halbes Jahr verwendet werden kann.",
+              "der Sirup vor der Verwendung warm gemacht werden muss.",
+              "dass der Sirup immer im Kühlschrank stehen muss.",
               0,
               "Originalschlüssel"
             ],
             [
               30,
-              "Antwort laut Original",
-              "a",
-              "b",
-              "c",
+              "Die übliche Dosis…",
+              "bestimmt der Arzt.",
+              "kann man mit jedem Getränk einnehmen.",
+              "gilt für jüngere und ältere Kinder.",
               2,
               "Originalschlüssel"
             ]
@@ -405,459 +396,351 @@
   "HEARING_DATA": [
     [
       1,
-      "Antwort laut Original",
+      "Der Tipp ist für junge Leute, die studieren wollen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       2,
-      "Antwort laut Original",
+      "Wo kann man aktiv sein?",
       [
-        "a",
-        "b",
-        "c"
+        "In einem Krankenhaus.",
+        "In einem Altenheim.",
+        "In einer Arztpraxis."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       3,
-      "Antwort laut Original",
+      "Die Polizei kennt den Täter.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       4,
-      "Antwort laut Original",
+      "Wie geht es der Kellnerin?",
       [
-        "a",
-        "b",
-        "c"
+        "Sie ist verletzt.",
+        "Sie ist tot.",
+        "Sie ist betrunken."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       5,
-      "Antwort laut Original",
+      "Die Informationen sind für Reisende, die auf dem Flughafen ankommen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       6,
-      "Antwort laut Original",
+      "Wer muss sich beeilen?",
       [
-        "a",
-        "b",
-        "c"
+        "Die Passagiere nach Frankfurt.",
+        "Die Passagiere nach Köln.",
+        "Die Passagiere Siebert und Johannsen."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       7,
-      "Antwort laut Original",
+      "Sie hören eine Auskunft über die Bestellung von Eintrittskarten.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       8,
-      "Antwort laut Original",
+      "Wann kann man bestellen?",
       [
-        "a",
-        "b",
-        "c"
+        "Samstag und Sonntag von 7.30 Uhr bis 18.00 Uhr.",
+        "Montag bis Sonntag von 7.30 Uhr bis 20.00 Uhr.",
+        "Montag bis Freitag bis 20.00 Uhr."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       9,
-      "Antwort laut Original",
+      "Sie hören eine Werbung für Reisen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       10,
-      "Antwort laut Original",
+      "Er!] Alle Angebote kosten…",
       [
-        "a",
-        "b",
-        "c"
+        "über 100 Euro.",
+        "unter 100 Euro.",
+        "98 Euro."
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       11,
-      "Antwort laut Original",
+      "Wer besucht die Informationsveranstaltung?",
       [
-        "a",
-        "b",
-        "c"
+        "Wer eine Ballonfahrt gewonnen hat.",
+        "Wer das Sportmagazin liest.",
+        "Wer an dem Quiz teilnehmen möchte."
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       12,
-      "Antwort laut Original",
+      "Die Piloten der Ballons…",
       [
-        "a",
-        "b",
-        "c"
+        "kommen aus der Schweiz.",
+        "holen die Gäste ab.",
+        "fliegen seit über 20 Jahren."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       13,
-      "Antwort laut Original",
+      "Wie hoch kann ein Ballon steigen?",
       [
-        "a",
-        "b",
-        "c"
+        "Bis zu 30 Metern.",
+        "Bis zu 300 Metern.",
+        "Bis zu 3000 Metern."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       14,
-      "Antwort laut Original",
+      "Die Fahrgäste sollten…",
       [
-        "a",
-        "b",
-        "c"
+        "keine Höhenangst haben.",
+        "einen Fotoapparat dabeihaben.",
+        "vom Ballon nicht hinunterschauen. ·"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       15,
-      "Antwort laut Original",
+      "In dem ersten Ballon, der in die Luft stieg,…",
       [
-        "a",
-        "b",
-        "c"
+        "war ein König.",
+        "waren Josef und Etienne Montgolfier.",
+        "waren Tiere."
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       16,
-      "Antwort laut Original",
+      "Herr Brunner und die Schüler organisieren die Klassenreise gemeinsam.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       17,
-      "Antwort laut Original",
+      "Die Klasse hat beschlossen, eine Radtour zu machen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       18,
-      "Antwort laut Original",
+      "II] Die meisten Schüler lernen nur Englisch.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       19,
-      "Antwort laut Original",
+      "Viktoria hat es in London nicht gefallen.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       20,
-      "Antwort laut Original",
+      "Herr Brunner war gegen eine Klassenreise nach Paris.",
       [
         "Richtig",
         "Falsch"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       21,
-      "Antwort laut Original",
+      "Es gibt Eltern, für die eine Auslandsreise zu teuer ist.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       22,
-      "Antwort laut Original",
+      "Die Schüler wollen, dass alle mitfahren können.",
       [
         "Richtig",
         "Falsch"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "Tačno",
-        "Netačno"
-      ]
+      "",
+      []
     ],
     [
       23,
-      "Antwort laut Original",
+      "Die Reaktion anderer auf das erste Werk war eine Herausforderung.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       24,
-      "Antwort laut Original",
+      "fZJ Die Objekte entstehen aus dem, was übrig bleibt.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       25,
-      "Antwort laut Original",
+      "Hunger gibt es nicht nur in armen Ländern.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       26,
-      "Antwort laut Original",
+      "Mit dem Essen aus Europas Müll könnte man alle ' hungrigen Menschen ernähren.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       27,
-      "Antwort laut Original",
+      "Manche Produkte dürfen weder verkauft noch verschenkt werden.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       28,
-      "Antwort laut Original",
+      "Essen auf dem Müll ist auch ein Problem für die Umwelt.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       0,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       29,
-      "Antwort laut Original",
+      "G!J Aus Protest aus dem Müll zu essen ist sinnlos.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       1,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ],
     [
       30,
-      "Antwort laut Original",
+      "Die Kunstausstellung soll der „Tafel\" helfen.",
       [
-        "a",
-        "b",
-        "c"
+        "Moderator",
+        "Juliane Schulz",
+        "Tilmann"
       ],
       2,
-      "Odgovor prema originalnom zadatku",
-      [
-        "a",
-        "b",
-        "c"
-      ]
+      "",
+      []
     ]
   ],
   "HEARING_PARTS": [
@@ -877,7 +760,7 @@
       "to": 15,
       "repeat": "1×",
       "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie nehmen an einer Informationsveranstaltung über Ballonfahrten teil.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         1
@@ -888,7 +771,7 @@
       "to": 22,
       "repeat": "1×",
       "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Sie stehen an einer Bushaltestelle in Wien und hören, wie sich ein Mann und eine Frau über eine Klassenreise unterhalten.",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         2
@@ -899,7 +782,7 @@
       "to": 30,
       "repeat": "2×",
       "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
-      "context": "",
+      "context": "Der Moderator der Radiosendung „MitTalk\" diskutiert mit den Studenten Juliane Schulz, aktivem Mitglied der Stiftung „Tafel\" und Lukas Tilmann, einem Künstler der besonderen Art, zum Thema „Wie gehen wir mit dem Essen um?\".",
       "sr": "Pratite originalni zadatak na stranici.",
       "clips": [
         3
@@ -1059,5 +942,6 @@
     "11": "l ~I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie stehen an einer Bushaltestelle in Wien und hören, wie sich ein Mann und eine Frau über eine\n     Klassenreise unterhalten.\n\n\n\n     m   Herr Brunner und die Schüler organisieren die Klassenreise           (   Richtig   l ( Falsch\n         gemeinsam .\n\n     m   Die Klasse hat beschlossen , eine Radtour zu machen.                     Richtig   l [ Falsch\n\n     II] Die meisten Schüler lernen nur Englisch.                             [   Richtig   l ( Falsch\n\n     Em Viktoria hat es in London nicht gefallen .                            (   Richtig   l [ Falsch\n\n     fE Herr Brunner war gegen eine Klassenreise nach Paris.                  [   Richtig   l ( Falsch\n\n     fD Es gibt Eltern , für die eine Auslandsreise zu teuer ist.             (   Richtig   l ( Falsch\n\n     fE Die Schüler wollen , dass alle mitfahren können.                      (   Richtig   l [ Falsch\n\n\n\n\ne    Zertifikat Bl neu",
     "12": "@\n1-j\n  Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal . Dazu lösen Sie acht\n  Aufgaben.\n  Ordnen Sie die Aussagen zu: Wer sagt was?\n  Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n  Der Moderator der Radiosendung „MitTalk\" diskutiert mit den Studenten Juliane Schulz, aktivem\n  Mitglied der Stiftung „Tafel\" und Lukas Tilmann, einem Künstler der besonderen Art, zum Thema\n  „Wie gehen wir mit dem Essen um?\".\n\n\n\n                                                                           Juliane        Lukas\n                                                            Moderator      Schulz        Tilmann\n  Beispiel\n  l!J Die Namen der Kunstwerke sind fantasievoll.              ~             (fil           0\n\n  fE Die Reaktion anderer auf das erste Werk war eine          0             (fil           0\n      Herausforderung.\n\n\n  fZJ Die Objekte entstehen aus dem, was übrig bleibt.         0             (fil           0\n\n  fl3 Hunger gibt es nicht nur in armen Ländern.               0             (fil           0\n\n  fE Mit dem Essen aus Europas Müll könnte man alle            0             (fil           0.\n  '   hungrigen Menschen ernähren.\n\n\n  fi Manche Produkte dürfen weder verkauft noch                0             (fil           0\n      verschenkt werden.\n\n\n  EI!J Essen auf dem Müll ist auch ein Problem für die         0             (fil           0\n      Umwelt.\n\n\n  G!J Aus Protest aus dem Müll zu essen ist sinnlos.           0             (fil           0\n\n  EI!J Die Kunstausstellung soll der „Tafel\" helfen.           0             (fil           0\n\n\n\n\n                                                                                     Zertifikat Bl neu   e"
   },
-  "pdfFile": "13. modelsatz.pdf"
+  "pdfFile": "13. modelsatz.pdf",
+  "nativeSourceLayout": true
 }
