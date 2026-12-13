@@ -970,10 +970,12 @@
       "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
       "points": [
         "Wer mitmachen?",
+        "Was machen?",
+        "Wann?",
         "Was besorgen? (Material? Wofür? …)",
         "…"
       ],
-      "sr": "Vaše odeljenje želi da ulepša učionicu. Sakupite ideje, dogovorite ko učestvuje i koji materijal je potreban."
+      "sr": "Vaše odeljenje želi da ulepša učionicu. Sakupite ideje, dogovorite ko učestvuje, šta i kada ćete raditi i koji materijal je potreban."
     },
     "part2": {
       "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
