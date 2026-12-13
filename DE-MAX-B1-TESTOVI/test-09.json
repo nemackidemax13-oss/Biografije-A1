@@ -1,0 +1,1063 @@
+{
+  "id": "09",
+  "title": "Test 9",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "29.mp3",
+    "30.mp3",
+    "31.mp3",
+    "32.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Emily",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "f",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "i",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Einladung ins Ferienhaus",
+      "s": "Ein Freund/Eine Freundin hat Sie eingeladen, auch dieses Jahr wieder zusammen mit ihm/ihr und seinen/ihren Eltern ins Ferienhaus der Familie zu fahren.",
+      "email": "",
+      "q": [
+        "Lehnen Sie die Einladung dankend ab und erklären Sie den Grund.",
+        "Beschreiben Sie Ihre eigenen Urlaubspläne.",
+        "Fragen Sie nach den Eltern und senden Sie ihnen Grüße."
+      ],
+      "to": "",
+      "number": 9,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Mobbing in der Schule",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Mobbing in der Schule“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Ich musste wegen Mobbing die Schule wechseln. Zum Glück habe ich in meiner neuen Schule richtige Freunde gefunden. Aber ich kann nicht vergessen, wie sehr ich gelitten habe. Ich konnte die blöden Bemerkungen über mein Aussehen nicht mehr hören. Es ist schrecklich, wenn man ständig verletzt wird. Ich kann alle Leute verstehen, die sich z. B. wegen ihrer Nationalität oder ihres Aussehens in so einer schwierigen Lage befinden.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Emily",
+      "number": 9,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Garten des Jugendzentrums",
+      "s": "Der Garten des Jugendzentrums braucht unbedingt neue Pflanzen und richtige Pflege. Sie und Ihre Freunde wollen helfen und deshalb bitten Sie Ihre Biologielehrerin Frau Meyer, die auch den Schulgarten betreut, um Rat.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Frau Meyer. Bitten Sie sie höflich um Hilfe und erklären Sie, worum es geht."
+      ],
+      "to": "Frau Meyer",
+      "number": 9,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Prijatelj vas poziva na odmor sa porodicom. Zahvalite se, odbijte poziv, opišite svoje planove i pozdravite roditelje.",
+    "Vršnjačko nasilje u školi: napišite mišljenje o Emilynom komentaru.",
+    "Vrt omladinskog centra treba urediti. Zamolite nastavnicu biologije za pomoć i objasnite problem."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Besuch von Sehenswürdigkeiten und Freizeitaktivitäten planen",
+      "situation": "Eine deutsche Schulklasse kommt für eine Woche in Ihre Heimatstadt zu Besuch. Sie müssen ein Programm für diesen Besuch ausarbeiten. Während des Besuchs sollen die deutschen Schüler sowohl Sehenswürdigkeiten besichtigen als auch mit griechischen Jugendlichen an Freizeitaktivitäten teilnehmen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Was ansehen?",
+        "Wie hinkommen?",
+        "Wann ist Zeit für Freizeitaktivitäten?",
+        "Welche Freizeitaktivitäten? (Radfahren, Schwimmen …)",
+        "…"
+      ],
+      "sr": "Isplanirajte posetu znamenitostima i slobodne aktivnosti nemačke školske grupe."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Müssen Jugendliche mit der Mode gehen, um cool zu sein?",
+          "quote": "Dieses T-Shirt ist in, ich muss es haben!",
+          "sr": "Moraju li mladi pratiti modu da bi bili kul?",
+          "home": "Die Rolle von Modetrends in meinem Heimatland"
+        },
+        {
+          "title": "Sollen Frauen und Männer sich die Arbeit im Haushalt teilen?",
+          "quote": "Ich bin ein Junge, ich mache keine Hausarbeit!",
+          "sr": "Treba li žene i muškarci da dele kućne poslove?",
+          "home": "Die Arbeitsteilung der Hausarbeit in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 8, original book pages 119–134, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 8,
+  "paperPages": {
+    "1": "Teil lJ\n\n    Lesen Sie den Text und die Aufgaben 1 b is 6 dazu.\n    Wählen Sie: Sind die Aussagen richtig oder 1'alsc h?\n\n    0 00\n    r;-;J @] [il 0\n\n         AloisBlog.at                                          •                                    1\n\n\n\n         23. Oktober\n         Servus, Blogfans!\n         Weil viele von euch vor dem Problem der Jobsuche stehen, interessiert euch\n         sicherlich, was mein Freund Herbert darüber zu berichten hat. Herbert ist leicht\n         gehbehindert und nahm an einem Job-Coaching 1 -Projekt teil.\n         „Mein Name ist Herbert Ziegler, ich bin 24 Jahre alt und wohne in Innsbruck.\n         Nach dem Hauptschulabschluss versuchte ich mich in einigen Lehrstellen, alle\n         drei Lehrlingsverhältnisse wurden aber aufgelöst.\n         In das Job-Coaching kam ich vor 18 Monaten. Nach einigen Gesprächen\n         lernte ich meinen jetzigen Job-Coach kennen. Ich startete mit einem\n         Schnupperpraktikum in einer Werkstatt für Fahrräder. Das war mein Wunsch,\n         denn ich hatte ein Interesse an einem Arbeitsplatz in Richtung Reparatur oder\n         Mechanik. Nach diesen drei Wochen war ich aber nicht mehr überzeugt, dass\n         ich in diesem Bereich arbeiten wollte. Ich war in dieser Zeit sehr verunsichert,\n         aber mein Job-Coach und ich saßen in vielen Gesprächen zusammen und er\n         motivierte mich, neue Arbeitsgebiete auszuprobieren. Schließlich begann ich ein\n         Schnupperpraktikum in einem Veranstaltungshaus als Hausmeisterhilfskraft. Ich\n         wurde zur Unterstützung des Hausmeisters Markus gebraucht.\n         In einem Veranstaltungshaus geht die Arbeit nie aus. Die abwechslungsreichen\n         Tätigkeiten haben mir gut gefallen, alle Angestellten im Haus waren sehr\n         freundlich zu mir. Im Anschluss an das Praktikum saßen Markus, die Hausleitung\n         Manuela, mein Job-Coach und ich zusammen und besprachen die Schnupperzeit\n         und ich wurde eingestellt.\n         Zusammen haben wir meine Arbeitsaufträge ganz genau beschrieben und einige\n         Ziele vereinbart, die wir bis Ende des ersten Arbeitsjahres erreichen wollen.\n         Ich möchte zum Beispiel bis dahin die komplizierte Heiztechnik im Keller so\n         weit kennenlernen, dass ich auch ohne die direkte Hilfe von Markus kleinere\n         Probleme weitgehend selbstständig lösen kann.\n         Die Arbeit im Ganzen ist nicht immer einfach, manchmal auch richtig stressig.\n         Aber mit Unterstützung von Markus und dem Job-Coach lerne ich diese\n         kritischen Situationen immer besser bewältigen.\n         Meine jetzige Arbeit gefällt mir sehr gut, besonders die technischen Aufgaben\n         interessieren mich und ich will in diesem Bereich noch viel lernen und\n         weiterkommen. Wichtig ist mir auch das geregelte Einkommen, denn mit dem\n         verdienten Geld kann ich mir endlich einige meiner Wünsche erfüllen.\"\n         Prima Idee das Job-Coaching, oder?\n\n         Euer Alois\n\n\n\n\ne\n                                                                   ' Hilfe bei der Jobsuche von einem\n                                                                       Fachmann, der Ratschläge gibt\n\n    Zertifikat 81 neu",
+    "2": "Beispiel\nl!J Alois ist mit Herbert verwandt.                                   [   Richtig    ] [    FaJ~ch\n\n\nß Herberts erste Versuche, eine Ausbildung zu machen, hatten          [   Richtig    ] [    Falsch\n    keinen Erfolg.\n\nfJ Herbert machte ein Praktikum in einer Fahrradwerkstatt, da er      [   Richtig   ] (     Falsch\n    gern Rad fährt.\n\nEJ Nach dem Praktikum im Veranstaltungshaus bekam Herbert             [   Richtig   ] [     Falsch\n    eine Arbeitsstelle.\n\nII Die Aufgaben , die Herbert erledigen muss, sind ziemlich leicht.   [   Richtig   ] [     Falsch\n\n\n\n    Die Arbeit im Veranstaltungshaus findet Herbert interessant.          Richtig   ] [     Falsch\n\n\n\nD Der Lohn spielt für Herbert eine geringe Rolle.                     [   Richtig   J   [   Falsch\n\n\n\n\n                                                                                    Zertifikat Bl neu   e",
+    "3": "LESEN··, ·                „   ·   .                          Teil~\n                                                                                                     Arbeitszeit: 20 Minuten\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe d ie richtige Lösung a, b oder c.\n\n\n\n                          Regeln der Freundschaft\n                  as soziale Medium Facebook ändert die           Eine Hauptschule in Hamm (Nordrhein-\n            D     Regeln der Kommunikation und der\n            Freundschaft. Allein in Deutschland will Face-\n                                                               Westfalen) hat Regeln für die Facebook-Nut-\n                                                               zung ihrer Lehrer festgelegt. Wenn ein Lehrer\n            book 20 Millionen aktive Nutzer haben; eine        der Schule mit seinen Schülern interagiert,\n            Generation wächst mit der Plattform auf. Auch      muss er dafür ein zweites Profil anlegen. Nicht\n            in den Lehrerzimmern sitzen technikbegeister-      jeder im Kollegium ist damit glücklich, denn\n            te Pädagogen, die sich mit Facebook beschäfti-     das ist umständlich und zeitaufwendig.\n            gen. Es ist sicher, dass sich Lehrer und Schüler      Woanders haben manche Lehrer selbst ent-\n            nicht nur in der Schule, sondern auch in Face-     schieden, dass sie Facebook nur als Kommu-\n            book treffen. Das wirft neue Fragen auf: Wie       nikations- und Unterhaltungsmedium benut-\n            sollen Schüler und Lehrer im Netz miteinan-        zen, nicht um private Probleme zu diskutieren.\n            der umgehen? Dürfen sie sich virtuell befreun-     So können auch Schüler die neutralen Inhalte\n            den? Dürfen Lehrer erfahren, was ihre Schüler      des Lehrerprofils lesen. Lehrer sind sich einig\n            in ihrer Freizeit in dem sozialen Netzwerk ver-    darüber, dass sich Facebook besonders eignet,\n            öffentlichen? Und wie ist es umgekehrt? Dazu       um mit Schülern, die die Schule abgeschlossen\n            gibt es bisher kaum Empfehlungen.                  haben, in Kontakt zu bleiben.\n\n                                                                                          aus einer deutschen Zeitung\n\n\n    Beispiel\n    lil Facebook ...                       0 verändert Freundschaften.\n                                           iXJ wird auch von Lehrern benutzt.\n                                           0 verschlechtert den sozialen Kontakt.\n        In diesem Text geht es um „.       0 Verhaltensregeln zwischen Freunden.\n                                           (fil die Kommunikation in sozialen Medien.\n                                           0 die Kommunikation zwischen Schülern und Lehrern auf\n                                               Facebook.\n\n    IJ Manche Lehrer „ .                   0 finden Facebbok anstrengend.\n                                           (fil wollen auf Facebook keine persönlichen Probleme diskutieren.\n                                           0 wollen mehr über die Freizeitaktivitäten der Schüler wissen .\n    0 Eine Schule in Hamm „.               0 hat Vorschriften für die Facebook-Kommunikation der Lehrer\n                                               gemacht.\n                                           (fil verbietet den Lehrern , Facebook zu benutzen.\n                                          0 kontrolliert das Facebook-Profil von Lehrern.\n\n\n8   Zertifikat Bl neu",
+    "4": "ifeil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n             Gesund mit dem F::1]BC1-[11]~::rc11;::\n             Nao, ein neuer Roboter aus Frankreich, kann weder die Stirn\n             runzeln noch lächeln oder Grimassen schneiden, denn er hat\n             ein Gesicht aus Plastik. Aber Nao kann Menschen wieder-\n             erkennen, mit denen er schon mal zu tun hatte. Außerdem\n             merkt er, wie ihre Stimmung ist, und reagiert darauf. Wenn\n             er zum Beispiel angelächelt wird, hebt er den Kopf und\n             breitet die Arme aus: ein Zeichen für Freude. Der Ro-\n             boter kann sich recht gut bewegen. Es fällt ihm auch\n             nicht schwer, etwas vom Boden aufzuheben und weg-\n             zuschmeißen, so gelenkig ist er.\n             Wissenschaftler haben den Roboter weiterentwickelt, um\n             ihn in Spitälern 1 einzusetzen - als Robo-Doktor. Die Forscher\n             glauben, dass Nao kranke Kinder aufmuntern kann, weil vie-\n             le Kinder einen Roboter als Spielzeug sehen, etwas Schönes zur\n             Unterhaltung, vor dem sie keine Angst haben. Nao soll außer-\n             dem den Kindern die Behandlung ihrer Krankheit erklären, denn\n             sprechen kann er sogar gut und geduldig ist er auch. Eine\n             andere seiner Aufgaben ist, den kranken Kleinen die Angst\n             vor Operationen zu nehmen. Der neue Robo-Doktor ist nur\n             58 cm groß und wiegt gerade mal 5,2 kg. Seine Maße sind\n             für die kleinen Patienten angenehm, sie erinnern sie an ein\n             übergroßes Stofftier.\n      1\n          Spital= österreichisch für „Krankenhaus\"                          aus einem österreichischen Magazin\n\n\n\nEr!l In diesem Text geht es um ...                   0 einen Roboter, der lächeln kann.\n                                                     (fil die Therapie kranker Kinder.\n                                                     0 einen Roboter, der im Spital benutzt werden soll.\nßl Nao kann ...                                      0 mit Menschen sprechen.\n                                                     (fil ein Kind gesund machen.\n                                                     0 mit Kindern spielen.\n[E Kranke Kinder ...                                 0 langweilen sich und brauchen etwas zum Spielen.\n                                                     (fil sehen in Nao ein Spielzeug , vor dem sie keine\n                                                        Angst haben.\n                                                     0 lieben Stofftiere.\n                                                                                                   Zertifikat Bl neu   e",
+    "5": "Arbeitszeit: 10 Minuten\n\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    chigen Medien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie O.\n\n    Bekannte von Ihnen möchten ihre Fremdsprachenkenntnisse erweitern und suchen dafür passende\n    Möglichkeiten.\n                                                                                                                   Anzeige\n    Beispiel\n    l!I Sandra und Nicole planen dieses Jahr eine Reise nach Griechenland und möchten                                 W\n        dabei auch ein wenig Griechisch lernen.\n\n    EIJ Steffi war als Austauschschülerin ein Jahr lang in Frankreich. Sie möchte nun in ihrer                        D\n        Freizeit ihre Sprachkenntnisse pflegen und Kontakt zu Land und Kultur halten.\n\n    m   Natalie will schnell Französisch lernen , weil sie ab September mit ihrem Ehemann nach                        D\n        Paris zieht.\n\n    m   Herr Fuchs besucht einen Englischkurs, ist aber schwach im Schriftlichen . Er muss also                       D\n        das Schreiben üben .\n\n    m   Alinas Englisch ist nicht so gut. Sie meint, man lernt eine Fremdsprache am besten im                         D\n        Land , wo sie gesprochen wird.\n\n    m   Urs möchte Spanisch lernen . Er lernt aber nicht gern mit anderen zusammen .                                  D\n    Em Frau Kilmer hat in der Schule Französisch gelernt. Wegen ihres Berufs muss sie nun                             0\n        ihren mündlichen Ausdruck verbessern.\n\n    m   Ben und Ali haben in der Schule als Wahlfach Spanisch . Sie haben sich entschlossen ,                         D\n        im Sommer gemeinsam eine Sprachreise nach Spanien zu unternehmen.\n\n\n\n\n       @ prachenschule Köln                                              ~                      ..\n                                                                         1 Meike, 25 Jahre, Osterreich (Villach)\n                              Intensiv-Tageskurse in Engli sch/ Fran-\n                                                                             Hallo, ich bin M eike und komme aus Ös-\n                              zösisch/ Italienisch: 2 Wochen, tä gl. 6       terreich. Ich hätte gerne Brieffreunde aus\n                              Stunden 19.06.-30.06.                          anderen Ländern. Ich interessiere mich\n                                                                             für Fremdsprachen, auch wenn ich leider\n                                Schülerkurse in den Sommerferien:            nur Französisch spreche und ein wenig\n                                2 Woch en, täglich 4 Stunden                 Englisch. Ansonsten lese ich gerne, treffe\n                                03.07 .-14.07.\n                                                                             mich mit Freunden und schaue mir Filme\n                                       Am Büchel 24, 50678 Köln              an. Ich schreibe entweder in Deutsch oder\n                                               Tel. 2 75 82 75/ 76           Französisch.\n                                    www.sprachenschule.koeln.de\n\n\n8   Zertifikat Bl neu",
+    "6": "eil 3\n\n                                       ~ --------------------------------------------------------------·\n ci----------~\n                                          :EneCiscfi fernen mit Learn Er Fun-Sprachreisen\n          Gymnasiallehrerin                Englisch gilt heutzutage als Weltsprache     genheit, die Sprache richtig zu sprechen\n                                           Nummer Eins, mit der Sie sich fast über-     und sich in sie „einzuleben\".\n      erteilt Nachhilfeunterricht          all verständlich machen können. Auch         Alle unsere Reiseziele sind sorgfältig aus-\n      in Engl./Franz. (Gymnasi-            im Beruf wird ein guter Umgang mit der       gewählt und bieten für alle Ihre Interes-\n      um u. Realschule)                    englischen Sprache immer wichtiger.          sen den entsprechenden Rahmen.\n                                           Ein Sprachkurs in einem englischspra-        Rufen Sie uns an, wir beraten Sie gerne\n           Tel. 0761-6102292\n                                           ch igen Land bietet die einzigartige Gele-   ausführlich.\n\n                                                                      Learn Er Fun-Sprachreisen\n                                           Tel. 0221 - 29 49 90 21        Fax. 0221 - 29 49 90 22        info@learnandfun.de\n[!] ________________\n :.,.._\n\n\n Ich suche eine(n) Nachhilfelehrer( in) für meinen\n Sohn (6. Klasse Gymnasium, 2. Lernjahr) für das\n Fach Französisch . Vorzugsweise Studentinnen\n bzw. Lehrerinnen und Unterricht bei uns zu Hau-\n se. VB 15 €/Stunde. Kontakt bitte per Mail.\n Andrea\n E-Mail-Adresse: andrea.weber@yahoo.de\n\n\nwGrüezi,\n ich lerne Deutsch und suche nun Muttersprachler,                  D as Online-Magazin Bonjour ermögli cht es fortge-\n die Lust haben (und evtl. auch Französisch lernen                 schritte nen Französischlernenden ihre Kenntnisse\n wollen als Gegenleistung von mir) uns mal zu                      z u perfektionieren, indem sie über untertitelte\n treffen und einfach drauflos zu sprechen - Fehler                 Kurzvideos in die Sprache eintauchen . Es erschei-\n sind ja da, um verlernt zu werden ;)                              nen laufend neue Videos von Muttersprachlern, w ie\n Wäre sehr gerne auch bereit für jemanden, der                     Interv iews, Reportagen, Fernsehserien, Reiseberichte\n Französisch lernt, auch so zu helfen.                             und Musikvideos . Melden Sie sich heute noch an\n           Luz Kinard •Tel. 0671-89 54 36                          unter: www.bonj o ur-on line.com\n\n\n\n                           www.ellinikamani.com                    Lernen Sie Griechisch, während Sie in Ihrem Traum-\n                                                                   Ferienhaus leben, alles Griechi sche genießen - die Kurse ,\n                           jetzt im Urlaub                         die Menschen, das Essen, das Meer und die Natur - und\n                                                                   dabei die Sprache mit allen Sinnen aufnehmen .\n                         .,, eine Sprache lernen Erforschen Sie die zahlreichen bedeutenden Sehenswür-\n                                                                   digkeiten und Schätze dieser einzigartigen Gegend, der\n                                         . F     den in einer\n                            Allein oder mit reun    ,              MANI, und erholen Sie sich im Land der Götter.\n                            Gruppe oder mit Ihrem Partner\n                                                                   Nutzen Sie die Gelegenheit - Buchen Sie jetzt!\n\n\n\na Ich unterrichte seit 8 Jahren Spa-                   ~ Examenskurse                                   ~Welnec.\n  nisch. Egal ob Konversation, schrift-\n                                                       ~ Spezial- und Einzelunterricht                   Sprachreisen~\n  licher Ausdruck, Lese- oder Hör-\n  verstehen - Sie können alles bei mir                 ~ Ferienkurse für Erwachsene,                      Welner Sprachreisen\n  lernen. Wir können den Unterricht                      Jugendliche, für die ganze Familie               Emser Str. 34\n  je nach Bedarf flexibel gestalten. Bei                 nach Frankreich, Spanien, Polen,                 60599 Frankfurt\n  Interesse rufen Sie einfach an.                        Russland\n                                                                                                          Tel. (069) 97 68 10 09\n  Tel. 0875-78 12 43 (Herr Gonzalcs)\n                                                       20 JAHRE ÜUALITÄTS-SPRACHREISEN                    Fax: (069) 97 68 10 11\n\n\n\n                                                                                                               Zertifikat Bl neu      e",
+    "7": "LESEN . ·   .     .\n                                                                                                                 Teil\n                                                                                                     Arbeitszeit: 15 Minuten\n\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person dafür, dass 16-Jährige wählen dürfen?\n\n    In einem Online-Magazin lesen Sie Kommentare zu einem Artikel über das Wahlrecht schon für\n    16-Jähri ge.\n\n    Beispiel                                 Eil Magnus DU [Nein ]                      m     Christoph   DU [Nein ]\n    liJ Sonja            O(J [Nein]          fD Cornelius DU [ Nein]                    m     Miche lle   DU [Nein]\n                                             m    Marianne       DU [ Nein]             m     Karsten     DU [Nein]\n                                             f1] Caroline        DU [Nein]\n\n                                                     Kommentare\n     Beispiel Ich denke, dass Jugendliche spätestens             f1] Wenn ich über das Wahlrecht nachdenke, meine ich,\n     ab 14 den Wahlvorgang verstehen, daher sollten sie mit      es sollte wieder auf 21 hochgesetzt werden. Die Gründe\n     16 eigentlich wählen können. Dann sind die Jugend-          liegen auf der Hand. Mit 21 ist man voll straffähig, also\n     lichen auch erwachsen genug , die zusammenhänge zu          für alle, aber auch alle Taten vor dem Gesetz verant-\n     verstehen und zu erkennen, worum es geht. Sie werden        wortlich und mit 21 ist der junge Mensch sicher mit\n     heute nämlich früher erwachsen und verantwortungs-          der Schule fertig und studiert oder lernt einen Beruf,\n     bewusst. Es ist eine andere Generation als noch vor         befindet sich also auch in einem „erwachsenen\" Umfeld.\n     20 Jahren. Um sie nicht ganz politikmüde zu machen,         Das ist das richtige Alter.\n     sollten sie früh in die demokratische Kultur integriert     Carotine, 38, Cuxhaven\n     werden.\n     Sonja, 44, Dessau                                           fZJ   Es gibt einen Grund, warum schon seit so vielen\n                                                                 Jahren das Wahlrecht erst ab 18 gilt. Vorher fehlt es den\n     fD Jugendliche lassen sich viel zu sehr von der Mei-        Menschen einfach an Lebenserfahrung, um bei so einer\n     nung anderer beeinflussen. Die wählen dann das, was         wichtigen Sache mitzumachen. Ich glaube nicht, dass\n     ihr bester Freund wählt. Ich kann mir nicht vorstellen,     ein Jugendlicher schon genug von komplexen, politi-\n     dass sie die Programme von Parteien kritisch durchlesen     schen Entscheidungen verstehen kann, besonders wenn\n     oder sich ernsthaft mit der Politik beschäftigen. 16 ist    es sich um die Wahl auf nationaler Ebene handelt.\n     zu früh.                                                    Christoph, 30, Saarbrücken\n     Magnus, 37, Biet\n                                                                 fl In der Schweiz wird die Bevölkerung immer älter.\n     fD Man hat doch schon ganz gute Erfahrungen mit             Die Statistik sagt, dass die über 55-Jährigen bald über\n     dem Wahlrecht bei Kommunalwahlen gemacht, also für          die Hälfte der Wähler ausmachen . Aber wir können doch\n     Bürgermeister usw. Warum sollte das nicht genauso gut       nicht alles nur von älteren Menschen bestimmen lassen!\n     bei den Regierungswahlen funktionieren? Ich denke, die      Die Jungen brauchen auch eine Stimme. Ein richtiger\n     Zeit dafür ist gekommen.                                    Schritt wäre für mich das Wahlrecht ab 16, auf allen\n     Corne/ius, 24, Traiskirchen                                 Ebenen. So würde sich das Übergewicht der Älteren\n                                                                 ausgleichen .\n     fa Das bedeutet, dass ich ab jetzt auch eine Regie-         Miche/le, 18, Kloten\n     rung wählen dürfte. Dadurch wäre ich auch irgendwie\n     verpflichtet, mich mit Politik zu beschäftigen, um infor-   fE Damit würde man ein falsches Signal geben, denn\n     miert zu sein. Natürlich wäre das eine große Motivation,    wenn die jungen Leute erstmal mit 16 wählen dürfen ,\n     mal ein bisschen genauer bei den politischen Diskussi-      wollen sie dann bestimmt auch Auto fahren und andere\n     onen zuzuhören, was ich im Moment nicht mache. Ich          Dinge mit 16 machen dürfen . Viel wichtiger wäre, dass\n     hätte dann auch eher das Gefühl, ernst genommen zu          die Menschen, die schon 18 sind, sich wieder mehr für\n     werden, und das ist mir wichtig.                            Politik interessieren und wählen gehen.\n     Marianne, 16, Frankfurt                                     Karsten, 24, Neumünster\n\n\ne   Zertifikat Bl neu",
+    "8": "Arbeitszeit: 10 Minuten\n\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie möchten an dem Flohmarkt „Ottofloh\" teilnehmen und informieren sich über die Teilnahme- und\nVerkaufsbedingungen.\n\nfi Alle nicht verkauften                 0 müssen die Verkäufer innerhalb einer Woche abholen.\n    Waren ...\n                                         ~ werden an eine Hilfsorganisation verschenkt.\n\n                                         0 werden beim nächsten Flohmarkt erneut zum Verkauf angeboten .\nf.D Die persönlichen Daten 0 werden elektronisch geschützt.\n    der Verkäufer ...\n                                         ~ können den Käufern bei Problemen mit der gekauften Ware von\n                                              der Flohmarktleitung bekannt gegeben werden.\n                                         0 werden nicht an Leute weitergegeben, die nichts mit der Floh-\n                                              marktorganisation zu tun haben .\n\nflD Um sich anzumelden, ... 0 braucht man eine Verkäufernummer.\n                                         ~ kann man bei der Flohmarktleitung anrufen .\n\n                                         0 muss man 1,50 Euro bezahlen.\nEI!] Als Verkäufer darf man ... 0 auf keinen Fall mehr als 50 Teile verkaufen .\n                                         ~ auch alte Sachen verkaufen , wenn sie problemlos funktionieren.\n\n                                         0 auf jedem Flohmarkt Sommer- und Winterbekleidung anbieten .\n    Flohmarkt „Ottofloh\"\n    Der Flohmarkt „Ottofloh\" wird zweimal jährlich von einer privaten Elterninitiative ehrenamtlich in\n    der Wandelhalle in 27637 Dornum organisiert.\n\n                                 Teilnahme- & Verkaufsbedingungen\n    ANMELDUNG                                                     4. Bei Abgabe der Waren ist pro Verkäufer ein Unkostenbei-\n    1. Jeder Verkäufer muss sich rechtzeitig vor jedem Floh-         trag von 1,50 Euro als Startgeld zu entrichten. Die Abga-\n       markttermin an melden und erhält als Bestätigung eine         b e ist auf 50 Teile pro Verkäufer begrenzt! Bei höherer\n       Verkäufernummer. Anmeldungen werden nur auf un-               Teilezah l wird ein zusätzliches Aufgeld berechnet.\n       serer Homepage unter: www.ottofloh.de, sowie bei Ver-      5. Alle nicht verkauften Waren sind nach Beendigu ng des\n       tretern der Flohmarktleitung per Telefon oder persönlich      Flohmarktes zu den bekannt gegebenen Zeiten abzuho-\n       entgegengenommen.                                             len. Waren, die nicht spätestens eine Woche nach dem je-\n                                                                     weiligen Flohmarkttermin abgeholt worden sind, werden\n    WAREN - VERKAUF\n                                                                     dem Roten Kreuz oder ei ner anderen Hilfsorganisation\n    2. Es werden nur Kinderbekleidungen jeweils passend zur\n                                                                     übergeben.\n       Jahreszeit, Kinderzubehör (Möbel usw.), Spielsachen\n       und Schulsachen für Kinder angenommen. Größere und         PERSÖNLICH E DAT EN\n       sperrige Artikel werden nur nach vorheriger Rückspra-      6. Hinweis gern. § 23 BDSG: Persönliche Daten der Teil-\n       che und Bestätigung angenommen.                               nehmer wie Name, Ort und Telefonnummer werden\n    3. Alle Waren müssen in einem sauberen und ordentlichen          nur zum Zweck der Durchführung der Flohmärkte auf\n       Zustand ohne Beschädigungen und funktionstüchtig              elektron ischen Datenträgern gespeichert. Eine Weiterga-\n       sein. Die Flohmarktleitu ng behält sich das Recht vor,        be der persönlichen Daten an Dritte erfolgt zu keinem\n       Waren, die nicht den Anforderungen entsprechen, nicht         Zeitpu nkt.\n\n\n\n\n                                                                                                                                   e\n       zum Verkauf anzubieten.                                                          Das Team des Flohmarkts „Ottofl oh\"\n\n\n                                                                                                               Zertifikat Bl neu",
+    "9": "Teil 1\n\n\nl ~I Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal . Zu jedem Text lösen Sie zwei\n     Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     t!!J Sie hören einen Veranstaltungstipp für Kinder. ( Ri # ig    ] [    Falsch\n\n     am Wer beim Kinder-Medien-Festival mitmachen 0 muss eine Web-Seite für Kinder machen.\n          möchte, ···                                   ~ kann Mitte Mai nicht zur Schule gehen.\n                                                        0 muss die Reise nach Deutschland bezahlen.\n     Text 1\n     ß Sie hören eine Reklame.                          (   Richtig   ] [    Falsch\n     D Die Zeitschrift erscheint ...                    0 einmal im Monat.\n                                                        (fil einmal in der Woche.\n                                                        0 alle 14 Tage.\n     Text 2\n     II Sie sind mit einer Berufsschule verbunden.      (   Richtig   ] [    Falsch\n\n      ·   Wer die Schule besuchen möchte, ...           0 muss eine Aufnahmeprüfung machen.\n                                                        (fil sollte an einer Informationsveranstaltung\n                                                            teilnehmen.\n                                                        0 muss Latein können.\n     Text 3\n     ß Sie hören die Sportnachrichten.                  [   Richtig   ] (    Falsch\n\n     D Was erfahren Sie auf dem Video?                  0 Wie lange Sie Rad fahren sollen.\n                                                        (fil Welche Kleidung Sie beim Radfahren am\n                                                            besten tragen.\n                                                        0 Wie man Rennradler wird.\n     Text 4\n     D Das Flugzeug wird gleich landen.                 [   Richtig   ] [    Falsch\n\n     IJ Während des Fluges ...                          0 darf man keine elektronischen Geräte benutzen.\n                                                        (fil kann man sein Handy einschalten.\n                                                        0 sollte man angeschnallt bleiben.\n     Text 5\n      · Sie hören eine Meldung über einen               (   Richtig   ] (    Falsch\n         Verkehrsstau.\n     E!!J Der Autofahrer wurde ...                      0 gar nicht verletzt.\n                                                        (fil schwer verletzt.\n\n\ne    Zertifikat Bl neu\n                                                        0 leicht verletzt.",
+    "10": "IJ   Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen\n     Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n     Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie nehmen an einer Rundfahrt auf\n     dem Vierwaldstättersee teil.\n\n\n\n\n     ID Wie viele Schiffe gehören der Schifffahrtsgesellschaft? 0 Fünfzehn.\n                                                              (fil Einundzwanzig.\n                                                              0 Fünf.\n\n     EfJ Wie schnell kann die Jacht fahren?                   0 Höchstens 28 Kilometer pro Stunde.\n                                                              (fil Ungefähr 49 Kilometer pro Stunde.\n                                                              0 Fast 300 Kilometer pro Stunde.\n\n     E!J Der Vierwaldstättersee liegt ...                     0 im Kanton Uri.\n                                                              (fil an einem Schloss.\n                                                              0 mitten in der Schweiz.\n\n IJ Um den See gibt es .. .                                   0 mehrere Berge.\n                                                              (fil drei Wälder.\n                                                              0 eine Handelsstraße.\n\n m       Im Jahr 1871 ...                                     0 konnte man zum ersten Mal auf die\n                                                                  Berge fahren.\n                                                              (fil entdeckten die Engländer die Berge\n                                                                  in der Schweiz.\n                                                              0 schrieb Marc Twain einen Artikel\n                                                                  über die Schweiz.\n\n\n\n\n                                                                                       Zertifikat Bl neu   e",
+    "11": "Teil\n\n1'ft11 Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussag en ri c htig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie sitzen im Kino und hören, wie sich ein Junge und ein Mädchen über Gewichtsprobleme\n     unterhalten.\n\n\n\n    m    Hannes und Lara sind Geschwister.                                 (   Richtig   l ( Falsch\n\n    m    Am Sonntag hat Hannes seinen Geburtstag gefeiert.                 (   Richtig   l [ Falsch\n\n    IIJ Jasmin findet Hannes zu dick.                                      [   Richtig   l ( Falsch\n\n    E!lJ Hannes macht viel Sport.                                          (   Richtig   l ( Falsch\n\n    fZ!l Hannes isst gerne Salat.                                          (   Richtig   l [ Falsch\n\n    fJI Lara hat schon immer Tennis gespielt.                              (   Richtig   l ( Falsch\n\n    f! Lara findet, dass Jasmin gut aussieht.                                  Richtig   l [ Falsch\n\n\n\n\ne   Zertifikat Bl neu",
+    "12": "r.f:i   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal . Dazu lösen Sie acht\n        Aufgaben.\n        Ordnen Sie die Aussagen zu: Wer sagt was?\n        Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n        Die Moderatorin der Radiosendung „heuteÖ\" diskutiert mit Lena und Simon über das Thema\n        „Umzug\".\n\n\n\n                                                                 Moderatorin   Lena         Simon\n        Beispiel\n        l!J Es wird Rücksicht auf die Interessen der Zuhörer         iXl        lli)          0\n            genommen.\n\n\n        fJJ Die Entfernung zwischen den Wohnorten spielt am          0          lli)          0\n            Anfang eine Rolle.\n\n\n        f%J Der Umzug findet aus beruflichen Gründen statt.          0          lli)          0\n\n        fIJ Einen neuen Liebespartner findet man nicht so            0          lli)          0\n            schnell.\n\n\n        fm Kommunikationstechnologie bietet keine wahre              0          lli)          0\n            Chance, eine Beziehung fortzusetzen .\n\n\n        fi Bei Problemen sollte man sich nicht nur auf die           0          lli)          0\n            Nachteile einer Situation konzentrieren .\n\n\n        fIJ Auf dem Land gibt es nicht viele Unterhaltungsmög-       0          lli)          0\n            lichkeiten .\n\n\n        fE Im Dorf bleibt nichts geheim .                            0          lli)          0\n\n        EI!] Man sollte optimistisch in die Zukunft schauen.         0          lli)          0\n\n\n\n\n                                                                                       Zertifikat Bl neu   e"
+  },
+  "pdfFile": "8. Modelsatz.pdf"
+}
