@@ -1,0 +1,1072 @@
+{
+  "id": "03",
+  "title": "Test 3",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "05_041868_Uebungspruefung_2_Hoeren_Teil_1.mp3",
+    "06.mp3",
+    "07_041868_Uebungspruefung_2_Hoeren_Teil_3.mp3",
+    "08.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "a",
+  "commentExampleName": "Peter",
+  "commentExampleAnswer": "Ja",
+  "partFiveLabel": "Internatsschule Frühbergen",
+  "writingGuestLabel": "Markus",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "Mein Berufswechsel",
+          "sub": "4. Februar",
+          "example": "Marita war Lehrerin in der DDR. — Richtig",
+          "body": "Wäre die Mauer nicht gefallen, dann würde ich wahrscheinlich immer noch im Klassenzimmer stehen. Fünf Jahre lang war ich Grundschullehrerin für Deutsch und Sport in Ost-Berlin. Dann kam die Wende, die Mauer war weg – und plötzlich war mein DDR-Examen wertlos.\n\nMeine Tochter war gerade geboren. Ich war alleinerziehend und deshalb für ein Jahr zu Hause. Als ich wieder in den Beruf einsteigen wollte, gab es nicht nur einen neuen Staat, sondern auch viel zu viele Lehrer für viel zu wenige Stellen.\n\nZufällig hatte in Berlin gerade die ITB eröffnet, die größte Reisemesse der Welt. Ich bin sofort hin und war so begeistert, dass ich eine Umschulung zur Reiseverkehrskauffrau begann. Nach zwei Jahren hatte ich das Diplom in der Tasche – und einen Job bei einer Reiseagentur für Arabien und Südostasien. Ich bin mit dem Jeep durch die Wahiba-Wüste in Oman gefahren, habe Routen geplant und in Malaysia Dutzende Hotels getestet.\n\nDoch allmählich ließ die Begeisterung für den Job nach. Bis ich wusste, was ich wirklich wollte, sind mehr als fünf Jahre vergangen. Irgendwann fiel mir auf, dass ich in Kundengesprächen immer abdriftete. Statt dem Kunden zuzuhören, habe ich ihn gemustert: Welchen Anzug trägt der? Passt die Krawatte zu den Schuhen? Dann fand ich in der Zeitung ein Porträt über eine Stilberaterin. Ich wusste sofort: Das ist es. Für Mode und Farben hatte ich mich immer schon interessiert. Jetzt fehlte nur noch die passende Ausbildung.\n\nBei einer Hamburger Fernakademie machte ich die Weiterbildung zur Stilberaterin. Das war stressig: Tagsüber war ich bei der Arbeit, abends bei meiner Tochter, an den Wochenenden und im Urlaub habe ich mich in die Ausbildung gekniet. Zwei anstrengende Jahre später hatte ich mein Diplom.\n\nVor vier Jahren habe ich mich dann selbstständig gemacht. Jetzt bin ich Stilberaterin, gebe Kurse an Volkshochschulen, bekomme Aufträge für Modenschauen und Fotoshootings.\n\nIch weiß, ich bin angekommen. Mode, Farben, Stoffe, das ist mein Zuhause. Wenn ich einer Kundin zeigen kann, welche Farben ihr stehen, wie sie sich perfekt in Szene setzt, dann macht mich das glücklich.",
+          "qs": [
+            [
+              1,
+              "Marita war ein Jahr lang nicht berufstätig, um sich um ihr Kind zu kümmern.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              2,
+              "Marita musste als Reiseverkehrskauffrau auch im Ausland arbeiten.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              3,
+              "Die Kunden, mit denen Marita sprach, waren oft nicht gut angezogen.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              4,
+              "Marita machte eine Ausbildung zur Stilberaterin, während sie arbeitete.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              5,
+              "Die Ausbildung zur Stilberaterin dauerte insgesamt vier Jahre.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              6,
+              "Marita freut sich, wenn eine Kundin mit ihrer Hilfe ihren Stil findet.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Japaner als beste Touristen",
+          "sub": "Aus einer österreichischen Zeitung",
+          "example": "Hotelmanager wurden gefragt, welche Touristen sie am sympathischsten finden. — b",
+          "body": "Eine internationale Studie, bei der tausend Hotelmanager befragt wurden, hat gezeigt, dass Japaner die beliebtesten Touristen auf der ganzen Welt sind. Um diesen ersten Platz zu gewinnen, muss man als Tourist höflich und freundlich sein sowie Trinkgeld geben. Es hilft auch, wenn man sich bemüht, die Landessprache ein bisschen zu sprechen. Offensichtlich erfüllen die Japaner all diese Voraussetzungen. Als Volk reisen sie viel, gern und weit. Fast jeder Hotelier eines großen Hauses hatte schon einmal japanische Gäste.\n\nAußerdem stellte sich bei der Studie heraus, dass deutsche Touristen für ihre Sauberkeit gelobt wurden und viele Berufstätige im Tourismusbereich sich über die lauten Gäste aus Südeuropa beschwerten. Besonders bemerkt wurde auch, dass Amerikaner und Deutsche sich oft geschmacklos kleideten. Als klassisches Beispiel für diese Angewohnheit der Deutschen wurde erwähnt, dass sie auch im Hochsommer zu Sommerschuhen weiße Socken tragen. Mit dieser nationalen Besonderheit können sie leicht von anderen Touristen unterschieden werden. Ganz im Gegenteil dazu die Österreicher. Sie machen nämlich nicht besonders auf sich aufmerksam, weder positiv noch negativ. Haben sie einfach als Nation mit intensivem Tourismus aus den Fehlern der anderen gelernt? Das wissen wir nicht.",
+          "qs": [
+            [
+              7,
+              "In diesem Text geht es darum, …",
+              "was für Touristen aus verschiedenen Ländern typisch ist.",
+              "warum die Japaner gern reisen.",
+              "welche Sprache man als Tourist lernen sollte.",
+              0,
+              ""
+            ],
+            [
+              8,
+              "Die Deutschen erkennt man …",
+              "an ihrer amerikanischen Kleidung.",
+              "an ihren Sommerschuhen.",
+              "an der Kombination von Socken und Sommerschuhen.",
+              2,
+              ""
+            ],
+            [
+              9,
+              "Österreicher …",
+              "sind bei Hotelmanagern beliebter als Deutsche und Amerikaner.",
+              "machen keinen besonderen Eindruck auf die Hotelmanager.",
+              "haben das Reisen besser gelernt.",
+              1,
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Neugierige Mädchen",
+          "sub": "Aus einem deutschen Magazin",
+          "body": "Mädchen und Technik? Interessieren sich Mädchen überhaupt dafür? Diese Frage lässt sich nur bejahen, denn schon seit 9 Jahren wird für Mädchen ab Klasse 5 der „Girl's Day“ durchgeführt. Dieser Tag stößt bei ihnen auf großes Interesse. Der „Girl's Day“ ist dazu gedacht, dass Mädchen für einen Tag in verschiedene Firmen gehen können, um sich dort Berufe anzuschauen, in denen typische „Jungenfächer“ wie Naturwissenschaften, Technik oder Informatik wichtig sind. Ziel ist, dass die Schülerinnen herausfinden können, ob sie vielleicht später als Ingenieurin, Physikerin oder Programmiererin arbeiten wollen. Immer noch ist die Realität, dass in Deutschland viel weniger Mädchen als Jungen diese Berufe wählen. Gerade in diesen Bereichen wird nach guten Fachleuten gesucht, also auch nach Frauen, die sich mit Technik auskennen und diese Ausbildung gewählt haben.\n\nUm sich über das Programm zu informieren, wurde eine Internetseite eingerichtet, sie lautet: www.girls-day.de. Dort findet man Informationen zu den Unternehmen, die sich an der Aktion beteiligen, Arbeitskreise dazu, Erfahrungsberichte und vieles mehr. Auf einer Deutschlandkarte kann man sehen, wo es Aktionen für den „Mädchen-Zukunftstag“ gibt, wie dieser Tag auch genannt wird.",
+          "qs": [
+            [
+              10,
+              "In diesem Text steht, dass …",
+              "Mädchen in technischen Fächern besser als Jungen sind.",
+              "es in Deutschland gute Ingenieurinnen gibt.",
+              "der Girls’ Day Schülerinnen mit technischen Berufen bekannt machen will.",
+              2,
+              ""
+            ],
+            [
+              11,
+              "Auf der Internetseite von Girls’ Day …",
+              "kann man sich über Einzelheiten dieses Tages informieren.",
+              "gibt es Informationen zum Studium technischer Fächer.",
+              "werden Arbeitsstellen angeboten.",
+              0,
+              ""
+            ],
+            [
+              12,
+              "In Deutschland …",
+              "studieren viele Mädchen technische Fächer.",
+              "braucht man mehr Menschen mit technischer Berufsausbildung.",
+              "möchte man, dass Jungen und Mädchen beim Girls’ Day mitmachen.",
+              1,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Jede Anzeige darf nur einmal verwendet werden. Die Anzeige a ist bereits im Beispiel verwendet. Für eine Situation gibt es keine passende Anzeige (0).",
+      "articles": [
+        {
+          "title": "Sommerurlaub",
+          "sub": "Ihre Bekannten möchten den Sommerurlaub im Ausland verbringen.",
+          "example": "Thomas, Golfliebhaber, möchte gern mit seiner Familie in den Süden. — a",
+          "ads": [
+            [
+              "a",
+              "Adria Italien",
+              "Lido di Jesolo, 3½-Zimmer-Wohnung, zweistöckig, zwei Badezimmer, zwei Balkone, 1–6 Personen, 150 m vom Strand, fünf Minuten vom Golfplatz; Haustiere nicht möglich."
+            ],
+            [
+              "b",
+              "Urlaub am Meer",
+              "MARE Vitality Hotel & Medical Spa auf Teneriffa: Wellness unter ärztlicher Leitung, Ayurveda, Shiatsu, Akupunktur, Osteopathie, Sauerstoff-Therapie, Naturkosmetik."
+            ],
+            [
+              "c",
+              "Donnersbergkreis",
+              "Pfälzer Gastlichkeit, Weinproben, Wandern, Radfahren, Nordic Walking, Familienspaß im Keltendorf."
+            ],
+            [
+              "d",
+              "Chalet Malena",
+              "Ferien im Wallis an Ostern, mit wunderschöner Aussicht ins Unterwallis."
+            ],
+            [
+              "e",
+              "Romantisches Bauernhaus",
+              "Doppelhaushälfte in Grunern/Staufen, großer Innenhof, sanierungsbedürftig, Kaufpreis 170.000 Euro."
+            ],
+            [
+              "f",
+              "Ferienwohnung Kreta",
+              "Urlaub mit Hund, gemütliche Ferienwohnungen mit TV, Dorf und Meer in der Nähe."
+            ],
+            [
+              "g",
+              "Romantisches Ferienhaus Provence",
+              "Mit Pool, frei 7.–14. Mai und 21.–28. Juni, 990 Euro pro Woche."
+            ],
+            [
+              "h",
+              "Vietnam Pionier-Reise",
+              "Trekking, Bootsfahrt in der Halong Bay, Dünen per Jeep, Dschungel und Märkte, kleine Gruppe, 17.06.–06.07."
+            ],
+            [
+              "i",
+              "Mosshotel Island",
+              "12 Touristenklassehotels an landschaftlich schönen Stellen in ganz Island."
+            ],
+            [
+              "j",
+              "Italien al dente",
+              "Amalfiküste im Juni, 10 Tage Halbpension, Erholung, Wanderungen, Koch- und Sprachkurs, Begegnungen, Zitronenernte."
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Anna liebt das Abenteuer und hat vor, eine exotische Reise zu unternehmen.",
+              "h",
+              ""
+            ],
+            [
+              14,
+              "Tim hat großes Interesse an alten Burgen und Schlössern.",
+              "0",
+              ""
+            ],
+            [
+              15,
+              "Martin ist Hobbykoch, deshalb möchte er im Urlaub auch die ausländische Küche näher kennenlernen.",
+              "j",
+              ""
+            ],
+            [
+              16,
+              "Ilse und ihre drei Freundinnen sind romantische Typen. Sie wollen gemeinsam im Juni Urlaub machen.",
+              "g",
+              ""
+            ],
+            [
+              17,
+              "Jutta hat ein anstrengendes Jahr hinter sich und würde gern etwas Besonderes für ihre Gesundheit tun.",
+              "b",
+              ""
+            ],
+            [
+              18,
+              "Ben verbringt seinen Urlaub am liebsten in einem Hotel, doch nicht im Süden, weil er keine Hitze mag.",
+              "i",
+              ""
+            ],
+            [
+              19,
+              "Leonie und Andreas verreisen nie ohne ihren Hund Max.",
+              "f",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Ist die Person für Autobahngebühren?",
+      "articles": [
+        {
+          "title": "Leserbriefe",
+          "sub": "Ist die Person für Autobahngebühren?",
+          "example": "Peter: Alle Autofahrer, die die Autobahnen nutzen, sollen dafür zahlen. — Ja",
+          "comments": [
+            [
+              20,
+              "Jörg",
+              "Autofahrer zahlen schon genug Steuern. Es gibt eine Umweltsteuer, eine Benzinsteuer und eine Pkw-Steuer. Irgendwann reicht’s. Jetzt noch extra für die Autobahnen zu bezahlen finde ich unfair. Das wird einfach zu viel."
+            ],
+            [
+              21,
+              "Katharina",
+              "Ich freue mich immer, wenn ich in Deutschland, ohne extra zu zahlen, auf die Autobahn fahre. Wir müssen in Österreich schon lange zahlen. Aber ehrlich gesagt finde ich es richtig, für die Autobahn noch mal eine Gebühr zu verlangen. Es kostet schließlich viel, sie zu bauen und instand zu halten."
+            ],
+            [
+              22,
+              "Jan",
+              "Ich sehe diese Frage vorwiegend von der Umwelt her. Ziel ist doch, dass immer mehr Menschen ihr Auto stehen lassen und möglichst selten benutzen. Dann sinkt die Umweltverschmutzung. Solange die Autobahnen umsonst sind, überlegt man doch nicht lange und fährt los. Gebühren würden viel mehr Autofahrer zum Nachdenken bringen. Sie würden seltener Auto fahren. Das ist gut für die Umwelt und gut für uns."
+            ],
+            [
+              23,
+              "Iris",
+              "Ich habe gerade erst meinen Führerschein gemacht und kenne mich noch nicht so gut aus. Meine Meinung ist eigentlich, dass Autofahren sowieso sehr teuer ist, man braucht Benzin, eine Versicherung usw. Das ist alles schon viel Geld. Auch noch für die Autobahnen zu zahlen, kommt mir übertrieben vor."
+            ],
+            [
+              24,
+              "Chris",
+              "Hier in der Schweiz ist das schon lange so. Wir besorgen uns die Autobahn-Plakette für ein Jahr, bezahlen und wissen, dass alles O.K. ist. So kann der Staat auch dafür sorgen, dass die Strassen stets in Ordnung sind. Für mich ist das sehr logisch. Ich wundere mich sogar, dass es nicht schon länger in Deutschland eine Gebühr gibt."
+            ],
+            [
+              25,
+              "Micha",
+              "Da haben sich die Politiker mal wieder etwas Neues ausgedacht. Die brauchen Geld und versuchen einfach, es von irgendwem zu bekommen. So viele Jahre fahren wir, ohne extra zu zahlen und jetzt auf einmal soll sich das ändern? Ich sehe dafür keinen Grund."
+            ],
+            [
+              26,
+              "Sofia",
+              "Wenn ich mal Auto fahre, möchte ich die Autobahnen auch benutzen. Wichtig ist für mich, dass dort alles gut organisiert ist, ich meine, die Straßen sollen sicher sein, gut gepflegt usw. Ich verstehe, dass man dafür bezahlen muss. Es macht die Autofahrer zwar nicht froh, aber es ist richtig. Wie soll das Ganze sonst finanziert werden?"
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Jörg",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              21,
+              "Katharina",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              22,
+              "Jan",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              23,
+              "Iris",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              24,
+              "Chris",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              25,
+              "Micha",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              26,
+              "Sofia",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Tagesablauf der Mittel- und Oberstufe",
+          "sub": "Internatsschule Frühbergen",
+          "body": "Aufstehen, Waschen, Duschen, Zimmer aufräumen, Betten machen\n\nGemeinsames Frühstück im Speisesaal\n\nUnterrichtsbeginn (1. und 2. Unterrichtseinheit mit je 45 Minuten)\n\nGroße Pause (20 Minuten). Die Schülerinnen und Schüler verteilen sich auf die verschiedenen Terrassen und Gärten der Schule. Am Pausenbuffet werden Brote und Brötchen mit Marmelade, Wurst und Käse sowie Obst angeboten und es steht eine Sprudelzapfanlage zur Verfügung. Ergänzend können im Freizeitmarkt täglich frisches Gebäck und Getränke gekauft werden – Letztere aus Umweltgründen natürlich in Mehrwegflaschen.\n\nUnterricht (3./4. und 5./6. Unterrichtseinheit mit 10-minütiger Pause)\n\nGemeinsames Mittagessen im Speisesaal. Beim Mittagessen haben die Schülerinnen und Schüler feste Sitzplätze. Jeder Tisch wird von einem pädagogischen Mitarbeiter betreut. Wir beginnen und beenden das Essen gemeinsam. Zwei Schüler an jedem Tisch sind eine Woche für den Tischdienst verantwortlich. Sie sorgen für die Mitschüler, holen das Essen und räumen das Geschirr ab.\n\nBei den Mahlzeiten werden mit den Schülerinnen und Schülern wichtige Gespräche geführt, Informationen über verschiedene Bereiche ausgetauscht, die das Leben in Internat, Schule und Freizeit betreffen.\n\nPause\n\nStillarbeit (Haus- und Übungsaufgaben, Wiederholung)\n\nPause / Pädacafé / Vesper\n\nArbeitsgemeinschaften (Mo, Do), indiv. Lernzeit (Mi, Fr), ggf. Nutzung der Lernberatung (Fachlehrer stehen für Fragen zur Verfügung)\n\nHausversammlung (danach Ausgänge)\n\nGemeinsames Abendessen im Speisesaal\n\nBetreute Abendfreizeiten: Sport / Musikinstrumente üben / Spielen / Lesen etc. Dienstags ist Hauslernabend, den alle Schülerinnen und Schüler im Internatshaus verbringen und noch einmal eine gute Stunde intensiv arbeiten.\n\nNachtruhe: Schüler der Klassen 11 bis 13 können bei Bedarf noch länger arbeiten. Dies ist mit dem Hausvorstand vorher abzusprechen.",
+          "qs": [
+            [
+              27,
+              "Abends …",
+              "können sich die Schüler mit ihren Hobbys beschäftigen.",
+              "müssen die Schüler immer noch eine Stunde lernen.",
+              "können die älteren Schüler selbstständig bestimmen, wann sie ins Bett gehen.",
+              0,
+              ""
+            ],
+            [
+              28,
+              "In der großen Pause …",
+              "bekommen die Schüler von der Schule täglich frisches Gebäck.",
+              "können die Schüler Wurst- und Käsebrötchen kaufen.",
+              "verlassen die Schüler das Schulgebäude.",
+              2,
+              ""
+            ],
+            [
+              29,
+              "Mittags essen alle Schüler gemeinsam, …",
+              "damit sie sich an den Tischdienst gewöhnen.",
+              "weil bei Tisch über viele wichtige Sachen gesprochen wird.",
+              "obwohl sie dadurch weniger Freizeit haben.",
+              1,
+              ""
+            ],
+            [
+              30,
+              "Im Speisesaal gilt mittags:",
+              "Jeder Schüler holt sich sein Essen und räumt sein Geschirr ab.",
+              "Die Lehrer bestimmen jeden Tag, wo die Schüler sitzen.",
+              "An jedem Tisch sitzt auch ein erwachsener Betreuer.",
+              2,
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Ein Haus hat gebrannt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Wie viele Familien wohnen in dem Haus?",
+      [
+        "Dreizehn.",
+        "Drei.",
+        "Zwei."
+      ],
+      2,
+      "",
+      [
+        "Dreizehn.",
+        "Drei.",
+        "Zwei."
+      ]
+    ],
+    [
+      3,
+      "Sie erfahren das Wetter für die nächsten drei Tage.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Wann schneit es?",
+      [
+        "Am Freitagvormittag.",
+        "Am Samstagmittag.",
+        "Am Sonntag."
+      ],
+      1,
+      "",
+      [
+        "Am Freitagvormittag.",
+        "Am Samstagmittag.",
+        "Am Sonntag."
+      ]
+    ],
+    [
+      5,
+      "Miriam will Janosch zum Geburtstag einladen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Was soll Janosch machen?",
+      [
+        "Etwas aus der Reinigung abholen.",
+        "Etwas zur Reinigung bringen.",
+        "In der Reinigung anrufen."
+      ],
+      0,
+      "",
+      [
+        "Etwas aus der Reinigung abholen.",
+        "Etwas zur Reinigung bringen.",
+        "In der Reinigung anrufen."
+      ]
+    ],
+    [
+      7,
+      "Im Museum gibt es eine Ausstellung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Wie kommt man zum Museum?",
+      [
+        "Mit dem Bus.",
+        "Mit der Straßenbahn.",
+        "Mit dem Zug."
+      ],
+      1,
+      "",
+      [
+        "Mit dem Bus.",
+        "Mit der Straßenbahn.",
+        "Mit dem Zug."
+      ]
+    ],
+    [
+      9,
+      "Sie hören eine Information für Reisende mit Kindern.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Wann kommt der ICE aus Paris?",
+      [
+        "45 Minuten später.",
+        "30 Minuten später.",
+        "15 Minuten später."
+      ],
+      1,
+      "",
+      [
+        "45 Minuten später.",
+        "30 Minuten später.",
+        "15 Minuten später."
+      ]
+    ],
+    [
+      11,
+      "In Sanssouci wohnte der König …",
+      [
+        "im Sommer.",
+        "nur im April und Oktober.",
+        "im Winter."
+      ],
+      0,
+      "",
+      [
+        "im Sommer.",
+        "nur im April und Oktober.",
+        "im Winter."
+      ]
+    ],
+    [
+      12,
+      "Friedrich der Große interessierte sich für …",
+      [
+        "Kriege.",
+        "Frankreich.",
+        "Musik."
+      ],
+      2,
+      "",
+      [
+        "Kriege.",
+        "Frankreich.",
+        "Musik."
+      ]
+    ],
+    [
+      13,
+      "Wie viele Räume bewohnte der König im Schloss?",
+      [
+        "Sieben.",
+        "Fünf.",
+        "Zwölf."
+      ],
+      1,
+      "",
+      [
+        "Sieben.",
+        "Fünf.",
+        "Zwölf."
+      ]
+    ],
+    [
+      14,
+      "Wann begann man mit dem Bau des Schlosses?",
+      [
+        "1744.",
+        "1747.",
+        "1745."
+      ],
+      2,
+      "",
+      [
+        "1744.",
+        "1747.",
+        "1745."
+      ]
+    ],
+    [
+      15,
+      "Seit 1927 …",
+      [
+        "können Besucher das Schloss besichtigen.",
+        "gibt es Veranstaltungen im Schloss.",
+        "kann man im Schloss Bücher lesen."
+      ],
+      0,
+      "",
+      [
+        "können Besucher das Schloss besichtigen.",
+        "gibt es Veranstaltungen im Schloss.",
+        "kann man im Schloss Bücher lesen."
+      ]
+    ],
+    [
+      16,
+      "Frau Böhm hat keinen Regenschirm dabei.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Timmy möchte Fische haben.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Der Mann arbeitet nicht mehr.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Die meisten Kinder wollen lieber eine Katze als einen Hund.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Frau Böhm und Timmy wohnen in Hamburg.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Der Mann hat Hunde gern.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Es gibt einen Park in der Nähe der Wohnung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Viele Eltern sind der Meinung, dass Skaten nicht ungefährlich ist.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      2,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      24,
+      "Skater-Kleidung kann man in vielen Geschäften erhalten.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      0,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      25,
+      "Modische Kleidung spielt beim Skateboard-Fahren keine große Rolle.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      26,
+      "Mode bedeutet nicht nur Kleidung.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      2,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      27,
+      "Viele Skater hören Hip-Hop-Musik.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      28,
+      "Die Mehrheit der Jugendlichen mag gern laute Musik.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      2,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      29,
+      "Die Mode des Skateboard-Fahrens wird es nicht lange geben.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      2,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ],
+    [
+      30,
+      "Die Meinung der Erwachsenen ist unwichtig.",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Jürgen Mayr",
+        "Anna Unterberger"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pet kratkih tekstova, svaki dva puta.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie nehmen an einer Stadtrundfahrt in Potsdam teil.",
+      "sr": "Jedan tekst, jednom. Imate 60 sekundi za pitanja.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sitzen im Bus und hören, wie sich eine Frau und ein Mann über Haustiere unterhalten.",
+      "sr": "Razgovor slušate jednom. Tačno ili netačno?",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "In der Radiosendung Aktuell spricht der Moderator mit Jürgen Mayr und Anna Unterberger über Skater.",
+      "sr": "Diskusija dva puta. Ko šta kaže?",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Jemanden kennenlernen",
+      "s": "Sie haben gestern jemanden kennengelernt. Sie fanden ihn/sie sehr nett und haben auch Handynummern ausgetauscht. Berichten Sie einem Freund / einer Freundin darüber.",
+      "email": "",
+      "q": [
+        "Wo und wie haben Sie ihn/sie kennengelernt?",
+        "Was hat Ihnen an ihm/ihr sofort gut gefallen und warum?",
+        "Bitten Sie um Rat, was Sie jetzt machen sollen."
+      ],
+      "to": "",
+      "number": 3,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Musik im Zeitalter des Internets",
+      "s": "Sie haben im Fernsehen eine Diskussionssendung zum Thema Musik im Zeitalter des Internets gesehen.",
+      "email": "Die Musikindustrie hat jahrelang sehr sehr viel Geld verdient und nicht immer mit Qualitätsmusik. Original-CDs sind immer noch alles andere als preiswert. Und endlich mal bietet uns das Internet die Möglichkeit, kostenlos Musik zu hören. Warum sollte man von dieser Möglichkeit nicht Gebrauch machen?",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Markus",
+      "number": 3,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Hund gefunden",
+      "s": "An der Bushaltestelle haben Sie in einer Suchanzeige gelesen, dass das Ehepaar Börlach seinen Hund verloren hat. Heute Morgen haben Sie den Hund gefunden.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Herrn und Frau Börlach. Berichten Sie, wo Sie den Hund gefunden haben und teilen Sie dem Ehepaar höflich mit, wie und wann Sie erreicht werden können."
+      ],
+      "to": "Herr und Frau Börlach",
+      "number": 3,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Juče ste nekoga upoznali i razmenili brojeve telefona. Napišite prijatelju gde i kako, šta vam se dopalo i zašto, i zamolite ga za savet.",
+    "Napišite mišljenje o besplatnom slušanju muzike preko interneta.",
+    "Pronašli ste psa. Javite supružnicima Börlach gde je pronađen i kako i kada mogu da vas kontaktiraju."
+  ],
+  "hearingExamples": [
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Karolin ist Professorin an der Uni. — Falsch; Wo war Karolin heute? — In der Universität.</div>",
+    "",
+    "",
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Ein Skater sollte sich nicht vor Schmerzen fürchten. — b</div>"
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas a je već iskorišćen. Svaki oglas koristite samo jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Da li je osoba za naplatu putarine na autoputu?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Überraschungsparty",
+      "situation": "Ihre Freundin aus dem Deutschkurs hat bald Geburtstag. Sie wollen eine Überraschungsparty machen und ein Geschenk aussuchen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wann feiern?",
+        "Wo feiern?",
+        "Was mitbringen? (z. B. Essen)",
+        "Was schenken?",
+        "…"
+      ],
+      "sr": "Vaša prijateljica sa kursa uskoro slavi rođendan. Dogovorite vreme, mesto, šta ćete doneti i poklon."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Ist Lernen mit einem Partner motivierender?",
+          "quote": "",
+          "sr": "Da li je učenje sa partnerom motivišuće?",
+          "home": "Die Rolle von Lernen und Prüfungen in meinem Heimatland"
+        },
+        {
+          "title": "Alltag mit oder ohne Fernsehen?",
+          "quote": "Aber jetzt kommt doch meine Lieblingssendung!",
+          "sr": "Svakodnevica sa televizijom ili bez nje?",
+          "home": "Fernsehen in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · user-supplied practice material (Modelltest 2)"
+}
