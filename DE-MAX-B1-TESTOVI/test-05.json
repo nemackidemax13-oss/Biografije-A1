@@ -1,0 +1,1063 @@
+{
+  "id": "05",
+  "title": "Test 4",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "09.mp3",
+    "10.mp3",
+    "11.mp3",
+    "12.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Lena",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "f",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "i",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "h",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Ein kleiner Hund",
+      "s": "Sie haben einen kleinen Hund gefunden und mit nach Hause genommen. Sie schreiben einem Freund/einer Freundin darüber, der/die auch ein Hundefan ist.",
+      "email": "",
+      "q": [
+        "Erzählen Sie, wo Sie den Hund gefunden haben, und beschreiben Sie ihn.",
+        "Warum wollten Sie den Hund zuerst nicht mit nach Hause nehmen? Begründen Sie.",
+        "Schlagen Sie Ihrem Freund/Ihrer Freundin vor, Sie zu besuchen."
+      ],
+      "to": "",
+      "number": 4,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Mein Umweltschutz",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Mein Umweltschutz“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Endlich mal eine interessante Sendung. Ich war schon immer der Meinung, dass Umweltschutz vor allem Pflicht jedes Einzelnen ist. Der Staat hat schon vieles gemacht. Die Frage ist nun, was tue ich persönlich für die Umwelt. Und das sollte man sich überlegen, wenn man z. B. die Heizung anmacht oder sein Auto nimmt.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Lena",
+      "number": 4,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Nachhilfe in Chemie",
+      "s": "Sie suchen einen Nachhilfelehrer in Chemie für Ihre Tochter. In der Schule haben Sie am Schwarzen Brett eine Anzeige von Herrn Seifert, einem Chemielehrer, gesehen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Herrn Seifert. Stellen Sie sich vor und erklären Sie kurz die Situation. Fragen Sie auch höflich nach dem Preis."
+      ],
+      "to": "Herr Seifert",
+      "number": 4,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Pronašli ste malog psa. Opišite gde ste ga našli i kako izgleda, zašto ga isprva niste hteli poneti kući i predložite prijatelju da vas poseti.",
+    "Lično zalaganje za zaštitu životne sredine: napišite svoje mišljenje o Leninom komentaru.",
+    "Tražite privatnog nastavnika hemije za ćerku. Predstavite se gospodinu Seifertu, objasnite situaciju i pitajte za cenu."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Eine Kochaktion für die Abschiedsparty planen",
+      "situation": "Der Deutschkurs geht zu Ende und Sie sollen für die Abschiedsparty eine Kochaktion planen. Zur Party werden ungefähr 30 Leute kommen. Überlegen Sie, welche Vorbereitungen Sie besprechen müssen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Was kochen? (Essen? Süßes?)",
+        "Wo und wann?",
+        "Was besorgen?",
+        "Wer übernimmt was?",
+        "…"
+      ],
+      "sr": "Kurs se završava. Organizujte kuvanje za oproštajnu zabavu sa oko 30 ljudi."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Sollen Jugendliche mit Freunden verreisen oder mit ihren Eltern?",
+          "quote": "Ich fahre nur mit Freunden in die Ferien!",
+          "sr": "Da li mladi treba da putuju s prijateljima ili roditeljima?",
+          "home": "Die Bedeutung von Reisen in meinem Heimatland"
+        },
+        {
+          "title": "Urlaub am Meer oder in den Bergen?",
+          "quote": "Da kann ich wirklich meinen Urlaub genießen!",
+          "sr": "Odmor na moru ili u planinama?",
+          "home": "Wie verbringen die Leute in meinem Heimatland den Urlaub?"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 3, original book pages 39–54, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 3,
+  "paperPages": {
+    "1": "0   Lesen Sie den Text und die Aufgaben 1 bis 6 dazu.\n                                                                                                            Teil lJ\n                                                                                                Arbeitszeit: 10 Minuten\n\n\n\n    Wählen Sie: Sind die Aussagen richtig oder falsch?\n\n    0 00\n    G2.]@J[Ble\n    liiiiiiiiiiiiiii::===-•:~·-1             llt .       u   77\n\n      Meine Reise: Reiseberichte aus aller Welt\n                                                                            f Tf L\n\n      Reisebericht London (für Teenager)\n      Reisezeitraum : August 2012   Geschrieben: August 2013      Veröffentlicht: August 2013\n\n      Ich und meine zwei Freundinnen wollten London erleben, wie es nicht im\n      Reiseführer steht. Unser Abenteuer begann mit einer Busfahrt in einem\n      roten Doppeldecker: Linie 15. Mit einer Tageskarte kriegt man da die\n      Sehenswürdigkeiten fast zum Nulltarif. Trafalgar Square, St. Paul's Cathedral\n      bis hin zum Tower of London. Aber was uns vorerst mehr beeindruckt hat\n      als die Sehenswürdigkeiten, war der riesige Strom aus Bussen, Taxis und\n      Radfahrern um uns herum.\n      Ausgestiegen sind wir in der Nähe der Markthallen von Covent Garden. Das\n      ist ein Einkaufszentrum. Meine Freundinnen wollten gern shoppen. Es gab\n      auch tatsächlich viele Souvenirs, T-Shirts und Schmuck, aber wir haben uns\n      sehr über die Preise geärgert. Viel witziges Design, aber keine Schnäppchen.\n      Dafür gab es eine Menge Straßenkünstler, besonders junge Musiker. Wir\n      haben ein wenig zugehört, sind dann jedoch weitergegangen. Unser\n      Taschengeld wollten wir lieber nicht auf der Straße lassen.\n      Am Südufer der Themse in der Nähe der Tower Bridge war viel los: Skater,\n      fliegende Händler und Jogger. London live! Wir sahen sogar eine Schulklasse\n      mit den altmodischen Uniformen, wie sie hier üblich sind. Ich könnte mir gar\n      nicht vorstellen, so rumzulaufen.\n      Der Besuch der Tower Bridge ist kostenpflichtig. Auf dem Fußgängerweg\n      zwischen den Türmen über der Themse blieben wir hinter Glas. Das fanden\n      wir enttäuschend. Auch die Brückenausstellung war völlig uninteressant.\n      Den Tower oder Madame Tussauds Wachsfigurenkabinett hätten wir gern\n      besichtigt, aber ohne Vorbestellung kann man das vergessen: zu voll, zu\n      teuer.\n      Notting Hili war allerdings echt cool. Der Stadtteil ist berühmt für seinen\n      Obst- und Gemüsemarkt, die Antiquitäten und Szeneläden. Und fast jedes\n      Reihenhaus hat eine andere Farbe. Hier haben wir auch endlich einige\n      interessante Mitbringsel kaufen können.\n     ·Nach einer kurzen Stärkung bei McDonald's sind wir schließlich in den\n      Hyde-Park, haben uns auf die Liegestühle gesetzt und den Reitern,\n      kickenden Jugendlichen und graubraunen Eichhörnchen zugeschaut. Wir\n      waren ziemlich müde.\n      Eins steht für uns fest: London ist für Teenager eine super Stadt. Wir\n      kommen bestimmt wieder.\n                                                                  Mia Baumgartner, 16\n\n\n0   Zertifikat Bl neu",
+    "2": "il\"eil 1\n\n\n\n\nBeispiel\n • Die drei Teenager sind mit dem Bus durch London gefahren.              Rig~ig     ) [     Falsch\n\n\n\n    Die Tageskarte hat nichts gekostet.                                   Richtig    ) [     Falsch\n\n\n\nD In London war viel Verkehr.                                         [   Richtig    ) [     Falsch\n\n\n\n    In Covent Garden wollten die Jugendlichen einkaufen, aber alles   [   Richtig    J   [   Falsch\n    war zu teuer.\n\nII Der Besuch der Tower Bridge hat den Mädchen nicht gefallen.        [   Richtig    ) [     Falsch\n\n\n\nß In Notting Hili haben sie Obst gekauft.                             [   Richtig    ) [     Falsch\n\n\n\nD Im Hyde-Park haben sie sich ausgeruht.                              [   Richtig    ) [     Falsch\n\n\n\n\n                                                                                    Zertifikat Bl neu   0",
+    "3": "Teil 2\n                                                                                                  Arbeitszeit: 20 Minuten\n\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n                                                               einem unvollendeten Romy-Schneider-Film? Da~ kön-\n\n      Lange Nacht                                              nen Sie alles auch dieses Jahr bei der „Langen Nacht der\n                                                               Museen\" in Berlin. Eine inzwischen in vielen deutschen\n                                                               Städten angebotene Attraktion, die 1997 in den Museen\n\n\n      der Museen                                               der Hauptstadt geboren wurde. Zweimal im Jahr, im Ja-\n                                                               nuar und im August, öffnen viele Museen in Berlin ihre\n                                                               Tore auch für einen Nachtbesuch, der bis um 2 Uhr dau-\n                                                               ern kann. Um von einem Museum zum anderen zu ge-\n      Wollen Sie in der Nacht in den Räumen des Alten Muse-    langen, gibt es für die Nachtschwärmer auch einen Bus-\n      ums neben antiken Vasen und Schätzen ein klassisches     Shuttle-Service, der im Ticket inbegriffen ist. Es dürfen\n      Konzert hören? Wären vielleicht eine Nachtwanderung      mit diesem Ticket auch alle regulären Verkehrsmittel\n      im Wald und der Besuch des Waldmuseums für Sie           mitbenutzt werden. Schüler und Studenten können er-\n      interessant? Oder sind Sie lieber im Museum für Film     mäßigte Karten bekommen und Kinder unter 12 Jahren\n      und Fernsehen zu später Stunde auf Spurensuche nach      dürfen sogar umsonst die Lange Nacht genießen.\n\n                                                                                             aus einer deutschen Zeitung\n\n\n    Beispiel\n    B In vielen deutschen Städten „.                  0 haben die Museen auch nachts auf.\n                                                      lli) gibt es ähnliche Attraktionen wie in Berlin .\n                                                     !KJ gibt es eine „Lange Nacht der Museen\".\n        In diesem Text geht es darum , dass „.        0 man nachts umsonst zu den Museen fahren kann .\n                                                      lli) an zwei Tagen im Jahr die Nächte besonders lang\n                                                          sind .\n                                                      0 die Museen Berlins eine besondere Idee hatten.\n        Während der „Langen Nacht der                 0 gibt es einen besonderen Busverkehr für die\n        Museen\" „.                                        Museumsbesucher.\n                                                      lli) gibt es günstige Eintrittspreise.\n                                                      0 dürfen keine Kinder ins Museum.\n        Ein Berliner Museum „.                        0 bietet in der „Langen Nacht der Museen\" ein\n                                                          Open-Air-Konzert an.\n                                                      lli) organisiert in der „Langen Nacht der Museen\" eine\n                                                          Nachtwanderung.\n                                                      0 zeigt einmal pro Stunde einen Romy-Schneider-\n                                                          Film .\n\n\n\n\n8   Zertifikat Bl neu",
+    "4": "iTeil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n\n                                        Barbie ist nun auch schon über 50 Jahre alt. Wer hätte das\n                                        gedacht? Man sieht es ihr nicht an, aber schließlich ist sie\n                                         aus Plastik. Auch wenn sie schon viele Jobs hatte, Flugbe-\n                                         gleiterin oder Präsidentschaftskandidatin zum Beispiel, ist\n                                         sie immer noch so jung wie am ersten Tag. Das war 1959\n                                          auf der Spielwarenmesse in New York in den USA. Die bei-\n                                          den Gründer der Spielzeugfirma Matte! stellten sie dort\n                                          vor. Ken, ihr Ex-Freund, war damals übrigens noch nicht\n                                          dabei. Damals hatte niemand damit gerechnet, dass Barbie\n                                           einmal die am meisten verkaufte Puppe der Welt werden\n                                           würde. Und nicht nur dieses Ziel hat sie erreicht, sie gilt\n                                           auch als Synonym einer Modepuppe schlechthin.\n                                            Warum ist sie so beliebt? Bestimmt ist ein Grund dafür,\n                                            dass sie immer mit zahlreichen modernen Klamotten an-\n                                            gezogen werden kann und stets mit der Zeit gegangen\n          ist - sie wurde praktisch nie altmodisch. Außer ihren Kleidern kann man auch Autos und\n          Häuser für sie kaufen und so ein Leben nachspielen, das kaum ein Mädchen je haben\n          wird. Bisweilen wird sie auch zum Star, beispielsweise gibt es eine Barbie, die der Sängerin\n          Madonna nachgebildet wurde. Aber Barbie war nie überall beliebt. Viele Frauen kritisie-\n          ren ihre Figur, die es in Lebensgröße kaum auf der Welt gibt.\n                                                                             aus einem deutschen Magazin\n\n\n\nII!] In diesem Text geht es darum, dass ... 0 Barbie ein Verkaufshit ist.\n                                                (fil Barbie eine tolle Erfindung ist.\n                                                0 Barbie zu alt ist.\nm   Barbie trägt ...                            0 meistens Kleider von Madonna.\n                                                (fil immer aktuelle Mode.\n                                                0 Kleidung, die zu ihrem Auto passt.\nEfJ Im Jahr 1959 ...                            0 wurde Barbies Freund Ken auf den Markt gebracht.\n                                                (fil hatte die Firma Matte! großen Erfolg auf der Spiel-\n                                                     zeugmesse.\n                                                 0 gab es die erste Barbie-Puppe.\n\n                                                                                              Zertifikat Bl neu   0",
+    "5": "Teil 3\n                                                                                     Arbeitszeit: 10 Minuten\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    chigen Medien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Wegen der günstigen Angebote ziehen einige Ihrer Freundinnen und Freunde für ihre Anschaffungen\n    Gebrauchtwaren vor. Deswegen suchen Sie immer nach entsprechenden Anzeigen .\n                                                                                                   Anzeige\n    Beispiel\n    l!J Miriam ist in eine neue Wohnung umgezogen und braucht einen Spiegel für ihr                   W\n         Wohnzimmer.\n\n    m    Lea und Jana sammeln seit Jahren alte Spielpuppen.                                           D\n    m    Monika liest sehr gern. Ihrer Meinung nach müssen es aber nicht immer                        D\n         Neuerscheinungen sein.\n\n    m    Dennis beschäftigt sich in seiner Freizeit meistens mit seinem Laptop. Seine Freunde         D\n         suchen nach einem Geschenk für ihn.\n\n    m    Andy und Luzie haben einen Sohn bekommen und brauchen dringend einen Kinderwagen.        D\n    m    Sascha liebt Disco-Musik aus den ?Oer Jahren. Er freut sich immer über solche Musik-CDs. D\n\n    m    Jutta möchte nicht mehr so viel Auto fahren. Sie sucht ein gebrauchtes Fahrrad in gutem  D\n         Zustand.\n\n    CE Stefan verbringt seine Sonntage gern auf Flohmärkten. Dort kann er nämlich nicht nur           0\n         billig einkaufen, sondern auch spazieren gehen und etwas Kleines essen.\n\n\n\n\n                                                         ~---------------------: ,\n    0\n                                                              Flohmarktartikel:\n        ~~~~~~~~~~~~~~~\n\n\n\n\n        Aus Haushaltsauflösung noch zu ver-\n        schenken: Geschirr u. Besteck, Küchen-                 z.B. alte Uhr, Besteckkasten,\n        tisch mit 4 Stühlen, Bücher, Bettwäsche,              Gehwagen, alte Waage, Holz-\n        am Sa. den 2.5., von 10-13 Uhr\n                                                             spiegel, 13 versch. Schlitten m.\n        Gartenweg 7, 97228 Bräuheim, Farn.\n        Köllner, Tel. 017112147300                           Abfahrtskikufen, Chippendale-\n                                                                Ti sch 84x120, ausziehb., 5\n                                                            Stühle, 1 Sessel, 3 Stehlam. uvm .\n                                                           , Tel. 01371-174653 o.175211 •\n\n\n\n0   Zertifikat Bl neu",
+    "6": "58-jähriges Kleinkind                                              11\n                                                                               Kleiderflohmarkt\n      kauft altes Spielzeug ...\n  Blechspielzeug, Blechautos,                                                      .••.. „„·:·.-.. S c h ö n e b e r:' g\n  Flugzeuge, Schiffe, Karussells,                                                 .-.-.·····.:::::::::::;:::::::~:::::::::·:.:•:\\._.-.-...:\"§ . . .„.         -· : ·: : : : : : :~: :-:\n  Eisenbahnen aller Spurwei-\n  ten, ganze Anlagen, Figuren,                                                Direkt auf dem Platz vor dem Rathaus Schöneberg,\n  Dampfmaschinen, Militärspielzeug + Soldaten,                                wo einst John F. Kennedy den legendären Satz ,,Ich\n  Teddybären, Steiff-Tiere, Käthe Kruse- +Schild-                             bin ein Berliner\" sagte, stehen j etzt die Stände des\n  kröt-Puppen, Puppenküchen, Kaufläden + Pup-                                 Flohmarkts. Die Holzstände bilden Zeltgassen, die\n  penstuben, alter Christbaumschmuck, alles von                               auch bei nicht so schönem Wetter zum Bummeln ein-\n  1800 bis 1960.                                                              laden. Hier· kann man in Ruhe zwei, drei Stunden\n  Tel. 06317-16363 oder 0161-2873695                                          stöbern und alle erdenklichen Bekleidungsartikel.für\n                                                                              Jung und Alt erstehen. Wer Hung er bekommt, kann\n                                                                              gleich am Imbiss-Stand Getränke und Bratwürstchen\n  0                                                                           bestellen. Der Kleiderflohmarkt in Schöneberg öffnet\n        Hi-Fi-Schallplatten-Flohmarkt                                         samstags sowie sonntags von 8. oo bis 16 .00 Uhr.\n        riesige Mengen, gut sortiert, Ver-\n        kauf am Samstag 10-16 Uhr, altes                                   0···················································\n        Schulhaus, Möllheim-Oberweiler,                                        Computer-Flohmarkt\n        Frauenverein Oberweiler                                                        Sa. 19.02. von 15-18 Uhr im\n g>--~~~~~~~~~~~~~~~~                                                              „Haus der Begegnung\" in FR-Landwas-\n      Secondhand-Börse                                                                ser. Hardware, Software, Spiele,\n      Stände ausgebucht, bei trockenem Wetter                                            Konsolen. Standgeb. Euro 9.\n      zusätzliche Stände außen möglich, mit                                                  Anmeldung u. Info:\n      großem Fahrradmarkt, Kuchenverkauf nur                                                   Tel. 0762-14 15 39 oder\n      zur Mitnahme: So., 20. März, 10-18 Uhr,                                    1 ..,...\"\"\"\"\"~~-;...u-·                      web@floh-freiburg.pe\n      Marktplatz Fessenheim,                                                            ~~\n      Tel. 0285/7 4 42 43\n                  f~~I .;:-~tü111llJ.   '__   111 _ _,, __   .„,,.,,\n                                                                                        Stereo-Anlage, komplett\n                                                                                  v. privat zu verkaufen, auch viele\n                                                                                  CDs (vor allem 60er-80er Jahre),\n                                                                                  guter Zustand / günstige Preise.\n                                                                                  Tel./SMS 0 1250 1545 155\n\nITJ\n  Kinderwagen                                                          BABY·FLOHMARKT AHLERSTEOT\n  Teutonia Team Alu 54 84 mit                                          Saalflohmarkt: 06. November\n  Softtragetasche, auch als Sportw.\n                                                                       Anmeldung ab 04. Oktober 9 .00 Uhr\n  nutzbar, guter\n                                                                       Anmelden können Sie sich unter\n  Zustand. Beige/kariert. NP im 201 O\n  über 500 Euro, VHB 200 Euro.\n                                                                       folgenden Telefonnummern:\n                                                                       Bitte immer erst ab 9 Uhr anrufen\n                                                                                                                                                            --·-· f\n  Tel. 07633/218075.\n                                                                       04616/ 315 oder04616/ 5777                                                            J J~           1\n                                                                   :r\n\n                                                                                                                                                        Zertifikat Bl neu                 G",
+    "7": "Teil 4\n                                                                                                    Arbeitszeit: 15 Minuten\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine zweisprachige Erziehung\n    von Kindern ?\n\n    In einer Zeitschrift lesen Sie Kommentare zu einem Artikel über zweisprachige Kinder und die mehr-\n    sprachige Erziehung.                                                                       ·\n\n    Beispiel                                 ED Klaus            OLl [ Nein)            fZJ Lucie         OLl [Nein )\n    m   Jana            OLl []JE)            m     Patrizia      OLl [ Nein)            m   Herbert       OLl [Nein)\n                                             m     Kevin         OLl [Nein)             m   Maria         OLl ~\n                                             fD Annett           OLl ~\n\n\n                                                       Leserbriefe\n     Beispiel Zwei Sprachen zu können, ist zwar ein              fIJ Das ist doch zu begrüssen. So gut wie im Kindes-\n     Vorteil, aber für Kinder ist es sehr verwirrend. Die        alter lernt man nie wieder eine Sprache, besonders die\n     meisten zweisprachigen Kinder, die ich kenne, sprechen      Aussprache und den Akzent. Deshalb beginnt ja auch in\n     keine Sprache richtig gut. Deshalb halte ich es nicht für   der Schule der Sprachunterricht schon so früh. Ich mei-\n     einen Vorteil.                                              ne, wenn möglich, sollten alle Kinder mit mindestens\n     Jana, 35 Jahre, Rosenheim                                   zwei Sprachen aufwachsen.\n                                                                 Annett, 38 Jahre, Zürich\n     ED Wenn ich richtig informiert bin, sagt die Wissen-\n     schaft, dass durch das frühe Sprachenlernen das Gehirn      fZJ In der Schule sind die Fremdsprachen für mich die\n     trainiert wird. Das kann ich mir gut vorstellen, denn       schwersten Fächer. Ich habe da schlechte Noten, obwohl\n     schliesslich schaltet das Gehirn immer zwischen zwei        ich mich wirklich anstrenge. Wenn zu Hause dann meh-\n     Sprachen hin und her. Ausserdem bekommt man ja durch        rere Sprachen gesprochen werden, ist das doch kompli-\n     eine andere Sprache auch das Wissen über eine andere        ziert. Ein Satz auf Deutsch und ein Satz in einer anderen\n     Kultur. Man blickt also sozusagen auch in eine zweite       Sprache. Da kommt es garantiert zu Missverständnissen.\n     Welt. Das kann doch nur nützen und den Menschen             Lude, 16 Jahre, Köln\n     positiv formen.\n     Klaus, 48 Jahre, Basel                                      fl3 Diese Frage wird überbewertet. Als junger Mensch\n                                                                 kann man zu jeder Zeit Sprachen lernen. Da kann man\n     fII Ich kenne ein zweisprachiges Mädchen, sie geht in       sich alles besser merken. Ist doch egal, wann man die\n     meine Klasse. Sie spricht Deutsch und Spanisch. Leider      zweite Sprache lernt. Als Anfang muss man erstmal\n     kann ich nicht beurteilen, wie gut ihr Spanisch ist, aber   eine gute Basis in der Muttersprache haben und nur die\n     mit Deutsch hat sie keine Probleme. Ist doch eine gute      lernen. Das ist wichtig und so machen es die meisten\n     Chance, noch eine Sprache zu können!                        Menschen. Später kann man dann noch andere Sprachen\n     Patrizia, 17 Jahre, Uelzen                                  lernen.\n                                                                 Herbert, 62 Jahre, Graz\n     f?l Hier in Österreich hört man oft viele Sprachen.\n     Mich stört das eigentlich. Auf jeden Fall sollten die       mJ Ein Kind, dessen Eltern aus zwei Ländern kommen,\n     Leute, die hier wohnen, alle Deutsch sprechen. Wenn         muss ja auch mit den Verwandten von beiden Seiten\n     man nicht gerade Übersetzer von Beruf ist, braucht man      sprechen können. Wie soll das denn klappen, wenn es\n     keine andere Sprache zu beherrschen. Nein, das finde        nur die eine Sprache spricht? Nein, nur die eine Spra-\n     ich eher unpraktisch .                                      che zu können wäre für das Kind von Nachteil. Ein Teil\n     Kevin, 23 Jahre, Wien                                       seiner Identität ginge ja verloren.\n                                                                 Man·a, 22 Jahre, Potsdam\n\n\n\n\n0   Zertifikat Bl neu",
+    "8": "ifeil 5\nArbeitszeit: 10 Minuten\n\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie möchten in einer Jugendherberge im Burgenland übernachten und informieren sich über die\nHausordnung für Jugendherbergen in Österreich.\n\nfl In den Jugendherbergen ...                           0 gibt es keine Einzelzimmer.\n                                                        (fil schlafen Familien immer in einem Raum.\n                                                        0 darf man keinen Abfall lassen.\nEt!J Wenn man sich für einen Herbergs-                  0 erhält man eine Mitgliedskarte.\n    platz angemeldet hat, ...\n                                                        (fil kann man kommen , wann man will.\n                                                        0 muss man bis 18 Uhr in der Herberge ankommen.\nfD Die Gäste sollten ...                                0 ihre Zimmer aufräumen.\n                                                        (fil am Tag nicht in der Jugendherberge schlafen.\n                                                        0 ihr Zimmer am Abreisetag um 7 Uhr verlassen.\nE1!J In den Schlafräumen ...                            0 sind alle elektrischen Geräte verboten.\n                                                        (fil ist Rauchen nicht erlaubt.\n                                                        0 darf gegessen werden.\n\n          Hausordnung für Jugendherbergen\n        Ankunft\n        Wenn Sie angemeldet sind, können Sie Ihre An-         Die Jugendherbergen haben sich dem Umwelt- und\n        kunftszeit mit der Herbergsleitung vereinbaren. zu-   Naturschutz verpflichtet. Darum bitten wir Sie, Ab-\n        gesagte Plätze werden bis 18 Uhr frei gehalten, da-   fall getrennt zu sammeln oder ganz zu vermeiden\n        nach können sie an andere Gäste vergeben werden.      und mit Energie und Wasser sparsam umzugehen.\n        Wenn Sie nicht angemeldet sind, können Sie telefo-    In Schlafräumen dürfen Speisen weder zubereitet\n        nisch oder direkt in der Jugendherberge erfahren,     noch gegessen werden. Die Benutzung von elektri-\n        ob es freie Plätze gibt.                              schen Geräten für die Zubereitung von Speisen und\n        Wer in einer Jugendherberge übernachten möchte,       heißen Getränken ist nicht gestattet.\n        muss Mitglied des Österreichischen Jugendher-         Rauchen ist in der Jugendherberge nicht gestattet.\n        bergsverbandes oder eines anderen nationalen Ju-      Der Konsum von mitgebrachten alkoholischen Ge-\n        gendherbergsverbandes sein. Ausländische Gäste        tränken ist in der Jugendherberge und auf ihrem\n        ohne Mitgliedskarte müssen eine „Internationale       Gelände nicht erlaubt. Alkoholisierte Gäste können\n        Gastkarte\" erwerben.                                  des Hauses verwiesen werden.\n                                                              Tiere dürfen grundsätzlich nicht mitgebracht wer-\n        Aufenthalt                                            den.\n        Die Unterbringung erfolgt in Mehrbettzimmern          Jugendherbergen sind in der Regel bis 22 Uhr ge-\n        und in der Regel nach Geschlecht getrennt. Fami-      öffnet. Die Nachtruhe beginnt um 22 Uhr und endet\n        lien können nach Anmeldung in einem Zimmer ge-        um7Uhr.\n        meinsam untergebracht werden, wenn eins frei ist.\n        Wir bitten Sie während Ihres Aufenthaltes um Mit-     Abreise\n        hilfe. Dazu gehört z.B., dass Sie die von Ihnen ge-   Die Schlafräume müssen bis 10 Uhr geräumt sein.\n        nutzten Einrichtungen, Räume und Gegenstände in       Nach Absprache mit der Herbergsleitung sind Aus-\n        Ordnung halten und beim Tischdienst helfen.           nahmen möglich.\n\n\n                                                                                                       Zertifikat B1 neu   0",
+    "9": "Teil lJ\n\n(~\\ I Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     [!D Sie hören eine Information über Veranstaltungen.        Rilf1'ig   ]   [   Falsch\n\n     t!S Für welche Veranstaltung muss man sich anmelden?    0 Für den Spaziergang im Kurpark.\n                                                             ~ Für die Kreativstunde.\n\n                                                             @:) Zum Singen und Tanzen.\n\n     Text 1\n         Sie hören Informationen über Abflugzeiten.          [   Richtig    ]   [   Falsch\n\n          Die Maschine aus London „.                         0 fliegt später ab.\n                                                             (fil kommt früher an .\n                                                             @:) kommt später an.\n\n     Text 2\n     IJ Sie hören Ratschläge für Ihre Gesundheit.            [   Richtig    ]   [   Falsch\n\n      ·   Wer besucht häufiger eine Arztpraxis?              0 Deutsche.\n                                                             (fil Japaner.\n                                                             @:) Ungarn.\n\n     Text 3\n         Sie hören Kinotipps.                                [   Richtig    J       Falsch\n\n      .   Am Freitag läuft der Film ...                      0 einmal.\n                                                             (fil zweimal.\n                                                             @:) dreimal.\n\n     Text 4\n         Die Praxis ist jetzt nicht geöffnet.                [   Richtig    ]   [   Falsch\n\n     D Wann ist der Besuch in der Praxis von Dr. Mannheim    0 Nach telefonischer Anmeldung.\n          möglich?\n                                                             W Am Vormittag .\n                                                             @:) Am Freitag und am Samstag .\n\n     Text 5\n     0   Sie hören eine Werbung für Flugreisen.              [   Richtig    ]   [   Falsch\n\n     E1!l Was kostet ein Ticket für fünf Personen?           0 27 Euro.\n                                                             (fil 12 Euro.\n                                                             @:) 17 Euro.\n\n\n\n8    Zertifikat Bl neu",
+    "10": "Teil 2\n\n~Sie hören nun einen Text. Sie hören den Text einmal . Dazu lösen Sie fünf Aufgaben. Wählen\n    Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n    Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Sie nehmen an einer Besichtigung des Stadions Bergisel teil.\n\n\n\n    m   Das Stadion liegt .. .                                     0 auf einem Hügel.\n                                                                   (fil in der Nähe von Innsbruck.\n                                                                   @:) in Hamburg.\n\n\n    m   Im Stadion Bergisel finden „. statt.                       @ Winterspiele\n                                                                   (fil Videospiele\n                                                                   0 Fußballspiele\n\n    EEJ Wie viele Sportler nahmen an der Jugendolympiade teil?     0 Über 2000.\n                                                                   (fil Weniger als 1900.\n                                                                   0 Ungefähr 67.\n\n    III Die Fahrt hoch auf den Turm dauert „.                      0 zwei Minuten.\n                                                                   (fil vierzehn Minuten.\n                                                                   @:) zweiunddreißig Minuten. ·\n\n\n    [E Wo befindet sich das Cafe?                                  0 Auf der Bergterrasse.\n                                                                   (fil Links vom Turm.\n                                                                   @:) Auf Ebene zwei.\n\n\n\n\n                                                                                          Zertifikat Bl neu   G",
+    "11": "0\nl ~' I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal . Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie sind an einer Bushaltestelle in einem Dorf bei Luzern und hören, wie sich ein Jugendlicher mit\n     einem Mann über seine Schulprobleme unterhält.\n\n\n\n     [D Am Wochenende ist Timm auf eine Party eingeladen.                      (   Richtig   l ( Falsch\n\n     m   Timm hatte immer schon Schwierigkeiten in Mathe.                          Richtig   l [ Falsch\n\n     E!lJ Leo will seinem Bruder nicht helfen.                                 [   Richtig   l [ Falsch\n\n     E1!J In Luzern gibt es nur teure Nachhilfeinstitute.                      (   Richtig   l ( Falsch\n\n     m!J Timm kann nicht mit den öffentlichen Verkehrsmitteln fahren .         [   Richtig   ) [   Falsch\n\n\n\n     fJI Philipp will Geld für die Nachhilfe haben.                            [   Richtig   ) [   Falsch\n\n\n\n     fl Philipp wird Timm Nachhilfeunterricht geben.                           [   Richtig   ) [   Falsch\n\n\n\n\n8    Zertifikat Bl neu",
+    "12": "~Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n    Aufgaben.\n    Ordnen Sie die Aussagen zu: Wer sagt was?\n    Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Ein Journalist diskutiert mit Anna Lorenz, der Leiterin des Seniorenheims „Abendruhe\" und der\n    22-jährigen Studentin Kirn Köh ler über das Modell Generationen-WG.\n\n\n\n                                                                               Anna          Kirn\n                                                               Journalist     Lorenz        Köhler\n    Beispiel\n    l!JJunge und Alte können gut zusammenleben .\n                                                                  ill           lli)          0\n\n    IJ In der Stadt gibt es nicht viele Wohnungen für             0             lli)          0\n          Studenten.\n\n\n    fZJ Viele Studenten möchten am Projekt „Wohnen für            0             lli)          0\n          Hilfe\" teilnehmen .\n\n\n    fJa Die Apartments der Studenten sind alle gleich .           0             lli)          0\n\n    fD Die Studenten übernehmen verschiedene Aufgaben             0             lli)          0\n          im Heim.\n\n\n    fl Die Studenten helfen etwa acht Stunden pro Monat           0             lli)          0\n          im Heim.\n\n\n    fil Der Kontakt mit den Heimbewohnern ist für die             0             lli)          0\n          Studenten eine schöne Erfahrung.\n\n\n    fE Informationen allein reichen für die Tätigkeit im          0             lli)          0\n          Altersheim nicht aus.\n\n\n    EID Die älteren Bewohner des Altenheims freuen sich           0             lli)          0\n          über das Zusammenleben mit den jungen Leuten .\n\n\n\n\n                                                                                       Zertifikat Bl neu   0"
+  },
+  "pdfFile": null
+}
