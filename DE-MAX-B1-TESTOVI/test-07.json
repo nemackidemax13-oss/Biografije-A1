@@ -1,0 +1,1039 @@
+{
+  "id": "07",
+  "title": "Test 6",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "21.mp3",
+    "22.mp3",
+    "23.mp3",
+    "24.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "d",
+  "commentExampleName": "Jens",
+  "commentExampleAnswer": "Ja",
+  "partFiveLabel": "Restaurantbesuch",
+  "writingGuestLabel": "Alex",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "AloisBlog.at",
+          "sub": "14. Mai",
+          "body": "Ich möchte heute von meinem gestrigen Erlebnis berichten, das mich sehr beeindruckt hat. Vor ein paar Tagen lernte ich eine ältere Dame, Frau Mohlau, in der Straßenbahn kennen. Ich bot ihr meinen Sitzplatz an und so kamen wir ins Gespräch. Es stellte sich heraus, dass sie an derselben Station ausstieg wie ich. Sie wohnt nämlich, seit sie in Pension gegangen ist, im Generationen-Wohnheim bei uns in der Nähe. Beim Abschied lud sie mich mit Familie zum Kaffeetrinken zu sich ein.\n\nGestern bin ich also mit Gertrud und den Buben hin. Frau Mohlau wohnt in einem geschmackvoll eingerichteten Appartement im Parterre. In den Wohnungen nebenan leben zwei Lehrlinge und eine alleinerziehende Mutter. Zum Kaffee gab es selbstgemachte Topfentorte. Wir saßen gemütlich beisammen und sie erzählte uns vom Leben im Wohnheim. Frau Mohlau traf die Entscheidung, dorthin zu ziehen, weil sie hier betreut wird, wenn sie es braucht, ohne ihre Selbstständigkeit aufgeben zu müssen. Doch der größte Vorteil ist zweifellos das Zusammenleben der verschiedenen Generationen. Ein Beispiel hierzu: Da Frau Mohlau noch gesundheitlich gut drauf ist und viel Zeit zur Verfügung hat, passt sie zweimal die Woche auf das Kind ihrer Nachbarin auf. Das sei ihr keineswegs zu anstrengend, es mache ihr große Freude, „Großmutter“ zu sein. So sei sie nützlich und das gebe ihrem Leben Sinn.\n\nNach dem Kaffeetrinken schauten wir uns dann ein wenig die Anlage an. Den Buben gefiel besonders der Garten mit dem Spielplatz im hinteren Teil des Wohnheims. Es waren auch andere Kinder da, mit denen sie herumtollen konnten, während wir auf einer Bank saßen. Frau Mohlau erzählte uns, dass das Zusammenleben hier nicht nur in den gemeinschaftlich genutzten Räumen und Grünflächen stattfindet. Regelmäßig werden auch gemeinsame Ausflüge organisiert. Der letzte ging ins Burgenland. Sie selbst nimmt zurzeit an einer Kochgruppe teil, wo Jung und Alt voneinander lernen.\n\nIch hatte den Eindruck, eine sehr lebensfrohe, aktive Frau vor mir zu haben, die gar nicht meiner bisherigen Vorstellung von „alt“ entsprach. Liegt das an der Wohnform??\nAm Sonntag kommt Frau Mohlau zum Mittagessen zu uns. Wir freuen uns alle schon drauf.\nEuer Alois",
+          "qs": [
+            [
+              1,
+              "Frau Mohlau wohnt nicht weit von Alois entfernt.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              2,
+              "In Frau Mohlaus Wohnung wohnt auch eine Mutter mit ihrem Kind.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              3,
+              "Der alten Dame ist es wichtig, selbstständig zu leben.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              4,
+              "Frau Mohlau kümmert sich regelmäßig um das Kind ihrer Nachbarin.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              5,
+              "Den Spielplatz des Wohnheimes benutzen nur seine Bewohner.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              6,
+              "Frau Mohlau nahm an einem Ausflug ins Burgenland teil.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ]
+          ],
+          "example": "Alois lernte Frau Mohlau gestern kennen. — Falsch"
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Deutschlands Sehenswürdigkeiten",
+          "sub": "Aus einem deutschen Magazin",
+          "body": "Der Kölner Dom bleibt nach wie vor die beliebteste Sehenswürdigkeit der Deutschen. Das ist das Ergebnis einer Online-Umfrage des Deutschen Tourismusverbandes und des Städteportals meinestadt.de. In der Umfrage unter 1600 Internetnutzern konnte Deutschlands größte Kirche mit 15 Prozent der Stimmen bereits zum vierten Mal diesen Platz klar halten. Von Platz drei auf Platz zwei verbesserte sich die Dresdner Frauenkirche mit 7,1 Prozent, das Brandenburger Tor in der Hauptstadt sank mit 6,6 Prozent um einen Rang auf Platz drei. Auf Platz vier und fünf im Ranking folgen Schloss Neuschwanstein und der Dresdner Zwinger.\n\nErstmals in den Top 15 der beliebtesten Sehenswürdigkeiten sind drei Attraktionen mit Geschichte: Die Zeche Zollverein (Essen) kommt im Jahr der Kulturhauptstadt 2010 auf Platz zwölf, die Residenz Würzburg und das Schweriner Schloss teilen sich Platz 14. Nach vier Jahren landeten die Wuppertaler Schwebebahn (Platz sieben) und der Berliner Reichstag (Platz neun) erneut in den Top 15. Sehenswürdigkeiten stehen bei den Deutschen allgemein hoch im Kurs: 82 Prozent der Umfrageteilnehmer bestätigten großes Interesse an touristischen und kulturellen Attraktionen. Dabei assoziieren sie vor allem historische Denkmäler, imposante Schlösser sowie Burgen und Kirchen. 90 Prozent der Befragten haben ihre Lieblingsattraktion bereits einmal besucht.",
+          "qs": [
+            [
+              7,
+              "In diesem Text geht es darum, …",
+              "welche Sehenswürdigkeiten es in Deutschland gibt.",
+              "welche deutschen Sehenswürdigkeiten die Deutschen am meisten mögen.",
+              "welche Sehenswürdigkeiten Touristen in Deutschland unbedingt besichtigen sollten.",
+              1,
+              ""
+            ],
+            [
+              8,
+              "Der Kölner Dom …",
+              "ist schon mehrere Jahre lang die beliebteste Sehenswürdigkeit Deutschlands.",
+              "war bei 1600 Befragten auf Platz eins.",
+              "war 15 % der Befragten bekannt.",
+              0,
+              ""
+            ],
+            [
+              9,
+              "Berlin …",
+              "hat keine beliebten Sehenswürdigkeiten.",
+              "wurde zur beliebtesten kulturellen Stadt Deutschlands gewählt.",
+              "hat zwei Sehenswürdigkeiten unter den Top 15.",
+              2,
+              ""
+            ]
+          ],
+          "example": "Die Deutschen sehen sich gern touristische Attraktionen an. — a"
+        },
+        {
+          "title": "Johnny, der Paukerschreck",
+          "sub": "Aus einer deutschen Zeitung",
+          "body": "„Wir sind ein Haufen angehender junger Piraten und haben Probleme bei einem Streit mit den Lehrern. Wir fänden es ganz toll, wenn Sie kommen und uns helfen könnten!“ Mit diesen Worten wandte sich eine Schülerin aus dem Londoner Stadtteil Greenwich an Johnny Depp. Als großer Fan seiner Piratenfilme „Fluch der Karibik“ bat die neunjährige Beatrice Captain Jack Sparrow, Depps Alter Ego aus der Filmreihe, um Verstärkung. Mit ihren Mitschülern plante sie eine „Meuterei“, also einen Piraten-Streik, damit möglichst viele Unterrichtsstunden nicht stattfinden würden.\n\nDer Schauspieler solle am besten als Pirat verkleidet in die Schule kommen, wünschte sich die Schülerin. Sie konnte ihr Glück kaum glauben, als ihr Wunsch tatsächlich in Erfüllung ging: Als Kapitän Jack Sparrow erschien der Hollywood-Star in der Londoner Grundschule und sang und tanzte mit vier Schauspielkollegen zu Piratenliedern. Zuvor begrüßten die Schüler den Star mit großem Applaus und ihrem eigenen Song, heißt es auf der Webseite der Schule. Zu der geplanten Meuterei kam es am Ende dann doch nicht – vielmehr zu passivem Widerstand. Der Schauspieler sorgte für so viel Aufregung, dass ein normaler Schulunterricht an dem Tag unmöglich wurde.",
+          "qs": [
+            [
+              10,
+              "In diesem Text geht es darum, …",
+              "dass Johnny Depp in einem Piratenfilm mitgespielt hat.",
+              "dass ein Hollywood-Star eine Schule besucht hat.",
+              "dass Schüler einen Piratenfilm sehen wollten.",
+              1,
+              ""
+            ],
+            [
+              11,
+              "Johnny Depp …",
+              "antwortete auf den Brief der Schülerin.",
+              "schrieb auf der Webseite der Schule.",
+              "sang und tanzte für die Schüler.",
+              2,
+              ""
+            ],
+            [
+              12,
+              "Beatrice …",
+              "wollte keinen Unterricht machen.",
+              "wollte einen wirklichen Piraten sehen.",
+              "war erschrocken, als Johnny Depp kam.",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Jede Anzeige darf nur einmal verwendet werden. Die Anzeige b ist bereits im Beispiel verwendet. Für eine Situation gibt es keine passende Anzeige (0).",
+      "articles": [
+        {
+          "title": "Urlaub an der Ostsee",
+          "sub": "Sie suchen nach Angeboten für Freunde und Bekannte, die während ihres Aufenthalts an der Ostsee Verschiedenes unternehmen möchten.",
+          "example": "Detlef macht im Oktober Urlaub an der Ostsee und sucht für sich und seine kleinen Kinder Attraktionen, die umsonst sind. — d",
+          "ads": [
+            [
+              "a",
+              "Naturkundemuseum Barther Bodden",
+              "Ostseeküste – Landschaften und Tiere – Meerestiere der Ostsee. April–Oktober täglich 10–18 Uhr; November–März Mi–So 11–16 Uhr. Der Besuch des Nationalparks ist im Eintrittspreis enthalten."
+            ],
+            [
+              "b",
+              "Über 90 Kites & Boards",
+              "Ab 1. September Lieblingspreise auf ALLES! Alle unsere gebrauchten Kites & Boards weisen leichte Gebrauchsspuren auf, wurden ca. 4 Wochen in unseren Schulungen eingesetzt. Persönliches Erscheinen sichert das beste Schnäppchen!"
+            ],
+            [
+              "c",
+              "Darwineum Rostock",
+              "Im Zoo Rostock – dem größten Zoo an der deutschen Ostseeküste – begegnen Sie 4.500 Tieren in 320 Arten aus aller Welt und erleben das Abenteuer Evolution im DARWINEUM. Täglich ab 9 Uhr geöffnet."
+            ],
+            [
+              "d",
+              "Warnemünder Sandwelt",
+              "Bewundern Sie von April bis Oktober einzigartige Sandskulpturen am Ostseestrand. Im vergangenen Jahr sahen mehr als 100.000 Besucher die fünf Meter hohen Kunstwerke aus über 400 Tonnen Sand. Auch die Kleinen kommen nicht zu kurz auf unseren kostenlosen Spielplätzen! Eintritt frei."
+            ],
+            [
+              "e",
+              "Rügen im Herbst erleben",
+              "Bei geführten Wanderungen in fachkundiger Begleitung erleben Sie Natur, Geschichte und Sagenwelt der Insel hautnah. Bis 31. Oktober."
+            ],
+            [
+              "f",
+              "Hafenpartys",
+              "Die Anläufe der größten Schiffe werden mit Live-Musik, Bühnenprogramm und einem spektakulären Höhenfeuerwerk gefeiert! 6. Mai, 4. Juni, 18. Juni, 8. Juli, 5. August, 3. September. Monitore informieren über alle Schiffsbewegungen in der Ostsee."
+            ],
+            [
+              "g",
+              "Radeln auf der Nordsee-Insel Sylt?",
+              "Dann sind Sie beim Fahrradshop in Keitum richtig. Bekannt für seinen Kundendienst, den Service, das große Angebot an Leihrädern und die vernünftigen Preise."
+            ],
+            [
+              "h",
+              "Sie suchen ein Highlight für eine Feier? Chartern Sie uns!",
+              "Helikopter-Rundflüge über Rügen. Erleben Sie einen ganz besonderen Ausflug mit dem Helikopter und genießen Sie die traumhafte Landschaft der Ostsee-Insel Rügen. Bei Wunsch auch Begrüßungsdrink mit Sekt."
+            ],
+            [
+              "i",
+              "Hanse Sail",
+              "Tages-, Abend-, Kurzfahrten und Mehrtagesfahrten. Hotels und Pensionen in und um Rostock. Limousinen-Service, Kurier-Service. Stadtrundfahrten, Bustouren."
+            ],
+            [
+              "j",
+              "Kitekurs",
+              "2 Tage Grundkurs und 3 Tage selbstständiges Kiten unter Aufsicht, inkl. Leihausrüstung und Trainingsmaterial, inkl. Spaß und gute Laune in der Gruppe mit BBQ, Movieabend, Ladies Night, Beachvolley-Turnier und vielem mehr. 245 €"
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Mirjam und Sven sind Radelfans, möchten aber für ihren Aufenthalt an der Ostsee ihre eigenen Räder nicht mitnehmen.",
+              "0",
+              ""
+            ],
+            [
+              14,
+              "Robert möchte im Urlaub Kitesurfen lernen und Leute kennenlernen.",
+              "j",
+              ""
+            ],
+            [
+              15,
+              "Ehepaar Gerber fährt nach Rügen, um seinen Hochzeitstag, den 18. Juli, mit etwas ganz Besonderem zu feiern.",
+              "h",
+              ""
+            ],
+            [
+              16,
+              "Frau Biber und ihre Freundin möchten ihren Urlaubsort am liebsten zu Fuß kennenlernen.",
+              "e",
+              ""
+            ],
+            [
+              17,
+              "Dieses Jahr kann Herr Müller aus Gesundheitsgründen keine Schiffsreise machen, möchte aber den großen Kreuzfahrtschiffen so nahe wie möglich sein.",
+              "f",
+              ""
+            ],
+            [
+              18,
+              "Familie Denkler möchte ihren Aufenthalt an der Ostsee mit einer kleinen Schiffsreise verbinden.",
+              "i",
+              ""
+            ],
+            [
+              19,
+              "Frau Niederweg hat mit ihrer Klasse das Projekt „Tiere im Ostseeraum“ gemacht und sucht ein passendes Ziel für den Projektausflug.",
+              "a",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für nächtliches Skifahren?",
+      "articles": [
+        {
+          "title": "Leserbriefe",
+          "sub": "Ist die Person für nächtliches Skifahren?",
+          "example": "Jens: Skifahren unter den Sternen gefällt ihm. — Ja",
+          "comments": [
+            [
+              20,
+              "Lara, 34 Jahre, München",
+              "Ich muss hier ehrlich sagen, dass ich immer gegen so etwas war. Aber vor Kurzem hatte ich das Angebot, mit Kollegen so eine Nachttour zu machen. Dieses einmalige Erlebnis hat meine Einstellung zum nächtlichen Skifahren total geändert. Es ist so, dass ich auf jeden Fall noch mal fahren will. Da es mich so begeistert, kann ich einfach nicht mehr dagegen sein."
+            ],
+            [
+              21,
+              "Kevin, 19 Jahre, Solothurn",
+              "Diese Idee hat meiner Meinung nach zwei Seiten. Einerseits bringen Skifahrer, die nachts fahren, mehr Geld in die Region und darüber freuen sich alle. Andererseits stört das starke Licht in der Nacht die Tiere und ist einfach unnatürlich. Weil ich nicht Ski fahre und die Natur schützen möchte, finde ich so ein Angebot unattraktiv. Das brauchen wir nicht."
+            ],
+            [
+              22,
+              "Karl, 50 Jahre, Hildesheim",
+              "In der letzten Zeit hören wir immer häufiger, wie groß das Umweltproblem in den Alpen ist und wie viel Schaden der Mensch den Bergen antut, wenn er Seilbahnen baut, Pisten anlegt oder Ski fährt. Ist doch klar, dass die Berge ab sofort möglichst in Ruhe gelassen werden sollen. Wir haben als Menschen schon genug dort oben kaputt gemacht. Versuchen wir lieber, das noch nicht Zerstörte zu schützen statt noch mehr in die Natur einzugreifen."
+            ],
+            [
+              23,
+              "Susanne, 16 Jahre, Kiel",
+              "Ich bin aus dem Norden und kann selbst nicht Ski fahren. Aber bei uns gehen wir auch im Sommer nachts gern mal am Meer spazieren, an der Küste oder auch in den beleuchteten Straßen. Warum sollen die Menschen in den Bergen nicht auch die Möglichkeit haben, mal nachts ihr Hobby auszuüben?"
+            ],
+            [
+              24,
+              "Martin, 40 Jahre, Dresden",
+              "Was sich die Liftbesitzer und Berghütteneigentümer alles ausdenken! Das kann ja wohl nicht ihr Ernst sein, auch noch nachts die Pisten zu öffnen und Menschen Ski fahren zu lassen. Das ist ja wohl das Letzte."
+            ],
+            [
+              25,
+              "Marc, 36 Jahre, Obertauern",
+              "Niemand denkt an die Beisel-Besitzer! Wir müssen da oben auf den Bergen ganz schön um unsere Kundschaft kämpfen. Es kommen sowieso jedes Jahr weniger Skifahrer. Das bedeutet auch, dass wir weniger verdienen. Nun haben wir einmal die Möglichkeit, noch ein bisschen länger offen zu sein, um die Kunden der Nacht-Pisten-Gaudi zu bedienen, schon fangen die Umweltschützer an zu schreien. Das finde ich einfach nur unfair."
+            ],
+            [
+              26,
+              "Otto, 47 Jahre, Salzburg",
+              "Ich erinnere mich noch an meine Kindheit. Als Bub war ich regelmäßig zum Skifahren in den Bergen. Einmal im Monat gab es dann einen „Fackelablauf“, da sind die Skilehrer bei Nacht mit den brennenden Fackeln in der Hand die zentrale Piste hinuntergefahren. Das hat mich zwar damals beeindruckt, aber jede Nacht Skifahren mit künstlichem Licht? So viele Skifahrer? Die Nacht zum Tag machen? Das stört doch die schöne Stille, die nachts in den Bergen herrscht."
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Lara",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              21,
+              "Kevin",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              22,
+              "Karl",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              23,
+              "Susanne",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              24,
+              "Martin",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              25,
+              "Marc",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              26,
+              "Otto",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Tipps für einen Restaurantbesuch",
+          "sub": "Sie informieren sich darüber, wie man sich bei einem Restaurantbesuch richtig verhält, denn Sie sind zu einem wichtigen Arbeitsessen eingeladen.",
+          "body": "Beim Betreten des Lokals ist es nicht mehr zwingend vorgeschrieben, dass der Mann die Tür für die Frau aufhält. Es ist ebenso in Ordnung, wenn die Frau selbst die Tür aufmacht.\n\nUm den Kellner auf sich aufmerksam zu machen, reicht oft schon ein kleines Handzeichen. Sollte er Sie nicht sehen, wenden Sie sich an einen seiner Kollegen und bitten Sie ihn, Ihren Wunsch weiterzuleiten. Lautes Rufen sollten Sie unterlassen.\n\nHeute gibt es in den meisten Gaststätten einen Raucher- und Nichtraucherbereich. Empfehlenswert ist, die Gäste vor dem Betreten des Lokals zu fragen, wo sie gerne sitzen würden. Aus Höflichkeit sollten Raucher anbieten, in den Nichtraucherbereich zu gehen. Auf jeden Fall sollten Raucher vor dem Anzünden einer Zigarette fragen, ob es die anderen Gäste stört.\n\nIm Restaurant ist es ratsam, das Handy stumm oder ganz auszuschalten. Wenn Sie dringend telefonieren müssen, tun Sie dies bitte nicht am Tisch. Gehen Sie in eine ruhige Ecke des Lokals und erledigen Sie dort nur die allernotwendigsten Anrufe, da es unhöflich ist, die Gäste lange auf sich warten zu lassen.\n\nDas Bezahlen wird heute in der Regel am Tisch erledigt. Empfehlenswerter, weil diskreter, ist die Benutzung einer Kreditkarte. Es ist in Deutschland nicht zwingend vorgeschrieben, ein Trinkgeld zu geben. Sind Sie aber mit der Bedienung zufrieden gewesen, ist es üblich, ein kleines Trinkgeld (5 bis 10 % des Rechnungsbetrags) zu geben.",
+          "qs": [
+            [
+              27,
+              "Rauchen …",
+              "im Restaurant ist nicht richtig.",
+              "sollte man nur, wenn es die anderen Gäste nicht stört.",
+              "dürfen die Gäste nur vor dem Eintritt ins Restaurant.",
+              1,
+              ""
+            ],
+            [
+              28,
+              "Um zu bestellen, …",
+              "muss man den Kellner laut rufen.",
+              "muss man sich beim Kellner erkundigen, welcher Kollege an diesem Tisch die Gäste bedient.",
+              "sollte man dem Kellner ein Zeichen mit der Hand machen.",
+              2,
+              ""
+            ],
+            [
+              29,
+              "Nach dem Essen …",
+              "sollte man ein Trinkgeld geben, wenn die Bedienung zufrieden war.",
+              "ist es besser, mit einer Kreditkarte zu bezahlen.",
+              "zahlt jeder Gast ein Trinkgeld.",
+              1,
+              ""
+            ],
+            [
+              30,
+              "Es ist unhöflich, …",
+              "das Handy ins Restaurant mitzunehmen.",
+              "in einer Ecke des Restaurants zu telefonieren.",
+              "lange am Handy zu reden, während die Gäste warten.",
+              2,
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Ein Zug fährt ab.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Voz polazi.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Der Zug …",
+      [
+        "kommt aus Wien.",
+        "transportiert sowohl Personen als auch Autos.",
+        "hat einen Liegewagen, aber keinen Schlafwagen."
+      ],
+      null,
+      "Voz…",
+      [
+        "dolazi iz Beča.",
+        "prevozi i putnike i automobile.",
+        "ima kušet, ali nema vagon za spavanje."
+      ]
+    ],
+    [
+      3,
+      "Sie hören die Spielzeiten eines Theaters.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Čujete termine pozorišnih predstava.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Wann gibt es eine Weihnachtsveranstaltung?",
+      [
+        "Am Samstag und Sonntag.",
+        "Am Donnerstag und Freitag.",
+        "Nur am Donnerstag."
+      ],
+      null,
+      "Kada je božićna priredba?",
+      [
+        "U subotu i nedelju.",
+        "U četvrtak i petak.",
+        "Samo u četvrtak."
+      ]
+    ],
+    [
+      5,
+      "Sie hören die abendliche Nachrichtensendung.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Čujete večernje vesti.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Der Junge …",
+      [
+        "fuhr mit der Straßenbahn.",
+        "ging zu Fuß.",
+        "war mit dem Fahrrad unterwegs."
+      ],
+      null,
+      "Dečak…",
+      [
+        "vozio se tramvajem.",
+        "išao je pešice.",
+        "vozio je bicikl."
+      ]
+    ],
+    [
+      7,
+      "Marie-Luise kann nicht mit ins Theater kommen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Marie-Luise ne može da dođe u pozorište.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Was soll Adele machen?",
+      [
+        "Die Theaterkarten abholen.",
+        "An der Theaterkasse warten.",
+        "Ihre Freundin vom Büro abholen."
+      ],
+      null,
+      "Šta Adele treba da uradi?",
+      [
+        "Preuzme karte.",
+        "Čeka na blagajni.",
+        "Pokupi prijateljicu iz kancelarije."
+      ]
+    ],
+    [
+      9,
+      "Sie erfahren, wo das Hotel liegt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Saznajete gde se nalazi hotel.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Was liegt näher zum Hotel?",
+      [
+        "Der Flughafen.",
+        "Die Ausstellung.",
+        "Der Bahnhof."
+      ],
+      null,
+      "Šta je bliže hotelu?",
+      [
+        "Aerodrom.",
+        "Izložba.",
+        "Železnička stanica."
+      ]
+    ],
+    [
+      11,
+      "Das Puppenmuseum gibt es seit …",
+      [
+        "1883.",
+        "1968.",
+        "1993."
+      ],
+      null,
+      "Muzej lutaka postoji od…",
+      [
+        "1883.",
+        "1968.",
+        "1993."
+      ]
+    ],
+    [
+      12,
+      "Die erste Puppe von Käthe Kruse war …",
+      [
+        "sehr schwer.",
+        "unpersönlich und kalt.",
+        "warm und weich."
+      ],
+      null,
+      "Prva lutka Käthe Kruse bila je…",
+      [
+        "veoma teška.",
+        "bezlična i hladna.",
+        "topla i meka."
+      ]
+    ],
+    [
+      13,
+      "Warum wurde Käthe Kruse berühmt?",
+      [
+        "Weil es damals noch keine Puppen gab.",
+        "Weil ihre Puppen Kindern ähnlich waren.",
+        "Weil ihre Puppen wie Erwachsene waren."
+      ],
+      null,
+      "Zašto je Käthe Kruse postala poznata?",
+      [
+        "Jer tada nije bilo lutaka.",
+        "Jer su lutke ličile na decu.",
+        "Jer su lutke ličile na odrasle."
+      ]
+    ],
+    [
+      14,
+      "Was kann man im Puppenmuseum auch machen?",
+      [
+        "Einen Workshop besuchen.",
+        "Eine Puppe herstellen.",
+        "Käthe Kruse interviewen."
+      ],
+      null,
+      "Šta se još može raditi u muzeju lutaka?",
+      [
+        "Posetiti radionicu.",
+        "Napraviti lutku.",
+        "Intervjuisati Käthe Kruse."
+      ]
+    ],
+    [
+      15,
+      "Man kann im Museum Geburtstag feiern, wenn man …",
+      [
+        "Eltern, Oma oder Opa mitbringt.",
+        "unter sechs Jahre alt ist.",
+        "bis zu zwölf Kinder einlädt."
+      ],
+      null,
+      "U muzeju se može slaviti rođendan ako…",
+      [
+        "se povedu roditelji, baka ili deka.",
+        "je dete mlađe od šest godina.",
+        "se pozove do dvanaestoro dece."
+      ]
+    ],
+    [
+      16,
+      "Hanna hat Zahnschmerzen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Hannu boli zub.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Hanna hat sich ein T-Shirt und einen Rock gekauft.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Hanna je kupila majicu i suknju.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Das T-Shirt hat 13 Euro gekostet.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Majica je koštala 13 evra.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Das Wetter ist noch ein bisschen kühl.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Vreme je još malo hladno.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Das T-Shirt ist schwarz.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Majica je crna.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Hanna will das T-Shirt nicht umtauschen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Hanna ne želi da zameni majicu.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Die Mutter schenkt Hanna ein T-Shirt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      null,
+      "Majka poklanja Hanni majicu.",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Kinder langweilen sich eher als Erwachsene.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Deci je lakše dosadno nego odraslima.",
+      []
+    ],
+    [
+      24,
+      "Aktive Menschen haben viele Erinnerungen, wenn sie älter sind.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Aktivni ljudi imaju mnogo uspomena kada ostare.",
+      []
+    ],
+    [
+      25,
+      "Das Zeitmanagement ist in unserer Zeit ein aktuelles Thema.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Upravljanje vremenom je aktuelna tema.",
+      []
+    ],
+    [
+      26,
+      "Das Zeitmanagement hilft gegen Stress.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Upravljanje vremenom pomaže protiv stresa.",
+      []
+    ],
+    [
+      27,
+      "Man soll bei einem Zeitplan sowohl an die Arbeitszeit als auch an die Freizeit denken.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Pri planiranju treba misliti i na radno i na slobodno vreme.",
+      []
+    ],
+    [
+      28,
+      "Pensionäre haben genug Zeit, da sie nicht berufstätig sind.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Penzioneri imaju dovoljno vremena jer ne rade.",
+      []
+    ],
+    [
+      29,
+      "Man sollte sich nicht zu lange mit seinem Zeitplan beschäftigen.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Ne treba se predugo baviti rasporedom.",
+      []
+    ],
+    [
+      30,
+      "Alle Menschen haben täglich gleich viel Zeit.",
+      [
+        "Moderatorin",
+        "Leo Hofl",
+        "Mario Kulmer"
+      ],
+      null,
+      "Svi ljudi imaju jednako vremena svakog dana.",
+      []
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pet kratkih tekstova, svaki dva puta. Prvo pročitajte primer; imate 10 sekundi.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sind zu Besuch im Puppenmuseum Käthe Kruse.",
+      "sr": "Poseta muzeju lutaka Käthe Kruse.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sitzen beim Zahnarzt im Wartezimmer und hören, wie sich eine Frau und ein Mädchen über einen Kleidungskauf unterhalten.",
+      "sr": "Razgovor u stomatološkoj čekaonici o kupovini odeće.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Die Moderatorin der Radiosendung „Menschen“ unterhält sich mit Herrn Leo Hofl und Herrn Mario Kulmer über die Bedeutung der Zeit.",
+      "sr": "Diskusija o značaju vremena.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Handyrechnung",
+      "s": "Ein Freund/ Eine Freundin schreibt Ihnen, dass er/sie die hohen Handyrechnungen nicht bezahlen kann und dass seine/ihre Eltern ihm/ihr nicht mehr Taschengeld geben wollen.",
+      "email": "",
+      "q": [
+        "Geben Sie Tipps, was er/sie machen kann, um weniger Geld für das Handy auszugeben.",
+        "Erklären Sie, warum Sie die Reaktion der Eltern (nicht) verstehen können.",
+        "Machen Sie Vorschläge, wie er/sie eigenes Geld verdienen kann."
+      ],
+      "to": "",
+      "number": 6,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Extremsportarten werden immer beliebter",
+      "s": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Extremsportarten werden immer beliebter“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
+      "email": "Für mich bedeuten Extremsportarten Abenteuer pur. Es muss ein tolles Gefühl sein, von einer Brücke zu springen. Leider erlauben mir meine Eltern nicht, das auszuprobieren. Sie finden Extremsport zu gefährlich. Dabei sorgt die moderne Technik für absolute Sicherheit.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Alex",
+      "number": 6,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Hausaufgabe",
+      "s": "Als Hausaufgabe sollen Sie für Ihren Deutschkurs einen Text schreiben. Sie können nächste Woche aber nicht zum Unterricht kommen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Frau Reuter, Ihre Kursleiterin. Erklären Sie höflich Ihr Problem und schreiben Sie, wann und wie Sie die Hausaufgabe schicken werden."
+      ],
+      "to": "Frau Reuter",
+      "number": 6,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Prijatelj ne može da plati visoke račune za telefon. Dajte savete za uštedu, objasnite reakciju roditelja i predložite kako da zaradi novac.",
+    "Ekstremni sportovi postaju sve popularniji. Napišite svoje mišljenje o Alexovom komentaru.",
+    "Ne možete doći na kurs sledeće nedelje. Ljubazno objasnite problem gospođi Reuter i kada i kako ćete poslati domaći."
+  ],
+  "hearingExamples": [
+    "<div class=\"hear-ex\"><b>Beispiel</b><br>Im Supermarkt werden heute Obst und Gemüse angeboten. — Richtig<br>Die Preise für das Obst erfährt man … — c) pro Kilo.</div>",
+    "",
+    "",
+    "<div class=\"hear-ex\"><b>Beispiel</b><br>Herr Kulmer ist seit mehr als drei Jahren Rentner. — c) Mario Kulmer</div>"
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas d je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za noćno skijanje?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Betreuung der Kleinen planen",
+      "situation": "Ihre Nachbarin muss für zwei Tage in eine andere Stadt fahren. Sie haben ihr versprochen, auf ihre 7-jährige Tochter aufzupassen. Überlegen Sie, was Sie planen müssen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wie betreuen? (Zur Schule bringen, Hausaufgaben, …)",
+        "Was essen? (Frühstück, Pausenbrot, …)",
+        "Was bei Krankheit tun? (Medikamente, Arzt, …)",
+        "…"
+      ],
+      "sr": "Komšinica ide na dva dana u drugi grad. Dogovorite kako ćete čuvati njenu sedmogodišnju ćerku, šta će jesti i šta ćete učiniti ako se razboli."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Wo wohnt man besser, auf dem Land oder in der Stadt?",
+          "quote": "Das Leben hier gefällt mir nicht!",
+          "sr": "Gde se bolje živi, na selu ili u gradu?",
+          "home": "Wohnsituation in meinem Heimatland"
+        },
+        {
+          "title": "Sollten 18-Jährige schon allein wohnen?",
+          "quote": "Nach der Schule ziehe ich aus!",
+          "sr": "Da li osamnaestogodišnjaci treba da žive sami?",
+          "home": "Wie wichtig es in meinem Heimatland ist, früh von der Familie unabhängig zu sein"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 6, supplied PDF 6. Modelsatz.pdf. Hören answer key unverified."
+}
