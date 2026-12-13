@@ -21,5 +21,11 @@
     "title": "Test 4",
     "available": true,
     "description": "B1 · Übungsprüfung"
+  },
+  {
+    "id": "06",
+    "title": "Test 6",
+    "available": true,
+    "description": "B1 · Übungsprüfung"
   }
 ]
