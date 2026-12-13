@@ -1,0 +1,1063 @@
+{
+  "id": "10",
+  "title": "Test 10",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "33.mp3",
+    "34.mp3",
+    "35.mp3",
+    "36.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Alexander",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "f",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "e",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "i",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Sportverletzung",
+      "s": "Sie mussten wegen einer Sportverletzung zwei Wochen im Bett bleiben und haben eine besorgte Nachricht von Ihrem Freund/Ihrer Freundin erhalten, weil er/sie so lange nichts von Ihnen gehört hat.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie: Wie haben Sie sich verletzt?",
+        "Begründen Sie: Warum hatten Sie keinen Kontakt zu Ihrem Freund/Ihrer Freundin?",
+        "Machen Sie einen Vorschlag für ein Treffen."
+      ],
+      "to": "",
+      "number": 10,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Wie kann man den richtigen Beruf wählen?",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Wie kann man den richtigen Beruf wählen?“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Ich finde, die Berufswahl ist eine sehr wichtige Entscheidung und deshalb braucht man dabei Hilfe und Beratung. Ich habe mit meinen Eltern darüber diskutiert. Das war für mich eine große Hilfe. Denn es genügt nicht, dass der Beruf einem Spaß macht. Ganz wichtig ist, dass man später auch eine Arbeit finden kann.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Alexander",
+      "number": 10,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Früher Feierabend",
+      "s": "Sie sind normalerweise täglich bis 16 Uhr im Büro. Diesen Montag möchten Sie aber eine Stunde früher gehen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Ihren Chef, Herrn Bäuerle. Beschreiben Sie Ihr Problem und bitten Sie höflich um Erlaubnis."
+      ],
+      "to": "Herr Bäuerle",
+      "number": 10,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Dve nedelje ste bili u krevetu zbog sportske povrede. Opišite povredu, zašto se niste javljali i predložite susret.",
+    "Kako izabrati pravo zanimanje? Napišite mišljenje o Alexanderovom komentaru.",
+    "Želite da u ponedeljak odete s posla sat ranije. Objasnite šefu problem i zatražite dozvolu."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Umzug planen",
+      "situation": "Ihr Nachbar wird in einem Monat umziehen und hat Sie um Hilfe gebeten. Sie haben ihm versprochen, ihm beim Umzug zu helfen. Überlegen Sie, wie Sie ihn unterstützen können.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Transport? (Wer? Wie?)",
+        "Sachen einpacken?",
+        "Wohin mit den alten Sachen? (z. B. Flohmarkt)",
+        "Nach dem Umzug informieren? (Wen? Wie?)",
+        "…"
+      ],
+      "sr": "Pomozite komšiji da organizuje selidbu."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Sollte man auch nachts einkaufen können?",
+          "quote": "Einkaufen rund um die Uhr",
+          "sr": "Treba li omogućiti kupovinu i noću?",
+          "home": "Einkaufsmöglichkeiten und -gewohnheiten in meinem Heimatland"
+        },
+        {
+          "title": "Brauchen wir Schönheitsideale?",
+          "quote": "Mein Vorbild ist Heidi Klum.",
+          "sr": "Da li su nam potrebni ideali lepote?",
+          "home": "Die Rolle von Schönheitsidealen in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 9, original book pages 135–150, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 9,
+  "paperPages": {
+    "1": "Arbeitszeit: 10 Minuten\n\n    Lesen Sie den Text und die Aufgaben 1 bis 6 dazu.\n    Wählen Sie: Sind die Aussagen richtig oder falsch?\n\n                                                            Neue E-Mail                                       0\n\n\n     Senden    Chat Anhang l'.dressen Schriften   Farben   Als Entwurf sKhern   Fotoilbersicht Vorlagen einblenden\n\n                  An: 1dieterre@hotmail.com\n\n              Betreff:[ unser Urlaub\n\n\n      Hallo Gerd,\n\n      wir sind seit gestern gesund und erholt aus dem Urlaub in Kärnten zurück. Und da du\n      mich gebeten hattest, dir von unserem „Urlaub auf dem Bauernhof\" zu berichten, will\n      ich dies auch gleich tun . Es war einmalig!!\n      Der Bauernhof, den wir ausgewählt hatten, liegt auf einer Höhe von 1050 m.\n      Fahrzeugverkehr gibt es da so gut wie gar keinen , dadurch hatten die Kinder eine\n      sehr große Bewegungsfreiheit. Ich beschreibe dir am besten mal , wie ein typischer\n      Urlaubstag ablief.\n      In der Früh gab es ein Buffet mit Biolebensmitteln. Der Hof wird nämlich als\n      Biobauernhof geführt. Fast alles stammt aus eigener Herstellung, z.B. Schinken,\n      Zwetschkenmarmelade, frische Semmeln usw. Vormittags konnte man dann vieles\n      unternehmen. Der Hof verfügt über ein beheiztes Schwimmbad mit Liegewiese. Ich und\n      Lena haben uns richtig auf die faule Haut gelegt, aber die Kinder sind viel lieber zum\n      hauseigenen Forellenteich und haben geangelt. Wenn sie Anglerglück hatten, wurden\n      die Forellen dann zu Mittag für uns zubereitet.\n      Die Kinder waren auch oft im Stall bei den Tieren. Sie durften sogar einmal bei der\n      Geburt eines Kalbes dabei sein. Und sie haben gelernt, wie man eine Kuh melkt.\n      Wenn wir Eltern genug „gefaulenzt\" hatten, haben wir zu viert die Wanderwege genutzt.\n      Dabei haben wir manchmal Schwammerln gesammelt und sie dann selbst in der\n      Küche gekocht.\n      Ab und zu haben wir auch Ausflüge unternommen . Einmal sind wir zum Wörthersee\n      baden gefahren. Die Seen in dieser Gegend gehören zu den wärmsten Europas. Ein\n      anderes Mal waren wir auf der Burg Hochosterwitz mit ihren 14 (!) Burgtoren .\n      Mittags haben wir meistens nur etwas Kleines gegessen, aber abends gab es dann ein\n      3-Gänge-Menü . Bei gutem Wetter war einmal die Woche draußen Grillabend.\n      Wenn wir dann auf unser Zimmer sind , war schnell Ruhe. Wer konnte, hat höchstens\n      noch ein bisschen gelesen. Die Zimmer haben keinen Fernseher und kein Radio. Doch\n      wir brauchten beides nicht.\n      Die zwei Wochen waren sehr erholsam, aber zu schnell vorbei. Ich sag dir, Gerd , einen\n      besseren Familienurlaub kann ich mir wirklich nicht vorstellen. Im nächsten Jahr wollen\n      wir deshalb wieder hin. Ich hoffe, ihr seid dann auch dabei. Wär das nicht was?\n      Überlegt es euch!!\n\n      Dieter\n\n\n\n\ne   Zertifikat Bl neu",
+    "2": "eil 1\n\n\n\n\nBeispiel\nl!J Gerd wcir im Urlaub in Kärnten.                                  [   Richtig    ] [    FaJV'ch\n\n\n\nß Es gab kaum Verkehr in der Nähe des Bauernhofs.                    [   Richtig    ] [    Falsch\n\n\n\nD Die Speisen für das Frühstück wurden von den Gästen hergestellt.   [   Richtig    ] [    Falsch\n\n\n\nIJ Das Schwimmbad durfte nur von Erwachsenen benutzt werden.         [   Richtig    ] [    Falsch\n\n\n\nß Die Kinder beschäftigten sich häufig mit den Tieren.               [   Richtig    ] [    Falsch\n\n\n\nIJ Die Familie hat manchmal Ausflüge gemacht.                        [   Richtig   J   [   Falsch\n\n\n\nD Nach dem Abendessen haben die Kinder lieber gelesen , statt        [   Richtig   J   [   Falsch\n    fernzusehen.\n\n\n\n\n                                                                                   Zertifikat Bl neu   e",
+    "3": "Teil\n                                                                                              Arbeitszeit: 20 Minuten\n\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n               Im Labyrinth der Buchstaben\n             Vier Millionen Menschen in Deutschland           Wer es schafft, trotz der Lese- und Schreib-\n             können diesen Text nicht richtig lesen, weil     schwäche das Internet zu benutzen, kann\n             sie Analphabeten sind. Sie sind arm, isoliert    dort spezielle Lern-Seiten besuchen. Etwa\n             und von anderen abhängig. Wirtschaftliche        250000 Menschen nutzen ein Online-Lern-\n             Schäden in Milliardenhöhe sind die Folgen .      portal des Deutschen Volkshochschul-Ver-\n             Denn wer nicht lesen und schreiben kann,         bandes, wo sie sich per Bild und Ton die\n             ist eher arbeitslos. Er zahlt also keine Steu-   Buchstaben erschließen können. Für Fort-\n             ern und bezieht Sozialleistungen.                geschrittene gibt es ein soziales Netzwerk\n             Wenn Analphabeten einen Job finden,              namens „Alpha VZ\". Hier können Analpha-\n             dann meist einen schlecht bezahlten. Doch        beten ähnlich wie auf Facebook Kontakt\n             das Angebot in diesem Bereich wird im-           knüpfen.\n             mer kleiner. Einfache Arbeitsplätze werden       Mehr als 3 000 Lese- und Schreibkurse pro\n             wegrationalisiert und mit Robotern besetzt.      Jahr bieten zudem die Volkshochschulen\n             Schreiben und Lesen ist mittlerweile auch        an. Doch zu wenige Analphabeten nehmen\n             bei einfachen Jobs nötig. Formulare müssen       daran teil. Auch wegen des Geldes: Zwei Un-\n             ausgefüllt, Rechnungen geschrieben, Ar-          terrichtsstunden kosten bis zu fünf Euro -\n             beitsabläufe dokumentiert und Sicherheits-       das ist für viele der oft arbeitslosen Anal-\n             oder Arbeitsanweisungen gelesen werden.          phabeten zu teuer.\n\n                                                                                   aus einer deutschen Zeitung\n\n\n    Beispiel\n    l!J Im Netzwerk „Alpha VZ\" ... 0 kann man lesen lernen.\n                                          (fil kann man sich über Facebook informieren.\n                                          ~ lernen sich Analphabeten kennen.\n\n    D In diesem Text geht es um ... 0 die Situation von Analphabeten.\n                                          (fil die Kurse der Volkshochschule.\n                                          0 die Gründe für Analphabetismus.\n    IJ Analphabeten ...                   0 werden immer schlecht bezahlt.\n                                          (fil müssen die Arbeit von Robotern machen.\n                                          0 finden nicht so leicht einen Arbeitsplatz.\n        Im Internet „.                    0 kann man auch als Analphabet bequem surfen.\n                                          (fil gibt es 250.000 Menschen, die nicht lesen können.\n                                          0 gibt es die Möglichkeit, lesen und schreiben zu lernen.\n\ne   Zertifikat Bl neu",
+    "4": "iTeil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n\n          Kino-Ninjas                                Störenfriede auf, schleichen sich die\n                                                     Ninjas blitzschnell durch die Sitzreihen\n         Viele Cineasten haben unter rücksichts-     und weisen die Missetäter zurecht - al-\n         losen Kinogängern zu leiden, die sich       lerdings sprechen sie nur. Von Wurfster-\n         während Filmvorführungen ständig            nen oder Handkantenschlägen echter\n         lauthals unterhalten, ungefragt Szenen      Ninjas machen die Kinowächter nicht\n         kommentieren - oder gar Pointen vor-        Gebrauch.\n         sagen - und ständig SMS checken und         Die Idee für diese ungewöhnliche\n         beantworten.                                Taskforce - bei der ehrenamtliche Kino-\n         Das Prince Charles Cinema am Leices-        besucher im Austausch für freien Ein-\n         ter Square in London hat jetzt eine ei-     tritt aktiv werden - hatte Gregor Law-\n         genwillige Maßnahme gegen diese Ki-         son, Mitbegründer von „Morphsuits\",\n         no-Ruhestörer eingeführt, die nicht nur     dem Hersteller der hautengen Ninja-\n         filmreif klingt, sondern ein wahrer Se-     11Arbeitskleidung\". Er ärgerte sich im-\n         gen für leidgeplagte Filmfans sein dürf-    mer wieder über telefonierende Gäste\n         te: Freiwillige verkleiden sich als Kino-   und SMS-junkies im Kino. Als er selbst\n           Ninjas\" in hautengen, pechschwarzen\n          11                                         aber einmal einen Anruf im Kino an-\n         Ganzkörperanzügen und beobachten            nahm, warnten ihn zwei Kinogäste aus\n         die Zuschauer während der Vorführun-        der Schweiz leise, doch endlich ruhig\n         gen.                                        zu sein . Er bekam erst Angst, gab den\n         Im Dunkel des Kinosaals sind sie prak-      Leuten dann aber recht. Und so erfand\n         tisch unsichtbar - doch fallen ihnen        er die Kino-Ninjas.\n\n                                                                        aus einer deutschen Zeitung\n\n\n\n\nU!J In diesem Text geht es um ...            0 einen neuen japanischen Film.\n                                             lliJ eine Aktion in einem englischen Kino.\n                                             @) einen Sicherheitsservice in Kinos.\n\nED Die Kino-Ninjas „.                        0 bekommen für ihre Arbeit Freikarten für das Kino.\n                                             lliJ wollen Kinobesucher erschrecken.\n                                             @) schicken störenden Besuchern eine SMS.\n\nIE Gregor Lawson „ .                         0 spricht oft am Handy, wenn er im Kino ist.\n                                             lliJ ist auch ein Kino-Ninja.\n                                             @) bekam seine Idee durch einen eigenen Kinobesuch.\n\n\n\n\n                                                                                        Zertifikat Bl neu   8",
+    "5": "Teil 3\n                                                                                      Arbeitszeit: 10 Minuten\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    ch igen Med ien.\n    Wäh len Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Weihnachten ist nahe. Deshalb möchten einige Ihrer Freundinnen und Freunde ihren Verwandten\n    eine Freude machen und suchen nach passenden Möglichkeiten.\n                                                                                                    Anzeige\n    Beispiel\n    l!J Torstens Onkel geht gern in Konzerte, doch hat er leider nur an Wochenenden Zeit,              W\n        weil er in der Woche bis spät arbeitet.\n\n    EIJ Max' Schwester hat zwei Kinder. Sie ist sehr kreativ und macht die Weihnachtsgeschenke 0\n        für ihre Kleinen und ihre Freunde am liebsten selbst in Handarbeit.\n\n    m   Janas Eltern besuchen eine Tanzschule und lieben dieses neue Hobby sehr.                       D\n    m   Christina und Paul wollen ihrem Sohn etwas Besonderes schenken. Der Traumberuf                 D\n        des Zwölfjährigen ist Pilot.\n\n    m   Sabine und Marei gehen gern zusammen einkaufen. Dieses Jahr möchten sie für ihre               D\n        Familie neuen Weihnachtsschmuck für den Tannenbaum kaufen .\n\n    m   Oskar geht jedes Jahr mit seiner Nichte in ein Weihnachtskonzert. Dieses Mal soll es           D\n        aber keine klassische Weihnachtsmusik sein .\n\n    m   Bernd möchte seine Frau zu einem Festessen zu zweit einladen, denn sie haben sich              D\n        in der Adventszeit kennengelernt.\n\n    m   Luzies Großvater geht nicht gern aus. Er sitzt am liebsten in seinem Schaukelstuhl ,           D\n        trinkt sein Bier und liest.\n\n\n\n                Wir laden herzlich ein zu unserem\n\n                      Adventsball\n                       am 15. Dezember\n                  in die Stadthalle Allstetten\n             Beginn: 19.3 0 Uhr/ Einlass: 18.45 Uhr\n       Program m, Show der Landesmeister Markus und Monika Lenz\n                     in Senioren II A Standard u.v.m.\n                  Tanzkapelle Zell, Bewirtung, Tombola\n         Kartenvorverkau f m. Platzreservierung : ab 20. November\n           9-12 Uhr, Kasse, Haupteingang Stadthalle Allstetten\n                      we itere In formationen unter\n                         Tel. 07443 - 8957\n\n\n\n\ne\n                    Tanzsportclub Allstetten e. \\/.\n\n    Zertifikat Bl neu",
+    "6": "Teil 3\n\n\n                                                                                                                Rundflug mit dem Heissluftballon\n  BACH                                                                                                          Nach dem interessa nten Aufbau der\n\n\n  CHOR                                                                                                          Ballon-Technik wird in landschaftli ch\n                                                                                                                reizvo ll er Umgebung gestartet und\n                                                                                                                man erlebt das wunderbare Schwebe n\n  Sonntag, 15 . Dezember, 11 .00 Uhr\n                                                                                                                über Wä lder und Felder. Flüsse und\n  Philharm o nie\n                                                                                                                Seen . Nur hin und wieder unterbricht\n                      Weihnachts-Oratorium 1-111                                                                das Fauchen des Brenners die Stil le -\n                          Johann Sebastian Bach                                                                 das ist nötig, um die Höhe zu halten\n                                                                                                                oder sich noch ein klein wen ig mehr\n     Silke Ruperl, Sopran / Morio Grolhe, All / Kur! Enzensberger. Tenor /\n               Michael Wohl, Boss / Boch-Chor / Boch-Orchesler\n                                                                                                                der Sonne zu nähern.\n\n      Karten bei MUSICA Konzertagentur Tel. 819556 oder an der Abendkasse                  ~ Erlebnisgeschenke\n\n                                                                                                                              Das goldene\n                                                                                                                              Kreativbuch zu\n                                                                                                                              Weihnachten\n                                                                                                                             Zum Weihnachtsfest\n                                                                                                                             selbst etwas basteln!\n                                                                                                              Ob allein oder mit der ganzen Fami·\n                                                                                                              lie - genießen Sie Ihr handwerkliches\n                                                                                                              Geschick. Mit diesem Buch bekommen\n                                                                                                              Sie schöne Inspirationen für Gesehen·\n                                                                                                              ke und auch Weihnachtsschmuck.\n\n                                                                                                             Jetzt auf @ bücher.de\n                                                                                                             bestellen\n\n                                                                                                                  „KiVtdev- taVt;z.eVt Püv- KiVldev-\"\n                                                                                                                    Der Nussknacker\n                                                                                                                        in der Deutschen Oper Berlin\n                                                                                                                                Das Weihnachtsballett\n                                                                                                                 mit Musik von Pjotr. I. Tschaikowskij.\n                                                                                                   Wann: 25., 26., 27. November, sowie\n                                                                                                          06., 09., 18., 22 . Dezember\n                                                                                                   Wo: Foyer der Deutschen Oper Berlin\n                                                                                                   Eintritt: Erwachsene 15 Euro, Kinder 8,60 Euro\n                         gemeinnützigen Arbeit des CVJM München e.V.                               Jetzt Tickets bestellen bei berlin·tickets.de oder\n                         zugute.                                                                   telefonisch unter 0180·300 5894\n\n\n\n                   Reclams Weihnachtsbuch                                                                        Harlem Gospel Chor\n                  Hrsg.: Stephan Koranyi\n                                                                                                                Di, 17.12. und Mi, 18.12.\n                   Ill.: Jochen Koch\n                                                                                                                in der Apostel-Paulus-Kirche\n  Der Klassiker unter den Weihnachtsbüchern. Schöne Erzöhlungen zum lesen und Vorlesen,   Der Harlem Gospel Chor präsentiert die schönsten Spirituals\n  Gedichte aus ollen Zeiten und vielen Ländern, die bekanntesten Lieder zum Mitsingen,    und Gospels. In einer mitreißenden Bühnenshow und in an-\n  eine kleine Geschichte unseres Weihnachtsfestes, olle einschlögigen Bibelstellen.       dachtsvoller Atmosphäre erleben Sie ein musikalisches Fest.\n  Verlag: Philipp Reclam jun. Stuttgart\n\n\n\n\n                                                                                                                                                          e\n  erhältl ich im Buchhandel und unter www.reclam.de\n                                                                                          Reservieren Sie Ihre Platzkarte bei ticketline.de.\n\n\n                                                                                                                                    Zertifikat Bl neu",
+    "7": "Teil\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für Facebook?\n\n    In einer Online-Zeitung lesen Sie Kommentare zu einem Artikel über soziale Medien, wie z.B. Face-\n    book, und deren Einfluss auf das Leben der Nutzer.\n\n    Beispiel                                m    Sebastian     DU [ Nein]           fZJ Nicki           DU [Nein]\n    l!J Claudia         00 [Nein]           m    Rahel         DU [ Nein]           m    Olivia         DU ( Nein]\n                                            m    Patrick       DU (Nein]            m    Giesela        DU ( Nein J\n                                            fl Antonia         DU (Nein]\n\n                                                    Kommentare\n     Beispiel Ich kann mir kaum vorstellen, wie das            fl Für mich ist absolut unverständlich, dass die Men-\n     Leben ohne Facebook sein würde. Wie könnte man            schen in sozialen Medien wie Facebook über alles Pri-\n     ohne Facebook so kostengünstig und direkt mit allen       vate schreiben, ohne sich Gedanken zu machen . Dabei\n     Freunden auf der Welt kommunizieren? Ich meine, diese     ist doch bekannt, dass es keine richtige Absicherung der\n     Erfindung ist genial. Facebook ermöglicht es uns, trotz   Daten gibt! Wer möchte schon, dass der neue Arbeitge-\n     zeitlicher und räumlicher Distanz Nähe zu haben und       ber die Fotos von der Abifeier sehen kann, auf der man\n     das zum Nulltarif.                                        zu viel getrunken hatte??\n     Claudia, 19, Bremerhaven                                  Antonio, 27, Rostock\n\n     f1!J Ich beobachte, dass immer mehr meiner Bekannten fZJ Früher hatte man Freundebücher, heute gibt es\n     momentane Unternehmungen zeitnah bei Facebook be-         Facebook. Es ist doch klar, dass sich die Technologie\n     kannt machen, z.B. durch ein Foto von dem Koffer, den     weiterentwickelt und man da mitmachen will. Das heißt\n     man gerade für den Urlaub gepackt hat. Sie glauben,       noch lange nicht, dass ich jeden Tag viele Stunden am PC\n     dass der Wert der Reise durch diese Bekanntmachungen      sitze und ständig über Facebook kommuniziere und nie in\n     steigt. Doch das führt dazu, dass sie den Urlaub selbst   der Realität Freunde treffe. Jedenfalls möchte ich nicht\n     kaum wirklich erleben, sondern als Event für ihr Profil   altmodisch und langweilig sein, ich gehe mit der Zeit!\n     sehen. Facebook schafft eine falsche Realität und Wahr-   Nicki, 35, Krems\n     nehmung!\n     Sebastian, 42, Bern                                       m   Wenn ich zu Hause bin, habe ich meinen i-Pad an\n                                                               und kann jederzeit über Facebook sehen , was meine\n     fD Facebook hat von allem etwas: Kommunikation ,          Freundinnen machen. Für mich ist das wichtig. Meine\n     Information, Klatsch. Es ist einfach und überschaubar.    Eltern würden mir nie erlauben, die gleiche Zeit am\n     Man kann dadurch ständig gut informiert sein und das      Telefon zu verbringen, und ich könnte auch immer nur\n     ist ja heute von großer Wichtigkeit. Menschen, die da     mit einer Person sprechen . Über Facebook habe ich die\n     nicht mitmachen, sind im Nachteil, weil sie alles mit     ideale Lösung gefunden und kann auch von zu Hause\n     Verspätung erfahren und nicht wissen, was los ist.        bei und mit meinen Freundinnen sein.\n     Rahe/, 21, Klagenfurt                                     Olivia, 16, Wuppertal\n\n     fa Als Vater kann ich mir die Attraktivität von Face-     fD Vor längerer Zeit, als ich das erste Mal von Face-\n     book nur dadurch erklären, dass auf die Jugendlichen      book hörte, fand ich es idiotisch, dabei mitzumachen.\n     ein Gruppendruck ausgeübt wird. Jeder will dazugehören    Dann sagten mir Freunde, dass man über Facebook auch\n     und macht deshalb mit. Dabei erzieht Facebook eine        alte Freundschaften wiederbeleben und Mitschüler von\n     Generation von Menschen, die weder richtig kommu-         früher finden kann. Ich habe mir dann auch ein Profil\n     nizieren noch zwischen wichtigen und unwichtigen          eingerichtet und seitdem schon fünf Freundinnen aus\n     Informationen unterscheiden können.                       der Schulzeit wieder gefunden!\n     Patrick, 48, Lausanne                                     Giesela, 44, Halle\n\n\n8   Zertifikat Bl neu",
+    "8": "eil 5\nArbeitszeit: 10 Minuten\n\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie möchten im CORPUS Fitness Studio trainieren und lesen die Benutzungsordnung.\n\nf,I Im Trainingsbereich „.                0 darf man auch ohne Schuhe trainieren.\n                                          (fil muss man die Griffe der Geräte nach der Benutzung sauber\n                                              machen.\n                                          0 gibt es an jedem Gerät ein großes Handtuch.\nED Die Benutzer müssen „.                 0 selbst auf ihre Sachen aufpassen.\n                                          (fil ihr Auto auf den Stellplätzen parken.\n                                          0 nicht alle gefährlichen Trainingsgeräte benutzen.\nIJ Vor dem Training ...                   0 werden die Karten kontrolliert.\n                                          (fil kann der Verlust von Eintrittsausweisen gemeldet werden.\n                                          0 geben die Trainer den Benutzern eine Monatskarte.\nEI!J Für die Sportkleidung gilt: 0 Man darf nicht ohne Sportkleidung trainieren.\n                                          (fil T-Shirts muss man immer nach dem Training wechseln.\n                                          0 Man soll keine Haut sehen können .\n\n        Benutzungsordnung für das CORPUS FITNESS STUDIO\n            or Trainingsbeginn sind Einzel- sowie Mo-\n        V   natskarten den Trainern vorzuzeigen . Siegel-\n        ten nur am Tag der Einlösung oder Entwertung\n                                                             D\n                                                                 as Training ist in Sportkleidung durchzu-\n                                                                 führen . Die Trainingskleidung soll den Haut-\n                                                             kontakt mit den Polstern verhindern. Es wird aus\n        beziehungsweise innerhalb des angegebenen            hygienischen Gründen vorausgesetzt, dass stark\n        Gültigkeitszeitraumes. Nutzungsentgelte werden       verschwitzte T-Shirts o.Ä. gewechselt werden.\n        grundsätzlich nicht zurückerstattet. Auch wird für      as Training darf nur mit einem ausreichend\n        verlorene Eintrittsausweise kein Ersatz geleistet.\n            ämtliche Geräte und Einrichtungen sind\n                                                             D  großen Handtuch durchgeführt werden .\n\n        S   pfleglich zu behandeln . Bei missbräuchlicher\n        Benutzung, schuldhafter Verunreinigung oder\n                                                             Handtücher können am lnfoCenter gemietet wer-\n                                                             den.\n\n        allgemeinen Beschädigungen jeglicher Art, haf-\n        tet der Verursacher für die entstandenen Schä-\n                                                             B   itte beachten Sie, dass die Benutzung des\n                                                                 CORPUS FITNESS STUDIO auf eigene Gefahr\n                                                             erfolgt. Auch haftet der Verein nicht für Wertsa-\n        den. Um einen reibungslosen Trainingsbetrieb\n                                                             chen, Bargeld und Vermögensschäden. Gleiches\n        zu gewährleisten, sind die Trainingsgeräte nach\n                                                             gilt für die Zerstörung, Beschädigung und das\n        Beendigung der Benutzung sofort wieder frei zu       Abhandenkommen von mitgebrachten Gegen-\n        machen und die Griffflächen mit Desinfektions-       ständen.\n        mittel gründlich zu reinigen .\n\n\n        D\n           er Trainingsbereich ist nur mit festen saube-\n           ren Sportschuhen zu benutzen. Das Training\n                                                             S  ollten Sie mit dem Auto zu uns kommen, er-\n                                                                folgt die Benutzung der Stellplätze vor dem\n                                                             Studio auf eigene Gefahr. Der Verein haftet nicht\n        ohne jegliches Schuhwerk ist aus Sicherheits-        für Sach- oder Vermögensschäden an den auf\n        und Hygienegründen nicht gestattet.\n\n\n\n                                                                                                                        e\n                                                             den Stellplätzen abgestellten Fahrzeugen.\n\n\n                                                                                                    Zertifikat Bl neu",
+    "9": "Teil lJ\n\n/ ~/Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wähl en Sie bei jeder Aufgabe die ri chtige Lösung.\n     Lesen Sie zuerst das Beisp iel. Dazu haben Sie 10 Sel<unden Zeit.\n\n     Beispiel\n     GJI Sie hören Informationen eines Jugendvereins.         [   Richtig   ] [   Fa@:h\n\n     t!D Der Dorfabend beginnt um ...                         ~ 19.30 Uhr.\n                                                              (fil 18.30 Uhr.\n                                                              @:) 18.00 Uhr.\n\n     Text 1\n    ß    In der Lebensmittelabteilung kann man etwas essen.   [   Richtig   ] [   Falsch\n\n    fJ Was ist heute im Angebot?                              0 Wurst.\n                                                              (fil Gemüse.\n                                                              @:) Obst.\n\n    Text 2\n    EI Es gibt Nokia-Handys im Angebot.                       [   Richtig   ] [   Falsch\n\n    ß Wo hat man das Mobiltelefon gefunden?                   0 Im Aufzug.\n                                                              (fil An der Sammelkasse.\n                                                              @:) Im 3. Stock.\n\n    Text 3\n        Sie erfahren, wie das Wetter in Deutschland wird.     [   Richtig   ] [   Falsch\n\n    D Die Temperatur in Deutschland wird höchstens .„         0 12° C.\n                                                              (fil 15° C.\n                                                              @:) 17° C.\n\n    Text 4\n    ß Jonas kann nicht zum Eislaufen kommen .                 [   Richtig   ] [   Falsch\n\n    D Wie soll Kathrin gehen?                                 0 Links und rechts.\n                                                              (fil Geradeaus und links.\n                                                              @:) Geradeaus und rechts.\n\n    Text 5\n    IJI Es gibt eine Veranstaltung in Griechenland.           [   Richtig   ] [   Falsch\n\n    l1!J Wenn es regnet, „.                                   0 findet das Konzert nicht statt.\n                                                              (fil findet das Konzert an einem\n                                                                  anderen Ort statt.\n                                                              @:) findet das Konzert an einem\n                                                                  anderen Tag statt.\n\n8   Zertifikat Bl neu",
+    "10": "~ Sio hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen\n    Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n    Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n    Sie besuchen das Mercedes-Benz-Museum und bekommen einige Informationen zu Beginn der\n    Führung .\n\n\n\n    m   Wo werden die Autos produziert?                      0 In Stuttgart.\n                                                             (fil In Untertürkheim.\n                                                             @:) In Bremen .\n\n\n    [E Auf der Automobilführung erfährt man etwas über ...   0 die Geschichte der Firma.\n                                                             (fil die spezielle Architektur des\n                                                                 Museums.\n                                                             @:) die Endmontage der Autos.\n\n\n    E!J Wie viele Autos sind im Museum ausgestellt?          0 116.\n                                                             (fil 120.\n                                                             @:) 160.\n\n\n    llJ Wie viele Möglichkeiten gibt es für den Rundgang?    0 Neun.\n                                                             (fil Zwei.\n                                                             @:) Fünf.\n\n\n    m   Bis um wie viel Uhr kann man etwas Warmes essen?     0 Bis um 18.30 Uhr.\n                                                             (fil Bis um 19.00 Uhr.\n                                                             @:) Bis um 18.00 Uhr.\n\n\n\n\n                                                                                      Ze rtifikat Bl neu   8",
+    "11": "l ~ I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wäh len Sie: Sind d ie Aussagen richti g oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Sie sind an einer Straßenbahnhaltestelle und hören , wie sich zwei Jugendliche über ihre\n     Geschwister unterhalten.\n\n\n\n     m   Ben fährt zum Basketballtraining.                                     (   Richtig   l ( Falsch\n\n     m   Das T-Shirt ist aus Wien.                                             [   Richtig   l ( Falsch\n\n     IIJ Eva würde ihre Schwester gern öfter sehen .                           [   Richtig   l [ Falsch\n\n     El!J Ben und sein Bruder verstehen sich gut.                              (   Richtig   l ( Falsch\n\n     fZ!] Ben muss morgens um halb sechs aufstehen.                                Richtig   l ( Falsch\n\n     fJI Bens Bruder findet eigentlich Autos interessanter als Motorräder.     (   Richtig   l    Falsch\n\n\n\n     flJ Als Lehrling verdient Bens Bruder nicht viel Geld .                   (   Richtig   l [ Falsch\n\n\n\n\ne    Zertifikat 81 neu",
+    "12": "fi   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n     Aufgaben.\n     Ord nen Sie die Aussagen zu: Wer sagt was?\n     Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n     Der Moderator der Radiosendung „All dä Guuggär\" diskutiert mit Frau Gerber, Mutter von zwei pu-\n     bertierenden Kindern , und Frau Steiner, Direktorin einer internationalen Sekundarschule, über das\n     Thema „Jugendgewalt\".\n\n\n\n                                                                Moderator     Frau Steiner Frau Gerber\n     Beispiel\n     l!J Es kann leicht zum Streit unter Jugendlichen               0             lil            0\n         kommen.\n\n\n     Efl In der Schule hat Gewalt zugenommen.                       0             (fil           0\n\n     fZJ Fehlende Kontrolle von der Familie kann zu Gewalt          0             (fil          0\n         führen.\n\n\n     fD Ausländerkinder machen Probleme.                            0             (fil          0\n\n     fIJ Durch die richtige Erziehung kann man mehr errei-          0             (fil          0\n         chen als durch Gesetze.\n\n\n     fi Sport kann sicher gegen Gewalt helfen.                      0             (fil          0\n\n     fIJ Das Gesetz unterscheidet zwischen verschiedenen            0             (fil          0\n         alkoholischen Getränken.\n\n\n     fE Durch ein Verbot kann etwas noch attraktiver                0             (fil          0\n         werden.\n\n\n     EID In der Schule sollten Kinder lernen , mit Konflikten       0             (fil          0\n         umzugehen .\n\n\n\n\n                                                                                         Zertifikat Bl neu   e"
+  },
+  "pdfFile": "9. Modelsatz.pdf"
+}
