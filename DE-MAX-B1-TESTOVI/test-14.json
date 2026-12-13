@@ -924,7 +924,7 @@
     },
     {
       "title": "Sinn von Bürgerinitiativen",
-      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Sinn von Bürgerinitiativen“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "s": "Sie haben im Radio eine Diskussionssendung zum Thema „Sinn von Bürgerinitiativen“ gehört. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
       "email": "In meiner Nachbarschaft soll ein Parkplatz gebaut werden. Viele Leute sind nun dagegen. Was tun sie? Sie gründen eine Bürgerinitiative und fordern, dass der Parkplatz in einem anderen Stadtteil gebaut wird. Das ist in meinen Augen Egoismus. Und überhaupt, warum wird man nur dann aktiv, wenn einen etwas stört?",
       "q": [
         "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
@@ -976,7 +976,8 @@
       "situation": "In zwei Wochen wird der Bürgermeister den Jugendclub in Ihrem Stadtteil besuchen. Sie möchten ihn nicht nur empfangen, sondern auch ein Interview mit ihm machen. Überlegen Sie, was Sie organisieren müssen.",
       "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
       "points": [
-        "Empfang organisieren?",
+        "Wie begrüßen?",
+        "Fotos machen?",
         "Fragen sammeln (Vorschläge? Bis wann?)",
         "Fragen stellen (Wie viele Personen? Hilfe?)",
         "…"
