@@ -924,7 +924,7 @@
     },
     {
       "title": "Stars – unsere Idole?",
-      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Stars – unsere Idole?“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "s": "Sie haben im Fernsehen eine Diskussionssendung zum Thema „Stars – unsere Idole?“ gesehen. Im Online-Gästebuch der Sendung finden Sie folgende Meinung:",
       "email": "Sicher haben Stars einen Fanclub, der sie toll findet und bewundert. Ich habe auch einen Lieblingsschauspieler und eine Lieblingssängerin. Aber die sind für mich keine Idole, denn sie sind auch nur Menschen, mit Fehlern und Schwächen. Außerdem erfährt man immer wieder von Skandalen mit Stars. Und das finde ich überhaupt nicht gut.",
       "q": [
         "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
@@ -978,6 +978,7 @@
       "points": [
         "Wann fahren? (Tag, Zeit?)",
         "Wohin fahren?",
+        "Was mitnehmen?",
         "Was sollte man kontrollieren? (Bremse, Licht …)",
         "…"
       ],
