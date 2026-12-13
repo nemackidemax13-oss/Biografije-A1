@@ -1,6 +1,6 @@
 {
   "id": "04",
-  "title": "Test 4",
+  "title": "Test 5",
   "schemaVersion": 1,
   "audioFiles": [
     "13.mp3",
@@ -1067,5 +1067,6 @@
       120
     ]
   },
-  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · user-supplied practice material (Modelltest 4)"
+  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · user-supplied practice material (Modelltest 4)",
+  "modelNumber": 4
 }
