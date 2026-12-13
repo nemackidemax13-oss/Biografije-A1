@@ -1,0 +1,1062 @@
+{
+  "id": "13",
+  "title": "Test 13",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "45.mp3",
+    "46.mp3",
+    "47.mp3",
+    "48.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "",
+  "commentExampleName": "",
+  "commentExampleAnswer": "",
+  "partFiveLabel": "Original",
+  "writingGuestLabel": "Manuel",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 1–6",
+          "sub": "",
+          "paper": [
+            1,
+            2
+          ],
+          "qs": [
+            [
+              1,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              2,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              3,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              4,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              5,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              6,
+              "Antwort laut Original",
+              "Richtig",
+              "Falsch",
+              1,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 7–9",
+          "sub": "",
+          "paper": [
+            3
+          ],
+          "qs": [
+            [
+              7,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              8,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              9,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        },
+        {
+          "title": "Aufgaben 10–12",
+          "sub": "",
+          "paper": [
+            4
+          ],
+          "qs": [
+            [
+              10,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              11,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              12,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 13–19",
+          "sub": "",
+          "paper": [
+            5,
+            6
+          ],
+          "qs": [
+            [
+              13,
+              "Antwort laut Original",
+              "0",
+              "Originalschlüssel"
+            ],
+            [
+              14,
+              "Antwort laut Original",
+              "g",
+              "Originalschlüssel"
+            ],
+            [
+              15,
+              "Antwort laut Original",
+              "d",
+              "Originalschlüssel"
+            ],
+            [
+              16,
+              "Antwort laut Original",
+              "j",
+              "Originalschlüssel"
+            ],
+            [
+              17,
+              "Antwort laut Original",
+              "c",
+              "Originalschlüssel"
+            ],
+            [
+              18,
+              "Antwort laut Original",
+              "a",
+              "Originalschlüssel"
+            ],
+            [
+              19,
+              "Antwort laut Original",
+              "h",
+              "Originalschlüssel"
+            ]
+          ],
+          "ads": [
+            [
+              "a",
+              "a",
+              ""
+            ],
+            [
+              "b",
+              "b",
+              ""
+            ],
+            [
+              "c",
+              "c",
+              ""
+            ],
+            [
+              "d",
+              "d",
+              ""
+            ],
+            [
+              "e",
+              "e",
+              ""
+            ],
+            [
+              "f",
+              "f",
+              ""
+            ],
+            [
+              "g",
+              "g",
+              ""
+            ],
+            [
+              "h",
+              "h",
+              ""
+            ],
+            [
+              "i",
+              "i",
+              ""
+            ],
+            [
+              "j",
+              "j",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 20–26",
+          "sub": "",
+          "paper": [
+            7
+          ],
+          "qs": [
+            [
+              20,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              21,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              22,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              23,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              24,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              25,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              26,
+              "Antwort laut Original",
+              "Ja",
+              "Nein",
+              0,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben und den Originaltext. Wählen Sie die richtige Lösung.",
+      "articles": [
+        {
+          "title": "Aufgaben 27–30",
+          "sub": "",
+          "paper": [
+            8
+          ],
+          "qs": [
+            [
+              27,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              28,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              0,
+              "Originalschlüssel"
+            ],
+            [
+              29,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              1,
+              "Originalschlüssel"
+            ],
+            [
+              30,
+              "Antwort laut Original",
+              "a",
+              "b",
+              "c",
+              2,
+              "Originalschlüssel"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      3,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      5,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      7,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      9,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      11,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      12,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      13,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      14,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      15,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      16,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Antwort laut Original",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      24,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      25,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      0,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      26,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      27,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      28,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      29,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      1,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    [
+      30,
+      "Antwort laut Original",
+      [
+        "a",
+        "b",
+        "c"
+      ],
+      2,
+      "Odgovor prema originalnom zadatku",
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "",
+      "sr": "Pratite originalni zadatak na stranici.",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Tattoo",
+      "s": "Ihr Bruder hat sich ein Tattoo auf seinem Arm machen lassen. Sie überlegen sich, ob ein Tattoo auch für Sie eine gute Idee wäre. Dazu möchten Sie aber auch noch die Meinung Ihrer besten Freunde/Freundinnen haben.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie: Wie sieht das Tattoo Ihres Bruders aus? Wie kam er auf die Idee?",
+        "Begründen Sie: Warum möchten Sie auch ein Tattoo?",
+        "Machen Sie Vorschläge für Ihr Tattoo. Fragen Sie auch nach der Meinung Ihrer Freunde/Freundinnen."
+      ],
+      "to": "",
+      "number": 13,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Urlaub mal anders: freiwillig arbeiten",
+      "s": "Sie haben eine Diskussionssendung oder einen Artikel zum Thema „Urlaub mal anders: freiwillig arbeiten“ gesehen oder gelesen. Sie finden folgende Meinung:",
+      "email": "Vorigen Sommer war ich in einem Workcamp in Campolungo, in Italien. Da habe ich mit 19 anderen Jugendlichen aus ganz Europa an einem kleinen Weg in den Bergen gearbeitet. Wir sicherten den Weg, machten ihn sauber und sammelten Müll. Das hatte mir großen Spaß gemacht, denn es war eine tolle Gelegenheit, ein anderes Land und viele junge Leute kennenzulernen. Und ganz wichtig: Ich habe in den Ferien etwas Sinnvolles gemacht.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Manuel",
+      "number": 13,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Abschiedsparty",
+      "s": "Das Team eines Schauspieler-Castings, an dem Sie erfolglos teilgenommen haben, lädt Sie zu einer Abschiedsparty aller Teilnehmer ein.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an das Casting-Team. Lehnen Sie höflich ab und erklären Sie, warum Sie die Einladung nicht annehmen wollen."
+      ],
+      "to": "Casting-Team",
+      "number": 13,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Opišite bratovu tetovažu, objasnite zašto i vi želite jednu, dajte predloge i pitajte prijatelje za mišljenje.",
+    "Drugačiji odmor: dobrovoljni rad. Napišite svoje mišljenje.",
+    "Pozvani ste na oproštajnu zabavu posle neuspešnog kastinga. Ljubazno odbijte poziv i navedite razlog."
+  ],
+  "hearingExamples": [
+    "",
+    "",
+    "",
+    ""
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je iskorišćen. Svaki oglas koristite jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Pročitajte tekstove 20–26. Da li je osoba za zabranu plastičnih kesa?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Team bilden und Internetseite einrichten",
+      "situation": "Ihre Sprachschule möchte eine eigene Internetseite haben und hat Sie beauftragt, alles dafür zu organisieren. Sie müssen auch ein Team zusammenstellen, um diese Aufgabe zu erledigen.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wer macht mit?",
+        "Treffen? (Wie oft? Wo?)",
+        "Welche Informationen kommen auf die Seite? (über Sprachschule, Sprachenlernen allgemein …)",
+        "…"
+      ],
+      "sr": "Formirajte tim i organizujte internet stranicu škole jezika."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Sollte man seinen Protest zeigen, indem man bei einer Demonstration mitmacht?",
+          "quote": "Ich gehe auf die Demo!",
+          "sr": "Treba li pokazati protest učešćem na demonstracijama?",
+          "home": "Die Rolle von Demonstrationen in meinem Heimatland"
+        },
+        {
+          "title": "Wären einige autofreie Tage im Jahr sinnvoll?",
+          "quote": "Fahrt weniger Auto!",
+          "sr": "Da li bi nekoliko dana bez automobila godišnje imalo smisla?",
+          "home": "Die Verkehrssituation in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu, Modelltest 12, original book pages 183–198, solution pages 249–251. Reading and listening display original paper; key from publisher.",
+  "modelNumber": 12,
+  "paperPages": {
+    "1": "Teil\n\n    Lesen Sie den Text und die Aufga ben i bis 6 dazu.\n    Wählen Sie: Sind die Aussagen richtig oder falsch?\n\n\n                                                                                cc:=J .\n         Guten Abend,\n\n         Nachbarschaftsstreit kannte ich bis vor wenigen Monaten nicht. In\n         der Wohnung gegenüber wohnten nette, ruhige Mieter.\n         Die neuen Mieter, ein Paar, haben mir direkt beim ersten Treffen\n         im Flur vorschreiben wollen, wann ich meiner Pflicht zur\n         Treppenreinigung nachkommen müsse! Ich wohne seit 1984 dort und\n         putze regelmäßig alle vierzehn Tage.\n         Da die Waschmaschine in der allgemeinen Waschküche nur über einen\n         Zähler läuft, behaupteten sie, ich würde vielleicht auf ihre Kosten\n         waschen, wenn ich öfters die Maschine nutze. Außerdem hätten\n         sie dort, wo sie vorher wohnten, immer ein gutes Verhältnis zu den\n         anderen Bewohnern gehabt.\n         Nach dem Einzug klopfte und klingelte die Frau immer und immer\n         wieder an meiner Tür, sie würde samstags putzen und ich müsste das\n         auch tun.\n         Einige Tage später stand im gemeinsam genutzten Flur ein Schrank,\n         der so breit war, dass ich kaum vorbeikam, zumal ich gehbehindert\n         bin. Ich habe mehr als eine Woche abgewartet, weil ich dachte, dass\n         sie das Möbelstück noch reinstellen würden. Als dies nicht geschah,\n         klingelte ich bei den Nachbarn und erklärte, dass ich gerne vorher\n         gefragt worden wäre wegen der Möbelaufstellung. Der Mann schrie\n         mich daraufhin an: ,-:Wer sind Sie überhaupt? Der Schrank bleibt\n         stehen.\" Zweimal musste der Vermieter schriftlich auffordern, das\n         Möbelstück zu entfernen.\n         Tagelang wurde in der Wohnung gegenüber selbst in den Ruhezeiten\n         gehämmert, gebohrt und gegen die Wand - offenbar mit Fäusten -\n         geklopft. Oft standen sie vor meiner Wohnungstür und sprachen laut\n         mit derben, beleidigenden Worten. Jeden Tag wird die Wohnungstür\n         mehrfach heftig zugeschlagen, auch bzw. gerade nach 23.00 Uhr.\n         Ich bin - da nicht gesund - inzwischen mit den Nerven fertig,\n         bekomme Herzrasen, schon wenn ich die Nachbarn kommen oder\n         gehen höre.\n         Was kann ich tun? Ich kann mich doch nicht noch kränker\n         terrorisieren lassen, als ich schon bin. Kann mir jemand einen guten\n         Rat geben?\n\n         Herzliche Grüße\n         Jutta\n\n\n\n\ne   Zertifikat Bl neu",
+    "2": "@\nBeispiel\nl!J Jutta hat die neuen Mieter vor vierzehn Tagen getroffen.          (   Richtig    l ( Faj\\(ch\n\nß Die Treppe wird von den Hausbewohnern geputzt.                      [   Richtig    l [ Falsch\n\nfJ Im Haus gibt es eine Waschmaschine für alle.                       [   Richtig    l ( Falsch\n\n    Jutta kann nicht gut gehen .                                      (   Richtig   l ( Falsch\n\nIJ Nach einer Woche stellte der Vermieter den Schrank wieder          [   Richtig   l [ Falsch\n    in die Wohnung .\n\nIJ Die neuen Mieter machen oft Lärm , aber nicht in den Ruhezeiten.   [   Richtig    ) (   Falsch\n\n\n\n[I Jutta hat weder Probleme mit den Nerven noch mit dem Herzen.       [   Richtig    ) [   Falsch\n\n\n\n\n                                                                                    Zertifikat Bl neu   e",
+    "3": "Teil 2\n\n    Lesen Sie den Text aus der Presse und die Aufgaben 7 bis 9 dazu.\n    Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n          Leben !!eilen                                     fest, welche Tageszeiten jeder für Sport, Sex oder\n                                                            Mahlzeiten bevorzugt. Am stärksten wird dieser\n                                                            innere Rhythmus durch die Sonnenzeit beein-\n\n\n          die innere Uhr                                    flusst, den Wechsel zwischen Hell und Dunkel.\n                                                            Allerdings steht die Innenzeit eines Menschen\n                                                            häufig in Spannung zur„sozialen'; von der Gesell-\n          langsam beginnt die Forschung zu verstehen,       schaft gemachten Zeit. Roenneberg hält darum\n          welche schädlichen Folgen das Leben gegen die     auch nicht viel von der regelmäßigen Umstel-\n          innere Uhr hat. Schichtarbeit ist besonders ge-   lung zwischen Winter- und Sommerzeit - denn\n          fährlich. Eine „innere Uhr\" haben                                 dann wird auch an der inneren\n          viele Lebewesen, wissen Chro-                                      Uhr gedreht.\n          nobiologen wie Till Roenneberg,                                   „In modernen Gesellschaften le-\n          der seit Jahrzehnten zu dem The-                                   ben wir selten im Einklang mit\n          ma forscht. Sie bestimmt, wann                                     unserer inneren Uhr. Einige von\n          Pflanzen ihre Blätter auf- und                                    uns durchqueren auf Reisen in\n          zuklappen, ob einzellige Mee-                                     kürzester Zeit mehrere Zeitzo-\n          resalgen sich Richtung Meeres-                                    nen, andere wiederum - etwa 20\n          boden oder Wasseroberfläche                                       Prozent der arbeitenden Bevöl-\n          bewegen oder wie und wann                                         kerung in industrialisierten Län-\n          Menschen schlafen.                                                dern - arbeiten nach Schichtplä-\n          Außerdem stellt sie die menschliche Körpertem-    nen:' Viele Menschen leiden unter einer Art von\n          peratur ein und steuert Hormone. Sie legt auch    „sozialem Jetlag'; beschreibt Roenneberg.\n\n                                                                                 aus einer deutschen Broschüre\n\n\n    Beispiel\n    l!J Till Roenneberg ...                 !iJ forscht schon lange über die „innere Uhr\".\n                                             (fil ist Meeresbiologe.\n                                             0 findet die Zeitumstellung im Winter und im Sommer gut.\n    ß In diesem Text geht es darum, „. 0 wie die „innere Uhr\" eingestellt ist.\n                                             (fil welche Rolle die „innere Uhr\" für die Menschen spielt.\n                                             0 was die „innere Uhr\" für die Tiere bedeutet.\n        Die „innere Uhr\" „.                  0 beeinflusst, wie warm ein Mensch ist.\n                                            (fil hat keinen Einfluss auf den Schlaf.\n                                             0 legt fest, welchen Sport ein Mensch macht.\n        Die moderne Art zu leben „.         0 verändert die Ess- und Schlafgewohnheiten.\n                                            (fil passt zur „inneren Uhr\" des Menschen.\n                                            0 verhindert oft, dass Menschen nach ihrer „inneren Uhr\"\n\ne   Zertifikat Bl neu\n                                                 leben können .",
+    "4": "Teil 2\n\nLesen Sie den Text aus der Presse und die Aufgaben 10 bis 12 dazu.\n                                                                                                       ®\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\n\n\n                     Antike Teddybären\n                  bringen ein Vermögen ein\n       Ein Teddybär - es gibt wohl kaum                               existieren. Markenteddybären, vor\n       jemanden, der als Kind keinen                                    allem von der Firma Steiff, sind\n       hatte. Der Bär geht mit ins Bett,                                 bei Sammlern am beliebtesten.\n       auf Reisen - einfach überallhin.                                  Für besonders seltene Stücke\n       Das Plüschtier dient als guter                                 sind Liebhaber bereit, viele Tau-\n       Freund oder Einschlafhilfe und                                 send Euro zu zahlen. Um das Al-\n       tröstet das Kind, wenn es traurig                                ter der Steiff-Teddys zu erken-\n       ist. Das ist spätestens mit Beginn                               nen, kann das Firmenzeichen,\n       der Pubertät, also mit 13, 14 Jah-                                der Knopf im Ohr, genau un-\n       ren vorbei. Oftmals verschwin-                                     tersucht werden. Häufig sind\n       den die alten Kuscheltiere dann                                    allerdings Markenzeichen die-\n       auf Dachböden oder in Kellern, wo                                ser Art verloren gegangen. Dann\n       sie vergessen werden. Dabei sind vie-                        muss das Alter anders bestimmt\n       le dieser Tiere inzwischen sehr selten                      werden, z.B. durch die Art und den\n       und sind viel Geld wert.                                   Sitz der Nähte, die Augen oder das\n       Als historisch wertvoll gelten Bären, die min-   Gewicht des Teddys. Hier sollte dann ein Fach-\n       destens aus der Zeit vor 1970 stammen. Ihr       mann befragt werden, um zu bestimmen, ob\n       Wert hängt davon ab, wie alt und gut erhalten    es sich bei dem Teddybären wirklich um einen\n       sie sind und wie viele Exemplare davon noch      kleinen oder auch größeren Schatz handelt.\n\n                                                                               aus einer deutschen Zeitung\n\n\n\nll!] In diesem Text geht es darum, „.        0 dass alte Teddys bei Kindern beliebt sind.\n                                             (fil dass alte Teddys sehr teuer sein können .\n                                             0 dass die Firma Steift die besten Teddys produziert.\nOJ Teddybären „.                             0 sind für Kinder sehr wichtig.\n                                             (fil werden von Jugendlichen in den Müll geworfen.\n                                             0 interessieren auch Jugendliche.\nEfa Das Alter eines Teddys „.                0 kann durch sein Ohr herausgefunden werden.\n                                             (fil kann man nur am Firmenzeichen feststellen .\n                                             0 lässt sich auch an seinen Augen erkennen .\n\n\n\n                                                                                              Zertifikat Bl neu   e",
+    "5": "Teil 3\n                                                                                             Arbeitszeit: 10 Minuten\n\n    Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j aus verschiedenen deutschspra-\n    chigen Medien.\n    Wählen Sie: Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal\n    verwenden.\n    Die Anzeige aus dem Beispiel können Sie nicht mehr verwenden. Für eine Situation gibt es\n    keine passende Anzeige. In diesem Fall schreiben Sie 0.\n\n    Schüler und Lehrer aus Ihrem Bekanntenkreis suchen nach interessanten Angeboten für Klassen-\n    fahrten im April oder Mai.\n                                                                                                             Anzeige\n    Beispiel\n    liJ Frau Klein sucht für ihre 6. Klasse ein Angebot, das ein interessantes Umweltthema                       GJ\n        hat und hilft, die Beziehungen unter den Schülern zu verbessern.\n\n    EEJ Tim und Melina helfen ihrer Lehrerin bei der Organisation der Klassenfahrt. Sie suchen                   D\n        ein Angebot für London.\n\n    m   Die Schüler der Neugriechischklasse am Einstein-Gymnasium waren letztes Jahr in                          D\n        Athen und möchten dieses Mal einen anderen Teil von Griechenland kennenlernen .\n\n    m   Benno Pohl möchte dieses Jahr mit seiner 5. Klasse eine Klassenfahrt machen ,                            D\n        die den Kindern die Möglichkeit gibt, sportlich aktiv zu sein.\n\n    m   Frau Keller ist Lehrerin in Zürich . Sie findet, dass eine Klassenfahrt eine gute                        D\n        Gelegenheit ist, damit die Kinder das Leben auf dem Land kennenlernen .\n\n    m   Die Schüler der letzten Klasse des Keppler-Gymnasiums Linz haben beschlossen,                            D\n        nach Berlin zu fahren . Eine Flugreise ist aber für alle zu teuer.\n\n    m   Herr Moser unterrichtet Alte Geschichte und möchte dieses Jahr mit seinen Schülern                       D\n        nach Griechenland. Er sucht ein Angebot für Flug und Unterkunft.\n\n    Em Die Schüler der Glattal-Schule in Zürich möchten nach Berlin fahren. Wegen der                            0\n        Entfernung kommt aber eine Bahnreise für sie nicht in Frage.\n\n    ~~~-..,...,..,,...,..---~~---.     \"   '   .           .        .\n                                        CHF 234,00 ·\n      Athen - Flugreise               ·   pro Person\n\n      5 Tage - die beliebteste Klassenreise\n                                                   '   '   '-   .            London\n                                                                             Busreise - 5 Tage\n      in Griechenland\n      - Hin - und Rückflug (Steuern und Gebühren inkl.)                      - Überna chtung in Mehrbettzimmern\n                                                                               inkl. Frühstücksbüfett\n      - Bustransfer Flughafen - Hotel - Flughafen\n                                                                             - 3-stündige Stadtrundfahrt\n      - 4 x Übernachtung in einem Jugendhotel im\n        Zentrum von Athen inkl. Frühstück                                    - Bus vor Ort inkl. 200 Freikilometer\n                                                                               für Ausflüg e\n\n\n\n\n                                                                             -·\n                                                                             nur November bi s Februar\n                                                                               „,~\n                           www.schulreisen-service.ch                              www.klassenfahrtensuper.de\n                                  Beratung & Buchung:\n\n\n\ne                           \"      +41(0)31 332 35 41                              Beratung & Buchung: (0246-9823-400)\n\n\n    Zertifikat Bl neu",
+    "6": "ireil 3\n                                                                                                                                                 @\n                                                                                                 Möhnesee\n                                                                                                 Stausee in landschaftlich\n                                                                                                 reizvoller Umgebung\n                                                                                                 - 5 Tage - besonders beliebt bei\n                                                                                                   d en Kla ssen 4-7\n                                                                                                 - tolles Aktiv-Programm\n                                                                                                 - 4 x Überna chtung in 4-Personen-Hütte, inkl. Vollpension\n                                                                                                 - täglich Windsurfen, Kanufah ren, Ballspiele\n\n\n\n\n                                                                                                           -·\n                                                                                                 - Waldwa nderun g m itTierbeoba chtung, Grillabend\n\n                                                                                                                il,_\n                                                                                                       /          www.klassenfahrtensuper.de\n                                                                                                                  Beratung & Buchung: (0246-9823-400)\n\n\n                    Prima Klima-\n                  ~ Klassenfahrt\n                        geeignet für: 5.-10. Klasse · Aufenthalt: 5 Tage\n                        Eine Woche ganz fürs Klima - ob ökologisch\n                        oder sozial: Beobachtungen und Experimente zum\n                        ökologischen Klima • Übungen und Spiele für ein\n                        besseres soziales Klima unter den Schülern\n                        - 4 Übernachtungen mit Vollpension\n\n\n\n\n                                          -·\n                        - Hin- und Rückfahrt im modernen Reisebus\n                                                                                                - günstige Restaurants ... und vieles mehr\n                                          il,_                                                  nur€ 99,- pro Person\n                                      /        www.klassenfahrtensuper.de                                         Info & Buchung:\n                                               Beratung & Buchung: (0246-9823-400)                      www.primaklassenreisen.at                     ~~\n\n                        Rundreise in\n                                                                                                        Berlin\n                  ~ Griechenland                                                                        Flugreise - 5 Tage\n'l~ra!R~'°fN·.~         4-tägige Klassenfahrt                                                 - Hin- und Rückflug\n                        in modernem Reisebus                                                    {Steuern & Gebühren inkl.)\n                                                                                              - 4 x übernachten plus Frühstücksbüffet\n                        Thessaloniki - Vergina -\n                                                                                              - Kleingruppentickets für öffentl. Verkehrs-\n                        Pindosgebirge - Thessaloniki\n                                                                                                mittel (5 Tage)\n                        3 x Übernachtung/Frühstück in                                         - 3-stündige Stadtführung\n\n\n\n\n            t1     .~ „\n                        Mehrbettzimmern\n                   .., il,_\n                 . · -f)  www.klassenfahrtensuper.de\n                             \\ Beratung & Buchung: (0246-9823-400)\n                                                                                  '[ \" '.!\n\n                                                                                     '\n                                                                                                        -·,-\n                                                                                         ~~~~ - Anmeldung zu Führung in\n\n\n\n                                                                                  . r.:L,;-n ·„-\n                                                                                           '-     ·\n                                                                                                            iJ      Pergamonmu seum\n\n                                                                                                                  www.klassenfahrtensuper.de\n                                                                                                                  Beratung & Buchung: (0246-9823-400)\n\n                                                                            [[)1-----~\n                        Klassenfahrt ins Skigebiet           .;\n                                                                  „                                                                 CHF 177,00\n                                                                              Marthalen im Züricher                                   pro Person\n                                                                  1::11.,     Weinland - Busreise\n                                                                      t\n                                                                             - besonders beliebt bei den Klassen 4-7\n                        Das Skiparadies für Kinder                           - Bauernhof als Unterkunft mit tollen Projekten\n                        - 4 x Übernachtung mit Vollpension                   - Themenkreise: Lebensmittelproduktion,\n                        - 4-Tage-Skipass                                       Weinberge, Feld und Garten, Tiere\n                        - Kinderskikurse für Anfänger und\n                                                                             (Reise, 4 x übernachten, Vollpension, Projekt-\n                          Fortgeschrittene\n                                                                             betreuung inkl.)\n                        - von Oktober bis März\n                         il,_                                                 ~\n                        -f) www.klassenfahrtensuper.de\n                                                                                                                www.schulreisen-service.ch ~·\n                        ·       Beratung & Buchung: (0246-9823-400)                                        ·;    ·': ··:·. Beratung & Buchung: -\n\n\n\n                                                                                                                                                              8\n                                                                                                                           . +41(0)31 332 35 41\n\n                                                                                                                                    Zertifikat Bl neu",
+    "7": "Teil\n\n    Lesen Sie die Texte 20 bis 26. Wählen Sie: Ist die Person für eine Geldstrafe wegen Schul-\n    schwänzen1 ?\n                                                                     1\n                                                                         schwänzen = trotz Schulpflicht nicht zur Schule gehen\n\n\n    In einer Zeitung lesen Sie Kommentare zu einem Artikel über die Idee, dass Schüler, die unerlaubt in\n    der Schule feh len, eine Geldstrafe von 440 Euro bekommen sollen.\n\n    Beispiel                                  fE Steffi          DU [Nein)               fZJ Zwantje         DU [NeJn]\n    l!J Hartmuth        C]D (Nein)            fD Robert          DU ( Nein)              fIJ Christian       DU [Nein]\n                                              m    Martina       DU (Nein)               fD üle              DU [Nein)\n                                              f11 Konrad         DU [Nein l\n                                                       Leserbriefe\n     Beispiel Warum nur€ 440,- Strafe? Heißt es nicht            f1] Hat jemand eine Vorstellung, wie viel 75.000\n     Schulpflicht? Bekanntlich ist Pflicht doch verpflichtend,   nichtstuende junge Menschen unser Sozialsystem kos-\n     etwas, was man machen muss! Wer der Pflicht nicht nach-     ten? Schon allein aus diesem Grund sind solche Strafen\n     kommt, muss bestraft werden - ohne Wenn und Aber!           absolut gerechtfertigt. Ich wäre da nicht so zimperlich\n     Hartmuth, 41, Cham                                          mit den Herrschaften Schulschwänzern und deren Eltern .\n                                                                 Konrad, 33, Interlaken\n     f1!] Das kann nicht möglich sein, weil Kinder unter\n     14 Jahren generell nicht vom Staat bestraft werden          fZJ Das kann doch wohl nicht ernst gemeint sein. Ein\n     können . Den Eltern wird man nachweisen und beweisen        Schüler muss doch ab und zu mal schwänzen, sonst fin-\n     müssen, dass sie die Kinder nicht gezwungen haben,          den alle ihn langweilig. Ich verstehe nicht, warum sich\n     in die Schule zu gehen. Das ist alles sehr kompliziert.     da die Politiker mit ihren Gesetzen einmischen müssen.\n     Ich meine, eine Strafe muss einfach und direkt sein, in     Das geht sie doch gar nichts an. Das ist ein Thema für\n     diesem Fall bringen Geldstrafen gar nichts.                 die Lehrer, die Schüler und die Eltern, nicht für die\n     Steffi, 52, Schwyz                                          Gesetzgeber.\n                                                                 Zwantje, 16, Leipzig\n     fD Grundsätzlich geht es hier um die ersten neun\n     Schuljahre. Sie fallen unter die Schulpflicht, welche von   fIJ Das ist eine Maßnahme, die alle aufwecken wird.\n     Maria Theresia eingeführt wurde. Ob sich jemand durch       Wir können doch als Gesellschaft nicht zusehen, wie\n     Schulschwänzen die Matura verbaut, ist seine Sache,         wichtige Regeln missachtet werden. Ich bin sicher, dass\n     aber für diese Schüler gleich eine Strafe zu verlangen,     die Schüler dann von zu Hause auch Druck bekommen,\n     finde ich auch wieder zu extrem. Könnte es da nicht         immer in die Schule zu gehen. Wenn junge Leute schon\n     eine bessere Methode geben? Sollte man die Schüler          in der Schule anfangen, sich nicht an Regeln zu hal-\n     nicht lieber mehr motivieren statt bestrafen?               ten, werden sie später auch zu einem Problem für die\n     Robert, 20, Gmunden                                         Gesellschaft, deshalb ist es richtig, früh etwas dagegen\n                                                                 zu unternehmen.\n     f1J   Warum sollen die Eltern bestraft werden, wenn die     Christian, 29, Rotenburg\n     Jugendlichen hinter ihrem Rücken schwänzen?? Ich\n     selbst habe in der 7. und 8. Klasse Gymnasium auch          fD In meiner Schule gibt es Leute, die es mit dem\n     sehr oft geschwänzt und die Matura trotzdem geschafft.      Schwänzen wirklich übertreiben. Die driften total ab.\n     Geldstrafen gegen die Eltern bringen gar nichts. Die        Keiner kann die mehr kontrollieren, die Eltern nicht, die\n     Jugendlichen sollten selbst mit „Hilfsdiensten\" bestraft    Lehrer nicht, keiner. Ich kann mir aber vorstellen, dass\n     werden: z. B. Straßenkehren oder Parks sauber machen .      so eine Strafe sie zum Nachdenken zwingen würde. Das\n     Das würde in meinen Augen mehr Wirkung haben als            wäre doch gut, denn dann würden sie vielleicht den Weg\n     alles andere!                                               zurück in die Schule finden.\n\n\n\ne\n     Martina, 35, Villach                                        Oie, 17, Dortmund\n\n    Zertifikat Bl neu",
+    "8": "eil 5\nArbeitszeit: 10 Minuten\n                                                                                                              @\nLesen Sie die Aufgaben 27 bis 30 und den Text dazu.\nWählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n\nSie informieren sich über die Garantieleistungen und -bedingungen für einen PC, den Sie gekauft\nhaben.\n\nfB Die Garantie gilt             0 man den Verlust des PCs zu spät bei der Firma meldet.\n    nicht, wenn ...\n                                 (li) der Schaden entstanden ist, weil man sich nicht an die Bedienungs-\n                                     anleitung gehalten hat.\n                                 0 der PC älter als ein Jahr ist.\nfIJ Geräte mit Fehlern ... 0 werden umsonst zur Reparatur abgeholt.\n                                 (li) müssen vom Käufer zum Verkaufsort gebracht werden .\n                                 0 können zu bestimmten Zeiten am Verkaufsort abgegeben werden.\nfD Wenn ein Fehler               0 haben Kunden überall auf der Welt ein Recht auf die Garantie-\n    entsteht, ...                    leistungen .\n                                 (li) kann man bei der Firma anrufen oder eine E-Mail schreiben .\n                                 0 muss man sich innerhalb von 30 Tagen bei der Firma melden.\nEI!] Die Garantiezeit ...        0 beträgt je nach Preis des PCs 36 oder 60 Monate.\n                                 (li) gilt für alle Schäden des gekauften Geräts.\n                                0 kann der Käufer auswählen.\n\n                    Garantieleistung/ Garantiebedingungen\n    Nachstehende Regelungen gelten für von uns gelie-      auf lokale Verhältnisse, wie Fehler in der Installation,\n    ferte PC-Systeme:                                      Brand, Blitzschlag, äußere Gewalteinwirkung, Flüssig-\n\n    1)   Wird das Gerät in der von Ihnen ausgewählten\n         Garantiezeit (36 oder 60 Monaten) ab Kaufdatum\n    aufgrund von Fabrikations- oder Materialfehlern\n                                                           keit, Tabakrauch, Ablagen bildende Gase (z. B. Kunst-\n                                                           nebel, Insektenspray) etc. zurückzuführen sind,\n                                                           b) Schäden durch Eingriffe von Personen, die von uns\n    schadhaft, so beheben wir diesen Fehler ohne Berech-   hierzu nicht ermächtigt sind,\n    nung gemäß den nachfolgenden Bedingungen.              c) Schäden durch Betreiben des Prozessors oder\n          Die Beseitigung des Fehlers erfolgt nach Wahl    anderer Computer-Bauteile (Hardware-Komponenten)\n    2)    des Käufers durch Reparatur oder Umtausch .      in einer höheren Taktfrequenz, als vom Hersteller\n    Alte Teile und Geräte gehen in unser Eigentum über.    spezifiziert (Übertakten),\n          Das Gerät wird zum Zwecke der Fehlerbeseiti-     d) Schäden durch Nichtbeachtung der Bedienungsan-\n    3)    gung durch ein von uns beauftragtes Transport-   leitung, z. B. Anschluss an eine falsche Netzspannung\n    unternehmen kostenfrei abgeholt. Das System muss       oder Stromart, Schäden durch fahrlässige Behandlung\n    versandbereit verpackt bereitstehen. Bei fehlendem     oder Missbrauch,\n    Verpackungsmaterial stellen wir dies zur Verfügung.    e) Geräte, die gewerblich genutzt werden.\n    Die Abholung erfolgt werktags (Mo.-Fr.) zwischen\n    8.00 Uhr und 18.00 Uhr.\n          Die Garantie gilt nicht für:\n                                                           5)    Tritt ein Fehler auf, wenden Sie sich bitte inner-\n                                                                  halb der Frist von 36/60 Monaten ab Kaufdatum\n                                                           an uns: 05346 8738024 oder info@pc-service.com\n    4)    a) Schäden und Verluste, die durch das Gerät\n    oder seinen Gebrauch entstehen, sowie Schäden, die     Garantie gültig in: Deutschland, Österreich\n\n\n                                                                                                     Zertifikat Bl neu   8",
+    "9": "Teil lJ\n\nl ~ I Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei\n     Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung.\n     Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.\n\n     Beispiel\n     mJ Sie hören Informationen über Ausbildungsberufe.     [   Richtig   ] [   Fa~h\n     (!S Was erfahren die Zuhörer?                          0 Wie man sich an der Uni bewirbt.\n                                                            ~ Ob man studieren und gleichzeitig\n                                                              arbeiten kann.\n                                                            0 Wann man sich an der Uni anmeldet.\n     Text 1\n     ß Sie hören ein Gesundheitsmagazin .                   [   Richtig   ] [   Falsch\n     fJ Die Teilnehmer des Testversuches waren ...          0 über 90 Jahre alt.\n                                                            (fil nicht älter als 83 Jahre.\n                                                            0 1OJahre alt.\n     Text 2\n     IJ Im Theater gibt es jeden Tag eine Vorstellung.      [   Richtig   ] [   Falsch\n     II An welchem Tag gibt es eine Vorstellung am          0 Am Freitag.\n         Nachmittag?\n                                                            (fil Am Samstag .\n                                                            0 Am Sonntag.\n     Text 3\n     ß   Elise und Clara wollen zusammen verreisen.         [   Richtig   ] [   Falsch\n\n     D Welche Unterkunft findet Clara am günstigsten?       0 Ein Appartement.\n                                                            (fil Eine Ferienwohnung.\n                                                            0 Ein Ferienhaus.\n     Text 4\n     ß Das Wetter wird am Wochenende schlechter.            [   Richtig   ] [   Falsch\n\n     D Vorausgesagt werden ...                              0 dichte Wolken.\n                                                            (fil starke Schneefälle.\n                                                            0 Temperaturen über 5 Grad .\n     Text 5\n     D Sie erfahren , wie viele Stunden der Mond scheint.   [   Richtig   ] [   Falsch\n\n     El!J Heute .„                                          0 hat man den ganzen Tag gute Laune.\n                                                            (fil macht der Beruf keine Mühe.\n\n\ne    Zertifikat Bl neu\n                                                            0 soll man vorsichtig Sport treiben .",
+    "10": "@\na   Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen\n    Sie bei jeder Aufgabe die richtige Lösung a, b oder c.\n    Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n    Sie hören Informationen zu Beginn Ihres Besuches im Freizeitpark Heide-Park.\n\n\n\n    m   Der Freizeitpark liegt in ...                    0 Heidelberg .\n                                                         lli) Lüneburg .\n                                                         0 Norddeutschland .\n\n    m   Für wie viele Attraktionen kann man die          0 Für zehn .\n        Jahreskarte benutzen?\n                                                         lli) Für zwölf.\n                                                         0 Für fünfzehn.\n\n    EE Wie alt müssen Kinder mindestens sein, wenn       0 Eineinhalb Jahre.\n        sie in den kleinen Schiffen mitfahren wollen?\n                                                         lli) Vier Jahre.\n                                                         0 Acht Jahre.\n\n    EEJ Hunde .. .                                       0 sind in den Fahrkabinen nicht erlaubt.\n                                                         lliJ bekommen einen speziellen Führer.\n                                                         0 müssen in speziellen Shops warten'.\n\n    IIJ Wie schnell fährt die Bobbahn?                   0 27 Stundenkilometer.\n                                                         lli) 166 Stundenkilometer.\n                                                         0 50 Stundenkilometer.\n\n\n\n\n                                                                                      Zertifikat Bl neu   e",
+    "11": "@                                                                                                 Teil\n\nl ~ I Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben\n     Aufgaben.\n     Wählen Sie: Sind die Aussagen richtig oder falsch?\n     Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Sie sind an einer Bushaltestelle und hören, wie sich ein junger Mann und eine junge Frau über Beruf\n     und Studium unterhalten.\n\n\n\n     m   Emma und Julian sind im selben Sportverein .                         (   Richtig   ) (   Falsch\n\n\n\n     m   Emma ist von ihrer Ausbildung enttäuscht.                            (   Richtig   ) (   Falsch\n\n\n\n     IIJ Emma war in der Schule keine gute Schülerin.                             Richtig   ) (   Falsch\n\n\n\n     Im Julian hat beim Abitur keine guten Noten bekommen.                    [   Richtig   ) (   Falsch\n\n\n\n     flD Das Abitur ist leichter geworden.                                    [   Richtig   ) (   Falsch\n\n\n\n     fD Julian hat dieses Jahr keinen Studienplatz in Medizin bekommen .      (   Richtig   ) [   Falsch\n\n\n\n     fa Julian will erst später ein Praktikum in einem Krankenhaus machen.    (   Richtig   ) [   Falsch\n\n\n\n\n8    Zertifikat B1 neu",
+    "12": "@\nli   Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht\n     Aufgaben.\n     Ordnen Sie die Aussagen zu: Wer sagt was?\n     Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.\n\n\n\n     Der Moderator der Radiosendung „Umwelt live\" diskutiert mit Flavia und Christina zum Thema\n     „Biolebensmittel direkt vom Bauern\".\n\n\n\n                                                              Moderator       Flavia       Christina\n     Beispiel\n     l!J yon kleineren Umweltinitiativen erfährt die              ~            (fil           0\n         Offentlichkeit selten.\n\n\n     fIJ Frauen sind an der Lösung praktischer Probleme           0            (fil           0\n         mehr interessiert als Männer.\n\n\n     fZJ „Bio-Abo\" hilft Frauen, Zeit zu sparen .                 0            (fil           0\n\n     fD Für die meisten Menschen sind Biolebensmittel             0            (fil           0\n         noch kein wichtiges Thema.\n\n\n     fla Bioprodukte sind billiger geworden.                      0            (fil           0\n\n     fi Bestimmte Gemüsearten aus der Region Bern sind            0            (fil           0\n         vielen unbekannt.\n\n\n     fIJ Wer etwas für die Umwelt tun möchte, sollte regio-       0            (fil           0\n         nale Produkte konsumieren.\n\n\n     fil Dass es eine Konkurrenz gibt, ist positiv.               0            (fil           0\n\n     EI!J Kleine Firmen sind für die Umwelt besser.               0             (fil          0\n\n\n\n\n                                                                                       Zertifikat Bl neu   e"
+  },
+  "pdfFile": "12. Modelsatz.pdf"
+}
