@@ -1,0 +1,1071 @@
+{
+  "id": "04",
+  "title": "Test 4",
+  "schemaVersion": 1,
+  "audioFiles": [
+    "13.mp3",
+    "14.mp3",
+    "15.mp3",
+    "16.mp3"
+  ],
+  "audioFallbackBase": "",
+  "audioFallbackExtension": ".mp3",
+  "adExample": "i",
+  "commentExampleName": "Tim",
+  "commentExampleAnswer": "Nein",
+  "partFiveLabel": "Campingplatz",
+  "writingGuestLabel": "Kevin",
+  "DATA": [
+    {
+      "title": "Teil 1",
+      "time": 10,
+      "kind": "Richtig / Falsch",
+      "instruction": "Lesen Sie den Text und die Aufgaben 1 bis 6 dazu. Wählen Sie: Sind die Aussagen Richtig oder Falsch?",
+      "articles": [
+        {
+          "title": "Hallo TH-Fans",
+          "sub": "",
+          "example": "Kiara ist nicht allein ins Konzert gegangen. — Richtig",
+          "body": "Hallo TH-Fans,\n\nich und meine Freundin waren im Tokio-Hotel-Konzert in Erfurt dabei. Wir hatten uns rechtzeitig Karten geholt. Schon viele Wochen vor dem Konzert war ich tierisch happy. Am 6. März stand ich um 5 Uhr morgens auf, ging zu meiner Freundin und gemeinsam fuhren wir nach Erfurt. Als wir so ca. gegen 8 Uhr vor der Thüringenhalle ankamen, waren wir erstaunt, dass zum Glück gerade mal 20 Leute oder so da waren. Das hieß für uns, wir waren mit im ersten Block und damit war uns die erste Reihe sicher.\n\nNach endlosen Stunden Warten, es war ungefähr um 12, kamen einige Fernsehteams und fragten uns, wen wir am besten finden, wie lange wir schon stehen usw. Die letzte Stunde vor dem Einlass kam uns unendlich lang vor. In dieser Zeit wurde uns erzählt, wie das dann alles abläuft. Nun war es endlich so weit. Eine Dreiviertelstunde vor dem offiziellen Einlass (es war 16.45 Uhr) durften wir in die Halle. Meine Freundin und ich rannten sofort zur Bühne und standen schließlich direkt davor. Jetzt hieß es wieder warten, aber in der Halle war es ganz lustig. Wir sprachen mit der Security und machten Witze.\n\nDann ging es los. In der Halle wurde es dunkel. Alle schrien. Jetzt kamen die Jungs. Als Tom anfing zu spielen, gab es kein Halten mehr. Die Stimmung war einfach nur Wahnsinn!! Dann, als Bill auf die Bühne kam, wurde noch lauter geschrien. Der sah aber auch wieder mal voll cool aus. Zahlreiche Lieder später wurden immer mehr Mädchen rausgetragen. Zum Glück bin ich nicht umgekippt. Dann kamen Georg und Tom nach vorne. Ich dachte mir: In echt sind die noch hübscher und vor allem … die waren so nah!!! Als das Konzert zu Ende war, kamen sie alle nach vorne und fassten uns an. Ja, geschafft! Ich hab die Hände von allen Vieren berührt. Ich war so ober-glücklich. Dieses Konzert werde ich nie vergessen. Danke, Jungs.\n\nViele Grüße an alle Fans!!!!!!",
+          "qs": [
+            [
+              1,
+              "Kiara musste lange vor der Konzerthalle warten.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              2,
+              "Die Band wurde von Fernsehreportern interviewt.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              3,
+              "Kiara schaffte es schließlich, ganz vorn zu stehen.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ],
+            [
+              4,
+              "Als es in der Halle dunkel wurde, schrien alle vor Angst.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              5,
+              "Bill kam und schrie am lautesten.",
+              "Richtig",
+              "Falsch",
+              1,
+              ""
+            ],
+            [
+              6,
+              "Die Bandmitglieder haben Kiara die Hand gegeben.",
+              "Richtig",
+              "Falsch",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 2",
+      "time": 20,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Texte aus der Presse und die Aufgaben 7 bis 12 dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Können Tiere träumen?",
+          "sub": "",
+          "example": "Katzen bewegen im Schlaf ihre Augen. — c",
+          "body": "Wer Mensch, Hund und Katze beim Schlafen beobachtet, stellt gewisse Ähnlichkeiten fest. Denn auch Tiere bewegen sich dabei und geben Laute von sich. Träumen Tiere also?\n\nWeckt man Menschen in der Schlafphase, in der sich die Muskeln kaum bewegen und nur die Augen aktiv sind, während des sogenannten „Rapid Eye Movement“-Schlafes oder der REM-Phase, berichten sie, dass sie gerade einen Traum hatten. Gilt das auch für Tiere, wenn sich ihre Augen im Schlaf ganz schnell bewegen? Als sicher gilt: Hunde, Katzen oder Gorillas verbringen zwischen 10 und 25 Prozent ihrer Ruhezeit im REM-Schlaf – genauso viel wie der Mensch. „Schon aus einer evolutionären Perspektive ist es wahrscheinlich, dass die Fähigkeit zu träumen in der Evolution schon vor dem Menschen entwickelt wurde“, sagt ein Schlafwissenschaftler. Die Schwierigkeit besteht darin, diese Theorie heute zu beweisen. Bei einem Experiment hatte man den REM-Schlaf einer Katze beobachtet, nachdem man ihr ein Medikament gegeben hatte, damit sie ihren übrigen Körper frei bewegen konnte. Während des REM-Schlafes lief diese Katze dann im Käfig umher, fauchte und sträubte auch ihr Fell. Es sah aus, als würde sie mit einem Feind kämpfen. Auch der Geruch von Futter konnte sie nicht wecken, sie schlief fest. Trotz dieser Beobachtung bleibt das Problem, dass Tiere uns nicht von ihren Träumen erzählen können. Deshalb zweifelt man immer noch daran, ob Tiere wirklich wie die Menschen träumen.",
+          "qs": [
+            [
+              7,
+              "In diesem Text geht es um die Frage, …",
+              "ob Tiere wie Menschen träumen.",
+              "ob Tiere besser schlafen als Menschen.",
+              "warum Tiere auch eine REM-Phase im Schlaf haben.",
+              0,
+              ""
+            ],
+            [
+              8,
+              "In der REM-Phase …",
+              "bewegen sich immer alle Körperteile.",
+              "bewegen sich die Augen.",
+              "schläft man nicht so gut.",
+              1,
+              ""
+            ],
+            [
+              9,
+              "Gorillas …",
+              "schlafen unruhiger als die Menschen.",
+              "haben prozentual eine genauso lange REM-Phase wie die Menschen.",
+              "lassen sich nicht untersuchen.",
+              1,
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "In der Schule schwitzen!",
+          "sub": "",
+          "body": "In einer Gesamtschule in Oulu nördlich von Helsinki haben Wissenschaftler und Lehrer kürzlich einen heißen Test mit ihren Schülern gemacht: Auf dem Schulhof stellten sie mobile Sauna-Wagen auf. Darin ließen sie ihre Schüler in der Früh vor dem Unterricht ordentlich schwitzen, je nach Verfassung der Kinder zehn bis 15 Minuten lang. Erst dann begannen sie mit Mathe, Finnisch, Englisch, Physik und ihren anderen Unterrichtsfächern. Das Ergebnis überraschte alle, denn 314 der 340 Schüler, die an dem sechsmonatigen Versuch teilgenommen hatten, konnten ihre Noten deutlich verbessern! Manche Schüler wurden sogar um eine ganze Note besser.\n\n„Das Sitzen in der Sauna regt den Kreislauf und die Durchblutung an, dadurch steigt dann die Konzentrationsfähigkeit. Man kann auch sagen, dass die Schüler so einfach wacher und viel bereiter sind, Wissen aufzunehmen“, erläutert Arttu Häkkinen von der Universität Helsinki. Dass die Ergebnisse so gut waren, überraschte aber auch die Pädagogen. Das Experiment mit den Sauna-Wagen soll nun landesweit wiederholt werden. Wenn es auch an anderen Schulen erfolgreich ist, soll morgendliches Schwitzen in den finnischen Stundenplan aufgenommen werden.",
+          "qs": [
+            [
+              10,
+              "In diesem Text geht es darum, …",
+              "warum finnische Schüler so gute Noten haben.",
+              "wie die Wirkung der Sauna auf Schüler ist.",
+              "warum Schüler gern in die Sauna gehen.",
+              1,
+              ""
+            ],
+            [
+              11,
+              "Die Schüler in Oulu …",
+              "konnten sich nach der Sauna besser konzentrieren.",
+              "hatten wegen der Sauna weniger Probleme.",
+              "mussten mindestens 15 Minuten in die Sauna.",
+              0,
+              ""
+            ],
+            [
+              12,
+              "Der Versuch …",
+              "hat eine Theorie bewiesen.",
+              "beeinflusste die Noten der Schüler nur wenig.",
+              "dauerte ein halbes Jahr lang.",
+              2,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 3",
+      "time": 10,
+      "kind": "Anzeigen zuordnen",
+      "instruction": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Jede Anzeige darf nur einmal verwendet werden. Die Anzeige i ist bereits im Beispiel verwendet. Für eine Situation gibt es keine passende Anzeige (0).",
+      "articles": [
+        {
+          "title": "Schule und Nachhilfe",
+          "sub": "Ihre Bekannten suchen nach Lösungen.",
+          "example": "Laura Ramazzotti sucht eine Arbeit als Nachhilfelehrerin für Italienisch in Graz. — i",
+          "ads": [
+            [
+              "a",
+              "Verein zur Bildungsförderung",
+              "Leiter/innen für Arbeitsgemeinschaften auf Honorarbasis für offene Ganztagsschulen und Gymnasien gesucht: Sport, Tanz, Kunst, Kochen, Musik, Theater, Hausaufgabenbetreuung."
+            ],
+            [
+              "b",
+              "Mathematik: Intelligentes Lernen",
+              "CD-ROM, Klasse 9–12, ganzer Lernstoff mit Übungsaufgaben und Erklärungen der Lösungen."
+            ],
+            [
+              "c",
+              "Nachhilfe gesucht",
+              "Latein/Mathe, 10. Klasse, Schülerin oder Studentin."
+            ],
+            [
+              "d",
+              "Einzelnachhilfe zu Hause",
+              "Gymnasium und spezielle Abivorbereitung in Deutsch, alten und modernen Fremdsprachen."
+            ],
+            [
+              "e",
+              "Schülerhilfe Bern",
+              "Nachhilfelehrer/in mit abgeschlossenem Studium für Mathematik und Latein gesucht."
+            ],
+            [
+              "f",
+              "Hausaufgabenbetreuung",
+              "Deutscher Kinderschutzbund, Berlin-Mitte, Mo–Do 12.30–16.30; alle Angebote kostenlos."
+            ],
+            [
+              "g",
+              "Einfach gute Noten",
+              "Profi-Nachhilfe für alle Klassen und Schultypen, zwei Probestunden gratis."
+            ],
+            [
+              "h",
+              "Plötz-Schulführer",
+              "Alle Schulen der Stadt, Tipps zu Schultypen und Schulreform, hilft Eltern bei der Entscheidung."
+            ],
+            [
+              "i",
+              "Graz-Zentrum",
+              "Nachhilfelehrer/in für Italienisch gesucht, gute Bezahlung."
+            ],
+            [
+              "j",
+              "Mini-Lernkreis",
+              "Nachhilfe für alle Fächer, spezifisches Training für Kinder mit Rechtschreibschwierigkeiten, Rechen- und Konzentrationsschwäche."
+            ]
+          ],
+          "qs": [
+            [
+              13,
+              "Emmas Sohn Ferdinand hat keine schlechten Noten, aber sie macht sich Sorgen, weil er sich nicht gut konzentrieren kann.",
+              "j",
+              ""
+            ],
+            [
+              14,
+              "Wegen ihrer Arbeit kann Frau Beisle ihrem Sohn nicht bei den Hausaufgaben helfen. Doch ein Nachhilfeinstitut oder einen Privatlehrer kann sie sich nicht leisten.",
+              "f",
+              ""
+            ],
+            [
+              15,
+              "Herr und Frau Horn überlegen, ob ihre Tochter aufs Gymnasium oder lieber auf die Realschule gehen sollte.",
+              "h",
+              ""
+            ],
+            [
+              16,
+              "Alexander macht nächstes Jahr Abitur und braucht unbedingt Nachhilfe in Chemie und Physik. Er sucht einen Lehrer, der zu ihm nach Hause kommt.",
+              "0",
+              ""
+            ],
+            [
+              17,
+              "Corinna hat gerade ihr Mathematikstudium abgeschlossen und sucht Arbeit in einem Nachhilfeinstitut.",
+              "e",
+              ""
+            ],
+            [
+              18,
+              "Markus braucht unbedingt bessere Noten, wenn er das Abitur schaffen will. Aber bevor er sich für ein Nachhilfeinstitut entscheidet, möchte er gucken, ob die Lehrer dort gut erklären können.",
+              "g",
+              ""
+            ],
+            [
+              19,
+              "Lena geht in Klasse 9 und hat schlechte Noten in Mathe. Sie sucht ein Computerprogramm, das ihr helfen kann.",
+              "b",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 4",
+      "time": 15,
+      "kind": "Ja / Nein",
+      "instruction": "Lesen Sie die Texte 20 bis 26. Findet die Person, dass es Einzelkinder besser haben?",
+      "articles": [
+        {
+          "title": "Leserbriefe",
+          "sub": "Findet die Person, dass es Einzelkinder besser haben?",
+          "example": "Tim: Mit Geschwistern lernt man soziales Verhalten. — Nein",
+          "comments": [
+            [
+              20,
+              "Angela",
+              "Natürlich habe ich eine Meinung dazu, denn ich bin ein Einzelkind. Ich kann mir keine schönere Form der Kindheit und des Familienlebens vorstellen. Alles ist harmonisch und als Kind muss man sich viel mehr auf die Eltern einlassen, denn man hat ja keine anderen Familienmitglieder. Man bildet eine Einheit mit den Eltern und das hilft dem Kind, reif und vernünftig zu werden."
+            ],
+            [
+              21,
+              "Frank",
+              "Ich war jahrelang allein. Dann hat meine Mutter wieder geheiratet und schon hatte ich zwei Halbgeschwister. Ich vermisse es immer noch, dass meine Mutter mal länger nur für mich Zeit hat oder dass ich nicht ständig alle meine CDs ausleihen oder den anderen bei irgendetwas helfen muss. Die Freude darüber, nicht allein zu sein, ist bei mir nicht so gross."
+            ],
+            [
+              22,
+              "Zoe",
+              "Man muss nur an diese Einsamkeit bei Familienurlauben oder -festen denken, dann beantwortet sich die Frage von allein. Egal, wie viel man mit einem Bruder oder einer Schwester teilen muss, man ist nicht allein. Allein zu sein ist immer negativ."
+            ],
+            [
+              23,
+              "Nikolaus",
+              "Wenn man erstmal erwachsen und bei den Eltern ausgezogen ist, bekommen Geschwister eine andere Wichtigkeit. Geschwister sind im späteren Leben immer bereit, einander zu helfen. Sollten die gemeinsamen Eltern Pflege brauchen, kann man sich diese Aufgabe teilen. Und man hat immer Personen aus der eigenen Generation, die Zeuge unserer Kindheit und Jugend waren. All das hat ein Einzelkind nicht."
+            ],
+            [
+              24,
+              "Andi",
+              "Mit meinen Geschwistern habe ich mich nie gut verstanden. Weder als Kind, noch als Erwachsener. All die Streite und Auseinandersetzungen haben mich sehr viel Kraft gekostet. Diese Kraft hätte ich gut für andere Dinge brauchen können. Als Einzelkind muss man seine Zeit und Kraft nicht bei solchen Kämpfen verlieren."
+            ],
+            [
+              25,
+              "Doris",
+              "Kinder erleben es als Druck und Stress, dass ihre Eltern viel von ihnen erwarten. Wenn es in der Familie nur ein Kind gibt, dann muss dieses all die Erwartungen allein erfüllen oder zumindest ist das ein unerklärtes Ziel. Bei Geschwistern verteilt sich dieser Druck, deshalb ist das Leben für Kinder, die Geschwister haben, einfacher."
+            ],
+            [
+              26,
+              "Lukas",
+              "Die pädagogische Forschung gibt uns da eine eindeutige Antwort. Ein Einzelkind kann sich von der Intelligenz her viel besser entwickeln, weil es gewissermaßen von zwei Erwachsenen trainiert wird. Ihm wird ununterbrochen geholfen und das schlägt sich im Wissen, Schulwissen und Allgemeinwissen positiv nieder. Kinder ohne Geschwister haben also eine günstigere Ausgangssituation."
+            ]
+          ],
+          "qs": [
+            [
+              20,
+              "Angela",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              21,
+              "Frank",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              22,
+              "Zoe",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              23,
+              "Nikolaus",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              24,
+              "Andi",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ],
+            [
+              25,
+              "Doris",
+              "Ja",
+              "Nein",
+              1,
+              ""
+            ],
+            [
+              26,
+              "Lukas",
+              "Ja",
+              "Nein",
+              0,
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teil 5",
+      "time": 10,
+      "kind": "a, b oder c",
+      "instruction": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c.",
+      "articles": [
+        {
+          "title": "Nutzungsordnung Campingplatz am Freibad Altenau",
+          "sub": "Sie informieren sich über die Nutzungsordnung des Campingplatzes Altenau.",
+          "body": "§ 1 Das Campingplatzgelände am Freibad Altenau darf zum Ent- und Beladen befahren werden. Danach sind die Fahrzeuge auf dem Parkplatz vor dem Freibad abzustellen. Jedes auf dem Campingplatz abgestellte Auto kostet pro Nacht 10 €. Andere Regelungen sind mit den Verantwortlichen abzusprechen.\n\n§ 2 Das Betreten der Uferzone ist aus Naturschutzgründen untersagt. Diese sollte auch nicht verunreinigt werden: weder als Toilette noch als Müllkippe. Angeln im Fluss ist verboten! (Anzeige des Fischerei-Vereins)\n\n§ 3 Lagerfeuer und Grillen sind nur an den dafür vorgesehenen Feuerstellen erlaubt. Neue Feuerstellen dürfen nicht errichtet werden. Bei Missachtung droht eine Strafe von 50 €.\n\n§ 4 Zur Müllbeseitigung ist ein Container neben dem Wohnhaus aufgestellt. Grob- und Sperrmüll-Entsorgungen, also auch Campingstühle und Luftmatratzen, sind nicht gestattet. Zuwiderhandlungen ziehen eine Geldbuße nach sich.\n\n§ 5 Die Toiletten sind über die Treppe zu erreichen. Sie befinden sich links von den Duschräumen, direkt neben dem Kiosk. Es sollte selbstverständlich sein, dass sie sauber verlassen werden. Verstopfungen durch Essensreste, zu viel Papier u. Ä. sind zu vermeiden. Die Gruppenleiter sollten diesbezüglich ihre Gruppe informieren. In den Duschräumen können die Warmduschen mit Duschmarken/Wert 1 € (an Kasse/Kiosk) für ca. 10 Minuten genutzt werden.\n\n§ 6 Ab 24 Uhr ist Platzruhe einzuhalten. Um Rücksicht auf Mitcamper wird gebeten. Keine Lärmbelästigung!\n\n§ 7 Hunde sind im Freibadgelände nicht erlaubt. Auf dem Campingplatz müssen sie angeleint bleiben und dürfen keinen Camper gefährden. Ihr Mitaufenthalt kostet 5 €/Tag.\n\n§ 8 Im gesamten Bereich des Freibadgeländes haften Eltern oder Betreuer für ihre Kinder.",
+          "qs": [
+            [
+              27,
+              "Für Hunde …",
+              "ist der Aufenthalt im Bereich des Freibads nicht zugelassen.",
+              "ist der Campingplatz nicht vorgesehen.",
+              "muss man einmalig 5 € bezahlen.",
+              0,
+              ""
+            ],
+            [
+              28,
+              "Um zu grillen, muss man …",
+              "eine neue Feuerstelle bewilligt bekommen.",
+              "an bestimmten Stellen Feuer machen.",
+              "um Erlaubnis bitten.",
+              1,
+              ""
+            ],
+            [
+              29,
+              "Die Toiletten …",
+              "liegen neben dem Kiosk.",
+              "sollten von den Gruppenleitern sauber gemacht werden.",
+              "haben auch Duschen.",
+              0,
+              ""
+            ],
+            [
+              30,
+              "Für die Uferzone gilt:",
+              "Es gibt dort auch Toiletten.",
+              "Nur dort ist man verpflichtet, die Natur zu schützen.",
+              "Der Aufenthalt dort ist verboten.",
+              2,
+              ""
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "TRANSLATIONS": {},
+  "HEARING_DATA": [
+    [
+      1,
+      "Sie sind mit dem Kundenservice einer Buchhandlung verbunden.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      2,
+      "Wer Fragen hat, …",
+      [
+        "soll eine Postkarte schreiben.",
+        "kann auch am Wochenende anrufen.",
+        "kann eine E-Mail schreiben."
+      ],
+      2,
+      "",
+      [
+        "soll eine Postkarte schreiben.",
+        "kann auch am Wochenende anrufen.",
+        "kann eine E-Mail schreiben."
+      ]
+    ],
+    [
+      3,
+      "Der Zug kommt früher.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      4,
+      "Wann kommen die Reisenden in München an?",
+      [
+        "Um 20.00 Uhr.",
+        "Gegen 17.00 Uhr.",
+        "Nach 23.00 Uhr."
+      ],
+      2,
+      "",
+      [
+        "Um 20.00 Uhr.",
+        "Gegen 17.00 Uhr.",
+        "Nach 23.00 Uhr."
+      ]
+    ],
+    [
+      5,
+      "Es gibt eine Theatervorstellung für Kinder.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      6,
+      "Der Besuch der Veranstaltung …",
+      [
+        "ist kostenlos.",
+        "kostet für Kinder und Erwachsene gleich viel.",
+        "ist für Erwachsene teurer als für Kinder."
+      ],
+      1,
+      "",
+      [
+        "ist kostenlos.",
+        "kostet für Kinder und Erwachsene gleich viel.",
+        "ist für Erwachsene teurer als für Kinder."
+      ]
+    ],
+    [
+      7,
+      "Paula ist am Nachmittag nicht zu Hause.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      8,
+      "Wann kann Viola Paula zurückrufen?",
+      [
+        "In den nächsten ein bis zwei Stunden.",
+        "Heute Abend um 20 Uhr.",
+        "Heute Abend zu Hause oder morgen in der Firma."
+      ],
+      2,
+      "",
+      [
+        "In den nächsten ein bis zwei Stunden.",
+        "Heute Abend um 20 Uhr.",
+        "Heute Abend zu Hause oder morgen in der Firma."
+      ]
+    ],
+    [
+      9,
+      "Sie hören Tipps für Einkäufe im Supermarkt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      10,
+      "An wie vielen Tagen kann man Bioprodukte kaufen?",
+      [
+        "An drei Tagen.",
+        "An zwei Tagen.",
+        "An einem Tag."
+      ],
+      1,
+      "",
+      [
+        "An drei Tagen.",
+        "An zwei Tagen.",
+        "An einem Tag."
+      ]
+    ],
+    [
+      11,
+      "Swarovskis Kristallwelten liegen in …",
+      [
+        "Innsbruck.",
+        "Wattens.",
+        "Wattenbach."
+      ],
+      1,
+      "",
+      [
+        "Innsbruck.",
+        "Wattens.",
+        "Wattenbach."
+      ]
+    ],
+    [
+      12,
+      "Wie viele Mitarbeiter hat Swarovski?",
+      [
+        "5000.",
+        "2000.",
+        "25000."
+      ],
+      2,
+      "",
+      [
+        "5000.",
+        "2000.",
+        "25000."
+      ]
+    ],
+    [
+      13,
+      "Von wem wurden die Räume in Swarovskis Kristallwelten geplant?",
+      [
+        "Von Daniel Swarovski.",
+        "Von Kindern und Enkeln der Familie Swarovski.",
+        "Von einem österreichischen Künstler."
+      ],
+      2,
+      "",
+      [
+        "Von Daniel Swarovski.",
+        "Von Kindern und Enkeln der Familie Swarovski.",
+        "Von einem österreichischen Künstler."
+      ]
+    ],
+    [
+      14,
+      "Wer im Einkaufszentrum Produkte kauft, …",
+      [
+        "kann sich seine Einkäufe per Post schicken lassen.",
+        "muss in Euro bezahlen.",
+        "muss mit dem Personal sprechen."
+      ],
+      0,
+      "",
+      [
+        "kann sich seine Einkäufe per Post schicken lassen.",
+        "muss in Euro bezahlen.",
+        "muss mit dem Personal sprechen."
+      ]
+    ],
+    [
+      15,
+      "Wer einen Hund hat, …",
+      [
+        "kann mit ihm im Park spazieren gehen.",
+        "muss sich im Empfangszelt melden.",
+        "kann ihn kostenlos in die Räume mitnehmen."
+      ],
+      0,
+      "",
+      [
+        "kann mit ihm im Park spazieren gehen.",
+        "muss sich im Empfangszelt melden.",
+        "kann ihn kostenlos in die Räume mitnehmen."
+      ]
+    ],
+    [
+      16,
+      "Julia ist die Freundin von Erik.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      17,
+      "Julia ist allein ins Fast-Food-Restaurant gekommen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      18,
+      "Erik hat auch nachts am Computer gespielt.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      19,
+      "Nele ist jetzt die Freundin von Erik.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      20,
+      "Die Familie wusste nichts von Eriks Problemen mit Nele.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      21,
+      "Er wollte nicht mit dem Arzt über sein Problem sprechen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      1,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      22,
+      "Sebastian und Tom wollen Erik helfen.",
+      [
+        "Richtig",
+        "Falsch"
+      ],
+      0,
+      "",
+      [
+        "Tačno",
+        "Netačno"
+      ]
+    ],
+    [
+      23,
+      "Modeberater informieren die Kunden, wie man Stoffe pflegt.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      24,
+      "Nicht alle Jugendlichen achten auf die Mode.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      2,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      25,
+      "In zu sein, kostet viel.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      0,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      26,
+      "Für ein modisches Aussehen braucht man nicht unbedingt viel Geld.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      27,
+      "Man kann wegen schlechter Qualität Hautprobleme bekommen.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      28,
+      "Wer Bio auf der Haut will, muss mehr zahlen.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      29,
+      "Kritik an dem Aussehen von Jugendlichen ist nicht selten.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      0,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ],
+    [
+      30,
+      "So ein Verhalten ist zu erwarten.",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ],
+      1,
+      "",
+      [
+        "Moderator",
+        "Doris Siebert",
+        "Eva Martins"
+      ]
+    ]
+  ],
+  "HEARING_PARTS": [
+    {
+      "from": 1,
+      "to": 10,
+      "repeat": "2×",
+      "instruction": "Sie hören nun fünf kurze Texte. Sie hören jeden Text zweimal. Zu jedem Text lösen Sie zwei Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung. Lesen Sie zuerst das Beispiel. Dazu haben Sie 10 Sekunden Zeit.",
+      "sr": "Pet kratkih tekstova, svaki dva puta.",
+      "clips": [
+        0
+      ],
+      "context": ""
+    },
+    {
+      "from": 11,
+      "to": 15,
+      "repeat": "1×",
+      "instruction": "Sie hören nun einen Text. Sie hören den Text einmal. Dazu lösen Sie fünf Aufgaben. Wählen Sie bei jeder Aufgabe die richtige Lösung a, b oder c. Lesen Sie jetzt die Aufgaben 11 bis 15. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie nehmen an einer Führung in Swarovskis Kristallwelten teil.",
+      "sr": "Jedan tekst, jednom. Imate 60 sekundi za pitanja.",
+      "clips": [
+        1
+      ]
+    },
+    {
+      "from": 16,
+      "to": 22,
+      "repeat": "1×",
+      "instruction": "Sie hören nun ein Gespräch. Sie hören das Gespräch einmal. Dazu lösen Sie sieben Aufgaben. Wählen Sie: Sind die Aussagen Richtig oder Falsch? Lesen Sie jetzt die Aufgaben 16 bis 22. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Sie sitzen in einem Fast-Food-Restaurant und hören, wie sich drei Jugendliche über jemanden unterhalten, der vom Internet abhängig ist.",
+      "sr": "Razgovor slušate jednom. Tačno ili netačno?",
+      "clips": [
+        2
+      ]
+    },
+    {
+      "from": 23,
+      "to": 30,
+      "repeat": "2×",
+      "instruction": "Sie hören nun eine Diskussion. Sie hören die Diskussion zweimal. Dazu lösen Sie acht Aufgaben. Ordnen Sie die Aussagen zu: Wer sagt was? Lesen Sie jetzt die Aussagen 23 bis 30. Dazu haben Sie 60 Sekunden Zeit.",
+      "context": "Der Moderator diskutiert mit Doris Siebert und Eva Martins über Mode in unserem Leben.",
+      "sr": "Diskusija dva puta. Ko šta kaže?",
+      "clips": [
+        3
+      ]
+    }
+  ],
+  "WRITING_TASKS": [
+    {
+      "title": "Fotoausstellung",
+      "s": "Ihr Hobby ist Fotografieren und Sie nehmen an einer Fotoausstellung teil. Ein Freund / Eine Freundin konnte bis jetzt nicht kommen, weil er/sie krank war.",
+      "email": "",
+      "q": [
+        "Beschreiben Sie die Ausstellung (Ort, Thema, Teilnehmer).",
+        "Begründen Sie: Hat sich die Teilnahme bisher gelohnt? Warum (nicht)?",
+        "Machen Sie einen Vorschlag für einen gemeinsamen Besuch der Ausstellung."
+      ],
+      "to": "",
+      "number": 4,
+      "words": 80,
+      "minutes": 20,
+      "max": 40
+    },
+    {
+      "title": "Fremdsprachen",
+      "s": "Sie haben im Internet einen Artikel zum Thema Fremdsprachen gelesen.",
+      "email": "Man hört immer wieder, wie wichtig Fremdsprachenkenntnisse, besonders im vereinten Europa, sind. Warum muss man aber schon als Kind mehr als eine Fremdsprache lernen? Die Schüler haben doch sowieso schon ein viel zu volles Programm und genug Stress. Ich finde es viel wichtiger, dass Kinder mehr Freizeit für ihre Interessen haben.",
+      "q": [
+        "Schreiben Sie nun Ihre Meinung (circa 80 Wörter)."
+      ],
+      "to": "Kevin",
+      "number": 4,
+      "words": 80,
+      "minutes": 25,
+      "max": 40
+    },
+    {
+      "title": "Verabredung absagen",
+      "s": "Sie haben am nächsten Freitag eine Verabredung mit Ihrer früheren Kollegin, Frau Kirsten. Sie können aber nicht kommen.",
+      "email": "",
+      "q": [
+        "Schreiben Sie an Frau Kirsten. Erklären Sie ihr höflich, warum Sie sich an dem Tag nicht treffen können und schlagen Sie einen neuen Termin vor."
+      ],
+      "to": "Frau Kirsten",
+      "number": 4,
+      "words": 40,
+      "minutes": 15,
+      "max": 20
+    }
+  ],
+  "WRITING_SR": [
+    "Učestvujete na izložbi fotografija. Opišite izložbu, obrazložite da li se učešće isplatilo i predložite zajedničku posetu.",
+    "Napišite mišljenje o učenju više stranih jezika u detinjstvu.",
+    "Ljubazno otkažite sastanak sa bivšom koleginicom i predložite novi termin."
+  ],
+  "hearingExamples": [
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Sie hören ein Reisemagazin über Berlin. — Falsch; Wann können Sie an einen See fahren? — Im Oktober.</div>",
+    "",
+    "",
+    "<div class=\"hear-ex\" lang=\"de\"><b>Beispiel</b><br>Der Beruf der Modeberaterin ist toll. — a</div>"
+  ],
+  "readingExamples": {},
+  "readingInstructions": [
+    "Pročitajte tekst i zadatke 1–6. Izaberite da li su tvrdnje tačne ili netačne.",
+    "Pročitajte tekstove iz štampe i zadatke 7–12. Izaberite tačan odgovor a, b ili c.",
+    "Pročitajte situacije 13–19 i oglase a–j. Oglas i je već iskorišćen. Svaki oglas koristite samo jednom; ako nema odgovarajućeg oglasa, upišite 0.",
+    "Da li osoba smatra da je jedincima bolje?",
+    "Pročitajte zadatke 27–30 i pripadajući tekst. Izaberite tačan odgovor a, b ili c."
+  ],
+  "SPEAKING": {
+    "prepMinutes": 15,
+    "pairMinutes": 15,
+    "part1": {
+      "title": "Klassenfahrt organisieren",
+      "situation": "Ihre Klasse macht im Frühling eine fünftägige Klassenfahrt. Sie möchten die Fahrt organisieren.",
+      "instruction": "Sprechen Sie über die Punkte unten, machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihrer Gesprächspartnerin/Ihres Gesprächspartners. Planen und entscheiden Sie gemeinsam, was Sie tun möchten.",
+      "points": [
+        "Wohin? (Land? Stadt?)",
+        "Wie fahren?",
+        "Wo wohnen? (Lage, Zimmer, Preise, Freiplätze?)",
+        "Programm? (Unternehmen, Sehenswürdigkeiten?)"
+      ],
+      "sr": "Vaše odeljenje na proleće ide na petodnevnu ekskurziju. Dogovorite odredište, prevoz, smeštaj i program."
+    },
+    "part2": {
+      "instruction": "Sie sollen Ihren Zuhörerinnen und Zuhörern ein aktuelles Thema präsentieren. Folgen Sie den Anweisungen und machen Sie sich Notizen.",
+      "themes": [
+        {
+          "title": "Haustiere – Ja oder nein?",
+          "quote": "Ich möchte einen Hund!",
+          "sr": "Kućni ljubimci – da ili ne?",
+          "home": "Haustiere in meinem Heimatland"
+        },
+        {
+          "title": "Sind Ganztagsschulen zu empfehlen?",
+          "quote": "Sollten Kinder bis zum Nachmittag Schule haben?",
+          "sr": "Da li se preporučuju celodnevne škole?",
+          "home": "Die Schule in meinem Heimatland"
+        }
+      ],
+      "slides": [
+        {
+          "title": "Einleitung",
+          "text": "Stellen Sie Ihr Thema vor. Erklären Sie den Inhalt und die Struktur Ihrer Präsentation.",
+          "sr": "Predstavite temu i objasnite sadržaj i strukturu prezentacije."
+        },
+        {
+          "title": "Meine persönlichen Erfahrungen",
+          "text": "Berichten Sie von Ihrer Situation oder einem Erlebnis im Zusammenhang mit dem Thema.",
+          "sr": "Ispričajte svoje iskustvo ili doživljaj povezan sa temom."
+        },
+        {
+          "title": "Situation in meinem Heimatland",
+          "text": "Berichten Sie von der Situation in Ihrem Heimatland und geben Sie Beispiele.",
+          "sr": "Opišite situaciju u svojoj zemlji i navedite primere."
+        },
+        {
+          "title": "Vor- und Nachteile & Meine Meinung",
+          "text": "Nennen Sie die Vor- und Nachteile und sagen Sie dazu Ihre Meinung. Geben Sie auch Beispiele.",
+          "sr": "Navedite prednosti i nedostatke, svoje mišljenje i primere."
+        },
+        {
+          "title": "Abschluss & Dank",
+          "text": "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörerinnen und Zuhörern.",
+          "sr": "Završite prezentaciju i zahvalite slušaocima."
+        }
+      ]
+    },
+    "part3": {
+      "title": "Über ein Thema sprechen",
+      "afterOwn": "Reagieren Sie auf die Rückmeldung und auf Fragen der Gesprächspartnerin/des Gesprächspartners und der/des Prüfenden.",
+      "afterPartner": [
+        "Geben Sie eine Rückmeldung zur Präsentation Ihrer Partnerin/Ihres Partners (z. B. wie Ihnen die Präsentation gefallen hat, was für Sie neu oder besonders interessant war usw.).",
+        "Stellen Sie auch eine Frage zur Präsentation Ihrer Partnerin/Ihres Partners."
+      ],
+      "sr": "Posle svoje prezentacije odgovorite na komentare i pitanja partnera i ispitivača. Posle partnerove prezentacije recite svoje mišljenje o njoj i postavite jedno pitanje."
+    },
+    "durations": [
+      180,
+      180,
+      120
+    ]
+  },
+  "source": "Zertifikat B1 neu · ISBN 978-3-19-041868-8 · © 2014 Hueber Verlag · user-supplied practice material (Modelltest 4)"
+}
