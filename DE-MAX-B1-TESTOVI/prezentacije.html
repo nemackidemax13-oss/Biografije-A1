@@ -34,6 +34,55 @@ main>header{flex:none}
 .tools button,.mail-buttons button{font-size:13px}
 @media(max-height:500px){#home .folder{gap:5px;padding:7px}#home .folder-head{flex-direction:row;gap:9px}#home .folder-icon{width:43px;height:43px;border-radius:11px}#home .folder-title strong{font-size:19px}#home .folder-title small{font-size:10px}#home .folder-action{padding:6px;font-size:12px}#home .folder .count{font-size:10px}}
 @media(max-height:430px){#home.home{min-height:260px;flex:auto}#home .prep{grid-template-rows:repeat(2,minmax(112px,1fr))}#home .folder{min-height:112px}}
+
+/* V5 — content-sized rows: long German headings and Serbian translations never overlap */
+#library,#mailList{min-height:0;overflow:hidden}
+#library>.topbar,#library>.section-title,#library>.search,#library>.foot,
+#mailList>.topbar,#mailList>.section-title,#mailList>.mail-tabs,#mailList>.search,#mailList>.foot{flex:0 0 auto}
+#topics,#mailTopics{
+  flex:1 1 0;min-height:0;max-height:none;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-auto-rows:max-content;align-content:start;align-items:stretch;
+  gap:9px;padding:3px 2px 9px;
+  overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;
+  scroll-padding:4px;box-sizing:border-box;
+}
+#topics>.topic,#mailTopics>.topic{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-width:0;min-height:104px;width:100%;height:auto;max-height:none;
+  box-sizing:border-box;margin:0;padding:11px 8px;gap:5px;
+  white-space:normal;text-align:center;overflow:visible;
+  border-radius:13px;animation:none;transform:none;
+}
+#topics>.topic>*,#mailTopics>.topic>*{
+  display:block;position:static;flex:0 0 auto;min-width:0;max-width:100%;
+  width:100%;height:auto;margin:0;padding:0;
+  white-space:normal;overflow-wrap:anywhere;word-break:normal;
+}
+#topics>.topic>.num,#mailTopics>.topic>.num{
+  font-size:11px;line-height:1.25;font-weight:850;
+}
+#topics>.topic>strong,#mailTopics>.topic>strong{
+  font-size:clamp(13px,3.6vw,17px);line-height:1.24;font-weight:800;
+  hyphens:auto;
+}
+#topics>.topic>.sr-title,#mailTopics>.topic>.sr-title{
+  font-size:clamp(10px,2.8vw,13px);line-height:1.3;font-weight:600;
+  color:#be2941!important;
+}
+#topics>.topic:active,#mailTopics>.topic:active{transform:scale(.985)}
+#topics>.empty,#mailTopics>.empty{grid-column:1/-1}
+@media(max-width:520px){
+  #topics,#mailTopics{gap:7px;padding:3px 1px 8px}
+  #topics>.topic,#mailTopics>.topic{min-height:92px;padding:9px 6px;gap:4px}
+  #topics>.topic>strong,#mailTopics>.topic>strong{font-size:clamp(12px,3.5vw,16px)}
+  #topics>.topic>.sr-title,#mailTopics>.topic>.sr-title{font-size:clamp(10px,2.7vw,12px)}
+}
+@media(max-width:300px){#topics,#mailTopics{grid-template-columns:minmax(0,1fr)}}
+@media(max-height:430px){
+  #library,#mailList{overflow:visible}
+  #topics,#mailTopics{flex:auto;max-height:65vh}
+}
 </style></head><body><main>
 <header><h1>DE-MAX TUTIN</h1></header>
 <section id="home" class="home"><h2 class="section-title">Priprema za ispit</h2>
@@ -59,7 +108,7 @@ function txt(v){return String(v||"").toLocaleLowerCase("sr")}
 function match(q,...v){return !q||v.some(x=>txt(x).includes(q))}
 function findTopics(){const q=txt($("search").value.trim());return data.filter(t=>match(q,t.title,titles[t.id-1])||String(t.id)===q||String(t.id).padStart(2,"0")===q)}
 function findMail(){const q=txt($("mailSearch").value.trim());return tasks.filter(t=>t.aufgabe===group&&(match(q,t.title_de,t.title_sr,t.id)||String(t.number)===q||String(t.number).padStart(2,"0")===q))}
-function card(num,title,sr,fn,complete=false){const b=document.createElement("button");b.className="topic"+(complete?" done":"");const a=document.createElement("span");a.className="num";a.textContent=num;const c=document.createElement("strong");c.textContent=title;const d=document.createElement("small");d.className="sr-title";d.textContent=sr||"";b.append(a,c,d);b.onclick=fn;return b}
+function card(num,title,sr,fn,complete=false){const b=document.createElement("button");b.className="topic"+(complete?" done":"");const a=document.createElement("span");a.className="num";a.textContent=num;const c=document.createElement("strong");c.textContent=title;c.lang="de";const d=document.createElement("small");d.className="sr-title";d.textContent=sr||"";b.append(a,c,d);b.onclick=fn;return b}
 function paginate(list,p,prev,next){const max=Math.max(1,Math.ceil(list.length/PAGE));p=Math.max(0,Math.min(p,max-1));$(prev).disabled=p===0;$(next).disabled=p>=max-1;return {p,max,items:list.slice(p*PAGE,(p+1)*PAGE)}}
 function renderTopics(){if(!data.length)return;const list=findTopics(),pg=paginate(list,tp,"topicPagePrev","topicPageNext");tp=pg.p;$("topics").replaceChildren();for(const t of pg.items)$("topics").append(card("THEMA "+String(t.id).padStart(2,"0")+(done[t.id]?" · ✓":""),t.title,titles[t.id-1],()=>openTopic(t),!!done[t.id]));if(!list.length)$("topics").textContent="Nema rezultata.";$("heading").textContent="Sve B1 teme ("+list.length+")";$("status").textContent="Strana "+(tp+1)+" / "+pg.max+" · "+Object.keys(done).filter(k=>done[k]).length+" / 91 završeno";$("topics").scrollTop=0}
 function openTopic(t){current=t;idx=0;view("reader");$("title").textContent=String(t.id).padStart(2,"0")+". "+t.title;$("titleSR").textContent=titles[t.id-1];const i=data.findIndex(x=>x.id===t.id);$("topicPosition").textContent="Tema "+(i+1)+" / "+data.length;$("topicPrev").disabled=i===0;$("topicNext").disabled=i===data.length-1;renderSlide()}
