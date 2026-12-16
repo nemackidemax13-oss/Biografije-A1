@@ -3742,6 +3742,33 @@ async function selectA1Worker(){
   throw error;
  }finally{clearTimeout(timeout);}
 }
+const deMaxBridgeEnabled=new URLSearchParams(location.search).get('deMaxBridge')==='1';
+let deMaxParentOrigin='';
+const deMaxPendingGrades=new Map();
+function createDeMaxRequestId(){if(typeof crypto.randomUUID==='function')return crypto.randomUUID();const b=crypto.getRandomValues(new Uint8Array(16));b[6]=(b[6]&15)|64;b[8]=(b[8]&63)|128;const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20)}
+if(deMaxBridgeEnabled&&window.parent!==window){
+ window.addEventListener('message',event=>{
+  if(event.source!==window.parent||!event.data||typeof event.data!=='object')return;
+  const message=event.data;
+  if(message.type==='DEMAX_A1_EMAIL_BRIDGE_INIT'){
+   if(typeof message.parentOrigin==='string'&&event.origin===message.parentOrigin)deMaxParentOrigin=event.origin;
+   return;
+  }
+  if(!deMaxParentOrigin||event.origin!==deMaxParentOrigin||message.type!=='DEMAX_A1_EMAIL_GRADE_RESULT')return;
+  const pending=deMaxPendingGrades.get(message.requestId);
+  if(!pending)return;
+  clearTimeout(pending.timer);deMaxPendingGrades.delete(message.requestId);
+  pending.resolve({ok:message.ok===true,status:Number(message.status)||502,payload:message.ok===true?message.workerResult:{error:String(message.error||'Provera mejla trenutno nije dostupna.')}});
+ });
+}
+function requestDeMaxGrade(request){
+ if(!deMaxBridgeEnabled||window.parent===window||!deMaxParentOrigin)throw Error('Veza sa De-Max nije spremna. Osveži stranicu i pokušaj ponovo.');
+ return new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>{deMaxPendingGrades.delete(request.requestId);reject(Error('De-Max nije odgovorio na vreme. Sačekaj i pokušaj ponovo.'))},70000);
+  deMaxPendingGrades.set(request.requestId,{resolve,reject,timer});
+  window.parent.postMessage(request,deMaxParentOrigin);
+ });
+}
 const STORAGE='demax_a1_mail_practice_v3';
 let saved={drafts:{},endpoint:'',results:{},completed:{},current:0};
 try{const v=JSON.parse(localStorage.getItem(STORAGE)||'null');if(v&&typeof v==='object')saved={...saved,...v}}catch{}
@@ -4304,24 +4331,24 @@ $('check').onclick=async()=>{
  button.disabled=true;button.textContent='Provera…';
  window.a1CheckLocalEffect?.(button);
  try {
-  if(!WORKER_READY)throw Error('Cloudflare OpenAI server nije podešen.');
-  const activeApiUrl=await selectA1Worker();
-  if(idx>=35){
+  if(!deMaxBridgeEnabled&&!WORKER_READY)throw Error('Cloudflare OpenAI server nije podešen.');
+  const activeApiUrl=deMaxBridgeEnabled?'':await selectA1Worker();
+  if(!deMaxBridgeEnabled&&idx>=35){
    const health=await fetch(SERVER_BASE+'/health',{cache:'no-store'}).then(r=>r.json());
    if(Number(health.tasks)<50||!Number.isFinite(Number(health.tasks)))throw Error('Za nove mejlove 36–50 potrebno je objaviti novi Worker mejlovia1 sa GitHub-a (src/email-worker.js). Prvih 35 i dalje radi.');
   }
-  const controller=new AbortController();
-  const timer=setTimeout(()=>controller.abort(),65000);
-  let response;
-  try {
-   response=await fetch(activeApiUrl,{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({mailIndex:idx,answer:answerText}),
-    signal:controller.signal
-   });
-  } finally {clearTimeout(timer)}
-  const payload=await response.json().catch(()=>({}));
+  let response,payload;
+  if(deMaxBridgeEnabled){
+   const bridged=await requestDeMaxGrade({type:'DEMAX_A1_EMAIL_GRADE_REQUEST',requestId:createDeMaxRequestId(),mailIndex:idx,answer:answerText,taskFingerprint:fingerprintOpenMail(idx)});
+   response={ok:bridged.ok,status:bridged.status};payload=bridged.payload;
+  }else{
+   const controller=new AbortController();
+   const timer=setTimeout(()=>controller.abort(),65000);
+   try{
+    response=await fetch(activeApiUrl,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mailIndex:idx,answer:answerText}),signal:controller.signal});
+   }finally{clearTimeout(timer)}
+   payload=await response.json().catch(()=>({}));
+  }
   if(!response.ok){
    let problem=typeof payload.error==='string'?payload.error:'';
    if(response.status===404)problem=problem||'Cloudflare nema objavljenu /api/check-email rutu. Objavi Worker iz GitHuba.';
@@ -4332,7 +4359,7 @@ $('check').onclick=async()=>{
   }
   // Razdvojena provera: stara verzija Workera i nepotpun odgovor nisu isti kvar.
   const requiredVersion=A1_REQUIRED_WORKER_VERSION;
-  const serverName=new URL(activeApiUrl).host;
+  const serverName=deMaxBridgeEnabled?'De-Max API / mejlovia1 Worker':new URL(activeApiUrl).host;
   const returnedVersion=String(payload.verificationVersion||'nije prijavljena').slice(0,100);
   if(payload.verificationVersion!==requiredVersion){
     throw Error('Cloudflare server '+serverName+' vratio je verziju „'+returnedVersion+'“, a aplikacija očekuje „'+requiredVersion+'“. Novi Worker je upisan u GitHub, ali za ovaj server mora biti objavljen i u Cloudflare → Workers & Pages → mejlovia1 → Deploy.');
@@ -4371,7 +4398,7 @@ $('check').onclick=async()=>{
  }catch(err){
   let reason=err?.message||'Nepoznata greška.';
   if(err?.name==='AbortError')reason='Cloudflare/OpenAI nije odgovorio na vreme. Proveri server i pokušaj ponovo.';
-  else if(err instanceof TypeError)reason='Nema veze sa Cloudflare Workerom. Proveri objavljivanje i CORS dozvole.';
+  else if(err instanceof TypeError)reason=deMaxBridgeEnabled?'Nema veze sa De-Max serverom. Proveri prijavu i pokušaj ponovo.':'Nema veze sa Cloudflare Workerom. Proveri objavljivanje i CORS dozvole.';
   if(current===idx&&$('answer').value===answerText){
    delete saved.results[idx];
    delete saved.completed[idx];
