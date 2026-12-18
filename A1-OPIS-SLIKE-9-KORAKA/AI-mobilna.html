@@ -1,0 +1,1636 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" content="#f3f7fd">
+<title>Opis slike • De-Max A1</title>
+<style>
+:root{
+ --ink:#142f54;--quiet:#526b87;--line:#dce5f2;--brand:#215adb;--soft:#edf4ff;
+ --ok:#0a815a;--red:#c42a46;--edge:clamp(8px,1.55vw,24px);--gap:clamp(8px,1.35vw,20px);
+ font-family:Inter,"Segoe UI",system-ui,sans-serif;color:var(--ink);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{background:#eff4fb;background:linear-gradient(160deg,#f3f7fd 0%,#e9f1fd 100%)}
+[hidden]{display:none!important}
+h1,h2,p{margin:0}
+button{font:inherit;cursor:pointer;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ color:var(--ink);font-weight:650;font-size:15px;line-height:1.24;background:white;border:1px solid var(--line);
+ min-height:42px;border-radius:11px;padding:7px 14px;touch-action:manipulation;transition:background-color .16s,box-shadow .16s,filter .16s}
+button:disabled{cursor:default;opacity:.43}
+@media(hover:hover){button:enabled:hover{filter:brightness(.965);box-shadow:0 2px 5px #14336010}}
+button:enabled:active{filter:brightness(.91)}
+:focus-visible{outline:3px solid #efa525;outline-offset:1px}
+.icon{flex:none;width:1.3em;height:1.3em;stroke:currentColor;stroke-width:1.95;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.app{position:relative;height:100vh;height:100dvh;max-width:1600px;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);margin:auto;display:flex;flex-direction:column;container-type:inline-size}
+.bar{background:#fff;display:flex;align-items:center;gap:20px;padding:0 var(--edge);height:clamp(56px,8.7dvh,78px);flex:none}
+body:before{pointer-events:none;position:absolute;content:"";top:0;width:100%;height:calc(clamp(56px,8.7dvh,78px) + env(safe-area-inset-top));background:white;box-shadow:0 1px 0 #dce5f2}
+.brand{color:#da2347;font-weight:950;letter-spacing:-1px;font-size:27px;font-style:italic;display:flex;align-items:center;gap:9px;line-height:1}
+.brand b{color:var(--brand);background:#e9f1ff;letter-spacing:0;font-style:normal;font-weight:800;font-size:15px;border-radius:8px;padding:6px 8px}
+h1{font-size:20px;letter-spacing:-.5px;line-height:1.35;padding-left:20px;border-left:1px solid #ccd8e8}
+#layoutSwitch{margin-left:auto;font-size:14px;color:#264974;min-height:39px}
+#layoutSwitch[aria-pressed=true]{background:var(--soft);color:var(--brand);border-color:#cbdcff}
+#layoutSwitch[aria-pressed=false] .pc,#layoutSwitch[aria-pressed=true] .phone{display:none}
+@media(max-width:799px){#layoutSwitch{display:none}}
+@media(min-width:800px){.app.compact{width:500px;box-shadow:0 2px 32px #19376817;background:#f4f8fe}}
+#journeyProgress{height:3px;flex:none;visibility:hidden}
+.study-page #journeyProgress{visibility:visible}
+#journeyFill{height:100%;background:var(--brand);transition:width .3s ease-out}
+.workspace{flex:1;min-height:0;padding:var(--gap) var(--edge);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:var(--gap)}
+.screen{display:none;min-width:0;min-height:0}
+.screen.active{display:flex;flex-direction:column;gap:10px}
+.app:not(.ready) .workspace{display:flex;overflow:auto}
+.app:not(.ready) #screen0{width:min(100%,840px);margin:auto;min-height:min-content}
+#welcome,.study-page .screen.active,#viewer{
+ background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 5px 22px #20396509,0 2px 5px #20396505
+}
+#welcome{padding:clamp(12px,2vw,24px);box-shadow:0 12px 44px #213e6810,0 3px 10px #23487906}
+.dropArea{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;cursor:pointer;
+ border:2px dashed #a7c5f6;border-radius:15px;background:#f6faff;padding:clamp(20px,4dvh,50px) 14px clamp(24px,5.5dvh,56px);
+ transition:background .18s,border-color .18s}
+@media(hover:hover){.dropArea:hover{border-color:#6292ea;background:#f0f6ff}}
+.dropArea.over{background:#e7f2ff;border-color:var(--brand)}
+.postcard{width:min(80%,320px);height:clamp(94px,24dvh,190px);margin-bottom:clamp(5px,1.4dvh,14px)}
+#uploadHeading{font-size:clamp(26px,3.8vw,35px);line-height:1.2;letter-spacing:-1px;font-weight:760}
+.lead{color:var(--quiet);font-size:17px;margin-top:10px;line-height:1.5;text-wrap:balance}
+.mobileText{display:none}
+.primary{background:var(--brand);border:none;color:white;font-size:17px;padding:0 30px;min-height:52px;box-shadow:0 4px 10px #134acf24}
+#pick{margin:clamp(18px,3.7dvh,32px) 0 13px;gap:11px}
+.formats{color:#586f8b;font-size:13px}
+.path,.path span{display:flex;align-items:center;justify-content:center}
+.path{margin:clamp(16px,3.4dvh,32px) 0 4px;gap:clamp(12px,2.5vw,40px);color:#354f70;font-size:15px;font-weight:600}
+.path span{gap:9px;text-align:center}
+.path .next{color:#9aafc8;width:16px}
+.path span .icon{color:var(--brand);width:22px;height:22px}
+.path .talk{color:#078268!important}.path .book{color:#7858ce!important}
+.status{text-align:center;color:var(--quiet);line-height:1.35;font-size:14px}
+.status.error{color:var(--red);font-weight:600;overflow:auto;overflow-wrap:anywhere;max-height:13dvh}
+.status:empty,.ready #welcome,.app:not(.ready) .upload-footer,.ai-waiting .upload-footer,.ai-waiting #status,.generation-locked,#screen0:has(#resumeAfterGeneration:not([hidden])) #analyze{display:none}
+#aiWait{font-weight:650;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px 0;min-height:50px}
+.spinner{width:26px;height:26px;border-radius:50%;border:3px solid #c2d5f7;border-top-color:var(--brand);animation:turn .85s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+#photoSlot,#viewer{min-height:0;min-width:0}
+#viewer{display:flex;height:100%;flex-direction:column;overflow:hidden}
+#stage{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;
+ -webkit-touch-callout:none;cursor:zoom-in;background:#e3ebf6;overscroll-behavior:contain;outline-offset:-4px}
+#photo{position:absolute;left:50%;top:50%;max-width:none;max-height:none;pointer-events:none;transform-origin:center;user-select:none;-webkit-user-drag:none}
+#viewer.magnified #stage{cursor:grab}
+#viewer.magnified #stage.dragging{cursor:grabbing}
+#zoomTools,.zoomGroup{display:flex;align-items:center;gap:6px}
+#zoomTools{justify-content:space-between;padding:9px 12px;flex:none}
+#zoomTools button{font-weight:700;border-radius:9px;color:#20457a;font-size:15px}
+.zoomGroup button{width:44px;padding:0}
+#zoomLevel .icon{display:none}
+.magnified #zoomLevel .icon{display:block;width:1em;height:1em}
+.zoomGroup #zoomLevel{width:74px;gap:3px;font-variant-numeric:tabular-nums;background:#f3f7fc;border-color:transparent}
+#viewer.magnified #zoomLevel{color:var(--brand);background:#eaf1ff}
+#zoomTools #expand{color:var(--brand);border-color:#d4e3ff;background:var(--soft)}
+.hint{color:var(--quiet);font-size:14px}
+.touch,.drag,.magnified .mouse,.magnified .touch,#viewer .shrink{display:none}
+.magnified .drag{display:inline}
+@media(pointer:coarse){.mouse,.desktopText{display:none}.touch,.mobileText{display:inline}}
+#lightbox{background:#0b1322;color:white;border:none;outline:none;margin:0;padding:0;overflow:hidden;
+ width:100vw;max-width:none;max-height:none;height:100vh;height:100dvh;
+ padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#lightbox::backdrop{background:#0b1322}
+#lightbox #viewer,#lightbox #stage{background:#0b1322;border:0;border-radius:0}
+#lightbox #viewer .expand{display:none}
+#lightbox #viewer .shrink{display:block}
+#lightbox #zoomTools{max-width:920px;width:100%;align-self:center;padding-block:12px}
+#lightbox #zoomTools button,#closeZoom{color:white;background:#233249;border:1px solid #42516b}
+#closeZoom{position:absolute;z-index:2;top:calc(12px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right));border-radius:50%;width:44px;height:44px;padding:0;box-shadow:0 3px 12px #0003;background:#10223fcc}
+#closeZoom svg{width:25px;height:25px}
+#lightbox .hint{color:#d4e4fd}
+#lightbox:not(:has(.magnified)) #stage{cursor:zoom-in}
+.footer{display:flex;gap:10px;flex:none}
+.footer button{flex:1;min-height:46px}
+.footer .green{background:var(--ok);color:white;border:0;flex:1.65}
+.footer .red{border-color:#f3cbd1;color:#b3233e;background:#fff6f7}
+.upload-footer{max-width:740px;width:100%;align-self:center}
+.upload-footer button{min-height:50px;font-size:16px}
+.study-page .screen.active{padding:clamp(10px,1.2vw,20px);overflow:auto}
+.study-page .lesson-intro.active{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px}
+.lesson-intro h2{font-size:clamp(19px,2vw,26px);letter-spacing:-.55px;line-height:1.2}
+.lesson-intro .footer button{min-width:127px}
+.app.reading .workspace{grid-template-columns:minmax(0,1.2fr) minmax(420px,1fr);grid-template-rows:minmax(0,1fr)}
+.study-page .screen.active:not(.lesson-intro){gap:clamp(7px,1.15dvh,14px)}
+.summary-scroll,.summary-panel,#dialogueScroll,.complete-body,.useful-body{display:flex;flex:1;min-height:0;flex-direction:column;gap:inherit}
+.summary-controls,.dialogue-toolbar,.useful-tools,.complete-audio-controls{display:flex;gap:6px;flex:none}
+.summary-controls button,.dialogue-toolbar button,.useful-tools button,.complete-audio-controls button{flex:1;font-size:14px;padding-inline:4px}
+:is(.summary-controls,.dialogue-toolbar) button:is(.summary-size,.summary-pause,.dialogue-pause,.dialogue-size){flex:.58}
+:is(.summary-pause,.dialogue-pause,.summary-size,.dialogue-size,#usefulPlus,#usefulMinus){background:var(--soft);color:#174683;border-color:transparent}
+:is(.summary-auto,.dialogue-auto,#completeAuto,#usefulAuto){background:var(--ok);color:white;border:0}
+:is(.summary-stop,.dialogue-stop,#usefulStop,#completeAuto[aria-pressed=true]){background:#cc324d;color:white;border:0}
+button[aria-pressed=true]:not(#layoutSwitch,#completeAuto){background:var(--brand);color:white;border-color:var(--brand)}
+:is(.summary-translate,.dialogue-translate){background:#fff3d4;border-color:#fae5ad;color:#755000}
+.summary-label,.complete-title,.useful-title{font-weight:750;font-size:20px;letter-spacing:-.4px;line-height:1.25}
+.summary-label{order:-1}
+.summary-editor-wrap{position:relative;flex:1;min-height:0}
+.summary-editor,.summary-reading,.summary-serbian{
+ position:absolute;inset:0;width:100%;height:100%;resize:none;overflow:auto;overflow-wrap:anywhere;
+ background:#fafcff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;
+ white-space:pre-wrap;font-family:inherit;
+ font-size:calc(18px * var(--summary-scale,1));font-weight:500;line-height:1.56}
+.summary-editor.reading-mode,.with-translation .summary-editor{visibility:hidden}
+.bilingual-sr{color:var(--red);font-size:.91em;margin-top:15px;padding-top:15px;border-top:1px solid #d7e3f3}
+.speech-active{background:#ffe172;color:#2c2a13;border-radius:3px}
+.summary-status{flex:none;color:var(--quiet);font-size:13px;line-height:1.3}
+.summary-status:empty,.dialogue-head-copy .title,#dialogueStatus,.useful-sub,.useful-brand{display:none}
+.dialogue-top{flex:none;display:flex;flex-direction:column;gap:inherit}
+#scene{font-size:16px;line-height:1.35;font-weight:650;overflow:auto;max-height:10dvh;overflow-wrap:anywhere}
+#dialogue,#completeList,#usefulList{display:flex;flex:1;flex-direction:column;min-height:0;overflow:auto;overscroll-behavior:contain}
+#completeList,#usefulList{gap:7px}
+.summary-editor-wrap *,#dialogue,#completeList,#usefulList,.screen{scrollbar-width:thin;scrollbar-color:#cb425a transparent}
+.complete-row,.useful-row,.dialogue-card{display:grid;grid-template-columns:26px minmax(0,1fr) 38px;flex:none;align-items:center;gap:10px;
+ border-radius:12px;border:1px solid #dcebe5;background:#f5fbf8;padding:10px 9px;overflow-wrap:anywhere}
+.dialogue-card{margin-bottom:7px}
+.dialogue-card:nth-child(odd){background:#f2f7ff;border-color:#dce6f7}
+.complete-number,.useful-number,.dialogue-role{display:grid;place-items:center;border-radius:50%;background:var(--ok);color:white;font-size:13px;font-weight:700;width:26px;height:26px}
+.role-a{background:var(--brand)}
+.complete-de,.useful-de,.de{font-size:calc(17px * var(--dialogue-font-scale,var(--useful-scale,1)));font-weight:650;line-height:1.33;color:#09613f}
+.dialogue-card:nth-child(odd) .de{color:#224e9a}
+.complete-sr,.useful-sr,.sr{font-size:calc(15px * var(--dialogue-font-scale,var(--useful-scale,1)));margin-top:4px;line-height:1.3;color:#b12640}
+.hide-translation .sr{display:none}
+.complete-play,.dialogue-play,.useful-play{min-height:38px;padding:0;border-radius:50%;font-size:14px;color:var(--brand)}
+.screen .playing{background:#fff3bf;border-color:#f1c030}
+#usefulRole{font-size:16px!important;text-align:left!important}
+#completePager,#dialoguePager,#usefulPager{display:flex;flex:none;align-items:center;justify-content:space-between;gap:6px;border-radius:9px;background:#f0f5fc;font-size:14px;text-align:center;font-weight:650}
+:is(#completePager,#dialoguePager,#usefulPager) button{min-height:38px;height:100%;width:56px;padding:0;flex:none;color:#1e56bc}
+@container (max-width:1020px){
+ .app.reading .hint{display:none}
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr) minmax(380px,1fr)}
+}
+@container (max-width:799px){
+ .bar{gap:12px;padding:0 14px}
+ .brand{font-size:22px;gap:6px}.brand b{font-size:13px;padding:5px 6px}
+ h1{font-size:17px;padding-left:12px}
+ #layoutSwitch{font-size:12px;min-height:35px;padding:5px 9px;gap:4px}
+ #welcome{padding:12px}
+ .dropArea{padding-inline:6px}
+ .lead{font-size:15px}
+ .path{font-size:13px;gap:8px;justify-content:space-evenly}
+ .path span{flex-direction:column;gap:6px}
+ .path span .icon{width:23px;height:23px}
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,38%) minmax(0,1fr)}
+ .study-page .screen.active{padding:9px;gap:8px}
+ .study-page .lesson-intro.active{display:flex;gap:10px;text-align:center}
+ .intro-footer{width:100%}
+ .lesson-intro .footer button{min-width:0}
+ .summary-label,.complete-title,.useful-title{font-size:17px}
+ .summary-editor,.summary-reading,.summary-serbian{padding:10px;font-size:calc(16px * var(--summary-scale,1));line-height:1.43}
+ .complete-de,.useful-de,.de{font-size:calc(15px * var(--dialogue-font-scale,var(--useful-scale,1)))}
+ .complete-sr,.useful-sr,.sr{font-size:calc(13px * var(--dialogue-font-scale,var(--useful-scale,1)))}
+ .complete-row,.useful-row,.dialogue-card{grid-template-columns:23px minmax(0,1fr) 34px;gap:7px;padding:6px}
+ .complete-number,.useful-number,.dialogue-role{width:23px;height:23px;font-size:12px}
+ .complete-play,.dialogue-play,.useful-play{min-height:34px}
+ .footer button{min-height:42px;font-size:14px;padding:6px}
+ .upload-footer button{min-height:48px;gap:5px}
+ .summary-controls,.dialogue-toolbar,.useful-tools,.complete-audio-controls{gap:4px}
+ .summary-controls button,.dialogue-toolbar button,.useful-tools button,.complete-audio-controls button{font-size:13px;min-height:38px;border-radius:8px;padding:4px 1px}
+ #scene,#usefulRole{font-size:14px!important}
+ #zoomTools{padding:5px 7px}
+ #zoomTools button{min-height:38px}
+ #completePager,#dialoguePager,#usefulPager{font-size:13px}
+ :is(#completePager,#dialoguePager,#usefulPager) button{min-height:34px}
+}
+@container (max-width:600px){
+ .workspace{padding:6px;gap:7px}
+ #welcome,.screen.active,#viewer,.study-page .screen.active{border-radius:15px}
+ .hint{display:none}
+ .postcard{width:min(87%,270px)}
+ #uploadHeading{font-size:25px}
+ .lead{max-width:260px}
+ .formats,.path{font-size:12px}
+ .path{gap:4px}
+ .footer{gap:6px}
+ .summary-status{font-size:12px}
+}
+@container (max-width:390px){
+ .screen .footer button{font-size:13px}
+ .screen .upload-footer button{font-size:12px}
+ .summary-controls button,.dialogue-toolbar button{font-size:11.5px}
+ .path{font-size:11px}
+ .path .next{width:11px}
+ .upload-footer .icon{display:none}
+ #zoomTools button{font-size:14px;padding-inline:7px}
+ .summary-label,.complete-title,.useful-title{font-size:16px}
+}
+@media(max-width:600px){#lightbox .hint{display:none}#lightbox #zoomTools{padding:7px}}
+@media(max-height:700px){
+ .bar{height:46px}body:before{height:calc(46px + env(safe-area-inset-top))}
+ .app.reading .workspace{gap:6px;padding-block:5px}
+ .app.reading #zoomTools{padding-block:4px}
+ .app.reading #zoomTools button{min-height:34px}
+ .study-page .screen.active:not(.lesson-intro){padding:6px;gap:5px}
+ .summary-controls button,.dialogue-toolbar button,.useful-tools button,.complete-audio-controls button{min-height:33px}
+ .footer button{min-height:38px}
+ .summary-label,.complete-title,.useful-title{font-size:16px}
+ #scene{font-size:13px!important}
+ .complete-row,.useful-row,.dialogue-card{padding-block:4px}
+ .dropArea{padding:14px}
+ #welcome{padding:10px}
+ .lead{margin-top:5px}
+ .postcard{height:clamp(82px,21dvh,135px);margin:0}
+ #pick{min-height:44px;margin:15px 0 10px}
+}
+@media(max-height:539px){
+ .app.ready .bar,.app.ready #journeyProgress{display:none}
+ .app.ready .workspace{background:#eff4fb}
+ .app:not(.ready) .bar{height:42px}
+ .app:not(.ready) .workspace{padding:6px}
+ #welcome{padding:7px}
+ .dropArea{display:grid;grid-template-columns:40% 60%;justify-items:center;padding:14px}
+ .postcard{grid-area:1 / 1 / 5;width:100%;height:auto;max-height:43dvh}
+ #uploadHeading{font-size:22px}
+ .lead{font-size:14px}
+ .path{margin:10px 0 2px;font-size:12px}
+ .path span{flex-direction:row}
+ .formats{font-size:12px}
+ #layoutSwitch{display:none}
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr) minmax(min(52%,385px),1.1fr);grid-template-rows:minmax(0,1fr)}
+ .app.reading .screen.active:not(.lesson-intro){padding:5px;gap:4px}
+ .app.reading #zoomTools .hint,.app.reading #expand span{display:none}
+ .app.reading #expand{padding-inline:7px}
+ .app.reading #zoomTools{padding-inline:3px}
+ .app.reading #zoomLevel{width:60px;padding:0}
+ .app.reading .zoomGroup button{width:36px}
+ .app.reading #zoomTools button{font-size:13px}
+ .app.reading .zoomGroup{gap:3px}
+ .app.reading .summary-label{display:none}
+ .footer button{min-height:34px;font-size:13px}
+ .study-page .lesson-intro.active{display:grid;grid-template-columns:1fr 45%;text-align:left}
+ .lesson-intro h2{font-size:16px}
+ .lesson-intro .footer button{min-width:0}
+ .app.reading #completeList,.app.reading #dialogue,.app.reading #usefulList,.app.reading .summary-editor-wrap{min-height:65px}
+ .screen .summary-controls button,.screen .dialogue-toolbar button{font-size:11px;min-height:31px}
+ .upload-footer button{min-height:38px}
+ .hint{display:none}
+}
+@media(max-width:550px) and (max-height:539px){
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:30% minmax(0,1fr)}
+ .dropArea{display:flex}
+ .postcard{height:70px}
+ .path{display:none}
+ .study-page .lesson-intro.active{display:flex;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.spinner{animation-duration:2s}}
+
+#lightbox #zoomTools #zoomLevel{color:white;background:#233249}
+#lightbox #zoomTools #zoomLevel .icon{color:#99bdff}
+#zoomTools #zoomLevel{padding:0}
+@media(max-width:359px){#lightbox #expand{font-size:13px;gap:5px;padding-inline:8px}#lightbox .zoomGroup{gap:3px}}
+@media(min-height:701px) and (max-width:600px){
+ .bar{height:55px}
+ body:before{height:calc(55px + env(safe-area-inset-top))}
+}
+@media(max-height:539px) and (max-width:800px){
+ .app.reading .workspace{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}
+}
+@media(max-height:539px) and (max-width:550px){
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:800px) and (max-height:539px){
+ .app.compact{width:auto}
+}
+
+#mobileHint{display:none}
+@media(pointer:coarse) and (min-height:550px) and (max-width:799px){
+ .ready #screen0:not(.ai-waiting):has(#status:empty) #mobileHint{display:block;font-size:13px;text-align:center;color:var(--quiet);text-wrap:balance}
+}
+/* Give portrait tablets the full screen width for the photo. */
+@media(orientation:portrait) and (min-width:800px) and (max-width:1100px){
+ .app.reading .workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,43%) minmax(0,1fr)}
+ .app.compact{width:auto}
+ #layoutSwitch{display:none}
+ .app.reading .hint{display:block}
+}
+@media(max-width:359px){
+ .summary-controls button,.dialogue-toolbar button{font-size:11px}
+ .upload-footer button{padding-inline:4px}
+}
+@media(min-width:360px) and (max-width:600px){
+ .upload-footer button{font-size:13px}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-pc" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="i-picture" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.65"/><path d="M3 17l5-5 4 4 5-6 4 4"/></symbol>
+  <symbol id="i-desc" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM7.5 8h9M7.5 12h9M7.5 16h5"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M3 16l.1-11A2 2 0 0 1 5 3h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7l-4 3Zm5 1a2 2 0 0 0 2 2h7l4 3V10"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-7-2-10-1v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+  <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6m0 6h-6v6M9 21v-6H3"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3.5 4v6H10M4 10a8.5 8.5 0 1 1 1.5 8"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ </defs>
+</svg>
+<main class="app" data-page="0">
+ <header class="bar">
+  <div class="brand">De-Max <b>A1</b></div>
+  <h1>Opis slike</h1>
+  <button id="layoutSwitch" aria-pressed="false" title="Promeni raspored slike i teksta">
+   <svg class="icon phone" aria-hidden="true"><use href="#i-phone"/></svg> <svg class="icon pc" aria-hidden="true"><use href="#i-pc"/></svg> <span>Mobilni prikaz</span>
+  </button>
+ </header>
+ <div id="journeyProgress" role="progressbar" aria-label="Napredak vežbe" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="journeyFill"></div></div>
+ <div class="workspace">
+  <div id="photoSlot" hidden>
+   <div id="viewer">
+    <div id="stage" role="group" aria-label="Fotografija. Koristi plus i minus za zumiranje, strelice za pomeranje, nulu za početni prikaz i Enter za ceo ekran." tabindex="0">
+     <img id="photo" draggable="false" alt="Fotografija za opis">
+    </div>
+    <div id="zoomTools" role="group" aria-label="Veličina slike">
+     <div class="zoomGroup">
+      <button id="zoomOut" title="Umanji sliku (−)" aria-label="Umanji sliku"><svg class="icon minus" aria-hidden="true"><use href="#i-minus"/></svg></button>
+      <button id="zoomLevel" title="Vrati celu sliku (0)" aria-label="Vrati celu sliku"><svg class="icon reset" aria-hidden="true"><use href="#i-reset"/></svg><span id="zoomValue">100%</span></button>
+      <button id="zoomIn" title="Uvećaj sliku (+)" aria-label="Uvećaj sliku"><svg class="icon plus" aria-hidden="true"><use href="#i-plus"/></svg></button>
+     </div>
+     <div class="hint" aria-hidden="true"><span class="mouse">Zumiraj točkićem miša</span><span class="touch">Raširi sliku prstima</span><span class="drag">Prevuci za pomeranje</span></div>
+     <button id="expand" aria-haspopup="dialog" aria-label="Prikaži sliku preko celog ekrana"><svg class="icon expand" aria-hidden="true"><use href="#i-expand"/></svg> <svg class="icon shrink" aria-hidden="true"><use href="#i-shrink"/></svg> <span>Ceo ekran</span></button>
+    </div>
+   </div>
+  </div>
+  <section class="screen active" id="screen0">
+   <div id="welcome">
+    <div class="dropArea" id="dropArea">
+     <svg class="postcard" aria-hidden="true" viewBox="0 0 320 190" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="sky" x1="0" x2=".2" y2="1"><stop stop-color="#6ebcfc"/><stop offset=".94" stop-color="#e6f6ff"/></linearGradient>
+  <linearGradient id="lake" x1="0" x2="0" y2="1"><stop stop-color="#88dfe7"/><stop offset="1" stop-color="#279ed1"/></linearGradient>
+  <clipPath id="frame"><rect x="70" y="31" width="178" height="116" rx="7"/></clipPath>
+  <path id="spruce" d="M0 0l-5 13h2l-5 10h4l-6 11H10L4 23h4L3 13h2Z"/>
+ </defs>
+ <path d="M28 117Q0 43 98 43C149 43 223-8 277 48s-6 116-58 117C130 163 53 180 28 117Z" fill="#e1edff"/>
+ <g fill="#fab642"><path d="M47 37q1 11 10 12-9 2-10 12-2-10-10-12 8-1 10-12Z"/><circle cx="271" cy="103" r="3"/></g>
+ <g fill="#709eef"><circle cx="52" cy="144" r="3.4"/><path d="M288 64q1 9 8 10-7 1-8 10-2-9-8-10 6-1 8-10Z"/></g>
+ <g style="filter:drop-shadow(1px 5px 5px #27488224)">
+  <g transform="rotate(9 160 89)"><rect x="66" y="22" width="196" height="134" fill="#fff" rx="12"/><rect x="74" y="30" width="180" height="118" fill="#a2bfff" rx="6"/></g>
+  <g transform="rotate(-6 160 89)">
+   <rect x="61" y="22" width="196" height="139" fill="#fff" rx="14"/>
+   <g clip-path="url(#frame)">
+    <rect x="70" y="31" width="178" height="116" fill="url(#sky)"/>
+    <circle cx="202" cy="61" r="17" fill="#ffcf52"/>
+    <path d="M81 61q3-8 11-7c3-14 21-13 24 0q8-2 12 7zm137-13q2-5 8-5 6-11 14 0 6-1 10 5z" fill="#fff" opacity=".9"/>
+    <path d="M70 104 99 81l9 5 42-40 29 30 9-5 26 21 28-28 16 18v44H68" fill="#588aca"/>
+    <path d="m149 46 30 30-11 13-24-18z" fill="#3865ac"/>
+    <path d="M123 72l27-26 26 27-16-8 1 7-12-9-9 8-2-6z" fill="white"/>
+    <path d="m168 111 42-36 13 12 24-14 5 37Z" fill="#5278b5"/>
+    <path d="M69 79Q95 81 118 96L147 114H69M252 84Q206 87 171 112H252" fill="#138c85"/>
+    <path d="M68 99q40-6 89 13l-5 5-85-3m130-8q36-9 57-9v16l-67-1" fill="#85c967"/>
+    <rect x="68" y="112" width="185" height="39" fill="url(#lake)"/>
+    <path d="M144 119h40m-55 7h25m9 6h17m12-10h12m-76 15h12" fill="none" stroke="#cbf8ff" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M63 111q39 0 73 16l-25 3 31 16-68 10zm131 42q20-15 70-24v21" fill="#117c77"/>
+    <path d="M102 104v15h24v-15l-12-11Z" fill="#fff5d7"/>
+    <path d="M99 105l15-14 15 14h-6l-9-8-9 8Z" fill="#ec594b"/>
+    <path d="M111 119v-10h6v10" fill="#593c50"/>
+    <g fill="#094b68"><use href="#spruce" transform="translate(80 77) scale(1.65)"/><use href="#spruce" x="96" y="95"/><use href="#spruce" transform="translate(237 79) scale(1.65)"/><use href="#spruce" x="218" y="104"/></g>
+    <path d="M69 127q35 9 53 21H66m108 0q32-11 79-11v16" fill="#133c60"/>
+   </g>
+  </g>
+  <circle cx="244" cy="137" r="24" stroke="white" stroke-width="5" fill="#235ee5"/><path d="M244 127v20m-10-10h20" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+ </g>
+</svg>
+
+     <h2 id="uploadHeading">Dodaj fotografiju</h2>
+     <p class="lead"><span class="desktopText">Prevuci sliku ovde ili je izaberi sa uređaja.</span><span class="mobileText">Izaberi sliku iz galerije ili je snimi kamerom.</span></p>
+     <button type="button" id="pick" class="primary"><svg class="icon upload" aria-hidden="true"><use href="#i-upload"/></svg> Izaberi sliku</button>
+     <p class="formats">JPG, PNG ili WebP · do 12 MB</p>
+    </div>
+    <div class="path" aria-label="Sadržaj vežbe">
+     <span><svg class="icon desc" aria-hidden="true"><use href="#i-desc"/></svg> Opis i prevod</span><svg class="icon next" aria-hidden="true"><use href="#i-next"/></svg><span><svg class="icon talk" aria-hidden="true"><use href="#i-talk"/></svg> Dijalog</span><svg class="icon next" aria-hidden="true"><use href="#i-next"/></svg><span><svg class="icon book" aria-hidden="true"><use href="#i-book"/></svg> Važne rečenice</span>
+    </div>
+   </div>
+   <input id="file" type="file" accept="image/*" hidden>
+   <input id="endpoint" type="hidden">
+   <div id="aiWait" hidden role="status"><div class="spinner"></div> Pripremamo opis slike i dijalog…</div>
+   <p id="mobileHint">Raširi sliku prstima ili je dodirni dvaput za uvećanje.</p>
+   <p id="status" class="status" role="status"></p>
+   <div class="footer upload-footer">
+    <button class="upload" id="replace" type="button"><svg class="icon picture" aria-hidden="true"><use href="#i-picture"/></svg> Promeni sliku</button>
+    <button class="action green" id="resumeAfterGeneration" type="button" hidden>Nastavi opis ❯</button>
+    <button class="action green" id="analyze" disabled>Automatski opiši sliku ❯</button>
+   </div>
+  </section>
+  <section class="screen" id="screen1"><div class="scroll summary-scroll"><div class="panel summary-panel">
+ <div class="summary-controls" role="group" aria-label="Slušanje, prevod i veličina celog opisa">
+  <button type="button" id="summaryAuto" class="summary-auto" aria-pressed="false" title="Slušaj kompletan opis">▶ Auto</button>
+  <button type="button" id="summaryPause" class="summary-pause" title="Pauziraj ili nastavi slušanje">Ⅱ</button>
+  <button type="button" id="summaryStop" class="summary-stop" title="Zaustavi slušanje">■ Stop</button>
+  <button type="button" id="summaryTranslate" class="summary-translate" aria-pressed="false">Prevod</button>
+  <button type="button" id="summaryMinus" class="summary-size" title="Smanji tekst" aria-label="Smanji veličinu teksta">A−</button>
+  <button type="button" id="summaryPlus" class="summary-size" title="Uvećaj tekst" aria-label="Uvećaj veličinu teksta">A+</button>
+ </div>
+ <label class="summary-label" for="summaryGerman">Moj opis na nemačkom</label>
+ <div class="summary-editor-wrap"><textarea id="summaryGerman" class="summary-editor" lang="de" spellcheck="false" aria-label="Kompletan opis slike na nemačkom koji možeš uređivati"></textarea><div id="summaryReading" class="summary-reading" lang="de" role="status" aria-label="Označavanje nemačkog teksta tokom izgovora" hidden></div><div id="summarySerbian" class="summary-serbian" lang="sr" hidden aria-label="Srpski prevod kompletnog opisa"></div></div>
+ <p id="summaryStatus" class="summary-status" role="status" aria-live="polite" aria-atomic="true"></p>
+</div></div><div class="footer"><button class="action red" type="button" id="summaryBack" aria-label="Nazad" title="Nazad">❮ Nazad</button><button class="action green" type="button" id="summaryDetail">Kompletan opis ❯</button></div></section>
+<section class="screen lesson-intro" id="screen6" aria-labelledby="introTitle6">
+ <h2 id="introTitle6">Kompletan opis slike</h2>
+ <div class="footer intro-footer"><button class="action red" type="button" id="introBack6">❮ Nazad</button>
+ <button class="action green" type="button" id="introStart6">Započni ❯</button></div>
+</section>
+<section class="screen" id="screen4">
+<div class="complete-body">
+<h2 class="complete-title" id="completeSectionTitle">Uvod</h2>
+
+<div id="completeList" role="region" aria-label="Kompletan opis, rečenice i prevodi"></div>
+<div id="completeAudioControls" class="complete-audio-controls" role="group" aria-label="Brzina i automatsko slušanje kompletnog opisa">
+<button type="button" data-complete-rate="0.45" aria-pressed="false">Sporo</button>
+<button type="button" data-complete-rate="0.83" aria-pressed="true">Normalno</button>
+<button type="button" data-complete-rate="1.05" aria-pressed="false">Brzo</button>
+<button type="button" id="completeAuto" aria-pressed="false" aria-label="Automatsko slušanje od trenutne stranice">▶ Auto</button>
+</div>
+<nav id="completePager" class="complete-pager" aria-label="Stranice kompletnog opisa"><button id="completePrev" type="button" aria-label="Prethodna strana">❮</button><span id="completePageLabel" aria-live="polite"></span><button id="completeNext" type="button" aria-label="Sledeća strana">❯</button></nav>
+</div><div class="footer"><button class="action red" type="button" id="completeBack">❮ Nazad</button><button class="action green" type="button" id="completeDialogue">Dijalog ❯</button></div>
+</section>
+<section class="screen lesson-intro" id="screen7" aria-labelledby="introTitle7">
+ <h2 id="introTitle7">Dijalog prema slici</h2>
+ <div class="footer intro-footer"><button class="action red" type="button" id="introBack7">❮ Nazad</button>
+ <button class="action green" type="button" id="introStart7">Započni ❯</button></div>
+</section>
+<section class="screen" id="screen3"><div class="scroll" id="dialogueScroll"><div class="panel dialogue-top"><div class="dialogue-head-row"><div class="dialogue-head-copy"><h2 class="title">3. Dijalog A i B · Učenici</h2><div id="scene" class="pill">Situacija prema slici</div></div></div><div class="dialogue-toolbar" role="group" aria-label="Slušanje, prevod i veličina teksta"><button class="dialogue-auto" id="readDialogue" type="button" aria-pressed="false">▶ Auto</button><button class="dialogue-pause" id="pauseDialogue" type="button" aria-label="Pauziraj ili nastavi slušanje">Ⅱ</button><button class="dialogue-stop" id="stopDialogue" type="button">■ Stop</button><button class="dialogue-translate" id="translationDialogue" type="button" aria-pressed="false">Prevod</button><button class="dialogue-size" id="dialogueFontMinus" type="button" aria-label="Smanji tekst dijaloga">A−</button><button class="dialogue-size" id="dialogueFontPlus" type="button" aria-label="Uvećaj tekst dijaloga">A+</button></div><p class="muted" id="dialogueStatus" style="text-align:center">Dodirni ▶ uz rečenicu ili uključi Auto.</p></div><div id="dialogue" class="hide-translation" aria-label="Dijalog učenika A i B bez skrolovanja"></div><div class="dialogue-page-nav" id="dialoguePager"><button type="button" id="dialoguePrev" aria-label="Prethodna strana">❮</button><span id="dialoguePageLabel" aria-live="polite"></span><button type="button" id="dialogueNext" aria-label="Sledeća strana">❯</button></div></div><div class="footer"><button class="action red" id="backToDescription">❮ Nazad</button><button class="action green" id="goUseful">Važne rečenice ❯</button></div></section>
+<section class="screen lesson-intro" id="screen9" aria-labelledby="introTitle9">
+ <h2 id="introTitle9">Važne rečenice kod dijaloga</h2>
+ <div class="footer intro-footer"><button class="action red" type="button" id="introBack9">❮ Nazad</button>
+ <button class="action green" type="button" id="introStart9">Započni ❯</button></div>
+</section>
+<section class="screen" id="screen8"><div class="useful-body">
+<div class="useful-brand">De-Max <strong>A1</strong></div><h2 class="useful-title">Važne rečenice</h2><div id="usefulRole" aria-live="polite" style="text-align:center;color:#117740;font:800 14px system-ui;line-height:1.2"></div>
+<p class="useful-sub">A1 rečenice koje možeš koristiti u ovoj situaciji</p>
+<div class="useful-tools"><button type="button" id="usefulAuto">▶ Auto</button><button type="button" id="usefulStop">■ Stop</button><button type="button" id="usefulMinus" aria-label="Smanji slova">A−</button><button type="button" id="usefulPlus" aria-label="Uvećaj slova">A+</button></div>
+<div id="usefulList" aria-label="Važne rečenice sa prevodom"></div>
+<nav id="usefulPager" aria-label="Listanje korisnih rečenica"><button type="button" id="usefulPrev" aria-label="Prethodna strana">❮</button><span id="usefulLabel" aria-live="polite"></span><button type="button" id="usefulNext" aria-label="Sledeća strana">❯</button></nav>
+</div><div class="footer"><button class="action red" id="usefulBack">❮ Nazad</button><button class="action green" id="restart">Nova slika ↻</button></div></section>
+
+ </div>
+</main>
+<dialog id="lightbox" aria-label="Slika preko celog ekrana">
+ <button id="closeZoom" title="Zatvori (Esc)" aria-label="Zatvori uvećanu sliku" autofocus><svg class="icon close" aria-hidden="true"><use href="#i-close"/></svg></button>
+</dialog>
+<script src="../DE_MAX_A1_DIJALOZI_40_DATA_01.js?v=20261018"></script>
+<script src="../DE_MAX_A1_DIJALOZI_40_DATA_02.js?v=recepcija-39-v2"></script>
+<script src="../DE_MAX_A1_DIJALOZI_DODATNE_01.js?v=20261018b"></script>
+<script src="../DE_MAX_A1_DIJALOZI_DODATNE_02.js?v=recepcija-39-v2"></script>
+
+<script>
+"use strict";
+const DEFAULT_WORKER_URL="https://automatskiopisslikeidijalozi.nemackidemax13.workers.dev";
+const $=id=>document.getElementById(id);
+const scenes=[...(window.DEMAX_SCENES||[]),...(window.DEMAX_NEW_SCENES||[])].sort((a,b)=>a.n-b.n);
+let summarySpeechTokens=[],fullSteps=[],summaryFontScale=1,summaryEdited=false,dialogueFontScale=1,dialogueAuto=false,dialoguePages=[],dialoguePageIndex=0;let imageData="",bank=[],descRows=[],dialogRows=[],currentPage=0,voiceToken=0,paused=false,readingMode="",readingIndex=0,generatedLocked=false,reachedDialogue=false;
+const synth=window.speechSynthesis;
+// V105: one consistent German voice with speech-only pronunciation spelling.
+function germanSpeechForm(value){
+ const source=String(value),offsets=[0];
+ let text="",cursor=0;
+ function append(part,start,length){
+  for(let j=0;j<part.length;j++){
+   text+=part[j];offsets.push(start+Math.round((j+1)*length/part.length));
+  }
+ }
+ for(const m of source.matchAll(/\b(?:beige(?=farben\w*\b)|beig(?:en|em|er|es|e)?\b)/gi)){
+  const start=m.index,end=start+m[0].length;
+  append(source.slice(cursor,start),cursor,start-cursor);
+  const word=m[0].toLowerCase(),tail=word.slice(4);
+  // In predicative use and compounds, beige has no pronounced final e.
+  const ending=tail==="e"&&(!/^\s+(?:[\p{Lu}]|und\s+[\p{Ll}]+\s+[\p{Lu}])/u.test(source.slice(end)))?"":tail;
+  let phonetic="bež"+ending;
+  if(/^B/.test(m[0]))phonetic="B"+phonetic.slice(1);
+  append(phonetic,start,m[0].length);cursor=end;
+ }
+ append(source.slice(cursor),cursor,source.length-cursor);
+ return {text,offsets};
+}
+function germanSpeechOffset(value,index){
+ const {offsets}=germanSpeechForm(value);
+ return offsets[Math.min(offsets.length-1,Math.max(0,Math.floor(index)))];
+}
+const germanSpeechOriginal=new WeakMap();
+function germanUtterance(value){
+ const original=String(value);
+ const u=new SpeechSynthesisUtterance(germanSpeechForm(original).text);
+ germanSpeechOriginal.set(u,original);
+ u.lang="de-DE";
+ const voices=synth?.getVoices?.()||[];
+ const german=voices.filter(v=>/^de(?:[-_]|$)/i.test(v.lang));
+ // Keep one preferred voice for all content, including sentences about colours.
+ const score=v=>(/^de[-_]DE$/i.test(v.lang)?20:0)+(/natural|neural|premium|enhanced/i.test(v.name)?60:0)+(/google deutsch|google german/i.test(v.name)?50:0)+(/online/i.test(v.name)?25:0)+(v.default?1:0);
+ const voice=german.slice().sort((a,b)=>score(b)-score(a))[0];
+ if(voice){u.voice=voice;u.lang=voice.lang.replace(/_/g,"-")}
+ return u;
+}
+let germanSpeechGeneration=0;
+function speakGerman(u){
+ const original=germanSpeechOriginal.get(u);
+ if(!original||original===u.text){synth.speak(u);return}
+ const ticket=++germanSpeechGeneration,oldError=u.onerror;
+ // If this voice rejects the pronunciation alias, retry the entire sentence
+ // in standard spelling with the same voice, never with a separate colour clip.
+ u.onerror=e=>{
+  if(ticket!==germanSpeechGeneration||e.error==="canceled"||e.error==="interrupted")return;
+  const retry=new SpeechSynthesisUtterance(original);
+  retry.lang=u.lang;if(u.voice)retry.voice=u.voice;retry.rate=u.rate;retry.pitch=u.pitch;retry.volume=u.volume;
+  retry.onend=u.onend;retry.onerror=oldError;
+  synth.speak(retry);
+ };
+ synth.speak(u);
+}
+function cancelGermanSpeech(){germanSpeechGeneration++;synth?.cancel();}
+
+$("endpoint").value=DEFAULT_WORKER_URL;
+fetch("./shared.js").then(r=>r.text()).then(t=>{let p=t.indexOf("const BANK=");if(p<0)return;let a=p+11,b=t.indexOf("];",a);if(b<0)return;let data=JSON.parse(t.slice(a,b+1));if(Array.isArray(data))bank=data.filter(x=>x?.de&&x?.sr)}).catch(()=>{});
+
+let aiWaitAudio=null;
+function initAIWaitAudio(){try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;if(!aiWaitAudio||aiWaitAudio.state==="closed")aiWaitAudio=new AC();if(aiWaitAudio.state==="suspended")aiWaitAudio.resume().catch(()=>{});}catch(e){}}
+function aiWaitTone(freq=650,delay=0,duration=.045){try{if(!aiWaitAudio||aiWaitAudio.state!=="running")return;const t=aiWaitAudio.currentTime+delay,o=aiWaitAudio.createOscillator(),g=aiWaitAudio.createGain();o.type="sine";o.frequency.value=freq;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.035,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+duration);o.connect(g);g.connect(aiWaitAudio.destination);o.start(t);o.stop(t+duration+.01);o.onended=()=>{o.disconnect();g.disconnect();};}catch(e){}}
+function aiWaitReadySound(){aiWaitTone(784,0,.13);aiWaitTone(1047,.14,.18);}
+/* V58: gentle, identical transition chime on each new learning section.
+   No downloaded audio, no additional AI request, no settings needed. */
+async function sectionTransitionSound(section){
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return;
+  if(!aiWaitAudio||aiWaitAudio.state==="closed")aiWaitAudio=new AC();
+  if(aiWaitAudio.state!=="running")await aiWaitAudio.resume();
+  if(currentPage!==section||aiWaitAudio.state!=="running")return;
+  const ctx=aiWaitAudio,start=ctx.currentTime+.015;
+  const notes=[[523.251,0,.29],[659.255,.12,.32],[783.991,.25,.48]];
+  for(const [freq,offset,duration] of notes){
+   const t=start+offset,o=ctx.createOscillator(),g=ctx.createGain();
+   o.type="sine";o.frequency.value=freq;
+   g.gain.setValueAtTime(.0001,t);
+   g.gain.exponentialRampToValueAtTime(.045,t+.025);
+   g.gain.exponentialRampToValueAtTime(.0001,t+duration);
+   o.connect(g);g.connect(ctx.destination);
+   o.start(t);o.stop(t+duration+.015);
+   o.onended=()=>{o.disconnect();g.disconnect();};
+  }
+ }catch(e){}
+}
+
+
+function stopAIWait(){$("aiWait").hidden=true;$("screen0").classList.remove("ai-waiting");$("file").disabled=false;}
+function startAIWait(){initAIWaitAudio();$("file").disabled=true;$("aiWait").hidden=false;$("screen0").classList.add("ai-waiting");}
+function setStatus(t,bad=false){$("status").textContent=t;$("status").className="status"+(bad?" error":"")}
+function updateJourneyProgress(){
+ const amount=[0,15,0,70,45,0,30,55,100,85][currentPage]??0;
+ $("journeyFill").style.width=amount+"%";
+ $("journeyProgress").setAttribute("aria-valuenow",String(amount));
+ $("journeyProgress").setAttribute("aria-valuetext",["Slika","Moj opis","","Dijalog","Kompletan opis","","Uvod u kompletan opis","Uvod u dijalog","Važne rečenice","Uvod u važne rečenice"][currentPage]);
+}
+function syncGenerationGate(){
+ const locked=generatedLocked&&!reachedDialogue;
+ $("file").disabled=locked;
+ $("analyze").disabled=locked||!imageData;
+ $("replace").classList.toggle("generation-locked",locked);
+ $("resumeAfterGeneration").hidden=!locked;
+ if(locked&&currentPage===0)setStatus("Novu sliku možeš dodati posle dijaloga.");
+}
+function view(n){
+ // V54: the redundant detailed-description screens are no longer part of the learning flow.
+ if(n===2||n===5)n=6;
+ 
+ const previousPage=currentPage;
+ stopSpeech();currentPage=n;
+ // Chime on the three forward chapter entrances only, not on back or page turns.
+ if((n===6&&previousPage===1)||(n===7&&previousPage===4)||(n===9&&previousPage===3))void sectionTransitionSound(n);
+ if(n===8&&generatedLocked)reachedDialogue=true;
+ if(n===0&&reachedDialogue)setStatus("");
+ syncGenerationGate();
+ document.querySelector(".app").classList.toggle("study-page",n!==0);
+ document.querySelectorAll(".screen").forEach(el=>el.classList.toggle("active",el.id==="screen"+n));
+ showPage(n);
+ updateJourneyProgress();
+ if(n===3)requestAnimationFrame(()=>paginateDialogue(dialoguePages[dialoguePageIndex]?.[0]||0));
+ if(n===8)requestAnimationFrame(()=>paginateUseful(usefulPages[usefulPage]?.[0]||0));
+
+ if(n===4)requestAnimationFrame(()=>paginateComplete(completeAnchor()));
+}
+function add(el,cls,txt){let d=document.createElement("div");d.className=cls;d.textContent=txt;el.append(d);return d}
+function norm(s){return String(s||"").toLocaleLowerCase("de").replace(/[^a-zäöüß0-9 ]/g,"").replace(/\s+/g," ").trim()}
+function sampleBank(compact=false){
+ // Keep all teaching categories while limiting oversized Worker requests.
+ const caps=compact?{start:12,extra:32,places:24,mann:12,frau:12,kind:12,closing:30}
+                   :{start:35,extra:95,places:50,mann:28,frau:28,kind:28,closing:75};
+ const counts={};
+ return bank.filter(x=>{
+  const cat=String(x.cat||"extra");
+  if((counts[cat]||0)>=(caps[cat]||16))return false;
+  counts[cat]=(counts[cat]||0)+1;return true;
+ }).map(x=>({cat:x.cat,de:x.de,sr:x.sr,personExample:!!x.personExample,
+  personGroup:x.personGroup||null,sceneDetailIds:x.sceneDetailIds||[],
+  closingSceneIds:x.closingSceneIds||[],closingWeatherGroups:x.closingWeatherGroups||[],
+  closingIndoor:!!x.closingIndoor,closingEnding:!!x.closingEnding}));
+}
+
+
+function pageRows(mode){return mode==="desc"?descRows:mode==="dialog"?dialogRows:mode==="useful"?usefulRows:[]}
+function cleanHighlight(){document.querySelectorAll(".sentence.playing").forEach(el=>el.classList.remove("playing"))}
+function stopSpeech(){resumeSpeechAction=null;voiceToken++;paused=false;readingMode="";readingIndex=0;dialogueAuto=false;if(synth)cancelGermanSpeech();cleanHighlight();clearSummaryHighlight();updateDialogueAudioUI();updateSummaryAudioUI();updateCompleteAudioUI();updateUsefulAudioUI()}
+function playRows(mode,index=0,auto=true){
+ if(!synth){alert("Ovaj pregledač ne podržava izgovor.");return}
+ stopSpeech();readingMode=mode;readingIndex=index;dialogueAuto=mode==="dialog"&&auto;
+ const token=voiceToken,rows=pageRows(mode);
+ function next(){
+  if(token!==voiceToken||paused)return;
+  if(readingIndex>=rows.length||(!auto&&readingIndex>index)||(mode==="useful"&&rows[readingIndex]?.roleIndex!==rows[index]?.roleIndex)){
+   cleanHighlight();readingMode="";dialogueAuto=false;updateDialogueAudioUI();updateUsefulAudioUI();return
+  }
+  const r=rows[readingIndex];if(mode==="dialog")revealDialogueIndex(readingIndex);if(mode==="useful")revealUseful(readingIndex);cleanHighlight();
+  if(r.element){
+   r.element.classList.add("playing");
+   const list=r.element.parentElement,box=list.getBoundingClientRect(),item=r.element.getBoundingClientRect();
+   if(item.bottom>box.bottom||item.top<box.top)list.scrollTop+=item.top-box.top;
+  }
+  updateDialogueAudioUI();updateUsefulAudioUI();
+  let u=germanUtterance(r.de);u.rate=.83;u.pitch=1;
+  u.onend=()=>{if(token!==voiceToken)return;readingIndex++;next()};
+  u.onerror=e=>{if(token!==voiceToken)return;if(e.error==="canceled"||e.error==="interrupted")return;readingIndex++;next()};
+  speakGerman(u)
+ }
+ next()
+}
+
+function showDialoguePage(page){
+ if(!dialoguePages.length)return;
+ dialoguePageIndex=Math.max(0,Math.min(page,dialoguePages.length-1));
+ const visible=new Set(dialoguePages[dialoguePageIndex]);
+ $("dialogue").scrollTop=0;
+ for(let i=0;i<dialogRows.length;i++)dialogRows[i].element.hidden=!visible.has(i);
+ $("dialoguePager").classList.remove("single-page");
+ $("dialoguePager").style.visibility="visible";
+ $("dialoguePrev").disabled=dialoguePageIndex===0;
+ $("dialogueNext").disabled=dialoguePageIndex>=dialoguePages.length-1;
+ $("dialoguePageLabel").textContent="Strana "+(dialoguePageIndex+1)+" / "+Math.max(1,dialoguePages.length);
+ $("goUseful").textContent=dialoguePageIndex<dialoguePages.length-1?"Sledeće ❯":"Važne rečenice ❯";
+}
+function revealDialogueIndex(index){
+ const page=dialoguePages.findIndex(arr=>arr.includes(index));
+ if(page>=0&&page!==dialoguePageIndex)showDialoguePage(page);
+}
+function paginateDialogue(anchor=0){
+ if(currentPage!==3)return;
+ const box=$("dialogue");
+ $("dialoguePager").classList.remove("single-page");
+ for(const row of dialogRows)row.element.hidden=false;
+ const available=Math.max(65,box.clientHeight-3);
+ const sizes=dialogRows.map(r=>{
+  const style=getComputedStyle(r.element);
+  return r.element.getBoundingClientRect().height+
+   parseFloat(style.marginTop||0)+parseFloat(style.marginBottom||0);
+ });
+ const groups=[];let items=[],height=0;
+ for(let i=0;i<dialogRows.length;){
+  const n=Math.min(2,dialogRows.length-i);
+  const pairHeight=sizes.slice(i,i+n).reduce((sum,x)=>sum+x,0);
+  if(items.length&&height+pairHeight>available-2){groups.push(items);items=[];height=0}
+  for(let j=0;j<n;j++)items.push(i+j);
+  height+=pairHeight;i+=n;
+ }
+ if(items.length)groups.push(items);
+ dialoguePages=groups;
+ if(!groups.length){$("goUseful").textContent="Važne rečenice ❯";$("dialoguePager").classList.add("single-page");$("dialoguePager").style.visibility="hidden";return}
+ const page=groups.findIndex(arr=>arr.includes(anchor));
+ showDialoguePage(page>=0?page:0);
+}
+$("dialoguePrev").onclick=()=>showDialoguePage(dialoguePageIndex-1);
+$("dialogueNext").onclick=()=>showDialoguePage(dialoguePageIndex+1);
+function updateDialogueAudioUI(){
+ for(let i=0;i<dialogRows.length;i++){
+  const b=dialogRows[i].listen;if(!b)continue;
+  const active=readingMode==="dialog"&&readingIndex===i;
+  b.textContent=active?"■":"▶";b.setAttribute("aria-pressed",String(active));
+ }
+ const pauseButton=$("pauseDialogue");if(pauseButton){const isPaused=readingMode==="dialog"&&paused;pauseButton.textContent=isPaused?"▶":"Ⅱ";pauseButton.setAttribute("aria-label",isPaused?"Nastavi slušanje":"Pauziraj slušanje");pauseButton.setAttribute("aria-pressed",String(isPaused));}
+ const auto=$("readDialogue");
+ if(auto){const playing=readingMode==="dialog"&&dialogueAuto;auto.textContent="▶ Auto";auto.setAttribute("aria-pressed",String(playing))}
+}
+
+function pauseMode(mode){if(!synth)return;if(readingMode!==mode){playRows(mode);return;}if(paused){const resume=resumeSpeechAction;resumeSpeechAction=null;if(resume)resume();else playRows(mode,readingIndex,dialogueAuto);return;}const index=readingIndex,auto=dialogueAuto;voiceToken++;paused=true;cancelGermanSpeech();resumeSpeechAction=()=>playRows(mode,index,auto);$("dialogueStatus").textContent="Čitanje pauzirano.";updateDialogueAudioUI();}
+function toggleDialogueTranslation(){
+ const area=$("dialogue"),button=$("translationDialogue");
+ const showing=area.classList.toggle("hide-translation")===false;
+ button.textContent="Prevod";button.setAttribute("aria-pressed",String(showing));
+ requestAnimationFrame(()=>paginateDialogue(readingMode==="dialog"?readingIndex:dialoguePages[dialoguePageIndex]?.[0]||0));
+}
+$("translationDialogue").onclick=toggleDialogueTranslation;
+function changeDialogueFont(delta){
+ dialogueFontScale=Math.min(1.5,Math.max(.8,Math.round((dialogueFontScale+delta)*10)/10));
+ $("dialogue").style.setProperty("--dialogue-font-scale",String(dialogueFontScale));
+ requestAnimationFrame(()=>paginateDialogue(readingMode==="dialog"?readingIndex:dialoguePages[dialoguePageIndex]?.[0]||0));
+}
+$("dialogueFontPlus").onclick=()=>changeDialogueFont(.1);
+$("dialogueFontMinus").onclick=()=>changeDialogueFont(-.1);
+$("analyze").onclick=async()=>{
+ if(generatedLocked&&!reachedDialogue){setStatus("Novu sliku možeš generisati tek kada dođeš do dijaloga.",true);return}
+ if(!imageData){setStatus("Izaberi sliku.",true);return}if(!bank.length){setStatus("Baza opisa slike se još učitava. Pokušaj ponovo.",true);return}let url=$("endpoint").value.trim();if(!/^https:\/\//.test(url)){setStatus("Podesi Cloudflare Worker adresu.",true);return}$("analyze").disabled=true;setStatus("Molimo, sačekajte... Opis slike i dijalog se pripremaju.");startAIWait();
+try{
+ // Keep requests small enough for the Cloudflare Worker and vision model.
+ const baseRequest={
+  image:imageData,
+  scenes:scenes.map(x=>({
+   n:x.n,sr:x.sr,de:x.de,roles:x.roles||"",
+   dialog:(Array.isArray(x.dialog)?x.dialog:[]).slice(0,8).map(p=>({de:String(p[0]||p.de||""),sr:String(p[1]||p.sr||"")})),extra:(Array.isArray(x.extra)?x.extra:[]).slice(0,3).map(p=>({de:String(p[0]||p.de||""),sr:String(p[1]||p.sr||"")}))
+  })),
+  bankExamples:sampleBank(true).filter((x,i,arr)=>arr.slice(0,i).filter(y=>y.cat===x.cat).length<5).slice(0,40),
+  expectedSteps:10,
+  visualAccuracyInstructions:"OBAVEZNA STRUKTURA A1 OPISA SLIKE (V64). Prvo pažljivo pregledaj fotografiju: tačan broj i vrsta osoba, položaj svake osobe, radnja, mesto, izgled, odeća, predmeti i pozadina. Koristi gramatički ispravan, prirodan i jednostavan nemački A1 sa srpskim prevodom, uključujući umlaut (Verkäufer, über, ungefähr, trägt). Primeri ispod pokazuju samo strukturu, nikako ne prepisuj nevidljive činjenice.\n1. UVOD: uvek počni sa Auf diesem Bild sehe ich ... i navedi tačan broj osoba: npr. Auf diesem Bild sehe ich zwei Personen, einen Mann und eine Frau. Ako je jedna osoba, tri osobe, dve žene, dva muškarca ili dete, prilagodi broj i imenice.\n2. ULOGE: odmah posle uvoda, ako ih kontekst opravdava, jedna povezana rečenica: Ich denke, der Mann ist der Verkäufer und die Frau ist die Kundin. Ili Ich denke, die Frau ist die Ärztin und der Mann ist der Patient. Prilagodi uloge, rod i broj, i uključi dete ako je uloga jasna. Ako uloge nisu pouzdano prepoznatljive, ne izmišljaj ih. Ne ponavljaj istu pretpostavku kasnije.\n3. POLOŽAJ, MESTO, RADNJA I TEMA: navedi šta osobe stvarno rade. Primeri: Die Personen stehen. / Die Personen sitzen. / Die Personen fahren Fahrrad. / Die Personen laufen. / Die Personen knien. Ako su položaji različiti, navedi odvojeno, npr. Der Mann sitzt und die Frau steht. Ako fotografija sugeriše razgovor, Die Personen stehen und sprechen über etwas, vielleicht über den Preis. Ili Die Personen sitzen und sprechen über etwas, vielleicht über ihre Arbeit. Tema mora biti prirodna i povezana sa konkretnim kontekstom; možda (vielleicht) označava pretpostavku. Ako nema naznake razgovora, ne tvrdi da razgovaraju i ne dodaj temu. OBAVEZNO: prvo zasebna rečenica o zajedničkoj radnji i mogućoj temi razgovora, zatim zasebna rečenica o mestu. Primer: Die Personen stehen und sprechen über etwas, vielleicht über Fleisch. Die Personen sind in der Metzgerei. Ne obrći redosled, ne spajaj rečenice. Prilagodi radnju, temu i mesto fotografiji. Ako je samo jedna osoba, koristi jedninu.\n4. DETALJAN OPIS SVAKE OSOBE ZASEBNO: opiši prvo muškarca ili sve muškarce, zatim ženu ili sve žene, ali NIKADA ne mešaj rečenice različitih osoba. Prvu rečenicu bloka započni sa Der Mann, Die Frau, Der Junge, Das Mädchen ili Das Kind; sledeće rečenice sa Er, Sie ili Es kada je referent jasan. Kod dve osobe istog pola koristi links/rechts ili drugu jasno vidljivu razliku pri prelasku na drugu osobu. Ako ima i dete ili više osoba, opiši svaku zasebno pre pozadine. Za svaku osobu navedi, ako je vidljivo: položaj ili strana bez nepotrebnog ponavljanja zajedničkog uvoda, izgled lica, izraz lica (lacht samo ako se zaista smeje), naočare, brada, boja i dužina kose, odeća i boje po komadima, obuća, torba ili predmet u ruci, radnja i približne godine (Ich denke, der Mann ist ungefähr ... Jahre alt). Pretpostavke o nameri, kupovini i ulozi označi sa Ich denke ili vielleicht i samo ako su opravdane. Ako se vidi usluživanje, poslednja rečenica bloka osobe koja uslužuje mora biti Er bedient die Frau. ili Sie bedient den Mann. ili odgovarajuća rečenica prema slici. Obeleži section=person, kind i personIndex osobe koja uslužuje. Ne stavljaj u uvod ili pozadinu. Kupovinu i nameru takođe navedi u bloku odgovarajuće osobe. Ne izmišljaj. Ne vraćaj se na prethodnu osobu nakon početka narednog bloka.\n5. DODATNI PREDMETI I POZADINA: tek kada su sve osobe opisane, navedi vidljive stvari: Im Hintergrund sehe ich ... . Außerdem sehe ich ... . Koristi Im Hintergrund samo jednom. Razlikuj jedninu, množinu i nebrojive imenice: ein Brot / viele Brote, ein Regal / viele Regale, viele Äpfel, viel Obst und Gemüse, viele Lebensmittel, anderes Gebäck; nikad jednu stvar ako se jasno vidi više njih. Ne izmišljaj pozadinu, predmete, boje, količine ili detalje.\n6. ZAVRŠETAK: dodaj jednu kratku prirodnu završnu rečenicu koja odgovara situaciji, npr. Ich denke, die Personen verbringen Zeit zusammen. / Ich denke, das Kind hat Spaß. / Ich denke, die Personen warten auf den Arzt. Upotrebi samo odgovarajuću, ne ponavljaj raniji sadržaj i ne izmišljaj. Ako nema opravdane situacione pretpostavke, koristi neutralan zaključak. Poslednja rečenica može biti Das war meine Bildbeschreibung.\nFORMAT: zadrži postojeći JSON sa svih 10 koraka, steps[9] (korak 10) je kompletan opis, uvek po ovom redosledu 1–6. steps[9].de je kompletan nemački tekst, steps[9].sr odgovarajući srpski prevod; steps[9].lines mora sadržati svaku rečenicu iz steps[9].de tačno istim redom, jednu rečenicu po elementu, sa odgovarajućim prevodom sr. Nema dodatnih, preskočenih, ponovljenih ili izmešanih rečenica. Ne razdvajaj jednu osobu na više nepovezanih blokova. Za tematske stranice OBAVEZNO: UVOD čine samo opšte rečenice o broju osoba, mestu, ulogama i zajedničkoj radnji, po mogućnosti četiri kratke rečenice. Ne stavljaj individualni položaj, izgled, godine ili odeću u uvod. Zatim zaseban blok za svakog muškarca, pa svaku ženu, pa svako dete ili drugu osobu. Prvu rečenicu SVAKOG bloka počni sa Der Mann / Die Frau / Das Kind ili odgovarajućim nazivom i prvo opiši kosu ako je vidljiva. Links/rechts koristi kada ima više osoba istog pola; kod jednog muškarca i jedne žene nije potrebno. Sve ostale rečenice o toj osobi napiši neposredno iza nje sa Er/Sie/Es. Ne prelazi na drugu osobu dok prva nije u potpunosti opisana. Ne vraćaj se na raniju osobu. Tek nakon SVIH osoba počni zasebnu završnu celinu sa Im Hintergrund ili Außerdem, opiši detalje i dodaj završetak. Ne mešaj pozadinu sa opisom pojedinačne osobe. Ne izmišljaj detalje samo da bi popunio četiri rečenice. V64: u svakom bloku osobe prvo kosa, zatim približne godine, pa ostalo. Povremeno variraj vidljive detalje: Er hat schöne Augen. Sie hat ein schönes Gesicht. Sie ist geschminkt. Sie ist schön angezogen. Er ist gut gekleidet. Ne dodaj sve primere na svakoj slici; ne izmišljaj šminku, oči ili druge detalje. Usluživanje ide na sam kraj opisa osobe koja uslužuje. U uvodu zajednička radnja ide pre mesta. U srpskom prevodu opisa koristi čovek umesto muškarac (čoveka, čoveku, čovekom, dva čoveka). Ova struktura ima prednost nad svim starijim primerima i bankExamples u zahtevu.",
+  dialogueAccuracyInstructions:"NAPRAVI PRIRODAN STVARNI A1 DIJALOG A i B PREMA KONKRETNOJ FOTOGRAFIJI. Pre pisanja proveri ko je gde, ko sedi ili stoji, ko sta drzi, sta osoba gleda i sta je oko nje. Izaberi situaciju samo prema vidljivom kontekstu. Ako fotografija jasno prikazuje supermarket i kupovinu, razgovor moze biti prirodan dijalog o tacno prepoznatljivim namirnicama, ceni ili izboru; ako prikazuje recepciju, razgovor na recepciji; ako auto-radionicu, razgovor o popravci. To su samo primeri, ne preslikavaj ih na neodgovarajucu fotografiju. Dve osobe razgovaraju smisleno, odgovaraju jedna drugoj i zadrzavaju iste uloge tokom celog dijaloga. Ne ubacuj nevidljive predmete, proizvode ili izmisljene potvrde da su nesto uradili; prirodne replike mogu biti hipoteticki scenario za vezbu i ne smeju se predstavljati kao cinjenica da se razgovor zaista desio na slici. Ako namera ili kontekst nisu jasni, koristi jednostavan neutralan dijalog o vidljivim predmetima i okruzenju. Bez mesanja jakne i haljine, sedenja i stajanja, pogresne odece ili pogresne strane. Svaka replika mora biti jednostavna, realisticna, gramaticki tacna i sa odgovarajucim srpskim prevodom. V49: cilj je 16–20 naizmenicnih replika A/B, idealno 18, po jedna ili dve kratke prirodne A1 recenice. Razgovor ima uzajamni pozdrav, jasnu potrebu ili temu, 6–8 smislenih razmena pitanja i odgovora ili predloga i reakcija, dogovor odnosno prirodan zavrsetak i uzajamni pozdrav na kraju. Ne ponavljaj ista pitanja, ne koristi prazne replike niti prerano zavrsavaj. Koristi svakodnevne A1 izraze i konkretne detalje prikazane situacije. U prodavnici prema potrebi pitaj za proizvod, kolicinu, velicinu, cenu, probu ili pakovanje, nacin placanja; kod lekara za tegobe, trajanje, pregled i naredne korake bez izmisljene dijagnoze; u parku, kod kuce ili medju prijateljima za aktivnosti, predloge, vreme i dogovor. Biraj iskljucivo ono sto odgovara konkretnoj fotografiji. Koristi Sie sa nepoznatim osobama i du u bliskim odnosima, dosledno. U simulaciji dozvoli prirodna pitanja o ceni ili velicini, ali ne predstavljaj izmisljene detalje kao vizuelne cinjenice. Svaki odgovor reaguje na prethodnu repliku. Ako Worker ima drugaciji obavezan broj replika, prati njegovo pravilo i maksimalno razvij razgovor unutar tog broja. Ako izlazna šema dozvoljava, dodaj zasebno polje importantSentences (12–16 objekata sa de i sr): samostalne, kratke, prirodne A1 fraze, pitanja i odgovore korisne i u drugim razgovorima u istoj prepoznatoj situaciji, bez konkretnih izmišljenih cena, imena ili vizuelnih činjenica. Ne menjaj postojeća obavezna polja."
+ };
+  const normalizeAIResponse=(raw)=>{
+  let d=raw;
+  if(typeof d==="string"){try{d=JSON.parse(d)}catch{return null}}
+  if(d&&typeof d.result==="object"&&!Array.isArray(d.steps))d=d.result;
+  if(d&&typeof d.data==="object"&&!Array.isArray(d.steps))d=d.data;
+  if(!d||typeof d!=="object")return null;
+  let incoming=Array.isArray(d.steps)?d.steps:
+    (Array.isArray(d.descriptionSteps)?d.descriptionSteps:
+    (Array.isArray(d.sections)?d.sections:[]));
+  if(!incoming.length)return null;
+  const steps=Array.from({length:10},()=>({de:"",sr:""}));
+  incoming.forEach((item,i)=>{
+   const p=typeof item==="string"?{de:item}:item;
+   if(!p||typeof p!=="object")return;
+   const n=Number(p.step??p.stepNumber??p.number);
+   const index=Number.isInteger(n)&&n>=1&&n<=10?n-1:i;
+   if(index<0||index>9)return;
+   const de=String(p.de||p.german||p.text||"").trim();
+   const sr=String(p.sr||p.serbian||p.translation||"").trim();
+   if(de){steps[index]={...p,de,sr};}
+  });
+  // A reliable photo-specific step is required; never invent a visual fact.
+  if(steps.slice(0,9).every(x=>!x.de))return null;
+  // Empty steps use an explicit neutral statement, not an invented visual description.
+  for(let i=0;i<9;i++)if(!steps[i].de)
+   steps[i]={de:"Dazu kann ich auf dem Bild nichts Sicheres sagen.",sr:"O tome ne mogu ništa pouzdano da kažem na slici."};
+  let summary=String(d.description||d.summaryDE||d.summary||"").trim();
+  let summarySR=String(d.descriptionSR||d.summarySR||"").trim();
+  if(!steps[9].de){
+   steps[9]={de:summary||steps.slice(0,9).filter(x=>!x.de.startsWith("Dazu kann")).map(x=>x.de).join(" "),sr:summarySR||steps.slice(0,9).filter(x=>!x.de.startsWith("Dazu kann")).map(x=>x.sr).filter(Boolean).join(" ")};
+  }
+  if(!steps[9].de)return null;
+  for(const step of steps){
+   step.sr=descriptionSerbian(step.sr);
+   if(Array.isArray(step.lines))step.lines=step.lines.map(r=>r&&typeof r==="object"?{...r,sr:descriptionSerbian(r.sr)}:r);
+  }
+  // V64: enforce order using the original paired German and Serbian sentences.
+  const source=steps[9];
+  const rows=alignDetailLines(source.de,normalizeStepLines(source),source.sr);
+  if(rows.length&&rows.every(r=>r.sr)){
+   let changed=false;
+   const intro=r=>r.section==="intro"||!r.section;
+   const place=/^Die Personen (?:sind|befinden sich) (?:in |im |am |an |auf |bei |drinnen|draußen)/i;
+   const activity=/^Die Personen (?:stehen|sitzen|knien|hocken|laufen|rennen|fahren|gehen|sprechen|reden|kaufen|essen|trinken|arbeiten|warten|spielen)\b/i;
+   const p=rows.findIndex((r,i)=>i>0&&i<5&&intro(r)&&place.test(r.de));
+   const a=rows.findIndex((r,i)=>i>0&&i<5&&intro(r)&&activity.test(r.de));
+   if(p>=0&&a>p){const [row]=rows.splice(p,1);rows.splice(a,0,row);changed=true}
+   for(const [pattern,kind] of [[/^(?:Er|Der Mann) bedient die Frau[.!]?$/i,"Mann"],[/^(?:Sie|Die Frau) bedient den Mann[.!]?$/i,"Frau"]]){
+    const candidates=rows.filter(r=>r.section==="person"&&r.kind===kind&&Number.isInteger(r.personIndex)&&!pattern.test(r.de));
+    const ids=[...new Set(candidates.map(r=>r.personIndex))];
+    const service=rows.filter(r=>pattern.test(r.de));
+    if(ids.length!==1||service.length!==1)continue;
+    const r=service[0],id=ids[0],last=candidates.at(-1);
+    if(rows.indexOf(r)===rows.indexOf(last)+1&&r.section==="person"&&r.personIndex===id&&r.kind===kind)continue;
+    rows.splice(rows.indexOf(r),1);
+    rows.splice(rows.indexOf(last)+1,0,{...r,section:"person",kind,personIndex:id,side:last.side});
+    changed=true;
+   }
+   if(changed)steps[9]={...source,lines:rows,de:rows.map(r=>r.de).join(" "),sr:rows.map(r=>r.sr).join(" ")};
+  }
+  return {...d,steps};
+ };
+ let data=null,lastError="";
+ // V232: one browser request, maximum 60 seconds; Worker AI budget 55 seconds.
+ const deadline=performance.now()+60000;
+ for(let attempt=1;attempt<=2;attempt++){
+  if(attempt===2)break;
+  if(attempt===2)setStatus("Pokušavam kraći AI zahtev…");
+  try{
+   const body=attempt===1?baseRequest:{...baseRequest,bankExamples:sampleBank(true).slice(0,25),scenes:baseRequest.scenes.map(({n,sr,de,roles})=>({n,sr,de,roles}))};
+   const controller=new AbortController();
+   const timeout=setTimeout(()=>controller.abort(),Math.max(1,deadline-performance.now()));
+   let res,raw;
+   try{
+    res=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body),signal:controller.signal});
+    raw=await res.json();
+   }finally{clearTimeout(timeout)}
+   if(!res.ok){lastError=String(raw?.error||"HTTP "+res.status);if(raw?.error || (res.status>=400&&res.status<500&&res.status!==408&&res.status!==429))break;continue}
+   data=normalizeAIResponse(raw);
+   if(data)break;
+   lastError="Cloudflare AI nije vratio nijedan upotrebljiv opis.";
+  }catch(e){lastError=e?.name==="AbortError"?"AI nije završio opis i dijalog u predviđenom roku. Pokušaj ponovo.":String(e?.message||e);if(e?.name==="AbortError")break}
+ }
+ if(!data)throw Error(lastError+" Proveri Cloudflare Worker.");
+
+$("dialogue").replaceChildren();dialogRows=[];
+$("dialogue").classList.add("hide-translation");
+$("translationDialogue").textContent="Prevod";$("translationDialogue").setAttribute("aria-pressed","false");
+dialogueFontScale=1;$("dialogue").style.setProperty("--dialogue-font-scale","1");
+
+// Restore dialogue from the original A1 scene database if the AI response lacks it.
+// V81 — A dialogue must describe the photographed item, not a generic scene script.
+const generatedDialogue=(Array.isArray(data.dialogue)?data.dialogue:[])
+ .filter(x=>x&&typeof x.de==="string"&&x.de.trim()&&typeof x.sr==="string"&&x.sr.trim())
+ .map((x,i)=>({speaker:i%2?"B":"A",de:String(x.de),sr:String(x.sr)}));
+// Never invent a product via fallback to an unrelated original dialogue.
+const activeDialogue=generatedDialogue.length>=10?generatedDialogue:[];
+if(!activeDialogue.length){
+ $("scene").textContent="Dijalog nije pouzdano generisan prema fotografiji. Pokušaj ponovo nakon ažuriranja Cloudflare Worker-a.";
+}
+activeDialogue.forEach((l,i)=>{
+ const de=String(l.de||"").trim(),sr=String(l.sr||"").trim();
+ if(!de)return;
+ const role=String(l.speaker||((i%2)?"B":"A")).toUpperCase()==="B"?"B":"A";
+
+ const el=document.createElement("article");el.className="sentence dialog dialogue-card";
+ const roleTag=document.createElement("span");roleTag.className="dialogue-role "+(role==="A"?"role-a":"role-b");
+ roleTag.textContent=role;roleTag.setAttribute("aria-label","Učenik "+role);roleTag.title="Učenik "+role;el.append(roleTag);
+ const content=document.createElement("div");content.className="dialogue-copy";
+
+ add(content,"de",de);if(sr)add(content,"sr",sr);el.append(content);
+ const listen=document.createElement("button");listen.type="button";listen.className="dialogue-play";listen.textContent="▶";
+ listen.setAttribute("aria-pressed","false");listen.setAttribute("aria-label","Poslušaj nemačku repliku "+(i+1));
+ listen.onclick=()=>{
+  if(readingMode==="dialog"&&readingIndex===i&&!dialogueAuto)stopSpeech();
+  else playRows("dialog",i,false)
+ };
+ el.append(listen);$("dialogue").append(el);
+ dialogRows.push({de,role,element:el,listen})
+});
+dialoguePages=[];dialoguePageIndex=0;
+let scene=scenes.find(s=>s.n===Number(data.sceneNumber));
+ renderUseful(activeDialogue,data,scene);
+if(activeDialogue.length)$("scene").textContent=data.dialogueNote?String(data.dialogueNote):"Dijalog prema slici (simulacija): "+String(data.sceneName||scene?.sr||"situacija");
+// Druga stranica uvek koristi iste AI recenice kao koraci 1–9.
+const summarySource=data.steps[9]||{};
+// V97: Detaljan opis = samo proverene recenice iz celog opisa, bez naziva kategorija.
+const summaryDE=String(summarySource.de||data.description||data.steps.slice(0,9).map(x=>x.de||"").join(" ")).trim();
+ const summarySR=String(summarySource.sr||data.steps.slice(0,9).map(x=>x.sr||"").join(" ")).trim();
+ detailOriginalLines=alignDetailLines(summaryDE,normalizeStepLines({...summarySource,de:summaryDE,sr:summarySR}),summarySR);
+ rebuildDetail(summaryDE,detailOriginalLines);
+
+ $("summaryGerman").value=summaryDE;
+$("summarySerbian").textContent=summarySR||"Prevod trenutno nije dostupan.";
+$("summarySerbian").dataset.sourceTranslation=summarySR||"";
+$("summarySerbian").hidden=true;
+document.querySelector("#screen1 .summary-editor-wrap").classList.remove("with-translation");
+$("summaryTranslate").textContent="Prevod";
+$("summaryTranslate").setAttribute("aria-pressed","false");
+$("summaryStatus").textContent="";
+summaryFontScale=1;summaryEdited=false;updateSummaryFont();
+
+generatedLocked=true;reachedDialogue=false;
+setStatus("");if(activeDialogue.length)aiWaitReadySound();view(1);
+}catch(e){setStatus("Greška: "+e.message,true)}finally{stopAIWait();syncGenerationGate()}};
+$("readDialogue").onclick=()=>{if(readingMode==="dialog"&&dialogueAuto){stopSpeech();return}if(readingMode==="dialog"&&paused){synth.resume();paused=false;updateDialogueAudioUI();return}playRows("dialog",0,true)};
+$("pauseDialogue").onclick=()=>pauseMode("dialog");
+$("stopDialogue").onclick=()=>stopSpeech();
+
+function separateGermanSentences(value){
+ const text=String(value||"").trim();
+ if(!text)return [];
+ return text.split(/(?<=[.!?])\s+(?=[A-ZÄÖÜČĆŠĐŽ„"0-9])/u).map(s=>s.trim()).filter(Boolean);
+}
+function descriptionSerbian(value){
+ const forms={muškarac:"čovek",muškarca:"čoveka",muškarcu:"čoveku",muškarcem:"čovekom",muškarče:"čoveče",muškarci:"ljudi",muškaraca:"ljudi",muškarcima:"ljudima",muškarce:"ljude"};
+ return String(value||"").replace(/(?<![\p{L}])muškar(?:ac|ca|cu|cem|če|ci|aca|cima|ce)(?![\p{L}])/giu,w=>{
+  const next=forms[w.toLowerCase()];
+  return w===w.toUpperCase()?next.toUpperCase():w[0]===w[0].toUpperCase()?next[0].toUpperCase()+next.slice(1):next;
+ });
+}
+function normalizeStepLines(step){
+ const provided=Array.isArray(step.lines)?step.lines.filter(x=>x&&typeof x.de==="string"&&x.de.trim()):[];
+ if(provided.length){
+  return provided.map(x=>({de:String(x.de).trim(),sr:String(x.sr||"").trim(),section:x.section,kind:x.kind,side:x.side,personIndex:x.personIndex}));
+ }
+ // Support older, already-deployed Cloudflare versions while waiting for the new code.
+ const german=separateGermanSentences(step.de);
+ const serbian=separateGermanSentences(step.sr);
+ const balanced=serbian.length===german.length;
+ return german.map((de,i)=>({de,sr:balanced?serbian[i]:""}));
+}
+let detailOriginalLines=[],detailSourceText="";
+function alignDetailLines(value,source,paragraph=""){
+ const german=separateGermanSentences(value);
+ const sr=separateGermanSentences(paragraph);
+ const key=t=>String(t||"").trim().replace(/\s+/gu," ").replace(/[.!?]+$/u,"");
+ const exactOrder=german.length===source.length&&german.every((de,i)=>key(de)===key(source[i].de));
+ return german.map((de,i)=>{
+  const matches=source.filter(x=>key(x.de)===key(de));
+  const match=exactOrder?source[i]:matches.length===1?matches[0]:null;
+  return {de,sr:match?.sr||(sr.length===german.length?sr[i]:""),section:match?.section,kind:match?.kind,side:match?.side,personIndex:match?.personIndex};
+ });
+}
+
+function rebuildDetail(value,source){
+ detailSourceText=String(value||"").trim();
+ const lines=alignDetailLines(detailSourceText,source);
+ fullSteps=[{lines}];
+ 
+}
+/* Complete mail-style student description with German speech, translation and font size. */
+function updateSummaryAudioUI(){
+ const b=$("summaryAuto");if(!b)return;
+ const playing=readingMode==="summary";
+ b.textContent="▶ Auto";b.setAttribute("aria-pressed",String(playing));
+ const pause=$("summaryPause");
+ if(pause){
+  pause.textContent=playing&&paused?"▶":"Ⅱ";
+  pause.setAttribute("aria-label",playing&&paused?"Nastavi slušanje":"Pauziraj slušanje");
+  pause.setAttribute("title",playing&&paused?"Nastavi slušanje":"Pauziraj slušanje");
+  pause.setAttribute("aria-pressed",String(playing&&paused))
+ }
+}
+
+function updateSummaryFont(){
+ $("screen1").style.setProperty("--summary-scale",String(summaryFontScale));
+ $("summaryMinus").disabled=summaryFontScale<=.8;
+ $("summaryPlus").disabled=summaryFontScale>=1.5;
+}
+
+/* Highlight the exact spoken word when the browser supplies speech onboundary
+   char offsets. Otherwise highlight the sentence without fabricating timing. */
+function renderSummarySpeechText(){
+ const text=$("summaryGerman").value,area=$("summaryReading");
+ area.replaceChildren();summarySpeechTokens=[];
+ const chunks=text.match(/\s+|[^\s]+/gu)||[];
+ let offset=0;
+ for(const chunk of chunks){
+  if(/^\s+$/u.test(chunk)){area.append(document.createTextNode(chunk));offset+=chunk.length;continue}
+  const span=document.createElement("span");span.className="speech-word";
+  span.textContent=chunk;area.append(span);
+  summarySpeechTokens.push({start:offset,end:offset+chunk.length,span});
+  offset+=chunk.length;
+ }
+}
+function clearSummaryHighlight(){
+ const editor=$("summaryGerman"),area=$("summaryReading");
+ if(!editor||!area)return;
+ editor.classList.remove("reading-mode");area.hidden=true;
+ for(const t of summarySpeechTokens)t.span.classList.remove("speech-active");
+}
+function markSummarySpeechRange(start,end,word=false){
+ const area=$("summaryReading");let first=null;
+ for(const t of summarySpeechTokens){
+  const active=word? t.start<=start&&start<t.end : t.start<end&&t.end>start;
+  t.span.classList.toggle("speech-active",active);
+  if(active&&!first)first=t.span;
+ }
+ if(first){
+  const top=first.offsetTop,lower=top+first.offsetHeight;
+  if(top<area.scrollTop||lower>area.scrollTop+area.clientHeight)
+   area.scrollTop=Math.max(0,top-area.clientHeight/3);
+ }
+}
+function summaryPartsWithOffsets(value){
+ const phrases=separateGermanSentences(value);
+ let pos=0;
+ return phrases.map(de=>{
+  const start=Math.max(0,value.indexOf(de,pos));
+  pos=start+de.length;
+  return {de,start,end:pos};
+ });
+}
+$("summaryReading").onclick=()=>{
+ if(readingMode==="summary")stopSpeech();
+ $("summaryGerman").focus();
+};
+let summaryResumeIndex=0;
+let resumeSpeechAction=null;
+function playSummary(startIndex=0){
+ if(!synth){$("summaryStatus").textContent="Izgovor nije dostupan u ovom pregledaču.";return}
+ const source=$("summaryGerman").value;
+ const phrases=summaryPartsWithOffsets(source);
+ if(!phrases.length){$("summaryStatus").textContent="Nema rečenica za slušanje.";return}
+ stopSpeech();renderSummarySpeechText();
+ $("summaryGerman").classList.add("reading-mode");
+ $("summaryReading").hidden=false;
+ $("summaryReading").scrollTop=$("summaryGerman").scrollTop;
+ readingMode="summary";paused=false;
+ const token=voiceToken;let i=Math.max(0,Math.min(startIndex,phrases.length-1));
+ updateSummaryAudioUI();
+ function next(){
+  if(token!==voiceToken||readingMode!=="summary"||paused)return;
+  if(i>=phrases.length){
+   stopSpeech();$("summaryStatus").textContent="Završeno čitanje kompletnog opisa.";return
+  }
+  summaryResumeIndex=i;
+  const part=phrases[i];
+  $("summaryStatus").textContent="Izgovor: rečenica "+(i+1)+" / "+phrases.length;
+  markSummarySpeechRange(part.start,part.end,false);
+  const u=germanUtterance(part.de);u.rate=.83;u.pitch=1;
+  let seenBoundary=false;
+  u.onboundary=e=>{
+   if(token!==voiceToken||readingMode!=="summary"||paused)return;
+   if(typeof e.charIndex!=="number"||!Number.isFinite(e.charIndex))return;
+   // Use charLength when available; single-word fallback finds the enclosing token.
+   const absolute=part.start+germanSpeechOffset(part.de,Math.max(0,e.charIndex));
+   const end=part.start+germanSpeechOffset(part.de,Math.max(0,e.charIndex)+(e.charLength||1));
+   seenBoundary=true;markSummarySpeechRange(absolute,Math.max(absolute+1,end),true);
+  };
+  u.onend=()=>{
+   if(token!==voiceToken)return;
+   i++;next()
+  };
+  u.onerror=err=>{
+   if(token!==voiceToken)return;
+   if(err.error==="canceled"||err.error==="interrupted")return;
+   i++;next()
+  };
+  speakGerman(u)
+ }
+ next()
+}
+$("summaryAuto").onclick=()=>{
+ if(readingMode==="summary"){stopSpeech();return}
+ playSummary()
+};
+$("summaryPause").onclick=()=>{
+ if(!synth)return;
+ if(readingMode!=="summary"){playSummary();return;}
+ if(paused){const resume=resumeSpeechAction;resumeSpeechAction=null;if(resume)resume();else playSummary(summaryResumeIndex);return;}
+ const index=summaryResumeIndex;voiceToken++;paused=true;cancelGermanSpeech();resumeSpeechAction=()=>playSummary(index);
+ $("summaryStatus").textContent="Slušanje pauzirano.";
+ updateSummaryAudioUI();
+};
+$("summaryStop").onclick=()=>{stopSpeech();$("summaryStatus").textContent="Slušanje zaustavljeno."};
+/* German sentence followed immediately by the matching Serbian translation. */
+function renderSummaryBilingual(){
+ const panel=$("summarySerbian");
+ const originalText=$("summaryGerman").value.trim();
+ const translatedText=(panel.dataset.sourceTranslation||"").trim();
+ panel.replaceChildren();
+ const original=document.createElement("p");
+ original.className="bilingual-paragraph bilingual-de";
+ original.lang="de";original.textContent=originalText;
+ const translation=document.createElement("p");
+ translation.className="bilingual-paragraph bilingual-sr";
+ translation.lang="sr";
+ translation.textContent=translatedText||"Prevod trenutno nije dostupan.";
+ panel.append(original,translation);
+ updateSummaryFont();
+}
+$("summaryTranslate").onclick=()=>{
+ const next=$("summarySerbian").hidden;
+ if(next)renderSummaryBilingual();
+ $("summarySerbian").hidden=!next;
+ document.querySelector("#screen1 .summary-editor-wrap").classList.toggle("with-translation",next);
+ $("summaryTranslate").textContent="Prevod";
+ $("summaryTranslate").setAttribute("aria-pressed",String(next));
+ updateSummaryFont();
+ if(next&&summaryEdited)$("summaryStatus").textContent="Prevod je izvorni AI prevod, pre izmena nemačkog teksta.";
+};
+$("summaryPlus").onclick=()=>{summaryFontScale=Math.min(1.5,Math.round((summaryFontScale+.1)*10)/10);updateSummaryFont()};
+$("summaryMinus").onclick=()=>{summaryFontScale=Math.max(.8,Math.round((summaryFontScale-.1)*10)/10);updateSummaryFont()};
+$("summaryGerman").addEventListener("input",()=>{
+ summaryEdited=true;
+ 
+ if(readingMode==="summary")stopSpeech();
+ $("summaryStatus").textContent="Tekst se može uređivati. Prevod odgovara originalnom tekstu.";
+});
+$("resumeAfterGeneration").onclick=()=>{if(generatedLocked&&!reachedDialogue)view(1)};
+$("summaryBack").onclick=()=>view(0);
+$("summaryDetail").onclick=()=>{if(!$("summaryGerman").value.trim()){$("summaryStatus").textContent="Unesi opis pre nego što nastaviš.";return}if(detailSourceText!==$("summaryGerman").value.trim()){rebuildDetail($("summaryGerman").value,detailOriginalLines)}view(6)};
+$("backToDescription").onclick=()=>view(7);
+
+let completeRows=[],completePages=[],completePageTitles=[],completePage=0,completeIndex=-1,completeRate=.83,completeAutoActive=false;
+// Keep the original sentences and translations in order, with one person per thematic block.
+function completePerson(value){
+ const de=String(value).trim().replace(/^(?:Ich denke|Ich glaube|Ich schätze),?\s+/i,"");
+ const m=de.match(/^(?:(?:Links|Rechts|In der Mitte|Auf der linken Seite|Auf der rechten Seite)(?: auf dem Bild| des Bildes| im Bild)?\s+(?:ist|steht|sitzt|sehe ich|befindet sich)\s+)?(?:der|die|das|den|ein|eine|einen)\s+(?:(?:erste[nr]?|zweite[nr]?|dritte[nr]?|andere[nr]?|junge[nr]?|ältere[nr]?)\s+)?(Mann|Frau|Junge|Mädchen|Kind|Baby|Herr|Dame|Verkäuferin|Verkäufer|Kundin|Kunde|Ärztin|Arzt|Patientin|Patient|Mutter|Vater|Mechanikerin|Mechaniker|Kellnerin|Kellner|Lehrerin|Lehrer|Schüler|Schülerin|Person)\b/i);
+ if(!m)return null;
+ const noun=m[1].toLowerCase(),prefix=m[0].toLowerCase(),tail=de.slice(m[0].length);
+ const side=/\blinks\b|linken Seite/i.test(prefix)||/^\s+(?:(?:ist|steht|sitzt|befindet sich)\s+)?(?:links\b|auf der linken Seite)/i.test(tail)?"links":/\brechts\b|rechten Seite/i.test(prefix)||/^\s+(?:(?:ist|steht|sitzt|befindet sich)\s+)?(?:rechts\b|auf der rechten Seite)/i.test(tail)?"rechts":/\b(?:erste|erster|ersten)\b/i.test(prefix)?"1":/\b(?:zweite|zweiter|zweiten|andere|anderer|anderen)\b/i.test(prefix)?"2":"";
+ const type=/^(junge|mädchen|kind|baby)$/.test(noun)?"kind":/^(mann|herr|verkäufer|kunde|arzt|patient|vater|mechaniker|kellner|lehrer|schüler)$/.test(noun)?"mann":/^(frau|dame|verkäuferin|kundin|ärztin|patientin|mutter|mechanikerin|kellnerin|lehrerin|schülerin)$/.test(noun)?"frau":"person";
+ return {type,side};
+}
+// V99: distinguish people only when more than one person of the same kind is present.
+function completePersonTitles(blocks){
+ const base={mann:"Opis čoveka",frau:"Opis žene",kind:"Opis deteta",person:"Opis osobe"};
+ const sideNames={links:"levo",rechts:"desno",mitte:"u sredini"};
+ for(const kind of Object.keys(base)){
+  const group=blocks.filter(b=>b.personType===kind);
+  const sides=group.map(b=>String(b.personSide||"").toLowerCase());
+  group.forEach((b,i)=>{
+   const side=sides[i];
+   b.title=base[kind]+(group.length<=1?"":sideNames[side]&&sides.filter(s=>s===side).length===1?" – "+sideNames[side]:" "+(i+1));
+  });
+ }
+ return blocks;
+}
+function completeSections(rows){
+ // V61: Worker V137 supplies exact boundaries. Never infer them from a fixed count.
+ if(rows.length&&rows.every(r=>r.section==="intro"||r.section==="details"||(r.section==="person"&&Number.isInteger(r.personIndex)))){
+  const blocks=[];const names={Mann:"Opis čoveka",Frau:"Opis žene",Kind:"Opis deteta"};
+  const sides={links:" – levo",rechts:" – desno",Mitte:" – u sredini"};
+  for(let i=0;i<rows.length;i++){
+   const r=rows[i],key=r.section==="person"?"person:"+r.personIndex:r.section;
+   let block=blocks.at(-1);
+   if(!block||block.key!==key){
+    block={key,title:r.section==="intro"?"Uvod":r.section==="details"?"Detalji i kraj":(names[r.kind]||"Opis osobe"),personType:r.section==="person"?({mann:"mann",frau:"frau",kind:"kind",junge:"kind",mädchen:"kind",baby:"kind"}[String(r.kind||"").toLowerCase()]||"person"):null,personSide:r.side,items:[]};
+    blocks.push(block);
+   }
+   if(!block.personSide&&r.side)block.personSide=r.side;
+   block.items.push(i);
+  }
+  return completePersonTitles(blocks);
+ }
+ // Compatibility with older Workers, or text edited by the student.
+
+ const result=[],counts={mann:0,frau:0,kind:0,person:0};
+ const base={mann:"Opis čoveka",frau:"Opis žene",kind:"Opis deteta",person:"Opis osobe"};
+ const intro={title:"Uvod",items:[]};result.push(intro);
+ let active=null,part=intro,background=false;
+ const details=/^(?:Im Hintergrund|Im Vordergrund|Außerdem|Auf dem Tisch|Neben den Personen|Hinter den Personen|Das war meine Bildbeschreibung|Zum Schluss|Abschließend|Insgesamt|Das Bild zeigt|Auf dem Bild sind noch|Das Wetter|Es regnet|Es schneit|Es ist bewölkt|Die Sonne scheint|Ich sehe)\b/i;
+ function title(p,n){return base[p.type]+(p.side==="links"?" – levo":p.side==="rechts"?" – desno":n>1?" "+n:"")}
+ function startPerson(p){counts[p.type]++;active={...p,number:counts[p.type]};part={title:title(p,active.number),personType:p.type,personSide:p.side,items:[]};result.push(part)}
+ function startDetails(){background=true;part={title:"Detalji i kraj",items:[]};result.push(part)}
+ for(let i=0;i<rows.length;i++){
+  const de=String(rows[i].de).trim(),p=completePerson(de);
+  if(i===0){intro.items.push(i);continue}
+  const individualDetail=/\b(?:links|rechts|linken Seite|rechten Seite|Jahre alt|trägt|Haare|Augen|Bart|Brille|groß|klein|Gesicht|sieht.{0,20}aus)\b/i.test(de);
+  const combined=/\b(?:und|während)\s+(?:(?:ich denke,?\s+)?(?:der|die|das|ein|eine)\s+(?:Mann|Frau|Kind|Junge|Mädchen|Person|Kunde|Kundin|Arzt|Ärztin|Verkäufer|Verkäuferin)\b)/i.test(de);
+  const role=/^(?:Ich denke,?\s+|Ich glaube,?\s+)?(?:der|die|das)\s+(?:Mann|Frau|Kind|Junge|Mädchen|Person)(?:\s+(?:links|rechts|in der Mitte))?\s+ist\s+(?:(?:ein|eine|der|die|das)\s+)?(?:Verkäufer(?:in)?|Kund(?:e|in)|Arzt|Ärztin|Patient(?:in)?|Mechaniker(?:in)?|Kellner(?:in)?|Lehrer(?:in)?|Mutter|Vater|Schüler(?:in)?|Gast|Rezeptionist(?:in)?|Kassierer(?:in)?|Reinigungskraft|Koch|Köchin|Bäcker(?:in)?)\s*[.!?]?$/i.test(de);
+  const combinedRoles=/^(?:Ich denke|Ich glaube),\s+/i.test(de)&&combined&&/\bist\s+(?:der|die|ein|eine)\s+/i.test(de)&&!/\b(?:Jahre alt|trägt|Haare|Augen|Bart|Brille|groß|klein|Gesicht)\b/i.test(de);
+  const pronoun=/^(?:Ich denke,?\s+|Ich glaube,?\s+)?(Er|Es|Sie)\s+(\S+)/i.exec(de);
+  const singular=pronoun&&(/^(?:er|es)$/i.test(pronoun[1])||/^(?:ist|hat|trägt|sitzt|steht|lacht|sieht|hält|möchte|kauft|arbeitet|braucht|spricht|geht|fährt)\b/i.test(pronoun[2]));
+  if(!background&&details.test(de)){startDetails()}
+  if(part===intro){
+   const location=/(?:\bist (?:in |im |am |an |auf |bei |drinnen\b|draußen\b)|^Ich weiß nicht genau, wo )/i.test(de)&&!/\b(?:links|rechts|der Mitte|linken Seite|rechten Seite)\b/i.test(de);
+   if((!p&&!singular)||role||combinedRoles||((combined||location)&&!individualDetail)){intro.items.push(i);continue}
+   if(p)startPerson(p);
+   else startPerson({type:/^er$/i.test(pronoun[1])?"mann":/^es$/i.test(pronoun[1])?"kind":"frau",side:""});
+  }else if(!background){
+   if(p){
+    if(!active||p.type!==active.type||(p.side&&active.side&&p.side!==active.side)||(!active.side&&p.side==="2"))startPerson(p);
+    else if(p.side&&!active.side){active.side=p.side;part.personSide=p.side;part.title=title(active,active.number)}
+   }
+   // A position expressed with a pronoun still belongs to the active person.
+   if(active&&!active.side&&singular){
+    const side=/\b(?:links|auf der linken Seite)\b/i.test(de)?"links":/\b(?:rechts|auf der rechten Seite)\b/i.test(de)?"rechts":"";
+    if(side){active.side=side;part.personSide=side;part.title=title(active,active.number)}
+   }
+  }
+  part.items.push(i);
+ }
+ return completePersonTitles(result.filter(p=>p.items.length));
+}
+function renderComplete(){
+ const field=$("completeList");field.replaceChildren();completeRows=[];completePages=[];completePage=0;
+ $("completePager").hidden=false;
+ for(const sentence of fullSteps.flatMap(step=>step.lines)){
+  const i=completeRows.length,row=document.createElement("div");row.className="complete-row";
+  const number=document.createElement("span");number.className="complete-number";number.textContent=i+1;
+  const copy=document.createElement("div"),de=document.createElement("div"),sr=document.createElement("div");
+  de.className="complete-de";de.lang="de";de.textContent=sentence.de;sr.className="complete-sr";sr.lang="sr";sr.textContent=sentence.sr||"Prevod ove rečenice nije dostupan.";
+  const play=document.createElement("button");play.type="button";play.className="complete-play";play.textContent="▶";play.setAttribute("aria-label","Slušaj rečenicu "+(i+1));play.onclick=()=>{if(readingMode==="complete"&&completeIndex===i)stopSpeech();else playComplete(i,false)};
+  copy.append(de,sr);row.append(number,copy,play);field.append(row);completeRows.push({row,play,de:sentence.de,section:sentence.section,kind:sentence.kind,side:sentence.side,personIndex:sentence.personIndex});
+ }
+ updateCompleteAudioUI();
+}
+function showCompletePage(page,resetScroll=true){
+ completePage=Math.max(0,Math.min(page,Math.max(0,completePages.length-1)));
+ const arr=completePages[completePage]||[],visible=new Set(arr);
+ completeRows.forEach((r,i)=>{r.row.hidden=!visible.has(i)});
+ $("completePager").hidden=false;
+ $("completePrev").disabled=completePage===0;$("completeNext").disabled=completePage>=completePages.length-1;
+ // V98: synchronize the heading below the photo with manual and automatic page changes.
+ const sectionTitle=completePageTitles[completePage]||"Uvod";
+ $("completeSectionTitle").textContent=sectionTitle;
+ $("completePageLabel").textContent="Strana "+(completePage+1)+" / "+Math.max(1,completePages.length)+" · "+sectionTitle;
+ $("completeDialogue").textContent=completePage<completePages.length-1?"Sledeće ❯":"Dijalog ❯";
+ if(resetScroll)$("completeList").scrollTop=0;
+}
+function paginateComplete(anchor=0){
+ if(currentPage!==4)return;
+ const field=$("completeList"),pager=$("completePager");
+ pager.hidden=false;completeRows.forEach(r=>r.row.hidden=false);
+
+ const gap=parseFloat(getComputedStyle(field).rowGap)||4;
+ const sections=completeSections(completeRows);
+ const available=Math.max(30,field.clientHeight-5);
+ completePages=[];completePageTitles=[];
+ for(const section of sections){
+  let items=[],height=0;
+  const flush=()=>{if(items.length){completePages.push(items);completePageTitles.push(section.title);items=[];height=0}};
+  for(const i of section.items){
+   const h=completeRows[i].row.getBoundingClientRect().height;
+   if(items.length&&height+gap+h>available)flush();
+   height+=h+(items.length?gap:0);items.push(i);
+  }
+  flush();
+ }
+ const page=completePages.findIndex(x=>x.includes(anchor));showCompletePage(Math.max(0,page));
+}
+function completeAnchor(){return readingMode==="complete"&&completeIndex>=0?completeIndex:completePages[completePage]?.[0]||0}
+function updateCompleteAudioUI(){
+ const active=readingMode==="complete";
+ if(!active)completeAutoActive=false;
+ document.querySelectorAll("[data-complete-rate]").forEach(btn=>btn.setAttribute("aria-pressed",String(Number(btn.dataset.completeRate)===completeRate)));
+ const autoButton=$("completeAuto");
+ autoButton.textContent=active&&completeAutoActive?"■ Stop":"▶ Auto";
+ autoButton.setAttribute("aria-pressed",String(active&&completeAutoActive));
+ autoButton.setAttribute("aria-label",active&&completeAutoActive?"Zaustavi automatsko slušanje":"Automatsko slušanje od trenutne stranice");
+ completeRows.forEach((r,i)=>{const on=active&&i===completeIndex;r.row.classList.toggle("playing",on);r.play.textContent=on?"■":"▶";r.play.setAttribute("aria-pressed",String(on))});
+}
+function playComplete(index,auto){
+ if(!synth){alert("Ovaj pregledač ne podržava izgovor.");return}
+ stopSpeech();if(!completeRows[index])return;
+ readingMode="complete";completeIndex=index;completeAutoActive=!!auto;const token=voiceToken;
+ function next(i){
+  if(token!==voiceToken)return;if(!completeRows[i]){stopSpeech();return}
+  completeIndex=i;
+  const page=completePages.findIndex(x=>x.includes(i));if(page>=0&&page!==completePage)showCompletePage(page)
+  updateCompleteAudioUI();
+  const field=$("completeList"),row=completeRows[i].row,b=field.getBoundingClientRect(),r=row.getBoundingClientRect();
+  if(r.bottom>b.bottom)field.scrollTop+=r.bottom-b.bottom;else if(r.top<b.top)field.scrollTop+=r.top-b.top;
+  const u=germanUtterance(completeRows[i].de);u.rate=completeRate;
+  u.onend=()=>{if(token!==voiceToken)return;if(auto)next(i+1);else stopSpeech()};
+  u.onerror=e=>{if(token!==voiceToken||e.error==="canceled"||e.error==="interrupted")return;if(auto)next(i+1);else stopSpeech()};
+  speakGerman(u);
+ }
+ next(index);
+}
+document.querySelectorAll("[data-complete-rate]").forEach(btn=>btn.onclick=()=>{
+ const rate=Number(btn.dataset.completeRate);
+ if(![.45,.83,1.05].includes(rate)||rate===completeRate)return;
+ const active=readingMode==="complete",index=completeIndex,auto=completeAutoActive;
+ completeRate=rate;
+ if(active&&index>=0)playComplete(index,auto);else updateCompleteAudioUI();
+});
+$("completeAuto").onclick=()=>{
+ if(readingMode==="complete"&&completeAutoActive){stopSpeech();return}
+ const first=completePages[completePage]?.[0];
+ if(first!==undefined)playComplete(first,true);
+};
+$("completePrev").onclick=()=>{stopSpeech();showCompletePage(completePage-1)};$("completeNext").onclick=()=>{stopSpeech();showCompletePage(completePage+1)};
+$("completeBack").onclick=()=>view(6);
+$("completeDialogue").onclick=()=>{stopSpeech();if(completePage<completePages.length-1)showCompletePage(completePage+1);else view(7)};
+$("introBack6").onclick=()=>view(1);
+$("introStart6").onclick=()=>{renderComplete();view(4)};
+$("introBack7").onclick=()=>view(4);
+$("introStart7").onclick=()=>{view(3);if(dialogRows.length)playRows("dialog")};
+
+
+let usefulRows=[],usefulPages=[],usefulPage=0,usefulScale=1,usefulRoleLabels=[];
+function situationalPhrases(data,scene,lines){
+ const context=[data?.sceneName,scene?.sr,scene?.de,scene?.roles].filter(Boolean).join(" ").toLowerCase();
+ const speech=lines.map(l=>l.de).join(" ");
+ const informal=/\b(du|dir|dich|dein\w*)\b/i.test(speech)&&!/\b(Sie|Ihnen|Ihr\w*)\b/.test(speech);
+ const general=[["Vielen Dank!","Hvala lepo!"],["Ja, gern.","Da, rado."],["Das ist in Ordnung.","To je u redu."],[informal?"Kannst du das bitte wiederholen?":"Können Sie das bitte wiederholen?",informal?"Možeš li to, molim te, da ponoviš?":"Možete li to, molim vas, da ponovite?"],["Ich habe eine Frage.","Imam jedno pitanje."],[informal?"Bis bald!":"Auf Wiedersehen!",informal?"Vidimo se uskoro!":"Doviđenja!"]];
+ const shop=[["Was möchten Sie?","Šta želite?"],["Wie viel kostet das?","Koliko to košta?"],["Haben Sie noch etwas anderes?","Imate li još nešto drugo?"],["Kann ich mit Karte bezahlen?","Mogu li da platim karticom?"],["Das ist alles, danke.","To je sve, hvala."]];
+ const rules=[
+ [/apotek|apothek|pharma/,[["Ich brauche etwas gegen Schmerzen.","Treba mi nešto protiv bolova."],["Wie oft soll ich das nehmen?","Koliko često treba to da uzimam?"],["Was kostet das?","Koliko to košta?"]]],
+ [/lekar|doktor|arzt|ärzt|bolnic|krankenhaus|praxis|zahn|stomatolog/,[["Was fehlt Ihnen?","Šta vam je?"],["Ich habe Schmerzen.","Imam bolove."],["Seit wann haben Sie Schmerzen?","Od kada imate bolove?"],["Was soll ich jetzt machen?","Šta sada treba da radim?"]]],
+ [/mehani|radionic|werkstatt|reparatur|auto servis/,[["Mein Auto hat ein Problem.","Moj auto ima problem."],["Können Sie das bitte prüfen?","Možete li to, molim vas, da proverite?"],["Wie lange dauert die Reparatur?","Koliko traje popravka?"],["Was kostet die Reparatur?","Koliko košta popravka?"]]],
+ [/pekar|bäckerei|backerei/,[["Ist das Brot frisch?","Da li je hleb svež?"],["Möchten Sie noch etwas?","Želite li još nešto?"],...shop]],
+ [/cveć|cvec|blumen/,[["Ich suche Blumen.","Tražim cveće."],["Haben Sie einen schönen Blumenstrauß?","Imate li lep buket cveća?"],...shop]],
+ [/obuć|obuc|schuh|butik|kleidung|bekleidung|odeć|odec|mode/,[["Haben Sie das in einer anderen Größe?","Imate li to u drugoj veličini?"],["Kann ich das anprobieren?","Mogu li to da probam?"],...shop]],
+ [/restoran|restaurant|kafi|café|cafe|imbiss/,[["Kann ich die Speisekarte haben?","Mogu li da dobijem jelovnik?"],["Ich möchte etwas trinken.","Želim nešto da popijem."],["Die Rechnung, bitte.","Račun, molim."],["Kann ich mit Karte bezahlen?","Mogu li da platim karticom?"]]],
+ [/supermarket|supermarkt|prodav|kupovin|einkauf|geschäft|markt|mesar|metzger|piljar|kasse/,shop],
+ [/biro|büro|amt|behörde|recepc|rezeption|schalter|termin/,[["Ich habe einen Termin.","Imam zakazan termin."],["Können Sie mir bitte helfen?","Možete li mi, molim vas, pomoći?"],["Welche Unterlagen brauche ich?","Koja dokumenta su mi potrebna?"],["Wann kann ich wiederkommen?","Kada mogu ponovo da dođem?"]]],
+ [/park|prirod|natur|spazier|brd|planin|berg|meer|strand|mor[u e]|napolju|draußen|ausflug|fahrrad|bicikl/,[["Wohin gehen wir?","Kuda idemo?"],["Wollen wir eine Pause machen?","Hoćemo li napraviti pauzu?"],["Wie ist das Wetter heute?","Kakvo je danas vreme?"],["Ist es noch weit?","Da li je još daleko?"]]],
+ [/kuć|kuc|wohnung|haus|stan|famil|haushalt|zuhause/,[["Was machen wir heute?","Šta ćemo danas raditi?"],["Kann ich helfen?","Mogu li da pomognem?"],["Was brauchen wir noch?","Šta nam je još potrebno?"]]]
+ ];
+ return {general,extra:rules.find(([re])=>re.test(context))?.[1]||[]};
+}
+// V190: always keep the phrasebook separated by the dialogue's two speakers.
+function legacyRoleGroups(lines,data,scene){
+ const context=[data?.sceneName,scene?.sr,scene?.de,scene?.roles].filter(Boolean).join(" ").toLowerCase();
+ const b=lines.filter(l=>l.speaker==="B").map(l=>l.de).join(" ");
+ let aRole="Osoba A",bRole="Osoba B",order=["A","B"];
+ const set=(a,b)=>{aRole=a;bRole=b;order=["B","A"]};
+ if(/\b(?:Kann ich Ihnen helfen|Was möchten Sie kaufen|Ihr Kassenbon|Ich scanne|Ihre Karte|Was darf es sein)\b/u.test(b)&&/pekar|bäck|mesar|metzg|piljar|obst|butik|kleid|kasse|kasa|supermark|prodav|geschäft|cveć|cvec|blumen|obuć|obuc|schuh|knjiž|knjiz|buchhand|pijac|markt/.test(context))set("Kupac",/kasa|kasse/.test(context)?"Kasir / kasirka":"Prodavac / prodavačica");
+ else if(/\b(?:Was fehlt Ihnen|Wo haben Sie Schmerzen|Haben Sie Fieber|Seit wann haben Sie)\b/u.test(b)){
+  if(/apotek|apothek/.test(context))set("Kupac / pacijent","Farmaceut");else set("Pacijent","Lekar / lekarka");
+ }else if(/\b(?:Was möchten Sie essen|Was möchten Sie trinken|Was möchten Sie bestellen|Was hätten Sie gern)\b/u.test(b))set("Gost","Konobar / konobarica");
+ else if(/hotel|rezeption|recepc/.test(context)&&/\b(?:Zimmer|Nächte|Personen)\b/u.test(b))set("Gost","Recepcioner / recepcionerka");
+ else if(/radionic|werkstatt|mehani|reparatur/.test(context)&&/\b(?:prüfen|reparieren|Reparatur)\b/u.test(b))set("Mušterija","Majstor");
+ else if(/supermark|pijac|markt|kupovin|einkauf/.test(context)&&/\b(?:du|dir|dich)\b/u.test(b)){aRole="Kupac 1";bRole="Kupac 2";}
+ return order.map(speaker=>({speaker,role:speaker==="A"?aRole:bRole,sentences:lines.filter(l=>l.speaker===speaker)}));
+}
+function renderUseful(lines,data={},scene=null){
+ const list=$("usefulList");list.replaceChildren();usefulRows=[];usefulPages=[];usefulRoleLabels=[];usefulPage=0;usefulScale=1;list.style.setProperty("--useful-scale","1");
+ const provided=Array.isArray(data.importantSentenceGroups)?data.importantSentenceGroups.filter(g=>g&&["A","B"].includes(g.speaker)&&Array.isArray(g.sentences)&&g.sentences.length):[];
+ const groups=provided.length===2&&new Set(provided.map(g=>g.speaker)).size===2?provided:legacyRoleGroups(lines,data,scene);
+ groups.forEach((group,groupIndex)=>{
+  const seen=new Set(),page=[];
+  const roleLabel=String(group.role||("Osoba "+group.speaker))+" ("+group.speaker+")";
+  group.sentences.forEach(l=>{
+   const de=String(l?.de||"").trim(),sr=String(l?.sr||"").trim(),key=norm(de);
+   if(!key||!sr||seen.has(key)||de.length>240||page.length>=22)return;seen.add(key);
+   const i=usefulRows.length;
+   const row=document.createElement("article");row.className="sentence useful-row";
+   add(row,"useful-number",String(page.length+1));const copy=document.createElement("div");add(copy,"useful-de",de);add(copy,"useful-sr",sr);row.append(copy);
+   const listen=document.createElement("button");listen.type="button";listen.className="useful-play";listen.textContent="▶";listen.setAttribute("aria-label","Poslušaj rečenicu "+(page.length+1));
+   listen.onclick=()=>{if(readingMode==="useful"&&readingIndex===i)stopSpeech();else playRows("useful",i,false)};
+   row.append(listen);list.append(row);usefulRows.push({de,element:row,listen,roleIndex:groupIndex});page.push(i);
+  });
+  // V210: keep all phrases, with separate pages per role and at most nine rows per page.
+  for(let offset=0;offset<page.length;offset+=9){usefulPages.push(page.slice(offset,offset+9));usefulRoleLabels.push(roleLabel);}
+ });
+ if(!usefulRows.length)add(list,"useful-sub","Nema dostupnih važnih rečenica.");
+}
+function showUseful(page){
+ if(!usefulPages.length){$("restart").textContent="Nova slika ↻";$("usefulPager").hidden=true;return}
+ usefulPage=Math.max(0,Math.min(page,usefulPages.length-1));const visible=new Set(usefulPages[usefulPage]);
+ usefulRows.forEach((r,i)=>r.element.hidden=!visible.has(i));
+ $("usefulRole").textContent=usefulRoleLabels[usefulPage]||"";
+ $("usefulList").scrollTop=0;
+ $("usefulPager").hidden=usefulPages.length<=1;
+ $("usefulLabel").textContent="Strana "+(usefulPage+1)+" / "+usefulPages.length;
+ $("usefulPrev").disabled=usefulPage===0;$("usefulNext").disabled=usefulPage===usefulPages.length-1;
+ $("restart").textContent=usefulPage<usefulPages.length-1?"Sledeće ❯":"Nova slika ↻";
+}
+function paginateUseful(anchor=0){
+ if(currentPage!==8)return;
+ const page=usefulPages.findIndex(g=>g.includes(anchor));showUseful(page<0?usefulPage:page);
+}
+function revealUseful(i){const p=usefulPages.findIndex(g=>g.includes(i));if(p>=0&&p!==usefulPage)showUseful(p)}
+function updateUsefulAudioUI(){
+ usefulRows.forEach((r,i)=>{const active=readingMode==="useful"&&readingIndex===i;r.listen.textContent=active?"■":"▶";r.listen.setAttribute("aria-pressed",String(active))});
+ $("usefulAuto").setAttribute("aria-pressed",String(readingMode==="useful"));
+}
+$("usefulAuto").onclick=()=>{if(readingMode==="useful")stopSpeech();else if(usefulRows.length)playRows("useful",usefulPages[usefulPage]?.[0]||0,true)};
+$("usefulStop").onclick=()=>stopSpeech();
+$("usefulPrev").onclick=()=>{stopSpeech();showUseful(usefulPage-1)};
+$("usefulNext").onclick=()=>{stopSpeech();showUseful(usefulPage+1)};
+function changeUsefulFont(delta){usefulScale=Math.max(.8,Math.min(1.5,Math.round((usefulScale+delta)*10)/10));$("usefulList").style.setProperty("--useful-scale",String(usefulScale));requestAnimationFrame(()=>paginateUseful(readingMode==="useful"?readingIndex:usefulPages[usefulPage]?.[0]||0))}
+$("usefulMinus").onclick=()=>changeUsefulFont(-.1);$("usefulPlus").onclick=()=>changeUsefulFont(.1);
+$("goUseful").onclick=()=>{stopSpeech();if(dialoguePageIndex<dialoguePages.length-1)showDialoguePage(dialoguePageIndex+1);else view(9)};
+$("introBack9").onclick=()=>view(3);
+$("introStart9").onclick=()=>view(8);
+$("usefulBack").onclick=()=>view(9);
+
+$("restart").onclick=()=>{
+ if(usefulPage<usefulPages.length-1){stopSpeech();showUseful(usefulPage+1);return}
+ if(!reachedDialogue){return}
+ generatedLocked=false;reachedDialogue=false;
+ stopSpeech();view(0);clearPreview();
+};
+
+// Share one local, full-resolution preview between all stages of the lesson.
+const app=document.querySelector(".app");
+const stage=$("stage"), viewer=$("viewer"), photo=$("photo"), lightbox=$("lightbox");
+const touches=new Map();
+const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
+let fitW=0,fitH=0,vw=0,vh=0,z=1,tx=0,ty=0,previewURL="",loading=false;
+let lastTap=null, openTimer=0, candidate=null;
+function clearTap(){
+ clearTimeout(openTimer);
+ lastTap=candidate=null;
+}
+function cancelDrag(){
+ clearTap();
+ touches.clear();
+ stage.classList.remove("dragging");
+}
+function paint(){
+ // Clamp in screen coordinates. Letterboxing stays centered on the short axis.
+ const dx=Math.max(0,(fitW*z-vw)/2),dy=Math.max(0,(fitH*z-vh)/2);
+ tx=clamp(tx,-dx,dx);
+ ty=clamp(ty,-dy,dy);
+ photo.style.transform="translate(-50%, -50%) translate("+tx+"px,"+ty+"px) scale("+z+")";
+ $("zoomOut").disabled=z<=1;
+ $("zoomIn").disabled=z>=6;
+ const percent=Math.round(z*100)+"%";
+ if($("zoomValue").textContent!==percent){
+  $("zoomValue").textContent=percent;
+  $("zoomLevel").setAttribute("aria-label","Uvećanje "+percent+". Vrati celu sliku");
+ }
+ viewer.classList.toggle("magnified",z>1);
+}
+function fitPreview(){
+ const w=stage.clientWidth,h=stage.clientHeight,iw=photo.naturalWidth,ih=photo.naturalHeight;
+ if(!w||!h||!iw||!ih)return;
+ const fit=Math.min(w/iw,h/ih),nw=iw*fit,nh=ih*fit;
+ if(fitW&&fitH){
+  tx*=nw/fitW;
+  ty*=nh/fitH;
+ }
+ vw=w;vh=h;fitW=nw;fitH=nh;
+ photo.style.width=nw+"px";photo.style.height=nh+"px";
+ paint();
+}
+function resetPreview(){
+ cancelDrag();z=1;tx=ty=0;
+ paint();
+}
+function zoomAt(value,x=0,y=0,shiftX=0,shiftY=0){
+ // Keep the picture point below the fingers, mouse or trackpad fixed.
+ const next=clamp(value,1,6),ratio=next/z;
+ tx=x+shiftX+(tx-x)*ratio;
+ ty=y+shiftY+(ty-y)*ratio;
+ z=next;paint();
+}
+function localPoint(p){
+ const r=stage.getBoundingClientRect();
+ return {x:p.x-r.left-r.width/2,y:p.y-r.top-r.height/2};
+}
+function zoomStep(dir){
+ clearTap();
+ const steps=[1,1.25,1.5,2,2.5,3,4,5,6];
+ const value=dir>0?steps.find(s=>s>z+.001):steps.reverse().find(s=>s<z-.001);
+ zoomAt(value??(dir>0?6:1));
+}
+$("zoomOut").onclick=()=>zoomStep(-1);
+$("zoomIn").onclick=()=>zoomStep(1);
+$("zoomLevel").onclick=resetPreview;
+photo.addEventListener("load",fitPreview);
+new ResizeObserver(fitPreview).observe(stage);
+
+function setExpanded(open){
+ if(open===lightbox.open)return;
+ cancelDrag();
+ const button=$("expand");
+ if(open){
+  lightbox.append(viewer);
+  lightbox.showModal();
+  $("closeZoom").focus({preventScroll:true});
+ }else{
+  lightbox.close();
+  $("photoSlot").append(viewer);
+  button.focus({preventScroll:true});
+ }
+ button.querySelector("span").textContent=open?"Smanji":"Ceo ekran";
+ button.setAttribute("aria-label",open?"Vrati se na vežbu":"Prikaži sliku preko celog ekrana");
+ fitPreview();
+}
+$("expand").onclick=()=>setExpanded(!lightbox.open);
+$("closeZoom").onclick=()=>setExpanded(false);
+lightbox.oncancel=e=>{e.preventDefault();setExpanded(false)};
+stage.addEventListener("wheel",e=>{
+ if(!e.deltaY)return;
+ e.preventDefault();
+ clearTap();
+ const point=localPoint({x:e.clientX,y:e.clientY});
+ const factor=e.deltaMode===1?16:e.deltaMode===2?vh:1;
+ zoomAt(z*Math.exp(clamp(-e.deltaY*factor*(e.ctrlKey ? .01 : .0024),-.45,.45)),point.x,point.y);
+},{passive:false});
+function pinch(){
+ const [a,b]=touches.values();
+ return {x:(a.x+b.x)/2,y:(a.y+b.y)/2,d:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))};
+}
+stage.addEventListener("pointerdown",e=>{
+ if(e.button!==0||touches.size>=2)return;
+ e.preventDefault();
+ clearTimeout(openTimer);
+ stage.setPointerCapture(e.pointerId);
+ const p={x:e.clientX,y:e.clientY};
+ touches.set(e.pointerId,p);
+ if(touches.size===1)candidate={...p,start:performance.now()};
+ else clearTap();
+ stage.classList.add("dragging");
+});
+stage.addEventListener("pointermove",e=>{
+ const prev=touches.get(e.pointerId);
+ if(!prev)return;
+ const p={x:e.clientX,y:e.clientY};
+ if(candidate&&Math.hypot(p.x-candidate.x,p.y-candidate.y)>6)clearTap();
+ if(touches.size===2){
+  const old=pinch(),center=localPoint(old);
+  touches.set(e.pointerId,p);
+  const cur=pinch();
+  zoomAt(z*cur.d/old.d,center.x,center.y,cur.x-old.x,cur.y-old.y);
+ }else{
+  touches.set(e.pointerId,p);
+  if(z>1){
+   tx+=p.x-prev.x;ty+=p.y-prev.y;
+   paint();
+  }
+ }
+});
+function endPointer(e){
+ if(!touches.delete(e.pointerId))return;
+ if(!touches.size)stage.classList.remove("dragging");
+ const now=performance.now();
+ if(e.type==="pointerup"&&candidate&&now-candidate.start<500&&!touches.size){
+  const p={x:e.clientX,y:e.clientY};
+  if(lastTap&&now-lastTap.time<320&&Math.hypot(p.x-lastTap.x,p.y-lastTap.y)<30){
+   clearTap();
+   const center=localPoint(p);
+   zoomAt(z>1?1:2.5,center.x,center.y);
+  }else{
+   lastTap={...p,time:now};
+   if(!lightbox.open&&z===1)openTimer=setTimeout(()=>setExpanded(true),330);
+  }
+ }
+ candidate=null;
+}
+for(const name of ["pointerup","pointercancel","lostpointercapture"])stage.addEventListener(name,endPointer);
+window.addEventListener("blur",cancelDrag);
+document.addEventListener("keydown",e=>{
+ if(!previewURL||e.ctrlKey||e.altKey||e.metaKey||e.target.closest("input,textarea,[contenteditable]"))return;
+ if(e.key==="+"||e.key==="=")zoomStep(1);
+ else if(e.key==="-")zoomStep(-1);
+ else if(e.key==="0")resetPreview();
+ else if(e.target===stage&&e.key==="Enter")setExpanded(!lightbox.open);
+ else if(e.key.startsWith("Arrow")&&z>1&&(lightbox.open||viewer.contains(e.target))){
+  tx+=e.key==="ArrowLeft"?50:e.key==="ArrowRight"?-50:0;
+  ty+=e.key==="ArrowUp"?50:e.key==="ArrowDown"?-50:0;
+  paint();
+ }else return;
+ e.preventDefault();
+});
+$("layoutSwitch").onclick=()=>{
+ const compact=app.classList.toggle("compact");
+ $("layoutSwitch").setAttribute("aria-pressed",String(compact));
+ $("layoutSwitch").querySelector("span").textContent=compact?"Široki prikaz":"Mobilni prikaz";
+};
+function showPage(n){
+ cancelDrag();
+ app.dataset.page=n;
+ app.classList.toggle("reading",[1,3,4,8].includes(n));
+ const active=$("screen"+n);
+ active.scrollTop=0;
+ requestAnimationFrame(fitPreview);
+}
+new ResizeObserver(()=>{
+ if(currentPage===3)paginateDialogue(readingMode==="dialog"?readingIndex:dialoguePages[dialoguePageIndex]?.[0]||0);
+ if(currentPage===4)paginateComplete(completeAnchor());
+}).observe(document.querySelector(".workspace"));
+function clearPreview(){
+ if(lightbox.open)setExpanded(false);
+ resetPreview();
+ photo.removeAttribute("src");
+ if(previewURL)URL.revokeObjectURL(previewURL);
+ previewURL="";
+ imageData="";
+ $("photoSlot").hidden=true;
+ $("file").value="";
+ app.classList.remove("ready");
+ setStatus("");
+ syncGenerationGate();
+}
+async function choose(file){
+ if(!file||loading||$("file").disabled)return;
+ if(!file.type.startsWith("image/")||file.size>12e6){
+  setStatus("Izaberi sliku u formatu JPG, PNG ili WebP do 12 MB.",true);
+  return;
+ }
+ loading=true;
+ $("pick").disabled=$("replace").disabled=$("analyze").disabled=true;
+ setStatus("Učitavanje slike…");
+ const src=URL.createObjectURL(file);
+ try{
+  const original=new Image();
+  original.src=src;
+  await original.decode();
+  const w=original.naturalWidth,h=original.naturalHeight;
+  if(!w||!h)throw Error();
+  // Only this downscaled, uncropped JPEG goes to the original Worker.
+  const cv=document.createElement("canvas"),scale=Math.min(1,1280/Math.max(w,h));
+  cv.width=Math.max(1,Math.round(w*scale));cv.height=Math.max(1,Math.round(h*scale));
+  const ctx=cv.getContext("2d");
+  ctx.fillStyle="#fff";ctx.fillRect(0,0,cv.width,cv.height);
+  ctx.drawImage(original,0,0,cv.width,cv.height);
+  const jpeg=cv.toDataURL("image/jpeg",.8);
+  if(!jpeg.startsWith("data:image/jpeg"))throw Error();
+  const previous=previewURL;
+  previewURL=src;imageData=jpeg;
+  resetPreview();
+  photo.src=src;
+  if(previous)URL.revokeObjectURL(previous);
+  app.classList.add("ready");
+  $("photoSlot").hidden=false;
+  fitPreview();
+  setStatus("");
+ }catch{
+  URL.revokeObjectURL(src);
+  setStatus("Slika se ne može otvoriti. Pokušaj sa drugom fotografijom.",true);
+ }finally{
+  loading=false;
+  $("pick").disabled=$("replace").disabled=false;
+  syncGenerationGate();
+ }
+}
+$("dropArea").onclick=$("replace").onclick=()=>{if(!loading&&!$("file").disabled)$("file").click()};
+$("file").onchange=e=>{
+ const file=e.target.files[0];
+ e.target.value="";
+ choose(file);
+};
+for(const name of ["dragover","dragleave","drop"]){
+ document.addEventListener(name,e=>{
+  if(!e.dataTransfer?.types.includes("Files"))return;
+  e.preventDefault();
+  const ok=currentPage===0&&!loading&&!$("file").disabled&&!lightbox.open;
+  $("dropArea").classList.toggle("over",ok&&name==="dragover");
+  if(name==="drop"&&ok)choose(e.dataTransfer.files[0]);
+ });
+}
+
+</script>
+</body>
+</html>
